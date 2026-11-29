@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T16:30:58+00:00",
+ "generated": "2026-11-29T17:01:05+00:00",
  "games": {
   "NOCIN": {
    "home": "CIN",
@@ -17,10 +17,10 @@
     "temp": 50
    },
    "wx": {
-    "wind": 9,
+    "wind": 10,
     "gust": 27,
     "pop": 96,
-    "rain": 3.3,
+    "rain": 7.2,
     "temp": 50
    }
   },
@@ -36,7 +36,7 @@
    },
    "total": 41.5,
    "espn_wx": {
-    "desc": "Rain",
+    "desc": "Showers",
     "temp": 47
    }
   },
@@ -47,8 +47,8 @@
    "indoor": false,
    "neutral": false,
    "spread": {
-    "NYJ": -6.0,
-    "MIA": 6.0
+    "NYJ": -6.5,
+    "MIA": 6.5
    },
    "total": 39.5,
    "espn_wx": {
@@ -56,11 +56,11 @@
     "temp": 78
    },
    "wx": {
-    "wind": 5,
-    "gust": 11,
+    "wind": 7,
+    "gust": 12,
     "pop": 3,
     "rain": 0.0,
-    "temp": 76
+    "temp": 77
    }
   },
   "ATLMIN": {
@@ -96,7 +96,7 @@
    },
    "wx": {
     "wind": 5,
-    "gust": 17,
+    "gust": 16,
     "pop": 2,
     "rain": 0.0,
     "temp": 67
@@ -114,7 +114,7 @@
    },
    "total": 47.5,
    "espn_wx": {
-    "desc": "Mostly cloudy",
+    "desc": "Intermittent clouds",
     "temp": 67
    }
   },
@@ -144,7 +144,7 @@
     "WAS": -6.5,
     "ARI": 6.5
    },
-   "total": 41.5,
+   "total": 42.5,
    "espn_wx": {
     "desc": "Mostly sunny",
     "temp": 75
@@ -166,10 +166,10 @@
     "temp": 68
    },
    "wx": {
-    "wind": 14,
+    "wind": 12,
     "gust": 28,
     "pop": 24,
-    "rain": 0.0,
+    "rain": 0.4,
     "temp": 65
    }
   },
@@ -189,11 +189,11 @@
     "temp": 47
    },
    "wx": {
-    "wind": 9,
-    "gust": 22,
+    "wind": 11,
+    "gust": 25,
     "pop": 100,
-    "rain": 7.6,
-    "temp": 47
+    "rain": 5.4,
+    "temp": 48
    }
   },
   "CARTB": {
@@ -245,13 +245,28 @@
   ],
   "ATL": [
    {
-    "name": "Matthew Bergeron",
-    "pos": "G",
+    "name": "Cameron Williams",
+    "pos": "OL",
+    "status": "Out"
+   },
+   {
+    "name": "Jack Strand",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
+    "name": "Jahan Dotson",
+    "pos": "WR",
     "status": "Out"
    },
    {
     "name": "DeMarcco Hellams",
     "pos": "S",
+    "status": "Out"
+   },
+   {
+    "name": "Matthew Bergeron",
+    "pos": "G",
     "status": "Out"
    },
    {
@@ -263,17 +278,22 @@
     "name": "Zachariah Branch",
     "pos": "WR",
     "status": "Out"
-   },
-   {
-    "name": "Jahan Dotson",
-    "pos": "WR",
-    "status": "Out"
    }
   ],
   "BAL": [
    {
-    "name": "Olaivavega Ioane",
-    "pos": "G",
+    "name": "Adam Randall",
+    "pos": "RB",
+    "status": "Out"
+   },
+   {
+    "name": "Chandler Rivers",
+    "pos": "CB",
+    "status": "Out"
+   },
+   {
+    "name": "Elijah Sarratt",
+    "pos": "WR",
     "status": "Out"
    },
    {
@@ -282,8 +302,18 @@
     "status": "Out"
    },
    {
+    "name": "Aeneas Peebles",
+    "pos": "DT",
+    "status": "Out"
+   },
+   {
     "name": "Jaylinn Hawkins",
     "pos": "S",
+    "status": "Out"
+   },
+   {
+    "name": "Olaivavega Ioane",
+    "pos": "G",
     "status": "Out"
    }
   ],
@@ -390,18 +420,28 @@
   ],
   "CIN": [
    {
-    "name": "Tee Higgins",
-    "pos": "WR",
-    "status": "Questionable"
-   },
-   {
-    "name": "Andrei Iosivas",
-    "pos": "WR",
-    "status": "Questionable"
+    "name": "Brian Parker II",
+    "pos": "OT",
+    "status": "Out"
    },
    {
     "name": "Dalton Risner",
     "pos": "G",
+    "status": "Out"
+   },
+   {
+    "name": "Landon Robinson",
+    "pos": "DT",
+    "status": "Out"
+   },
+   {
+    "name": "Myles Hinton",
+    "pos": "OT",
+    "status": "Out"
+   },
+   {
+    "name": "Tee Higgins",
+    "pos": "WR",
     "status": "Out"
    }
   ],
@@ -567,8 +607,8 @@
     "status": "Out"
    },
    {
-    "name": "Danielle Hunter",
-    "pos": "DE",
+    "name": "Nate Thomas",
+    "pos": "OT",
     "status": "Out"
    },
    {
@@ -577,21 +617,31 @@
     "status": "Out"
    },
    {
-    "name": "Kayshon Boutte",
-    "pos": "WR",
+    "name": "Blake Fisher",
+    "pos": "OT",
     "status": "Out"
    },
    {
-    "name": "Jake Hummel",
-    "pos": "LB",
-    "status": "Questionable"
+    "name": "Danielle Hunter",
+    "pos": "DE",
+    "status": "Out"
+   },
+   {
+    "name": "Kayshon Boutte",
+    "pos": "WR",
+    "status": "Out"
    }
   ],
   "IND": [
    {
-    "name": "Cam Taylor-Britt",
+    "name": "Shane Buechele",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
+    "name": "Charvarius Ward",
     "pos": "CB",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "name": "Jerry Tillery",
@@ -604,18 +654,8 @@
     "status": "Out"
    },
    {
-    "name": "Drew Ogletree",
-    "pos": "TE",
-    "status": "Questionable"
-   },
-   {
     "name": "Will Mallory",
     "pos": "TE",
-    "status": "Out"
-   },
-   {
-    "name": "Charvarius Ward",
-    "pos": "CB",
     "status": "Out"
    },
    {
@@ -626,9 +666,9 @@
   ],
   "JAX": [
    {
-    "name": "Robert Hainsey",
-    "pos": "C",
-    "status": "Questionable"
+    "name": "Danny Striggow",
+    "pos": "DE",
+    "status": "Out"
    },
    {
     "name": "Bhayshul Tuten",
@@ -639,6 +679,26 @@
     "name": "Parker Washington",
     "pos": "WR",
     "status": "Out"
+   },
+   {
+    "name": "Albert Regis",
+    "pos": "DT",
+    "status": "Out"
+   },
+   {
+    "name": "Matt Dickerson",
+    "pos": "DE",
+    "status": "Out"
+   },
+   {
+    "name": "Jalen Huskey",
+    "pos": "S",
+    "status": "Out"
+   },
+   {
+    "name": "Robert Hainsey",
+    "pos": "C",
+    "status": "Questionable"
    }
   ],
   "KC": [
@@ -806,9 +866,24 @@
   ],
   "MIA": [
    {
-    "name": "Ronnie Harrison Jr.",
-    "pos": "LB",
-    "status": "Questionable"
+    "name": "Jaylin Simpson",
+    "pos": "S",
+    "status": "Out"
+   },
+   {
+    "name": "Caedan Wallace",
+    "pos": "OT",
+    "status": "Out"
+   },
+   {
+    "name": "Jared Wayne",
+    "pos": "WR",
+    "status": "Out"
+   },
+   {
+    "name": "Justin Joly",
+    "pos": "TE",
+    "status": "Out"
    },
    {
     "name": "Bradley Pinion",
@@ -816,8 +891,8 @@
     "status": "Out"
    },
    {
-    "name": "Jared Wayne",
-    "pos": "WR",
+    "name": "Christian Haynes",
+    "pos": "G",
     "status": "Out"
    },
    {
@@ -828,23 +903,33 @@
   ],
   "MIN": [
    {
-    "name": "Blake Cashman",
-    "pos": "LB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Christian Darrisaw",
-    "pos": "OT",
+    "name": "Carson Wentz",
+    "pos": "QB",
     "status": "Out"
    },
    {
-    "name": "Harrison Smith",
-    "pos": "S",
-    "status": "Questionable"
+    "name": "Blake Cashman",
+    "pos": "LB",
+    "status": "Out"
    },
    {
     "name": "Isaiah Rodgers",
     "pos": "CB",
+    "status": "Out"
+   },
+   {
+    "name": "Theo Jackson",
+    "pos": "S",
+    "status": "Out"
+   },
+   {
+    "name": "Max Brosmer",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
+    "name": "Christian Darrisaw",
+    "pos": "OT",
     "status": "Out"
    },
    {
@@ -887,48 +972,93 @@
   ],
   "NO": [
    {
+    "name": "CJ Donaldson",
+    "pos": "RB",
+    "status": "Out"
+   },
+   {
+    "name": "Zach Wilson",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
     "name": "Asim Richards",
     "pos": "OT",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
-    "name": "Taliese Fuaga",
-    "pos": "OT",
-    "status": "Questionable"
-   },
-   {
-    "name": "Noah Fant",
-    "pos": "TE",
-    "status": "Questionable"
+    "name": "Nathan Shepherd",
+    "pos": "DT",
+    "status": "Out"
    },
    {
     "name": "Juwan Johnson",
     "pos": "TE",
     "status": "Out"
+   },
+   {
+    "name": "Taliese Fuaga",
+    "pos": "OT",
+    "status": "Out"
    }
   ],
   "NYG": [
+   {
+    "name": "Theo Johnson",
+    "pos": "TE",
+    "status": "Out"
+   },
+   {
+    "name": "Jason Pinnock",
+    "pos": "S",
+    "status": "Out"
+   },
+   {
+    "name": "Josh Sills",
+    "pos": "G",
+    "status": "Out"
+   },
    {
     "name": "Elijah Campbell",
     "pos": "S",
     "status": "Out"
    },
    {
-    "name": "Dru Phillips",
-    "pos": "CB",
-    "status": "Questionable"
+    "name": "J.C. Davis",
+    "pos": "OT",
+    "status": "Out"
    },
    {
     "name": "Shelby Harris",
     "pos": "DT",
     "status": "Out"
+   },
+   {
+    "name": "Dru Phillips",
+    "pos": "CB",
+    "status": "Out"
    }
   ],
   "NYJ": [
    {
-    "name": "Harrison Phillips",
-    "pos": "DT",
-    "status": "Questionable"
+    "name": "Jelani Woods",
+    "pos": "TE",
+    "status": "Out"
+   },
+   {
+    "name": "Trevin Wallace",
+    "pos": "LB",
+    "status": "Out"
+   },
+   {
+    "name": "Nate Lynn",
+    "pos": "DE",
+    "status": "Out"
+   },
+   {
+    "name": "Jarvis Brownlee Jr.",
+    "pos": "CB",
+    "status": "Out"
    },
    {
     "name": "Omar Cooper Jr.",
@@ -1118,17 +1248,47 @@
   ],
   "TEN": [
    {
-    "name": "Terrell Burgess",
-    "pos": "S",
+    "name": "Matthew Wright",
+    "pos": "PK",
+    "status": "Out"
+   },
+   {
+    "name": "Nazir Stackhouse",
+    "pos": "DT",
+    "status": "Out"
+   },
+   {
+    "name": "Corey Thornton",
+    "pos": "CB",
+    "status": "Out"
+   },
+   {
+    "name": "Brandon Crenshaw-Dickson",
+    "pos": "OT",
+    "status": "Out"
+   },
+   {
+    "name": "Mohamoud Diabate",
+    "pos": "LB",
     "status": "Out"
    },
    {
     "name": "Cor'Dale Flott",
     "pos": "CB",
     "status": "Out"
+   },
+   {
+    "name": "Terrell Burgess",
+    "pos": "S",
+    "status": "Out"
    }
   ],
   "WAS": [
+   {
+    "name": "Lucas Patrick",
+    "pos": "G",
+    "status": "Questionable"
+   },
    {
     "name": "Amik Robertson",
     "pos": "CB",
@@ -1172,202 +1332,194 @@
   "mac jones": {
    "h": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks",
    "t": "2026-11-28T01:40:50Z"
-  },
-  "tee higgins": {
-   "h": "Bengals WR Tee Higgins dealing with 'sore' hamstring, says coach Zac Taylor",
-   "t": "2026-11-28T15:13:06Z"
   }
  },
  "trend": {
   "chris rodriguez": {
    "rank": 1,
-   "adds": 685800
-  },
-  "brian thomas": {
-   "rank": 2,
-   "adds": 501455
+   "adds": 711072
   },
   "dj uiagalelei": {
+   "rank": 2,
+   "adds": 452862
+  },
+  "brian thomas": {
    "rank": 3,
-   "adds": 439398
+   "adds": 443625
   },
   "josh cameron": {
    "rank": 4,
-   "adds": 396696
-  },
-  "sam roush": {
-   "rank": 5,
-   "adds": 365043
+   "adds": 374172
   },
   "deshaun watson": {
+   "rank": 5,
+   "adds": 365496
+  },
+  "sam roush": {
    "rank": 6,
-   "adds": 359912
+   "adds": 359135
   },
   "jakobi meyers": {
    "rank": 7,
-   "adds": 314484
+   "adds": 294054
   },
   "geno smith": {
    "rank": 8,
-   "adds": 217436
+   "adds": 222392
   },
   "brenton strange": {
    "rank": 9,
-   "adds": 151596
+   "adds": 155313
   },
   "joe milton": {
    "rank": 10,
-   "adds": 128712
-  },
-  "jj mccarthy": {
-   "rank": 11,
-   "adds": 113964
-  },
-  "chimere dike": {
-   "rank": 12,
-   "adds": 104382
+   "adds": 123736
   },
   "darren waller": {
-   "rank": 13,
-   "adds": 103626
+   "rank": 11,
+   "adds": 123399
+  },
+  "jj mccarthy": {
+   "rank": 12,
+   "adds": 117420
   },
   "tai felton": {
+   "rank": 14,
+   "adds": 98412
+  },
+  "chimere dike": {
    "rank": 15,
-   "adds": 90522
+   "adds": 93321
   },
   "fernando mendoza": {
    "rank": 16,
-   "adds": 86032
-  },
-  "tyler shough": {
-   "rank": 17,
-   "adds": 77824
-  },
-  "samaje perine": {
-   "rank": 18,
-   "adds": 77012
-  },
-  "kirk cousins": {
-   "rank": 19,
-   "adds": 69504
-  },
-  "jacory croskey merritt": {
-   "rank": 20,
-   "adds": 66294
+   "adds": 86504
   },
   "michael mayer": {
-   "rank": 21,
-   "adds": 63126
+   "rank": 17,
+   "adds": 80415
   },
-  "mac jones": {
-   "rank": 22,
-   "adds": 58098
+  "tyler shough": {
+   "rank": 18,
+   "adds": 79616
+  },
+  "samaje perine": {
+   "rank": 19,
+   "adds": 79136
+  },
+  "kirk cousins": {
+   "rank": 20,
+   "adds": 70928
+  },
+  "jacory croskey merritt": {
+   "rank": 21,
+   "adds": 66987
   },
   "mack hollins": {
-   "rank": 23,
-   "adds": 57699
+   "rank": 22,
+   "adds": 65955
   },
-  "justice hill": {
+  "mac jones": {
+   "rank": 23,
+   "adds": 58871
+  },
+  "dylan sampson": {
    "rank": 24,
-   "adds": 53280
+   "adds": 53375
   },
   "sam darnold": {
    "rank": 25,
-   "adds": 52077
+   "adds": 53085
   },
-  "dylan sampson": {
+  "justice hill": {
    "rank": 26,
-   "adds": 51945
+   "adds": 52074
+  },
+  "dohnte meyers": {
+   "rank": 27,
+   "adds": 51822
   },
   "adonai mitchell": {
-   "rank": 27,
-   "adds": 49040
+   "rank": 28,
+   "adds": 50536
   },
   "xavier hutchinson": {
-   "rank": 28,
-   "adds": 48167
+   "rank": 29,
+   "adds": 49952
   },
   "devin singletary": {
    "rank": 30,
-   "adds": 43893
-  },
-  "cj stroud": {
-   "rank": 31,
-   "adds": 42539
+   "adds": 45477
   },
   "kyle pitts": {
    "rank": 32,
-   "adds": 41832
+   "adds": 43596
   },
-  "konata mumpfield": {
+  "cj stroud": {
    "rank": 33,
-   "adds": 41769
-  },
-  "caleb douglas": {
-   "rank": 35,
-   "adds": 38256
-  },
-  "kc concepcion": {
-   "rank": 36,
-   "adds": 35127
-  },
-  "aj barner": {
-   "rank": 37,
-   "adds": 34500
+   "adds": 43253
   },
   "mike gesicki": {
-   "rank": 38,
-   "adds": 33728
+   "rank": 34,
+   "adds": 41296
+  },
+  "konata mumpfield": {
+   "rank": 35,
+   "adds": 40401
+  },
+  "caleb douglas": {
+   "rank": 36,
+   "adds": 39528
   },
   "malik washington": {
+   "rank": 38,
+   "adds": 37920
+  },
+  "aj barner": {
    "rank": 39,
-   "adds": 33680
+   "adds": 37650
   },
-  "lequint allen": {
+  "kc concepcion": {
    "rank": 40,
-   "adds": 32164
-  },
-  "ted hurst": {
-   "rank": 41,
-   "adds": 32154
+   "adds": 36369
   },
   "hunter henry": {
-   "rank": 43,
-   "adds": 31386
+   "rank": 41,
+   "adds": 35967
   },
-  "corey kiner": {
-   "rank": 44,
-   "adds": 29664
-  },
-  "dohnte meyers": {
-   "rank": 45,
-   "adds": 28332
+  "lequint allen": {
+   "rank": 42,
+   "adds": 33424
   },
   "kimani vidal": {
+   "rank": 44,
+   "adds": 31455
+  },
+  "corey kiner": {
+   "rank": 45,
+   "adds": 29604
+  },
+  "ted hurst": {
    "rank": 46,
-   "adds": 27160
+   "adds": 27936
   },
   "josh johnson": {
    "rank": 47,
-   "adds": 25655
-  },
-  "evan engram": {
-   "rank": 48,
-   "adds": 25616
+   "adds": 26406
   },
   "jayden daniels": {
-   "rank": 50,
-   "adds": 25008
+   "rank": 48,
+   "adds": 25824
   }
  },
  "buzz": {},
  "sources": {
   "lines": "11 games",
   "weather": "6 outdoor games",
-  "injuries": "170 players listed",
-  "news": "10 players in headlines",
-  "google_news": "4 role-cut, 133 injury headlines; QB hurt: LAC, SF",
-  "sleeper_trending": "45 board players trending",
+  "injuries": "202 players listed",
+  "news": "9 players in headlines",
+  "google_news": "4 role-cut, 132 injury headlines; QB hurt: LAC, SF",
+  "sleeper_trending": "44 board players trending",
   "reddit": "unavailable"
  },
  "gnews": {
@@ -2207,16 +2359,6 @@
    "cut": false,
    "inj": true,
    "worst": "Chris Blair or Chris Olave: Who Should I Start in Week 12? Fantasy Football"
-  },
-  "tee higgins": {
-   "h": [
-    "Tee Higgins Not spotted during warmps",
-    "Bengals List Tee Higgins as Questionable Against Saints",
-    "Is Tee Higgins playing today? Injury update for Week 12"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Bengals List Tee Higgins as Questionable Against Saints"
   },
   "mike gesicki": {
    "h": [
