@@ -1,32 +1,6 @@
 {
- "generated": "2026-11-30T00:00:53+00:00",
+ "generated": "2026-11-30T00:30:52+00:00",
  "games": {
-  "NELAC": {
-   "home": "LAC",
-   "away": "NE",
-   "kick": "2026-11-29T21:05Z",
-   "indoor": true,
-   "neutral": false,
-   "spread": {},
-   "total": null,
-   "espn_wx": {
-    "desc": "6",
-    "temp": 70
-   }
-  },
-  "WASARI": {
-   "home": "ARI",
-   "away": "WAS",
-   "kick": "2026-11-29T21:25Z",
-   "indoor": true,
-   "neutral": false,
-   "spread": {},
-   "total": null,
-   "espn_wx": {
-    "desc": "3",
-    "temp": 75
-   }
-  },
   "SEASF": {
    "home": "SF",
    "away": "SEA",
@@ -37,13 +11,13 @@
    "total": null,
    "espn_wx": {
     "desc": "6",
-    "temp": 65
+    "temp": 67
    },
    "wx": {
-    "wind": 13,
-    "gust": 27,
+    "wind": 12,
+    "gust": 26,
     "pop": 23,
-    "rain": 0.4,
+    "rain": 0.8,
     "temp": 66
    }
   },
@@ -59,15 +33,15 @@
    },
    "total": 37.5,
    "espn_wx": {
-    "desc": "Showers",
+    "desc": "Rain",
     "temp": 50
    },
    "wx": {
-    "wind": 11,
-    "gust": 27,
+    "wind": 12,
+    "gust": 24,
     "pop": 88,
-    "rain": 3.3,
-    "temp": 47
+    "rain": 3.9,
+    "temp": 48
    }
   },
   "CARTB": {
@@ -361,6 +335,16 @@
   ],
   "CLE": [
    {
+    "name": "Dillon Gabriel",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
+    "name": "Denzel Boston",
+    "pos": "WR",
+    "status": "Out"
+   },
+   {
     "name": "Noah Igbinoghene",
     "pos": "CB",
     "status": "Out"
@@ -368,11 +352,6 @@
    {
     "name": "Jamree Kromah",
     "pos": "DE",
-    "status": "Out"
-   },
-   {
-    "name": "Dillon Gabriel",
-    "pos": "QB",
     "status": "Out"
    },
    {
@@ -388,11 +367,6 @@
    {
     "name": "Parker Brailsford",
     "pos": "C",
-    "status": "Out"
-   },
-   {
-    "name": "Denzel Boston",
-    "pos": "WR",
     "status": "Out"
    }
   ],
@@ -729,11 +703,6 @@
     "status": "Out"
    },
    {
-    "name": "Darrell Luter Jr.",
-    "pos": "CB",
-    "status": "Out"
-   },
-   {
     "name": "JJ Pegues",
     "pos": "DT",
     "status": "Out"
@@ -757,6 +726,11 @@
     "name": "Brock Bowers",
     "pos": "TE",
     "status": "Out"
+   },
+   {
+    "name": "Darrell Luter Jr.",
+    "pos": "CB",
+    "status": "Out"
    }
   ],
   "LAC": [
@@ -768,7 +742,7 @@
    {
     "name": "Derius Davis",
     "pos": "WR",
-    "status": "Out"
+    "status": "Questionable"
    },
    {
     "name": "Logan Taylor",
@@ -933,6 +907,11 @@
    }
   ],
   "NE": [
+   {
+    "name": "Mack Hollins",
+    "pos": "WR",
+    "status": "Questionable"
+   },
    {
     "name": "Walter Rouse",
     "pos": "OL",
@@ -1191,6 +1170,11 @@
   ],
   "SF": [
    {
+    "name": "Dominick Puni",
+    "pos": "G",
+    "status": "Questionable"
+   },
+   {
     "name": "Renardo Green",
     "pos": "CB",
     "status": "Questionable"
@@ -1329,6 +1313,11 @@
   ],
   "WAS": [
    {
+    "name": "Antonio Williams",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
     "name": "Luke McCaffrey",
     "pos": "WR",
     "status": "Out"
@@ -1360,221 +1349,192 @@
    }
   ]
  },
- "news": {
-  "stefon diggs": {
-   "h": "NFL Week 12 arrivals: Stefon Diggs leads arrivals on his birthday",
-   "t": "2026-11-29T21:31:16Z"
-  }
- },
+ "news": {},
  "trend": {
   "chris rodriguez": {
    "rank": 1,
-   "adds": 626742
-  },
-  "dj uiagalelei": {
-   "rank": 2,
-   "adds": 426888
+   "adds": 631197
   },
   "darren waller": {
+   "rank": 2,
+   "adds": 442845
+  },
+  "dj uiagalelei": {
    "rank": 3,
-   "adds": 353430
+   "adds": 427329
   },
   "deshaun watson": {
    "rank": 4,
-   "adds": 348680
-  },
-  "josh cameron": {
-   "rank": 5,
-   "adds": 276960
+   "adds": 353440
   },
   "michael mayer": {
+   "rank": 5,
+   "adds": 345384
+  },
+  "josh cameron": {
    "rank": 6,
-   "adds": 266391
+   "adds": 277986
   },
   "sam roush": {
    "rank": 7,
-   "adds": 259672
+   "adds": 265531
   },
   "brian thomas": {
    "rank": 8,
-   "adds": 250535
+   "adds": 250690
   },
   "jakobi meyers": {
    "rank": 9,
-   "adds": 241584
+   "adds": 242616
   },
   "geno smith": {
    "rank": 11,
-   "adds": 155428
+   "adds": 155692
   },
   "joe milton": {
    "rank": 12,
-   "adds": 121568
+   "adds": 126256
   },
   "tai felton": {
    "rank": 14,
-   "adds": 101742
+   "adds": 101832
+  },
+  "jerry jeudy": {
+   "rank": 15,
+   "adds": 98856
   },
   "mack hollins": {
-   "rank": 15,
-   "adds": 91788
+   "rank": 16,
+   "adds": 92223
   },
   "jj mccarthy": {
-   "rank": 16,
-   "adds": 86994
-  },
-  "chimere dike": {
    "rank": 17,
-   "adds": 82989
+   "adds": 87141
   },
   "fernando mendoza": {
    "rank": 18,
-   "adds": 82200
+   "adds": 84840
+  },
+  "chimere dike": {
+   "rank": 19,
+   "adds": 83574
   },
   "jacory croskey merritt": {
-   "rank": 19,
-   "adds": 79227
-  },
-  "samaje perine": {
    "rank": 20,
-   "adds": 75748
-  },
-  "aj barner": {
-   "rank": 21,
-   "adds": 73932
+   "adds": 82413
   },
   "malachi fields": {
+   "rank": 21,
+   "adds": 77485
+  },
+  "samaje perine": {
    "rank": 22,
-   "adds": 72150
+   "adds": 76496
+  },
+  "aj barner": {
+   "rank": 23,
+   "adds": 74496
   },
   "andrei iosivas": {
-   "rank": 23,
-   "adds": 70731
+   "rank": 24,
+   "adds": 71397
   },
   "hunter henry": {
-   "rank": 24,
-   "adds": 70620
-  },
-  "dohnte meyers": {
    "rank": 25,
-   "adds": 66537
-  },
-  "sam darnold": {
-   "rank": 26,
-   "adds": 64743
-  },
-  "adonai mitchell": {
-   "rank": 27,
-   "adds": 64392
-  },
-  "jerry jeudy": {
-   "rank": 28,
-   "adds": 62829
+   "adds": 71340
   },
   "dylan sampson": {
+   "rank": 26,
+   "adds": 68495
+  },
+  "dohnte meyers": {
+   "rank": 27,
+   "adds": 66627
+  },
+  "sam darnold": {
+   "rank": 28,
+   "adds": 66009
+  },
+  "adonai mitchell": {
    "rank": 29,
-   "adds": 61645
+   "adds": 65280
   },
   "justice hill": {
    "rank": 30,
-   "adds": 59454
+   "adds": 60876
   },
   "tyler shough": {
    "rank": 31,
-   "adds": 55368
+   "adds": 55504
+  },
+  "cade otton": {
+   "rank": 32,
+   "adds": 53184
   },
   "mike gesicki": {
-   "rank": 32,
-   "adds": 52040
+   "rank": 33,
+   "adds": 52408
   },
   "xavier hutchinson": {
-   "rank": 33,
-   "adds": 51646
+   "rank": 34,
+   "adds": 51807
   },
   "kirk cousins": {
-   "rank": 34,
-   "adds": 51104
+   "rank": 35,
+   "adds": 51312
   },
   "kimani vidal": {
-   "rank": 35,
-   "adds": 50370
+   "rank": 37,
+   "adds": 50525
   },
   "kc concepcion": {
-   "rank": 37,
-   "adds": 46206
+   "rank": 38,
+   "adds": 49509
   },
   "konata mumpfield": {
-   "rank": 39,
-   "adds": 44127
-  },
-  "malik washington": {
    "rank": 40,
-   "adds": 43288
+   "adds": 45648
   },
   "kyle pitts": {
    "rank": 41,
-   "adds": 42756
+   "adds": 43463
+  },
+  "malik washington": {
+   "rank": 42,
+   "adds": 43360
   },
   "devin singletary": {
-   "rank": 42,
-   "adds": 42435
+   "rank": 43,
+   "adds": 43200
   },
   "caleb douglas": {
-   "rank": 43,
-   "adds": 42368
+   "rank": 44,
+   "adds": 42816
   },
   "mac jones": {
-   "rank": 44,
-   "adds": 38893
-  },
-  "cj stroud": {
-   "rank": 46,
-   "adds": 33670
-  },
-  "cade otton": {
-   "rank": 48,
-   "adds": 31392
-  },
-  "lequint allen": {
-   "rank": 49,
-   "adds": 30652
+   "rank": 45,
+   "adds": 39119
   },
   "tre tucker": {
-   "rank": 50,
-   "adds": 30090
+   "rank": 47,
+   "adds": 35862
+  },
+  "cj stroud": {
+   "rank": 48,
+   "adds": 33971
   }
  },
  "buzz": {},
  "sources": {
   "lines": "2 games",
   "weather": "3 outdoor games",
-  "injuries": "240 players listed",
-  "news": "1 players in headlines",
-  "google_news": "3 role-cut, 53 injury headlines; QB hurt: BUF, NO, SF",
-  "sleeper_trending": "44 board players trending",
+  "injuries": "243 players listed",
+  "news": "0 players in headlines",
+  "google_news": "2 role-cut, 37 injury headlines; QB hurt: BUF, NO, SF",
+  "sleeper_trending": "43 board players trending",
   "reddit": "unavailable"
  },
  "gnews": {
-  "tommy devito": {
-   "h": [
-    "Tommy DeVito Sit Start Fantasy Football Advice Week 12 (2026) - NFL News",
-    "Nfl Week 12: Abdul Carter and Tommy DeVito projected for big days",
-    "'He's true to this': Patriots WR opens up about bond with Tommy DeVito"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Tommy DeVito Sit Start Fantasy Football Advice Week 12 (2026) - NFL News"
-  },
-  "dj uiagalelei": {
-   "h": [
-    "How Chargers QB DJ Uiagalelei is Preparing for 1st Career NFL Start Against the Patriots",
-    "Chargers Turn to DJ Uiagalelei for First NFL Start Against Patriots",
-    "Chargers QB DJ Uiagalelei loses two fumbles, Rhamondre Stevenson scores two Patriots TDs"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "How Chargers QB DJ Uiagalelei is Preparing for 1st Career NFL Start Against the Patriots"
-  },
   "mac jones": {
    "h": [
     "Can't-Miss Play: Kittle's insane one-handed TD catch caps Jones' 18-yard TD loft vs. 'Hawks",
@@ -1594,26 +1554,6 @@
    "cut": false,
    "inj": false,
    "worst": "Osa Odighizuwa notches 49ers' sixth sack of day against Sam Darnold"
-  },
-  "josh johnson": {
-   "h": [
-    "Kedon Slovis replaces Josh Johnson late vs. Commanders",
-    "Jeremy Reaves' second INT of first half marks D.C.'s third takeaway against Josh Johnson",
-    "Commanders have three INTs off Josh Johnson, but are tied with Cardinals 7-7 at halftime"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Kedon Slovis replaces Josh Johnson late vs. Commanders"
-  },
-  "jayden daniels": {
-   "h": [
-    "Josh Sweat and Baron Browning combine forces to engulf Jayden Daniels for sack",
-    "Washington Commanders quarterback Jayden Daniels showcases his scrambling ability on an 11-yard pickup",
-    "Jayden Daniels Prop Bets: Passing Over/Under Lines vs. Cardinals"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Josh Sweat and Baron Browning combine forces to engulf Jayden Daniels for sack"
   },
   "fernando mendoza": {
    "h": [
@@ -1654,46 +1594,6 @@
    "cut": false,
    "inj": true,
    "worst": "Fantasy Football Start or Sit Week 12: Jalen Coker, Bryce Young, Chuba Hubbard"
-  },
-  "rhamondre stevenson": {
-   "h": [
-    "Touchdown New England Patriots! Rhamondre Stevenson 2 yd 35-10 Q4 14:55",
-    "Can't-Miss Play: Hurdle alert! Rhamondre Stevenson soars his way to red-zone access against Chargers",
-    "Touchdown New England Patriots! Rhamondre Stevenson 15 yd 28-7 Q3 12:28"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Touchdown New England Patriots! Rhamondre Stevenson 2 yd 35-10 Q4 14:55"
-  },
-  "corey kiner": {
-   "h": [
-    "Jacory Croskey-Merritt or Corey Kiner",
-    "Chig Okonkwo or Corey Kiner",
-    "Colbie Young or Corey Kiner: Who Should I Start in Week 12? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Colbie Young or Corey Kiner: Who Should I Start in Week 12? Fantasy Football"
-  },
-  "omarion hampton": {
-   "h": [
-    "Omarion Hampton Scores Rushing Touchdown vs. Patriots Stream of National Football League",
-    "Touchdown Los Angeles Chargers! Omarion Hampton 4 yd 0-6 Q1 3:23",
-    "Touchdown Los Angeles Chargers! Omarion Hampton 4 yd 0-6 Q1 3:23"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Omarion Hampton Scores Rushing Touchdown vs. Patriots Stream of National Football League"
-  },
-  "kimani vidal": {
-   "h": [
-    "Kimani Vidal (knee) exits Week 12",
-    "Kimani Vidal Exits game with knee injury",
-    "Underdog NFL Picks Week 12: Horton Higher, Vidal Higher"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Kimani Vidal (knee) exits Week 12"
   },
   "kaelon black": {
    "h": [
@@ -1744,46 +1644,6 @@
    "cut": false,
    "inj": true,
    "worst": "REACTION: Christian McCaffrey, 49ers Take Out Cowboys | HQ NFL Stream of National Football League"
-  },
-  "jacory croskey merritt": {
-   "h": [
-    "Touchdown Washington Commanders! Jacory Croskey-Merritt 2 yd 16-7 Q4 7:26",
-    "Max Melton upends Croskey-Merritt for a 4-yard TFL",
-    "WATCH: Commanders strike first on five-yard TD from Croskey-Merritt"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Touchdown Washington Commanders! Jacory Croskey-Merritt 2 yd 16-7 Q4 7:26"
-  },
-  "bam knight": {
-   "h": [
-    "Bam Knight Won't return against Washington",
-    "Bam Knight (back) ruled out vs. Commanders",
-    "Cardinals' Bam Knight: Won't return against Washington"
-   ],
-   "cut": true,
-   "inj": true,
-   "worst": "Bam Knight (back) ruled out vs. Commanders"
-  },
-  "austin ekeler": {
-   "h": [
-    "Austin Ekeler Prop Bets: Rushing Over/Under Lines vs. Cardinals",
-    "Austin Ekeler or Mike Washington Jr.: Who Should I Start in Week 12? Fantasy Football",
-    "Austin Ekeler or Oronde Gadsden: Who Should I Start in Week 12? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Austin Ekeler or Mike Washington Jr.: Who Should I Start in Week 12? Fantasy Football"
-  },
-  "rachaad white": {
-   "h": [
-    "Who Should I Start for Week 12? DeMario Douglas, Malik Nabers, Malik Washington, Chris Godwin Jr., Rachaad White, Justin Jefferson, Brian Thomas Jr., Jack Bech, Stefon Diggs",
-    "Jalen McMillan or Rachaad White: Who Should I Start in Week 12? Fantasy Football",
-    "Mitchell Evans or Rachaad White: Who Should I Start in Week 12? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jalen McMillan or Rachaad White: Who Should I Start in Week 12? Fantasy Football"
   },
   "kc concepcion": {
    "h": [
@@ -1865,74 +1725,6 @@
    "inj": true,
    "worst": "Fantasy Football Start or Sit Week 12: Jalen Coker, Bryce Young, Chuba Hubbard"
   },
-  "efton chism": {
-   "h": [
-    "Efton Chism III Prop Bets: Receiving Over/Under Lines vs. Chargers",
-    "How Efton Chism III \u2018attacked every practice\u2019 and carved out a role with Patriots - The Spokesman-Review",
-    "Efton Chism III or Jonathon Brooks: Who Should I Start in Week 12? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Efton Chism III or Jonathon Brooks: Who Should I Start in Week 12? Fantasy Football"
-  },
-  "kyle williams": {
-   "h": [
-    "Jalen Nailor or Kyle Williams: Who Should I Start in Week 12?",
-    "Patriots | A.J. Brown back on IR, Kyle Williams likely to start at X receiver again"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Jalen Nailor or Kyle Williams: Who Should I Start in Week 12?"
-  },
-  "quentin johnston": {
-   "h": [
-    "Elijah Mitchell or Quentin Johnston: Who Should I Start in Week 12? Fantasy Football",
-    "AFC Notes: Ja\u2019Quan McMillan, Riley Moss, Quentin Johnston, Broncos, Chargers",
-    "Quentin Johnston Week 12 Outlook for Fantasy Football (2026)"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Elijah Mitchell or Quentin Johnston: Who Should I Start in Week 12? Fantasy Football"
-  },
-  "demario douglas": {
-   "h": [
-    "Who Should I Start for Week 12? DeMario Douglas, Malik Nabers, Malik Washington, Chris Godwin Jr., Rachaad White, Justin Jefferson, Brian Thomas Jr., Jack Bech, Stefon Diggs",
-    "DeMario Douglas or Ty Johnson: Who Should I Start in Week 12? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "DeMario Douglas or Ty Johnson: Who Should I Start in Week 12? Fantasy Football"
-  },
-  "ladd mcconkey": {
-   "h": [
-    "Fantasy Football Week 12 Start \u2018Em, Sit \u2018Em: Jakobi Meyers vs. Ladd McConkey",
-    "Week 12 WR Rankings: Ladd McConkey worth your trust every fantasy week?",
-    "Who Should I Start for Week 12? Omarion Hampton, Antonio Williams, Ladd McConkey, Deebo Samuel Sr., Jacory Croskey-Merritt, Harrison Wallace III, Mack Hollins"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Fantasy Football Week 12 Start \u2018Em, Sit \u2018Em: Jakobi Meyers vs. Ladd McConkey"
-  },
-  "mack hollins": {
-   "h": [
-    "Mack Hollins' second TD of the season boost Patriots lead 20-7 vs. Chargers",
-    "Mack Hollins Earns Starting Role for Patriots Against Chargers",
-    "Mack Hollins Takes Starting Role for Patriots Against Chargers"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Mack Hollins' second TD of the season boost Patriots lead 20-7 vs. Chargers"
-  },
-  "hunter henry": {
-   "h": [
-    "Eli Raridon or Hunter Henry: Who Should I Start in Week 12? Fantasy Football",
-    "Who Should I Start for Week 12? Darren Waller, Trey McBride, Hunter Henry, Kyle Pitts Sr., Tyler Warren, AJ Barner, Michael Mayer, Greg Dulcich, Gunnar Helm, Cade Otton",
-    "Hunter Henry or Josh Cameron: Who Should I Start in Week 12? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Eli Raridon or Hunter Henry: Who Should I Start in Week 12? Fantasy Football"
-  },
   "mike evans": {
    "h": [
     "Ernest Jones giving Mike Evans a taste of his own medicine",
@@ -2009,54 +1801,6 @@
    "cut": false,
    "inj": true,
    "worst": "Cooper Kupp or Harrison Wallace III: Who Should I Start in Week 12? Fantasy Football"
-  },
-  "elijah higgins": {
-   "h": [
-    "Elijah Higgins or Harrison Wallace III: Who Should I Start in Week 12? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Elijah Higgins or Harrison Wallace III: Who Should I Start in Week 12? Fantasy Football"
-  },
-  "chig okonkwo": {
-   "h": [
-    "Chig Okonkwo or Corey Kiner",
-    "Who Should I Start for Week 12? Chig Okonkwo, Noah Fant, Brenton Strange, Mike Gesicki, Mason Taylor, Isaiah Likely, Dalton Schultz, Oronde Gadsden, T.J. Hockenson, Mark Andrews",
-    "Brevyn Spann-Ford or Chig Okonkwo: Who Should I Start in Week 12? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Brevyn Spann-Ford or Chig Okonkwo: Who Should I Start in Week 12? Fantasy Football"
-  },
-  "harrison wallace": {
-   "h": [
-    "CeeDee Lamb or Harrison Wallace III: Who Should I Draft? Fantasy Football (2026)",
-    "Harrison Wallace III or Jack Bech: Who Should I Start in Week 12? Fantasy Football",
-    "Garrett Wilson or Harrison Wallace III: Who Should I Start in Week 12? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "CeeDee Lamb or Harrison Wallace III: Who Should I Draft? Fantasy Football (2026)"
-  },
-  "treylon burks": {
-   "h": [
-    "Treylon Burks displays his aerial prowess on contested catch vs. Cardinals",
-    "Commanders' Treylon Burks carted to locker room with injury that could have implications for Brandon Aiyuk",
-    "Commanders | WR Treylon Burks returns to the game"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Commanders' Treylon Burks carted to locker room with injury that could have implications for Brandon Aiyuk"
-  },
-  "antonio williams": {
-   "h": [
-    "Antonio Williams Injury Update: Commanders\u2019 Rookie Star Hurts Knee vs. Cardinals",
-    "Washington Commanders wide receiver Antonio Williams first reception goes for 15 yards",
-    "NFL Announces Major Punishment for Dangerous Antonio Williams Hit"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Antonio Williams Injury Update: Commanders\u2019 Rookie Star Hurts Knee vs. Cardinals"
   },
   "harold fannin": {
    "h": [
@@ -2294,6 +2038,16 @@
    "inj": false,
    "worst": "Steelers' Mason Rudolph Sends Strong Message About Mike McCarthy"
   },
+  "jayden daniels": {
+   "h": [
+    "Josh Sweat and Baron Browning combine forces to engulf Jayden Daniels for sack",
+    "Washington Commanders quarterback Jayden Daniels showcases his scrambling ability on an 11-yard pickup",
+    "Jayden Daniels Prop Bets: Passing Over/Under Lines vs. Cardinals"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Josh Sweat and Baron Browning combine forces to engulf Jayden Daniels for sack"
+  },
   "joe burrow": {
    "h": [
     "Joe Burrow just did something no other active NFL player can match",
@@ -2333,6 +2087,16 @@
    "cut": true,
    "inj": false,
    "worst": "Did the Falcons' Kevin Stefanski even think about benching Michael Penix Jr. during embarrassing Vikings game?"
+  },
+  "dj uiagalelei": {
+   "h": [
+    "How Chargers QB DJ Uiagalelei is Preparing for 1st Career NFL Start Against the Patriots",
+    "Chargers Turn to DJ Uiagalelei for First NFL Start Against Patriots",
+    "Chargers QB DJ Uiagalelei loses two fumbles, Rhamondre Stevenson scores two Patriots TDs"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "How Chargers QB DJ Uiagalelei is Preparing for 1st Career NFL Start Against the Patriots"
   },
   "jacoby brissett": {
    "h": [
@@ -2394,6 +2158,16 @@
    "inj": true,
    "worst": "Tyler Shough Injury Update: Is Saints QB Returning Against Bengals?"
   },
+  "tommy devito": {
+   "h": [
+    "Tommy DeVito Sit Start Fantasy Football Advice Week 12 (2026) - NFL News",
+    "Nfl Week 12: Abdul Carter and Tommy DeVito projected for big days",
+    "'He's true to this': Patriots WR opens up about bond with Tommy DeVito"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Tommy DeVito Sit Start Fantasy Football Advice Week 12 (2026) - NFL News"
+  },
   "kyle mccord": {
    "h": [
     "Kyle McCord Throws first TD pass in Week 12 loss",
@@ -2403,6 +2177,16 @@
    "cut": false,
    "inj": false,
    "worst": "Kyle McCord Throws first TD pass in Week 12 loss"
+  },
+  "josh johnson": {
+   "h": [
+    "Kedon Slovis replaces Josh Johnson late vs. Commanders",
+    "Jeremy Reaves' second INT of first half marks D.C.'s third takeaway against Josh Johnson",
+    "Commanders have three INTs off Josh Johnson, but are tied with Cardinals 7-7 at halftime"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Kedon Slovis replaces Josh Johnson late vs. Commanders"
   },
   "anthony richardson": {
    "h": [
