@@ -13,7 +13,7 @@
    "prop": "Receiving Yards",
    "line": 10,
    "ask": 87,
-   "bid": 85,
+   "bid": 86,
    "vals": [
     37.0,
     72.0,
@@ -101,13 +101,13 @@
    "rks": 6,
    "vs": 47,
    "agree": 2,
-   "score": 66.3,
+   "score": 66.4,
    "flags": [],
-   "pc": 0.8407,
+   "pc": 0.8437,
    "praw": 0.879,
    "rg": "WR2",
    "est": false,
-   "mid": 86.0,
+   "mid": 86.5,
    "tk": "KXNFLRECYDS-26DEC03KCLAR-KCJDOWNS2-10",
    "ev": "KXNFLRECYDS-26DEC03KCLAR",
    "ctx": 0,
@@ -548,7 +548,7 @@
    "prop": "Receptions",
    "line": 2,
    "ask": 84,
-   "bid": 82,
+   "bid": 83,
    "vals": [
     2.0,
     7.0,
@@ -638,11 +638,11 @@
    "agree": 1,
    "score": 49.5,
    "flags": [],
-   "pc": 0.7956,
+   "pc": 0.7986,
    "praw": 0.7711,
    "rg": "WR2",
    "est": false,
-   "mid": 83.0,
+   "mid": 83.5,
    "tk": "KXNFLREC-26DEC03KCLAR-KCJDOWNS2-2",
    "ev": "KXNFLREC-26DEC03KCLAR",
    "ctx": 0,
@@ -894,6 +894,180 @@
    "game": "KCLAR",
    "glabel": "KC @ LAR (Thu)",
    "day": "Thu",
+   "player": "Rashee Rice",
+   "team": "KC",
+   "opp": "LAR",
+   "pos": "WR",
+   "role": "WR1",
+   "stat": "recyds",
+   "prop": "Receiving Yards",
+   "line": 20,
+   "ask": 84,
+   "bid": 81,
+   "vals": [
+    19.0,
+    83.0,
+    88.0,
+    0.0,
+    null,
+    -1,
+    -1,
+    53.0,
+    49.0,
+    82.0,
+    53.0,
+    19.0
+   ],
+   "over": 6,
+   "n": 11,
+   "proj": 64.7,
+   "al": [
+    [
+     1,
+     "SF",
+     50.0
+    ],
+    [
+     2,
+     "NYG",
+     48.0
+    ],
+    [
+     3,
+     "DEN",
+     46.0
+    ],
+    [
+     4,
+     "PHI",
+     33.0
+    ],
+    [
+     5,
+     "BUF",
+     80.0
+    ],
+    [
+     6,
+     "ARI",
+     47.0
+    ],
+    [
+     7,
+     "LV",
+     103.0
+    ],
+    [
+     8,
+     "LAC",
+     86.0
+    ],
+    [
+     9,
+     "WAS",
+     58.0
+    ],
+    [
+     10,
+     "ARI",
+     35.0
+    ],
+    [
+     12,
+     "GB",
+     65.0
+    ]
+   ],
+   "dhit": 11,
+   "dn": 11,
+   "most": 30,
+   "per": 197.7,
+   "dstat": "pass yds",
+   "p": 79,
+   "roi": -6,
+   "pp": 88,
+   "hs": 63,
+   "dhs": 92,
+   "rks": 6,
+   "vs": 44,
+   "agree": 2,
+   "score": 39.5,
+   "flags": [],
+   "pc": 0.7937,
+   "praw": 0.8139,
+   "rg": "WR1",
+   "est": false,
+   "mid": 82.5,
+   "tk": "KXNFLRECYDS-26DEC03KCLAR-KCRRICE4-20",
+   "ev": "KXNFLRECYDS-26DEC03KCLAR",
+   "ctx": 0,
+   "cxs": 50,
+   "reasons": [
+    [
+     -0.29,
+     "LAR gives up 26% fewer receiving yds to WR1s than average."
+    ]
+   ],
+   "status": null,
+   "ppj": 90,
+   "pu": 85,
+   "uinfo": {
+    "share": [
+     8,
+     14,
+     39,
+     0,
+     21,
+     24,
+     18,
+     16,
+     18
+    ],
+    "kind": "targets",
+    "snap": 57,
+    "snaps": [
+     58,
+     46,
+     44,
+     72
+    ],
+    "snap_last": 72,
+    "mu": 46.4,
+    "opp": 5.6,
+    "note": "His share of targets is up from 8% to 18%."
+   },
+   "po": 8,
+   "pn": 8,
+   "pid": "10229",
+   "sx": 0.0,
+   "sxs": 50,
+   "mx": -0.58,
+   "mxs": 21,
+   "env": -0.35,
+   "dfac": 0.3,
+   "dfs": 65,
+   "off": 0.12,
+   "ofs": 56,
+   "cu": 65,
+   "avgm": 20.5,
+   "qf": 0.0,
+   "qfs": 50,
+   "qnote": "",
+   "qinfo": {
+    "qb": "Patrick Mahomes",
+    "same": true,
+    "n": 11
+   },
+   "risk": 1,
+   "tpts": 23.0,
+   "rank": 6,
+   "why": "Cleared 20+ in 6 of 11 games, by +20 on average (8 of 8 last season), Sleeper projects 64.7, LAR let 11 of 11 WR1s reach it. His share of targets is up from 8% to 18%. Watch: LAR gives up 26% fewer receiving yds to WR1s than average..",
+   "news": ""
+  },
+  {
+   "game": "KCLAR",
+   "glabel": "KC @ LAR (Thu)",
+   "day": "Thu",
    "player": "Travis Kelce",
    "team": "KC",
    "opp": "LAR",
@@ -903,7 +1077,7 @@
    "prop": "Receiving Yards",
    "line": 20,
    "ask": 87,
-   "bid": 85,
+   "bid": 86,
    "vals": [
     71.0,
     101.0,
@@ -993,11 +1167,11 @@
    "agree": 1,
    "score": 39.2,
    "flags": [],
-   "pc": 0.8161,
+   "pc": 0.8191,
    "praw": 0.8007,
    "rg": "TE",
    "est": false,
-   "mid": 86.0,
+   "mid": 86.5,
    "tk": "KXNFLRECYDS-26DEC03KCLAR-KCTKELCE87-20",
    "ev": "KXNFLRECYDS-26DEC03KCLAR",
    "ctx": 0,
@@ -1062,194 +1236,8 @@
    },
    "risk": 1,
    "tpts": 23.0,
-   "rank": 6,
-   "why": "Cleared 20+ in 10 of 11 games, by +40 on average (14 of 17 last season), Sleeper projects 57.8, LAR let 7 of 11 TE1s reach it. Watch: LAR gives up 16% fewer receiving yds to TE1s than average..",
-   "news": ""
-  },
-  {
-   "game": "KCLAR",
-   "glabel": "KC @ LAR (Thu)",
-   "day": "Thu",
-   "player": "Rashee Rice",
-   "team": "KC",
-   "opp": "LAR",
-   "pos": "WR",
-   "role": "WR1",
-   "stat": "recyds",
-   "prop": "Receiving Yards",
-   "line": 25,
-   "ask": 78,
-   "bid": 76,
-   "vals": [
-    19.0,
-    83.0,
-    88.0,
-    0.0,
-    null,
-    -1,
-    -1,
-    53.0,
-    49.0,
-    82.0,
-    53.0,
-    19.0
-   ],
-   "over": 6,
-   "n": 11,
-   "proj": 64.7,
-   "al": [
-    [
-     1,
-     "SF",
-     50.0
-    ],
-    [
-     2,
-     "NYG",
-     48.0
-    ],
-    [
-     3,
-     "DEN",
-     46.0
-    ],
-    [
-     4,
-     "PHI",
-     33.0
-    ],
-    [
-     5,
-     "BUF",
-     80.0
-    ],
-    [
-     6,
-     "ARI",
-     47.0
-    ],
-    [
-     7,
-     "LV",
-     103.0
-    ],
-    [
-     8,
-     "LAC",
-     86.0
-    ],
-    [
-     9,
-     "WAS",
-     58.0
-    ],
-    [
-     10,
-     "ARI",
-     35.0
-    ],
-    [
-     12,
-     "GB",
-     65.0
-    ]
-   ],
-   "dhit": 11,
-   "dn": 11,
-   "most": 30,
-   "per": 197.7,
-   "dstat": "pass yds",
-   "p": 75,
-   "roi": -4,
-   "pp": 84,
-   "hs": 61,
-   "dhs": 92,
-   "rks": 6,
-   "vs": 46,
-   "agree": 2,
-   "score": 38.7,
-   "flags": [],
-   "pc": 0.746,
-   "praw": 0.7933,
-   "rg": "WR1",
-   "est": false,
-   "mid": 77.0,
-   "tk": "KXNFLRECYDS-26DEC03KCLAR-KCRRICE4-25",
-   "ev": "KXNFLRECYDS-26DEC03KCLAR",
-   "ctx": 0,
-   "cxs": 50,
-   "reasons": [
-    [
-     -0.29,
-     "LAR gives up 26% fewer receiving yds to WR1s than average."
-    ]
-   ],
-   "status": null,
-   "ppj": 87,
-   "pu": 80,
-   "uinfo": {
-    "share": [
-     8,
-     14,
-     39,
-     0,
-     21,
-     24,
-     18,
-     16,
-     18
-    ],
-    "kind": "targets",
-    "snap": 57,
-    "snaps": [
-     58,
-     46,
-     44,
-     72
-    ],
-    "snap_last": 72,
-    "mu": 46.4,
-    "opp": 5.6,
-    "note": "His share of targets is up from 8% to 18%."
-   },
-   "po": 8,
-   "pn": 8,
-   "pid": "10229",
-   "sx": 0.0,
-   "sxs": 50,
-   "mx": -0.58,
-   "mxs": 21,
-   "env": -0.35,
-   "dfac": 0.3,
-   "dfs": 65,
-   "off": 0.12,
-   "ofs": 56,
-   "cu": 62,
-   "avgm": 15.5,
-   "qf": 0.0,
-   "qfs": 50,
-   "qnote": "",
-   "qinfo": {
-    "qb": "Patrick Mahomes",
-    "same": true,
-    "n": 11
-   },
-   "risk": 1,
-   "tpts": 23.0,
-   "stepup": 0.5,
-   "safer": {
-    "line": 20,
-    "ask": 84,
-    "bid": 82,
-    "p": 80,
-    "pc": 0.7967,
-    "roi": -5,
-    "score": 39.6,
-    "mid": 83.0,
-    "tk": "KXNFLRECYDS-26DEC03KCLAR-KCRRICE4-20"
-   },
    "rank": 7,
-   "why": "Cleared 25+ in 6 of 11 games, by +16 on average (8 of 8 last season), Sleeper projects 64.7, LAR let 11 of 11 WR1s reach it. His share of targets is up from 8% to 18%. Watch: LAR gives up 26% fewer receiving yds to WR1s than average..",
+   "why": "Cleared 20+ in 10 of 11 games, by +40 on average (14 of 17 last season), Sleeper projects 57.8, LAR let 7 of 11 TE1s reach it. Watch: LAR gives up 16% fewer receiving yds to TE1s than average..",
    "news": ""
   },
   {
@@ -1445,8 +1433,8 @@
    "news": ""
   }
  ],
- "rows": 222,
- "ladders": 28,
+ "rows": 235,
+ "ladders": 30,
  "skipped": [],
  "cut_news": [],
  "started": [],
@@ -1509,14 +1497,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 40,
-   "ask": 59,
-   "q": 58.0,
-   "p": 0.564,
+   "ask": 58,
+   "q": 57.5,
+   "p": 0.5593,
    "sc": 26.9,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC03KCLAR-KCRRICE4-40",
    "ev": "KXNFLRECYDS-26DEC03KCLAR",
-   "wy": "Cleared 40+ in 6 of 11 games, by +0.5 on average (6 of 8 last season), Sleeper projects 64.7, LAR let 9 of 11 WR1s reach it. His share of targets is up from 8% to 18%. Watch: LAR gives up 26% fewer receiving yds to WR1s than average.; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 58\u00a2..",
+   "wy": "Cleared 40+ in 6 of 11 games, by +0.5 on average (6 of 8 last season), Sleeper projects 64.7, LAR let 9 of 11 WR1s reach it. His share of targets is up from 8% to 18%. Watch: LAR gives up 26% fewer receiving yds to WR1s than average.; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 57\u00a2..",
    "id": "10229",
    "cx": 0,
    "nw": "",
@@ -1559,9 +1547,9 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 20,
-   "ask": 74,
-   "q": 72.5,
-   "p": 0.7079,
+   "ask": 73,
+   "q": 72.0,
+   "p": 0.7036,
    "sc": 39.8,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC03KCLAR-KCJDOWNS2-20",
@@ -1575,35 +1563,77 @@
    "xb": 0,
    "rk": 0,
    "pt": 23.0
-  },
-  {
-   "pl": "Josh Downs",
-   "tm": "KC",
-   "g": "KCLAR",
-   "gl": "KC @ LAR (Thu)",
-   "st": "recyds",
-   "pr": "Receiving Yards",
-   "ln": 10,
-   "ask": 87,
-   "q": 86.0,
-   "p": 0.8407,
-   "sc": 66.3,
-   "est": 0,
-   "tk": "KXNFLRECYDS-26DEC03KCLAR-KCJDOWNS2-10",
-   "ev": "KXNFLRECYDS-26DEC03KCLAR",
-   "wy": "Cleared 10+ in 11 of 11 games, by +29 on average (15 of 16 last season), Sleeper projects 40.5, LAR let 10 of 11 WR2s reach it. Watch: LAR gives up 23% fewer receiving yds to WR2s than average.; Only 30% of snaps last game..",
-   "id": "9500",
-   "cx": 0,
-   "nw": "",
-   "dy": "Thu",
-   "df": -0.03,
-   "xb": 0,
-   "rk": 0,
-   "pt": 23.0
   }
  ],
  "td": {
   "players": [
+   {
+    "key": "patrick mahomes",
+    "pl": "Patrick Mahomes",
+    "tm": "KC",
+    "opp": "LAR",
+    "pos": "QB",
+    "role": "QB",
+    "g": "KCLAR",
+    "gl": "KC @ LAR (Thu)",
+    "dy": "Thu",
+    "id": "4046",
+    "lam": 0.15,
+    "pm": 0.141,
+    "p": 0.488,
+    "q": 83.5,
+    "ask": 85,
+    "tk": "KXNFLPASSTDSPROT-26DEC03KCLAR-KCPMAHOMES15-1",
+    "ev": "KXNFLPASSTDSPROT-26DEC03KCLAR",
+    "tds": 1.0,
+    "n": 11,
+    "games_td": 1,
+    "ptd": 5.0,
+    "pn": 14,
+    "rz": 6,
+    "tdsh": 7,
+    "ts": null,
+    "tdr": 3.6,
+    "tpg": 2.5,
+    "pts": 23.0,
+    "sp": -2.5,
+    "tot": 43.5,
+    "d": {
+     "td": 2.0,
+     "n": 11,
+     "rank": 18,
+     "nteams": 32,
+     "ltd": 1.0,
+     "lrank": 31,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 0.79,
+    "debt": 0.1,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 175,
+     "p": 0.809,
+     "ask": 86,
+     "sc": 38.5
+    },
+    "tags": [],
+    "low": false,
+    "score": 66.4,
+    "why": [
+     "LAR has allowed 2.0 QB TDs in 11 games (18th most); 1.0 all last season.",
+     "6% red-zone role, 3.6% TD rate, 2.5 touches a game.",
+     "1.0 TD in 11 games, scored in 1 (5.0 in 14 last season).",
+     "KC projected for 23 pts (O/U 43.5, favored by 2.5).",
+     "Kalshi 84\u00a2 vs model 14%."
+    ]
+   },
    {
     "key": "kyren williams",
     "pl": "Kyren Williams",
@@ -1795,8 +1825,8 @@
     "prop": {
      "pr": "Rushing Yards",
      "ln": 10,
-     "p": 0.718,
-     "ask": 76,
+     "p": 0.713,
+     "ask": 75,
      "sc": 27.9
     },
     "tags": [
@@ -1995,7 +2025,7 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 20,
-     "p": 0.816,
+     "p": 0.819,
      "ask": 87,
      "sc": 39.2
     },
@@ -2074,72 +2104,6 @@
     ]
    },
    {
-    "key": "patrick mahomes",
-    "pl": "Patrick Mahomes",
-    "tm": "KC",
-    "opp": "LAR",
-    "pos": "QB",
-    "role": "QB",
-    "g": "KCLAR",
-    "gl": "KC @ LAR (Thu)",
-    "dy": "Thu",
-    "id": "4046",
-    "lam": 0.15,
-    "pm": 0.141,
-    "p": 0.141,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 1.0,
-    "n": 11,
-    "games_td": 1,
-    "ptd": 5.0,
-    "pn": 14,
-    "rz": 6,
-    "tdsh": 7,
-    "ts": null,
-    "tdr": 3.6,
-    "tpg": 2.5,
-    "pts": 23.0,
-    "sp": -2.5,
-    "tot": 43.5,
-    "d": {
-     "td": 2.0,
-     "n": 11,
-     "rank": 18,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 31,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.79,
-    "debt": 0.1,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 175,
-     "p": 0.809,
-     "ask": 86,
-     "sc": 38.5
-    },
-    "tags": [],
-    "low": false,
-    "score": 66.4,
-    "why": [
-     "LAR has allowed 2.0 QB TDs in 11 games (18th most); 1.0 all last season.",
-     "6% red-zone role, 3.6% TD rate, 2.5 touches a game.",
-     "1.0 TD in 11 games, scored in 1 (5.0 in 14 last season).",
-     "KC projected for 23 pts (O/U 43.5, favored by 2.5)."
-    ]
-   },
-   {
     "key": "josh downs",
     "pl": "Josh Downs",
     "tm": "KC",
@@ -2191,9 +2155,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
-     "p": 0.841,
+     "p": 0.844,
      "ask": 87,
-     "sc": 66.3
+     "sc": 66.4
     },
     "tags": [
      "RZ share top-10"
@@ -2209,7 +2173,9 @@
    }
   ],
   "parlays": {
-   "safe": [],
+   "safe": [
+    "patrick mahomes"
+   ],
    "code": []
   },
   "facts": {},
@@ -4121,7 +4087,7 @@
    11,
    12
   ],
-  "generated": "2026-12-01T08:00:45-08:00",
+  "generated": "2026-12-01T08:30:34-08:00",
   "league_source": "Sleeper box-score totals (PFR was unavailable)",
   "notes": [],
   "eyebrow": "Prop cheat sheet \u00b7 Week 13 \u00b7 Thu Dec 3",
@@ -4131,9 +4097,9 @@
   "ctx_sources": {
    "lines": "1 games",
    "weather": "0 outdoor games",
-   "injuries": "155 players listed",
+   "injuries": "156 players listed",
    "news": "0 players in headlines",
-   "google_news": "2 role-cut, 21 injury headlines; QB hurt: BUF, CHI, CIN, CLE, LAC, NO, SF",
+   "google_news": "2 role-cut, 22 injury headlines; QB hurt: BUF, CHI, CIN, CLE, LAC, NO, SF",
    "sleeper_trending": "35 board players trending",
    "reddit": "unavailable"
   },
