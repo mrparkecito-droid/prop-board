@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T18:00:54+00:00",
+ "generated": "2026-12-01T18:30:55+00:00",
  "games": {
   "KCLAR": {
    "home": "LAR",
@@ -15,6 +15,68 @@
    "espn_wx": {
     "desc": "Partly cloudy",
     "temp": 66
+   }
+  },
+  "DETATL": {
+   "home": "ATL",
+   "away": "DET",
+   "kick": "2026-12-06T18:00Z",
+   "indoor": true,
+   "neutral": false,
+   "spread": {
+    "DET": -5.5,
+    "ATL": 5.5
+   },
+   "total": 52.5,
+   "espn_wx": {
+    "desc": "Cloudy",
+    "temp": 64
+   }
+  },
+  "JAXCHI": {
+   "home": "CHI",
+   "away": "JAX",
+   "kick": "2026-12-06T18:00Z",
+   "indoor": false,
+   "neutral": false,
+   "spread": {
+    "CHI": -3.5,
+    "JAX": 3.5
+   },
+   "total": 47.5,
+   "espn_wx": {
+    "desc": "Rain",
+    "temp": 47
+   },
+   "wx": {
+    "wind": 12,
+    "gust": 26,
+    "pop": 65,
+    "rain": 1.4,
+    "temp": 52
+   }
+  },
+  "CINCLE": {
+   "home": "CLE",
+   "away": "CIN",
+   "kick": "2026-12-06T18:00Z",
+   "indoor": false,
+   "neutral": false,
+   "spread": {
+    "CIN": -7.0,
+    "CLE": 7.0
+   },
+   "total": 43.5,
+   "espn_wx": {
+    "desc": "Showers",
+    "temp": 52
+   },
+   "wx": {
+    "wind": 14,
+    "gust": 34,
+    "pop": 62,
+    "rain": 2.0,
+    "temp": 54
    }
   }
  },
@@ -381,6 +443,11 @@
   ],
   "KC": [
    {
+    "name": "Jalen Royals",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
     "name": "Omarr Norman-Lott",
     "pos": "DT",
     "status": "Questionable"
@@ -388,11 +455,6 @@
    {
     "name": "Jaylon Moore",
     "pos": "OT",
-    "status": "Questionable"
-   },
-   {
-    "name": "Jalen Royals",
-    "pos": "WR",
     "status": "Questionable"
    },
    {
@@ -736,11 +798,6 @@
     "name": "Brandin Echols",
     "pos": "CB",
     "status": "Questionable"
-   },
-   {
-    "name": "Jack Sawyer",
-    "pos": "LB",
-    "status": "Questionable"
    }
   ],
   "SF": [
@@ -860,6 +917,10 @@
   ]
  },
  "news": {
+  "sam roush": {
+   "h": "Is Sam Roush worth picking up off the waiver wire this week?",
+   "t": "2026-12-01T16:45:12Z"
+  },
   "matthew stafford": {
    "h": "Should fantasy managers hold or drop Matthew Stafford?",
    "t": "2026-12-01T16:34:27Z"
@@ -868,144 +929,144 @@
  "trend": {
   "sam roush": {
    "rank": 1,
-   "adds": 1448076
+   "adds": 1498791
   },
   "malachi fields": {
    "rank": 2,
-   "adds": 747020
+   "adds": 768120
   },
   "shedeur sanders": {
    "rank": 3,
-   "adds": 651608
+   "adds": 665456
   },
   "joe milton": {
    "rank": 4,
-   "adds": 563444
+   "adds": 577496
   },
   "darren waller": {
    "rank": 6,
-   "adds": 442818
+   "adds": 443574
   },
   "jerry jeudy": {
    "rank": 7,
-   "adds": 415755
+   "adds": 424152
   },
   "konata mumpfield": {
    "rank": 8,
-   "adds": 277956
-  },
-  "chris rodriguez": {
-   "rank": 9,
-   "adds": 261720
+   "adds": 285399
   },
   "sam darnold": {
+   "rank": 9,
+   "adds": 268212
+  },
+  "chris rodriguez": {
    "rank": 10,
-   "adds": 260517
+   "adds": 264015
   },
   "jacory croskey merritt": {
    "rank": 12,
-   "adds": 246438
+   "adds": 255546
   },
   "aj barner": {
    "rank": 13,
-   "adds": 223704
-  },
-  "makai lemon": {
-   "rank": 16,
-   "adds": 165260
+   "adds": 230700
   },
   "kyle pitts": {
+   "rank": 16,
+   "adds": 170863
+  },
+  "makai lemon": {
    "rank": 17,
-   "adds": 164402
+   "adds": 170220
   },
   "tyler allgeier": {
    "rank": 18,
-   "adds": 162735
+   "adds": 167520
   },
   "treylon burks": {
    "rank": 21,
-   "adds": 140385
+   "adds": 145677
   },
   "cooper kupp": {
-   "rank": 23,
-   "adds": 137058
+   "rank": 22,
+   "adds": 142632
   },
   "jordan addison": {
-   "rank": 24,
-   "adds": 133947
+   "rank": 23,
+   "adds": 140229
   },
   "marvin harrison": {
    "rank": 25,
-   "adds": 129076
+   "adds": 130884
   },
   "will shipley": {
    "rank": 26,
-   "adds": 112770
+   "adds": 117980
   },
   "chimere dike": {
    "rank": 27,
-   "adds": 108702
+   "adds": 112572
   },
   "samaje perine": {
    "rank": 28,
-   "adds": 107956
+   "adds": 111384
   },
   "andrei iosivas": {
    "rank": 29,
-   "adds": 103194
+   "adds": 105093
   },
   "devaughn vele": {
-   "rank": 31,
-   "adds": 95109
+   "rank": 32,
+   "adds": 97307
   },
   "josh cameron": {
    "rank": 33,
-   "adds": 94420
+   "adds": 96162
   },
   "devin singletary": {
    "rank": 34,
-   "adds": 90378
+   "adds": 91971
   },
   "cade otton": {
    "rank": 36,
-   "adds": 81696
+   "adds": 82488
   },
   "dylan sampson": {
    "rank": 37,
-   "adds": 78770
+   "adds": 80745
   },
   "pat bryant": {
    "rank": 38,
-   "adds": 77840
+   "adds": 79784
   },
   "jakobi meyers": {
    "rank": 39,
-   "adds": 75204
+   "adds": 76134
   },
   "jordan mason": {
-   "rank": 40,
-   "adds": 73140
+   "rank": 41,
+   "adds": 75210
   },
   "hunter henry": {
    "rank": 42,
-   "adds": 69627
+   "adds": 70203
   },
   "rhamondre stevenson": {
    "rank": 45,
-   "adds": 63198
+   "adds": 64539
   },
   "jack endries": {
    "rank": 49,
-   "adds": 57785
+   "adds": 59325
   }
  },
  "buzz": {},
  "sources": {
-  "lines": "1 games",
-  "weather": "0 outdoor games",
-  "injuries": "155 players listed",
-  "news": "1 players in headlines",
-  "google_news": "2 role-cut, 22 injury headlines; QB hurt: CIN, CLE, LAC, SF",
+  "lines": "4 games",
+  "weather": "2 outdoor games",
+  "injuries": "154 players listed",
+  "news": "2 players in headlines",
+  "google_news": "2 role-cut, 34 injury headlines; QB hurt: CIN, CLE, LAC, SF",
   "sleeper_trending": "33 board players trending",
   "reddit": "unavailable"
  },
@@ -1029,6 +1090,46 @@
    "cut": false,
    "inj": false,
    "worst": "Rams vs. Chiefs Prediction: Can Los Angeles Extend Its Winning Streak Against Patrick Mahomes?"
+  },
+  "shedeur sanders": {
+   "h": [
+    "Shedeur Sanders Can Prove He Belongs in the NFL With Deshaun Watson Out",
+    "Insider Gives Browns QB Shedeur Sanders Positive News Before Bengals Game",
+    "Shedeur Sanders Gets Golden Browns Opportunity After Deshaun Watson Injury"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Shedeur Sanders Gets Golden Browns Opportunity After Deshaun Watson Injury"
+  },
+  "jared goff": {
+   "h": [
+    "QB Jared Goff Has Blunt Message for \u2018Foolish\u2019 Lions Critics",
+    "Lions Announce Jared Goff and Jahmyr Gibbs Made NFL History After Loss to Bears",
+    "Goff and Gibbs Set NFL Record for Lions Through 11 Games"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "QB Jared Goff Has Blunt Message for \u2018Foolish\u2019 Lions Critics"
+  },
+  "michael penix": {
+   "h": [
+    "Michael Penix Jr.: Must-Add Waiver Wire Pickup for Week 13 Fantasy Football? - NFL News",
+    "Falcons Get Blunt on the Future of Michael Penix Jr.",
+    "Kirk Cousins is proving the Falcons never should've drafted Michael Penix Jr."
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Michael Penix Jr.: Must-Add Waiver Wire Pickup for Week 13 Fantasy Football? - NFL News"
+  },
+  "trevor lawrence": {
+   "h": [
+    "NO. 1 BATTLE: Caleb Williams vs. Trevor Lawrence | The Big Pro Football Show",
+    "Glowing Marissa Lawrence cheers on husband Trevor in custom outfit and with baby bump - 'you are stunning'",
+    "Trevor Lawrence Delivers Blunt Message To Jacksonville Jaguars Teammates Before NFL Playoffs"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "NO. 1 BATTLE: Caleb Williams vs. Trevor Lawrence | The Big Pro Football Show"
   },
   "emmett johnson": {
    "h": [
@@ -1059,6 +1160,43 @@
    "cut": false,
    "inj": false,
    "worst": "Blake Corum is becoming the focal point of the Rams offense"
+  },
+  "jahmyr gibbs": {
+   "h": [
+    "NFL Week 13 MVP Ladder: Jahmyr Gibbs\u2019 Stock Keeps Rising",
+    "Tide in the NFL: Jahmyr Gibbs, DeVonta Smith feast on Thanksgiving",
+    "Early NFL Player Props for Week 13: Jahmyr Gibbs, Travis Kelce & More"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "NFL Week 13 MVP Ladder: Jahmyr Gibbs\u2019 Stock Keeps Rising"
+  },
+  "bijan robinson": {
+   "h": [
+    "Bijan Robinson finds paydirt for the Falcons! \ud83d\udd25\ud83c\udfc8 #BijanRobinson #Falcons #Bengals #NFL",
+    "Bijan Robinson Fantasy Outlook & Stats",
+    "Bijan Robinson Was the Only 1 to Challenge the Minnesota Vikings"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Bijan Robinson shines in Falcons Week 9 highlights \u2014 a must-watch! \ud83c\udfc8 #NFL #Football #AtlantaFalcons #BijanRobinson"
+  },
+  "kyle monangai": {
+   "h": [
+    "Kyle Monangai Is a Top Fantasy Football Breakout Buy",
+    "Bears Signing Veteran RB Dameon Pierce: What Does it Mean for Kyle Monangai?"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Kyle Monangai Is a Top Fantasy Football Breakout Buy"
+  },
+  "dandre swift": {
+   "h": [
+    "Bears Look to D'Andre Swift and Three-Receiver Sets While Colston Loveland Recovers From MCL Sprain"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Bears Look to D'Andre Swift and Three-Receiver Sets While Colston Loveland Recovers From MCL Sprain"
   },
   "cyrus allen": {
    "h": [
@@ -1134,15 +1272,98 @@
    "inj": false,
    "worst": "Should I Trade (Half PPR) Harold Fannin Jr. for Josh Downs (2026)?"
   },
-  "michael penix": {
+  "sam laporta": {
    "h": [
-    "Michael Penix Jr.: Must-Add Waiver Wire Pickup for Week 13 Fantasy Football? - NFL News",
-    "Falcons Get Blunt on the Future of Michael Penix Jr.",
-    "Kirk Cousins is proving the Falcons never should've drafted Michael Penix Jr."
+    "LaPorta Joins Rare Lions Catch Club",
+    "Lions\u2019 Sam LaPorta Reaches Rare Career Feat Amid His Fourth NFL Season",
+    "Isaiah Likely or Sam LaPorta or Xavier Worthy: Who Should I Start in Week 12? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Michael Penix Jr.: Must-Add Waiver Wire Pickup for Week 13 Fantasy Football? - NFL News"
+   "worst": "Isaiah Likely or Sam LaPorta or Xavier Worthy: Who Should I Start in Week 12? Fantasy Football"
+  },
+  "jameson williams": {
+   "h": [
+    "Hunter Henry or Jameson Williams: Who Should I Start in Week 12? Fantasy Football",
+    "\"Jameson Williams is absolutely pathetic\"\"Just lost the game\": NFL fans blast Lions WR for deflecting Jared Goff's pass, causing an INT vs Bears"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Hunter Henry or Jameson Williams: Who Should I Start in Week 12? Fantasy Football"
+  },
+  "amon ra st brown": {
+   "h": [
+    "Jonah Coleman or Amon-Ra St. Brown: Who Should I Start in Week 13?",
+    "Amon-Ra St. Brown or Mack Hollins: Who Should I Start in Week 13? Fantasy Football",
+    "Amon-Ra St. Brown or Chimere Dike: Who Should I Start in Week 13? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Amon-Ra St. Brown or Mack Hollins: Who Should I Start in Week 13? Fantasy Football"
+  },
+  "kyle pitts": {
+   "h": [
+    "Kyle Pitts Sr. or Stephen Carlson: Who Should I Start in Week 13? Fantasy Football",
+    "Kyle Pitts Sr. or Tutu Atwell: Who Should I Start in Week 12? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Kyle Pitts Sr. or Stephen Carlson: Who Should I Start in Week 13? Fantasy Football"
+  },
+  "drake london": {
+   "h": [
+    "Drake London or Jack Endries: Who Should I Start in Week 13? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Drake London or Jack Endries: Who Should I Start in Week 13? Fantasy Football"
+  },
+  "sam roush": {
+   "h": [
+    "Sam Roush Waiver Wire: Is the Bears TE a Must Add for Week 13 Fantasy Football?",
+    "Fantasy Football Week 13 Tight End Waiver Wire Targets: Sam Roush Owns Solid Role with Colston Loveland Out",
+    "Week 13 Top Overall Fantasy Football Waiver Wire Targets (All Positions): Josh Cameron, Sam Roush, And More"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Sam Roush Waiver Wire: Is the Bears TE a Must Add for Week 13 Fantasy Football?"
+  },
+  "stephen carlson": {
+   "h": [
+    "Kaytron Allen or Stephen Carlson: Who Should I Start in Week 13? Fantasy Football",
+    "Deebo Samuel Sr. or Stephen Carlson: Who Should I Start in Week 13? Fantasy Football",
+    "Kyle Pitts Sr. or Stephen Carlson: Who Should I Start in Week 13? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Kaytron Allen or Stephen Carlson: Who Should I Start in Week 13? Fantasy Football"
+  },
+  "rome odunze": {
+   "h": [
+    "Williams-Odunze connection moves to the forefront at big moments for the Bears",
+    "NFC Notes: Kirk Cousins, Rome Odunze, Bears, Lions, Vikings",
+    "Rome Odunze Showed Why the Chicago Bears Trust Him With Their Biggest Throws"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Williams-Odunze connection moves to the forefront at big moments for the Bears"
+  },
+  "luther burden": {
+   "h": [
+    "Fantasy Football: 8 key stats that may go overlooked from Week 12, including Luther Burden III's route share",
+    "Devin Singletary or Luther Burden III: Who Should I Start in Week 12? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Fantasy Football: 8 key stats that may go overlooked from Week 12, including Luther Burden III's route share"
+  },
+  "kalif raymond": {
+   "h": [
+    "Carnell Tate or Kalif Raymond: Who Should I Start in Week 12? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Carnell Tate or Kalif Raymond: Who Should I Start in Week 12? Fantasy Football"
   },
   "caleb williams": {
    "h": [
@@ -1244,16 +1465,6 @@
    "inj": true,
    "worst": "Fantasy football stock watch: Start, drop or bench Jordan Love and these 5 fantasy disappointments"
   },
-  "trevor lawrence": {
-   "h": [
-    "NO. 1 BATTLE: Caleb Williams vs. Trevor Lawrence | The Big Pro Football Show",
-    "Glowing Marissa Lawrence cheers on husband Trevor in custom outfit and with baby bump - 'you are stunning'",
-    "Trevor Lawrence Delivers Blunt Message To Jacksonville Jaguars Teammates Before NFL Playoffs"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "NO. 1 BATTLE: Caleb Williams vs. Trevor Lawrence | The Big Pro Football Show"
-  },
   "cj stroud": {
    "h": [
     "C.J. Stroud Fantasy Outlook & Stats",
@@ -1284,16 +1495,6 @@
    "inj": true,
    "worst": "Sunday Could Be a Long Day for J.J. McCarthy Stream of National Football League"
   },
-  "jared goff": {
-   "h": [
-    "QB Jared Goff Has Blunt Message for \u2018Foolish\u2019 Lions Critics",
-    "Lions Announce Jared Goff and Jahmyr Gibbs Made NFL History After Loss to Bears",
-    "Goff and Gibbs Set NFL Record for Lions Through 11 Games"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "QB Jared Goff Has Blunt Message for \u2018Foolish\u2019 Lions Critics"
-  },
   "joe burrow": {
    "h": [
     "Zac Taylor's first Joe Burrow injury update before Week 13 vs. Browns",
@@ -1323,16 +1524,6 @@
    "cut": false,
    "inj": false,
    "worst": "Kyle McCord Lands Top Shelf Strike To Greg Dulcich In First NFL TD"
-  },
-  "shedeur sanders": {
-   "h": [
-    "Shedeur Sanders Can Prove He Belongs in the NFL With Deshaun Watson Out",
-    "Insider Gives Browns QB Shedeur Sanders Positive News Before Bengals Game",
-    "Shedeur Sanders Gets Golden Browns Opportunity After Deshaun Watson Injury"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Shedeur Sanders Gets Golden Browns Opportunity After Deshaun Watson Injury"
   },
   "carson beck": {
    "h": [
