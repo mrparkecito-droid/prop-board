@@ -183,7 +183,7 @@
    "stat": "rush",
    "prop": "Rushing Yards",
    "line": 20,
-   "ask": 83,
+   "ask": 84,
    "bid": 81,
    "vals": [
     41.0,
@@ -264,7 +264,7 @@
    "most": 22,
    "per": 101.9,
    "dstat": "rush yds",
-   "p": 78,
+   "p": 79,
    "roi": -6,
    "pp": 89,
    "hs": 94,
@@ -272,13 +272,13 @@
    "rks": 32,
    "vs": 44,
    "agree": 3,
-   "score": 55.0,
+   "score": 54.9,
    "flags": [],
-   "pc": 0.7823,
+   "pc": 0.7869,
    "praw": 0.9289,
    "rg": "RB1",
    "est": false,
-   "mid": 82.0,
+   "mid": 82.5,
    "tk": "KXNFLRSHYDS-26DEC03KCLAR-LARKWILLIAMS23-20",
    "ev": "KXNFLRSHYDS-26DEC03KCLAR",
    "ctx": -0.35,
@@ -1080,8 +1080,8 @@
    "stat": "recyds",
    "prop": "Receiving Yards",
    "line": 20,
-   "ask": 87,
-   "bid": 86,
+   "ask": 86,
+   "bid": 85,
    "vals": [
     71.0,
     101.0,
@@ -1161,7 +1161,7 @@
    "most": 30,
    "per": 197.7,
    "dstat": "pass yds",
-   "p": 82,
+   "p": 81,
    "roi": -6,
    "pp": 88,
    "hs": 88,
@@ -1171,11 +1171,11 @@
    "agree": 1,
    "score": 39.2,
    "flags": [],
-   "pc": 0.8191,
+   "pc": 0.8112,
    "praw": 0.8007,
    "rg": "TE",
    "est": false,
-   "mid": 86.5,
+   "mid": 85.5,
    "tk": "KXNFLRECYDS-26DEC03KCLAR-KCTKELCE87-20",
    "ev": "KXNFLRECYDS-26DEC03KCLAR",
    "ctx": 0,
@@ -1572,73 +1572,6 @@
  "td": {
   "players": [
    {
-    "key": "patrick mahomes",
-    "pl": "Patrick Mahomes",
-    "tm": "KC",
-    "opp": "LAR",
-    "pos": "QB",
-    "role": "QB",
-    "g": "KCLAR",
-    "gl": "KC @ LAR (Thu)",
-    "dy": "Thu",
-    "id": "4046",
-    "lam": 0.15,
-    "pm": 0.141,
-    "p": 0.488,
-    "q": 83.5,
-    "ask": 85,
-    "tk": "KXNFLPASSTDSPROT-26DEC03KCLAR-KCPMAHOMES15-1",
-    "ev": "KXNFLPASSTDSPROT-26DEC03KCLAR",
-    "tds": 1.0,
-    "n": 11,
-    "games_td": 1,
-    "ptd": 5.0,
-    "pn": 14,
-    "rz": 6,
-    "tdsh": 7,
-    "ts": null,
-    "tdr": 3.6,
-    "tpg": 2.5,
-    "pts": 23.0,
-    "sp": -2.5,
-    "tot": 43.5,
-    "d": {
-     "td": 2.0,
-     "n": 11,
-     "rank": 18,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 31,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.79,
-    "debt": 0.1,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 175,
-     "p": 0.809,
-     "ask": 86,
-     "sc": 38.5
-    },
-    "tags": [],
-    "low": false,
-    "score": 66.4,
-    "why": [
-     "LAR has allowed 2.0 QB TDs in 11 games (18th most); 1.0 all last season.",
-     "6% red-zone role, 3.6% TD rate, 2.5 touches a game.",
-     "1.0 TD in 11 games, scored in 1 (5.0 in 14 last season).",
-     "KC projected for 23 pts (O/U 43.5, favored by 2.5).",
-     "Kalshi 84\u00a2 vs model 14%."
-    ]
-   },
-   {
     "key": "kyren williams",
     "pl": "Kyren Williams",
     "tm": "LAR",
@@ -1690,9 +1623,9 @@
     "prop": {
      "pr": "Rushing Yards",
      "ln": 20,
-     "p": 0.782,
-     "ask": 83,
-     "sc": 55.0
+     "p": 0.787,
+     "ask": 84,
+     "sc": 54.9
     },
     "tags": [
      "Elite red zone role",
@@ -2029,8 +1962,8 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 20,
-     "p": 0.819,
-     "ask": 87,
+     "p": 0.811,
+     "ask": 86,
      "sc": 39.2
     },
     "tags": [
@@ -2108,6 +2041,72 @@
     ]
    },
    {
+    "key": "patrick mahomes",
+    "pl": "Patrick Mahomes",
+    "tm": "KC",
+    "opp": "LAR",
+    "pos": "QB",
+    "role": "QB",
+    "g": "KCLAR",
+    "gl": "KC @ LAR (Thu)",
+    "dy": "Thu",
+    "id": "4046",
+    "lam": 0.15,
+    "pm": 0.141,
+    "p": 0.141,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 1.0,
+    "n": 11,
+    "games_td": 1,
+    "ptd": 5.0,
+    "pn": 14,
+    "rz": 6,
+    "tdsh": 7,
+    "ts": null,
+    "tdr": 3.6,
+    "tpg": 2.5,
+    "pts": 23.0,
+    "sp": -2.5,
+    "tot": 43.5,
+    "d": {
+     "td": 2.0,
+     "n": 11,
+     "rank": 18,
+     "nteams": 32,
+     "ltd": 1.0,
+     "lrank": 31,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 0.79,
+    "debt": 0.1,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 175,
+     "p": 0.809,
+     "ask": 86,
+     "sc": 38.5
+    },
+    "tags": [],
+    "low": false,
+    "score": 66.4,
+    "why": [
+     "LAR has allowed 2.0 QB TDs in 11 games (18th most); 1.0 all last season.",
+     "6% red-zone role, 3.6% TD rate, 2.5 touches a game.",
+     "1.0 TD in 11 games, scored in 1 (5.0 in 14 last season).",
+     "KC projected for 23 pts (O/U 43.5, favored by 2.5)."
+    ]
+   },
+   {
     "key": "josh downs",
     "pl": "Josh Downs",
     "tm": "KC",
@@ -2177,9 +2176,7 @@
    }
   ],
   "parlays": {
-   "safe": [
-    "patrick mahomes"
-   ],
+   "safe": [],
    "code": []
   },
   "facts": {},
@@ -4091,7 +4088,7 @@
    11,
    12
   ],
-  "generated": "2026-12-01T09:00:40-08:00",
+  "generated": "2026-12-01T09:30:36-08:00",
   "league_source": "Sleeper box-score totals (PFR was unavailable)",
   "notes": [],
   "eyebrow": "Prop cheat sheet \u00b7 Week 13 \u00b7 Thu Dec 3",
@@ -4104,7 +4101,7 @@
    "injuries": "156 players listed",
    "news": "1 players in headlines",
    "google_news": "1 role-cut, 22 injury headlines; QB hurt: CLE, LAC, NO, TB",
-   "sleeper_trending": "35 board players trending",
+   "sleeper_trending": "34 board players trending",
    "reddit": "unavailable"
   },
   "ovr_note": ""
