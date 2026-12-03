@@ -759,7 +759,7 @@
    "prop": "Receiving Yards",
    "line": 30,
    "ask": 79,
-   "bid": 77,
+   "bid": 76,
    "vals": [
     45.0,
     33.0,
@@ -839,7 +839,7 @@
    "most": 8,
    "per": 245.9,
    "dstat": "pass yds",
-   "p": 77,
+   "p": 76,
    "roi": -3,
    "pp": 83,
    "hs": 88,
@@ -847,13 +847,13 @@
    "rks": 77,
    "vs": 47,
    "agree": 2,
-   "score": 69.8,
+   "score": 69.7,
    "flags": [],
-   "pc": 0.7673,
+   "pc": 0.7631,
    "praw": 0.8648,
    "rg": "WR2",
    "est": false,
-   "mid": 78.0,
+   "mid": 77.5,
    "tk": "KXNFLRECYDS-26DEC06DETATL-DETJWILLIAMS1-30",
    "ev": "KXNFLRECYDS-26DEC06DETATL",
    "ctx": 0.0,
@@ -938,12 +938,12 @@
    "safer": {
     "line": 20,
     "ask": 88,
-    "bid": 86,
+    "bid": 85,
     "p": 85,
-    "pc": 0.8526,
-    "roi": -3,
+    "pc": 0.8484,
+    "roi": -4,
     "score": 72.8,
-    "mid": 87.0,
+    "mid": 86.5,
     "tk": "KXNFLRECYDS-26DEC06DETATL-DETJWILLIAMS1-20"
    },
    "rank": 5,
@@ -3686,6 +3686,210 @@
    "news": ""
   },
   {
+   "game": "CINCLE",
+   "glabel": "CIN @ CLE",
+   "day": "Sun",
+   "player": "Chase Brown",
+   "team": "CIN",
+   "opp": "CLE",
+   "pos": "RB",
+   "role": "RB1",
+   "stat": "rush",
+   "prop": "Rushing Yards",
+   "line": 25,
+   "ask": 75,
+   "bid": 73,
+   "vals": [
+    56.0,
+    80.0,
+    61.0,
+    10.0,
+    39.0,
+    null,
+    39.0,
+    55.0,
+    57.0,
+    44.0,
+    6.0,
+    27.0
+   ],
+   "over": 9,
+   "n": 11,
+   "proj": 57.0,
+   "al": [
+    [
+     1,
+     "JAX",
+     66.0
+    ],
+    [
+     2,
+     "TB",
+     89.0
+    ],
+    [
+     3,
+     "CAR",
+     82.0
+    ],
+    [
+     4,
+     "PIT",
+     93.0
+    ],
+    [
+     5,
+     "NYJ",
+     116.0
+    ],
+    [
+     6,
+     "BAL",
+     58.0
+    ],
+    [
+     7,
+     "TEN",
+     129.0
+    ],
+    [
+     8,
+     "PIT",
+     143.0
+    ],
+    [
+     9,
+     "NO",
+     72.0
+    ],
+    [
+     10,
+     "HOU",
+     50.0
+    ],
+    [
+     12,
+     "LV",
+     42.0
+    ]
+   ],
+   "dhit": 11,
+   "dn": 11,
+   "most": 14,
+   "per": 121.2,
+   "dstat": "rush yds",
+   "p": 73,
+   "roi": -3,
+   "pp": 83,
+   "hs": 77,
+   "dhs": 92,
+   "rks": 58,
+   "vs": 47,
+   "agree": 2,
+   "score": 57.2,
+   "flags": [],
+   "pc": 0.7293,
+   "praw": 0.8562,
+   "rg": "RB1",
+   "est": false,
+   "mid": 74.0,
+   "tk": "KXNFLRSHYDS-26DEC06CINCLE-CINCBROWN30-25",
+   "ev": "KXNFLRSHYDS-26DEC06CINCLE",
+   "ctx": 0.05,
+   "cxs": 52,
+   "reasons": [
+    [
+     0.05,
+     "Rain likely, should mean more runs"
+    ],
+    [
+     0.0,
+     "In the news: \"Chase Brown's Week 13 fantasy preview\""
+    ],
+    [
+     0.57,
+     "CIN favored by 7, should run a lot with a lead"
+    ],
+    [
+     0.16,
+     "CIN projected for 25 pts (O/U 42.5)"
+    ],
+    [
+     0.14,
+     "CLE gives up 24% more rushing yds to lead RBs than average."
+    ],
+    [
+     -0.49,
+     "CIN's offense ranks 30th in rushing (84 yds a game)."
+    ]
+   ],
+   "status": null,
+   "ppj": 85,
+   "pu": 81,
+   "uinfo": {
+    "share": [
+     59,
+     87,
+     72,
+     60,
+     42,
+     55,
+     63,
+     38,
+     50,
+     43,
+     35
+    ],
+    "kind": "carries",
+    "snap": 67,
+    "snaps": [
+     63,
+     73,
+     59,
+     59
+    ],
+    "snap_last": 59,
+    "mu": 47.0,
+    "opp": 11.7,
+    "note": "His share of carries fell from 59% to 35%."
+   },
+   "po": 15,
+   "pn": 17,
+   "pid": "9224",
+   "sx": 0.73,
+   "sxs": 86,
+   "mx": 0.28,
+   "mxs": 64,
+   "env": 0.69,
+   "dfac": 0.28,
+   "dfs": 64,
+   "off": -0.49,
+   "ofs": 26,
+   "cu": 74,
+   "avgm": 18.1,
+   "qf": 0.0,
+   "qfs": 50,
+   "qnote": "",
+   "qinfo": null,
+   "risk": 0,
+   "tpts": 24.8,
+   "stepup": 0.84,
+   "safer": {
+    "line": 20,
+    "ask": 85,
+    "bid": 81,
+    "p": 81,
+    "pc": 0.8133,
+    "roi": -4,
+    "score": 58.6,
+    "mid": 83.0,
+    "tk": "KXNFLRSHYDS-26DEC06CINCLE-CINCBROWN30-20"
+   },
+   "rank": 21,
+   "why": "Cleared 25+ in 9 of 11 games, by +18 on average (15 of 17 last season), Sleeper projects 57, CLE let 11 of 11 lead RBs reach it. His share of carries fell from 59% to 35%. CIN favored by 7, should run a lot with a lead. CIN projected for 25 pts (O/U 42.5). Watch: CIN's offense ranks 30th in rushing (84 yds a game)..",
+   "news": "In the news: \"Chase Brown's Week 13 fantasy preview\""
+  },
+  {
    "game": "HOUPIT",
    "glabel": "HOU @ PIT",
    "day": "Sun",
@@ -3865,7 +4069,7 @@
    "qinfo": null,
    "risk": 1,
    "tpts": 20.5,
-   "rank": 21,
+   "rank": 22,
    "why": "Cleared 150+ in 11 of 11 games, by +123 on average (13 of 14 last season), Sleeper projects 251.7, PIT let 9 of 11 QBs reach it. PIT secondary missing S DeShon Elliott. Watch: Rain likely (97% chance); HOU projected for only 20 pts (O/U 38.5).",
    "news": ""
   },
@@ -4053,7 +4257,7 @@
    },
    "risk": 1,
    "tpts": 18.0,
-   "rank": 22,
+   "rank": 23,
    "why": "Cleared 10+ in 9 of 11 games, by +33 on average (14 of 15 last season), Sleeper projects 42, HOU let 11 of 11 WR1s reach it, HOU allows the 5th most pass yds. QB change: Mason Rudolph starts (Aaron Rodgers isn't projected to start). With him: cleared 10+ in 3 of 3 (36, 49, 22). With Rudolph: 31% of targets (1 game), up from 22% with Rodgers. Watch: PIT projected for only 18 pts (O/U 38.5); Rain likely (97% chance).",
    "news": ""
   },
@@ -4243,7 +4447,7 @@
    "qinfo": null,
    "risk": 1,
    "tpts": 29.0,
-   "rank": 23,
+   "rank": 24,
    "why": "Cleared 175+ in 6 of 8 games, by +36 on average (14 of 17 last season), Sleeper projects 252, DAL let 11 of 12 QBs reach it, DAL allows the 3rd most pass yds. SEA projected for 29 pts (O/U 51.5). Trending on Sleeper (#11 most added). Watch: SEA favored by 6.5, may not need to throw late; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 84\u00a2..",
    "news": "In the news: \"Fantasy football matchup ranks: Sam Darnold, Stefon Diggs with prime matchups\""
   },
@@ -4427,7 +4631,7 @@
    },
    "risk": 1,
    "tpts": 25.0,
-   "rank": 24,
+   "rank": 25,
    "why": "Cleared 50+ in 9 of 11 games, by +33 on average (8 of 12 last season), Sleeper projects 98.6, DET let 10 of 11 WR1s reach it, DET allows the 2nd most pass yds. His share of targets is up from 24% to 48%. ATL projected for 25 pts (O/U 54.5). ATL a 4.5-pt underdog, trailing teams throw more. Watch: ATL's offense ranks 23rd in passing (202 yds a game)..",
    "news": ""
   },
@@ -4444,7 +4648,7 @@
    "prop": "Rushing Yards",
    "line": 5,
    "ask": 52,
-   "bid": 46,
+   "bid": 48,
    "vals": [
     0.0,
     null,
@@ -4468,21 +4672,21 @@
    "most": 1,
    "per": 144.6,
    "dstat": "rush yds",
-   "p": 48,
-   "roi": -7,
+   "p": 49,
+   "roi": -6,
    "pp": 77,
    "hs": 72,
    "dhs": 50,
    "rks": 100,
-   "vs": 43,
+   "vs": 44,
    "agree": 1,
-   "score": 54.3,
+   "score": 54.5,
    "flags": [],
-   "pc": 0.4813,
+   "pc": 0.4906,
    "praw": 0.7767,
    "rg": "QB",
    "est": false,
-   "mid": 49.0,
+   "mid": 50.0,
    "tk": "KXNFLRSHYDS-26DEC07DALSEA-SEASDARNOLD14-5",
    "ev": "KXNFLRSHYDS-26DEC07DALSEA",
    "ctx": 0.08,
@@ -4502,7 +4706,7 @@
     ],
     [
      -0.04,
-     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 49\u00a2."
+     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 50\u00a2."
     ]
    ],
    "status": null,
@@ -4552,9 +4756,193 @@
    "qinfo": null,
    "risk": 1,
    "tpts": 29.0,
-   "rank": 25,
-   "why": "Cleared 5+ in 7 of 8 games, by +7 on average (7 of 17 last season), Sleeper projects 16.6, DAL allows the most rush yds. SEA projected for 29 pts (O/U 51.5). Trending on Sleeper (#11 most added). Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 49\u00a2..",
+   "rank": 26,
+   "why": "Cleared 5+ in 7 of 8 games, by +7 on average (7 of 17 last season), Sleeper projects 16.6, DAL allows the most rush yds. SEA projected for 29 pts (O/U 51.5). Trending on Sleeper (#11 most added). Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 50\u00a2..",
    "news": "In the news: \"Fantasy football matchup ranks: Sam Darnold, Stefon Diggs with prime matchups\""
+  },
+  {
+   "game": "JAXCHI",
+   "glabel": "JAX @ CHI",
+   "day": "Sun",
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "opp": "JAX",
+   "pos": "RB",
+   "role": "RB1",
+   "stat": "rush",
+   "prop": "Rushing Yards",
+   "line": 25,
+   "ask": 81,
+   "bid": 79,
+   "vals": [
+    124.0,
+    45.0,
+    84.0,
+    58.0,
+    43.0,
+    44.0,
+    78.0,
+    69.0,
+    31.0,
+    null,
+    51.0,
+    65.0
+   ],
+   "over": 11,
+   "n": 11,
+   "proj": 45.9,
+   "al": [
+    [
+     1,
+     "CLE",
+     33.0
+    ],
+    [
+     2,
+     "DEN",
+     39.0
+    ],
+    [
+     3,
+     "NE",
+     23.0
+    ],
+    [
+     4,
+     "CIN",
+     10.0
+    ],
+    [
+     5,
+     "PHI",
+     14.0
+    ],
+    [
+     6,
+     "HOU",
+     56.0
+    ],
+    [
+     8,
+     "IND",
+     43.0
+    ],
+    [
+     9,
+     "BAL",
+     85.0
+    ],
+    [
+     10,
+     "TEN",
+     33.0
+    ],
+    [
+     11,
+     "NYG",
+     34.0
+    ],
+    [
+     12,
+     "TEN",
+     75.0
+    ]
+   ],
+   "dhit": 8,
+   "dn": 11,
+   "most": 27,
+   "per": 92.6,
+   "dstat": "rush yds",
+   "p": 78,
+   "roi": -4,
+   "pp": 84,
+   "hs": 93,
+   "dhs": 69,
+   "rks": 16,
+   "vs": 46,
+   "agree": 2,
+   "score": 54.4,
+   "flags": [],
+   "pc": 0.78,
+   "praw": 0.8344,
+   "rg": "RB1",
+   "est": false,
+   "mid": 80.0,
+   "tk": "KXNFLRSHYDS-26DEC06JACCHI-CHIDSWIFT4-25",
+   "ev": "KXNFLRSHYDS-26DEC06JACCHI",
+   "ctx": 0.05,
+   "cxs": 52,
+   "reasons": [
+    [
+     0.05,
+     "Rain likely, should mean more runs"
+    ],
+    [
+     0.12,
+     "CHI projected for 24 pts (O/U 45.5)"
+    ],
+    [
+     -0.32,
+     "JAX gives up 41% fewer rushing yds to lead RBs than average."
+    ],
+    [
+     0.52,
+     "CHI has a top rushing offense (4th, 143 yds a game)."
+    ]
+   ],
+   "status": null,
+   "ppj": 80,
+   "pu": 88,
+   "uinfo": {
+    "share": [
+     46,
+     52,
+     57,
+     28,
+     38,
+     48,
+     73,
+     77,
+     55,
+     39,
+     38
+    ],
+    "kind": "carries",
+    "snap": 61,
+    "snaps": [
+     77,
+     72,
+     46,
+     49
+    ],
+    "snap_last": 49,
+    "mu": 70.5,
+    "opp": 16.4,
+    "note": "His share of carries fell from 46% to 38%."
+   },
+   "po": 15,
+   "pn": 16,
+   "pid": "6790",
+   "sx": 0.12,
+   "sxs": 56,
+   "mx": -0.64,
+   "mxs": 18,
+   "env": -0.31,
+   "dfac": 0.3,
+   "dfs": 65,
+   "off": 0.52,
+   "ofs": 76,
+   "cu": 94,
+   "avgm": 37.9,
+   "qf": 0.0,
+   "qfs": 50,
+   "qnote": "",
+   "qinfo": null,
+   "risk": 0,
+   "tpts": 24.2,
+   "rank": 27,
+   "why": "Cleared 25+ in 11 of 11 games, by +38 on average (15 of 16 last season), Sleeper projects 45.9, JAX let 8 of 11 lead RBs reach it. His share of carries fell from 46% to 38%. CHI has a top rushing offense (4th, 143 yds a game).. CHI projected for 24 pts (O/U 45.5). Watch: JAX gives up 41% fewer rushing yds to lead RBs than average..",
+   "news": ""
   },
   {
    "game": "MIADEN",
@@ -4745,7 +5133,7 @@
    },
    "risk": 1,
    "tpts": 10.0,
-   "rank": 26,
+   "rank": 28,
    "why": "Cleared 15+ in 8 of 11 games, by +26 on average, Sleeper projects 40.4, DEN let 11 of 11 WR1s reach it. QB change: Kyle McCord starts (Malik Willis isn't projected to start). With him: cleared 15+ in 3 of 3 (71, 30, 49). With McCord: 26% of targets, about the same as with Willis (22%). MIA a 16.5-pt underdog, trailing teams throw more. Watch: MIA's offense ranks 30th in passing (175 yds a game).; MIA projected for only 10 pts (O/U 36.5).",
    "news": ""
   },
@@ -4937,7 +5325,7 @@
    },
    "risk": 1,
    "tpts": 16.5,
-   "rank": 27,
+   "rank": 29,
    "why": "Cleared 10+ in 10 of 11 games, by +28 on average (14 of 17 last season), Sleeper projects 33.9, BUF let 10 of 11 TE1s reach it. QB change: Tommy DeVito starts (Drake Maye is out). With him: cleared 10+ in 2 of 2 (22, 38). With DeVito: 18% of targets, about the same as with Maye (15%). NE a 9.5-pt underdog, trailing teams throw more. Watch: NE projected for only 16 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 78\u00a2..",
    "news": ""
   },
@@ -5112,7 +5500,7 @@
    "qinfo": null,
    "risk": 0,
    "tpts": 25.8,
-   "rank": 28,
+   "rank": 30,
    "why": "Cleared 175+ in 10 of 11 games, by +66 on average (5 of 10 last season), Sleeper projects 228.1, CAR let 8 of 11 QBs reach it. MIN has a top passing offense (1st, 370 yds a game).. MIN projected for 26 pts (O/U 44.5). Watch: MIN favored by 7, may not need to throw late.",
    "news": "In the news: \"Kirk Cousins vs. Baker Mayfield: Who's the better Week 13 start?\""
   },
@@ -5296,7 +5684,7 @@
    },
    "risk": 0,
    "tpts": 22.5,
-   "rank": 29,
+   "rank": 31,
    "why": "Cleared 25+ in 11 of 12 games, by +46 on average (16 of 17 last season), Sleeper projects 67.3, SEA let 7 of 11 WR2s reach it. His share of targets is up from 20% to 32%. DAL has a top passing offense (4th, 278 yds a game).. DAL a 6.5-pt underdog, trailing teams throw more. Watch: SEA gives up 29% fewer receiving yds to WR2s than average..",
    "news": ""
   },
@@ -5504,7 +5892,7 @@
     "mid": 87.5,
     "tk": "KXNFLRECYDS-26DEC06JACCHI-CHILBURDEN10-25"
    },
-   "rank": 30,
+   "rank": 32,
    "why": "Cleared 30+ in 10 of 11 games, by +34 on average (9 of 15 last season), Sleeper projects 76.4, JAX let 9 of 11 WR1s reach it. CHI has a top passing offense (9th, 258 yds a game).. Colston Loveland out, more targets to go around. Watch: Rain likely (95% chance); His QB is playing hurt (injury news), so pass-game props lean on Kalshi..",
    "news": ""
   },
@@ -5694,7 +6082,7 @@
    },
    "risk": 1,
    "tpts": 20.5,
-   "rank": 31,
+   "rank": 33,
    "why": "Cleared 25+ in 8 of 11 games, by +31 on average, Sleeper projects 69.6, WAS let 11 of 11 WR1s reach it, WAS allows the 4th most pass yds. Snaps dropped to 60% last game. TEN a 3.5-pt underdog, trailing teams throw more. Watch: Listed questionable this week; TEN's offense ranks 24th in passing (201 yds a game)..",
    "news": ""
   },
@@ -5868,7 +6256,7 @@
    },
    "risk": 1,
    "tpts": 22.0,
-   "rank": 32,
+   "rank": 34,
    "why": "Cleared 15+ in 8 of 11 games, by +26 on average (8 of 8 last season), Sleeper projects 64.8, LAR let 11 of 11 WR1s reach it. His share of targets is up from 8% to 18%. Watch: LAR gives up 26% fewer receiving yds to WR1s than average..",
    "news": ""
   },
@@ -6048,217 +6436,9 @@
    "qinfo": null,
    "risk": 0,
    "tpts": 18.8,
-   "rank": 33,
+   "rank": 35,
    "why": "Cleared 175+ in 10 of 11 games, by +94 on average (7 of 16 last season), Sleeper projects 224, MIN let 7 of 11 QBs reach it. CAR has a top passing offense (7th, 273 yds a game).. CAR a 7-pt underdog, trailing teams throw more. Watch: CAR projected for only 19 pts (O/U 44.5).",
    "news": ""
-  },
-  {
-   "game": "CINCLE",
-   "glabel": "CIN @ CLE",
-   "day": "Sun",
-   "player": "Chase Brown",
-   "team": "CIN",
-   "opp": "CLE",
-   "pos": "RB",
-   "role": "RB1",
-   "stat": "rush",
-   "prop": "Rushing Yards",
-   "line": 25,
-   "ask": 75,
-   "bid": 73,
-   "vals": [
-    56.0,
-    80.0,
-    61.0,
-    10.0,
-    39.0,
-    null,
-    39.0,
-    55.0,
-    57.0,
-    44.0,
-    6.0,
-    27.0
-   ],
-   "over": 9,
-   "n": 11,
-   "proj": 57.0,
-   "al": [
-    [
-     1,
-     "JAX",
-     66.0
-    ],
-    [
-     2,
-     "TB",
-     89.0
-    ],
-    [
-     3,
-     "CAR",
-     82.0
-    ],
-    [
-     4,
-     "PIT",
-     93.0
-    ],
-    [
-     5,
-     "NYJ",
-     116.0
-    ],
-    [
-     6,
-     "BAL",
-     58.0
-    ],
-    [
-     7,
-     "TEN",
-     129.0
-    ],
-    [
-     8,
-     "PIT",
-     143.0
-    ],
-    [
-     9,
-     "NO",
-     72.0
-    ],
-    [
-     10,
-     "HOU",
-     50.0
-    ],
-    [
-     12,
-     "LV",
-     42.0
-    ]
-   ],
-   "dhit": 11,
-   "dn": 11,
-   "most": 14,
-   "per": 121.2,
-   "dstat": "rush yds",
-   "p": 72,
-   "roi": -4,
-   "pp": 83,
-   "hs": 77,
-   "dhs": 92,
-   "rks": 58,
-   "vs": 46,
-   "agree": 2,
-   "score": 50.2,
-   "flags": [],
-   "pc": 0.7237,
-   "praw": 0.8562,
-   "rg": "RB1",
-   "est": false,
-   "mid": 74.0,
-   "tk": "KXNFLRSHYDS-26DEC06CINCLE-CINCBROWN30-25",
-   "ev": "KXNFLRSHYDS-26DEC06CINCLE",
-   "ctx": 0.05,
-   "cxs": 52,
-   "reasons": [
-    [
-     0.05,
-     "Rain likely, should mean more runs"
-    ],
-    [
-     0.0,
-     "In the news: \"Chase Brown's Week 13 fantasy preview\""
-    ],
-    [
-     0.57,
-     "CIN favored by 7, should run a lot with a lead"
-    ],
-    [
-     0.16,
-     "CIN projected for 25 pts (O/U 42.5)"
-    ],
-    [
-     0.14,
-     "CLE gives up 24% more rushing yds to lead RBs than average."
-    ],
-    [
-     -0.49,
-     "CIN's offense ranks 30th in rushing (84 yds a game)."
-    ],
-    [
-     -0.04,
-     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 74\u00a2."
-    ]
-   ],
-   "status": null,
-   "ppj": 85,
-   "pu": 81,
-   "uinfo": {
-    "share": [
-     59,
-     87,
-     72,
-     60,
-     42,
-     55,
-     63,
-     38,
-     50,
-     43,
-     35
-    ],
-    "kind": "carries",
-    "snap": 67,
-    "snaps": [
-     63,
-     73,
-     59,
-     59
-    ],
-    "snap_last": 59,
-    "mu": 47.0,
-    "opp": 11.7,
-    "note": "His share of carries fell from 59% to 35%."
-   },
-   "po": 15,
-   "pn": 17,
-   "pid": "9224",
-   "sx": 0.73,
-   "sxs": 86,
-   "mx": 0.28,
-   "mxs": 64,
-   "env": 0.69,
-   "dfac": 0.28,
-   "dfs": 64,
-   "off": -0.49,
-   "ofs": 26,
-   "cu": 74,
-   "avgm": 18.1,
-   "qf": 0.0,
-   "qfs": 50,
-   "qnote": "",
-   "qinfo": null,
-   "risk": 1,
-   "tpts": 24.8,
-   "stepup": 0.84,
-   "safer": {
-    "line": 20,
-    "ask": 85,
-    "bid": 81,
-    "p": 81,
-    "pc": 0.8113,
-    "roi": -5,
-    "score": 51.6,
-    "mid": 83.0,
-    "tk": "KXNFLRSHYDS-26DEC06CINCLE-CINCBROWN30-20"
-   },
-   "rank": 34,
-   "why": "Cleared 25+ in 9 of 11 games, by +18 on average (15 of 17 last season), Sleeper projects 57, CLE let 11 of 11 lead RBs reach it. His share of carries fell from 59% to 35%. CIN favored by 7, should run a lot with a lead. CIN projected for 25 pts (O/U 42.5). Watch: CIN's offense ranks 30th in rushing (84 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 74\u00a2..",
-   "news": "In the news: \"Chase Brown's Week 13 fantasy preview\""
   },
   {
    "game": "DETATL",
@@ -6438,7 +6618,7 @@
    "qinfo": null,
    "risk": 0,
    "tpts": 25.0,
-   "rank": 35,
+   "rank": 36,
    "why": "Cleared 175+ in 7 of 9 games, by +37 on average (7 of 9 last season), Sleeper projects 230, DET let 8 of 11 QBs reach it, DET allows the 2nd most pass yds. ATL projected for 25 pts (O/U 54.5). ATL a 4.5-pt underdog, trailing teams throw more. Watch: ATL's offense ranks 23rd in passing (202 yds a game)..",
    "news": "In the news: \"Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones\""
   },
@@ -6549,7 +6729,7 @@
    "qinfo": null,
    "risk": 0,
    "tpts": 21.5,
-   "rank": 36,
+   "rank": 37,
    "why": "Cleared 10+ in 2 of 3 games, by +19 on average (1 of 4 last season), Sleeper projects 13, ARI allows the 8th most rush yds. Trending on Sleeper (#5 most added). Watch: PHI's offense ranks 28th in rushing (87 yds a game)..",
    "news": ""
   },
@@ -6745,7 +6925,7 @@
    },
    "risk": 1,
    "tpts": 18.8,
-   "rank": 37,
+   "rank": 38,
    "why": "Cleared 10+ in 10 of 11 games, by +24 on average (7 of 9 last season), Sleeper projects 33, MIN let 10 of 11 TE1s reach it. CAR has a top passing offense (7th, 273 yds a game).. CAR a 7-pt underdog, trailing teams throw more. Watch: Listed questionable this week; MIN gives up 29% fewer receiving yds to TE1s than average..",
    "news": ""
   },
@@ -6936,7 +7116,7 @@
    },
    "risk": 1,
    "tpts": 25.8,
-   "rank": 38,
+   "rank": 39,
    "why": "Cleared 40+ in 8 of 11 games, by +17 on average (12 of 17 last season), Sleeper projects 76.5, CAR let 10 of 11 WR1s reach it. QB change: Kirk Cousins starts (Kyler Murray isn't projected to start). With him: cleared 40+ in 3 of 3 (74, 86, 74). With Cousins: 37% of targets, up from 29% with Murray. MIN has a top passing offense (1st, 370 yds a game).. MIN projected for 26 pts (O/U 44.5). Watch: MIN favored by 7, may not need to throw late.",
    "news": ""
   },
@@ -7112,196 +7292,8 @@
    "qinfo": null,
    "risk": 0,
    "tpts": 26.5,
-   "rank": 39,
-   "why": "Cleared 40+ in 9 of 11 games, by +17 on average (14 of 17 last season), Sleeper projects 77.4, NYG let 9 of 11 lead RBs reach it. His share of carries is up from 33% to 48%. SF favored by 6.5, should run a lot with a lead. SF projected for 26 pts (O/U 46.5).",
-   "news": ""
-  },
-  {
-   "game": "JAXCHI",
-   "glabel": "JAX @ CHI",
-   "day": "Sun",
-   "player": "D'Andre Swift",
-   "team": "CHI",
-   "opp": "JAX",
-   "pos": "RB",
-   "role": "RB1",
-   "stat": "rush",
-   "prop": "Rushing Yards",
-   "line": 25,
-   "ask": 81,
-   "bid": 78,
-   "vals": [
-    124.0,
-    45.0,
-    84.0,
-    58.0,
-    43.0,
-    44.0,
-    78.0,
-    69.0,
-    31.0,
-    null,
-    51.0,
-    65.0
-   ],
-   "over": 11,
-   "n": 11,
-   "proj": 45.9,
-   "al": [
-    [
-     1,
-     "CLE",
-     33.0
-    ],
-    [
-     2,
-     "DEN",
-     39.0
-    ],
-    [
-     3,
-     "NE",
-     23.0
-    ],
-    [
-     4,
-     "CIN",
-     10.0
-    ],
-    [
-     5,
-     "PHI",
-     14.0
-    ],
-    [
-     6,
-     "HOU",
-     56.0
-    ],
-    [
-     8,
-     "IND",
-     43.0
-    ],
-    [
-     9,
-     "BAL",
-     85.0
-    ],
-    [
-     10,
-     "TEN",
-     33.0
-    ],
-    [
-     11,
-     "NYG",
-     34.0
-    ],
-    [
-     12,
-     "TEN",
-     75.0
-    ]
-   ],
-   "dhit": 8,
-   "dn": 11,
-   "most": 27,
-   "per": 92.6,
-   "dstat": "rush yds",
-   "p": 78,
-   "roi": -4,
-   "pp": 84,
-   "hs": 93,
-   "dhs": 69,
-   "rks": 16,
-   "vs": 46,
-   "agree": 2,
-   "score": 47.8,
-   "flags": [],
-   "pc": 0.7753,
-   "praw": 0.8344,
-   "rg": "RB1",
-   "est": false,
-   "mid": 79.5,
-   "tk": "KXNFLRSHYDS-26DEC06JACCHI-CHIDSWIFT4-25",
-   "ev": "KXNFLRSHYDS-26DEC06JACCHI",
-   "ctx": 0.05,
-   "cxs": 52,
-   "reasons": [
-    [
-     0.05,
-     "Rain likely, should mean more runs"
-    ],
-    [
-     0.12,
-     "CHI projected for 24 pts (O/U 45.5)"
-    ],
-    [
-     -0.32,
-     "JAX gives up 41% fewer rushing yds to lead RBs than average."
-    ],
-    [
-     0.52,
-     "CHI has a top rushing offense (4th, 143 yds a game)."
-    ],
-    [
-     -0.04,
-     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 80\u00a2."
-    ]
-   ],
-   "status": null,
-   "ppj": 80,
-   "pu": 88,
-   "uinfo": {
-    "share": [
-     46,
-     52,
-     57,
-     28,
-     38,
-     48,
-     73,
-     77,
-     55,
-     39,
-     38
-    ],
-    "kind": "carries",
-    "snap": 61,
-    "snaps": [
-     77,
-     72,
-     46,
-     49
-    ],
-    "snap_last": 49,
-    "mu": 70.5,
-    "opp": 16.4,
-    "note": "His share of carries fell from 46% to 38%."
-   },
-   "po": 15,
-   "pn": 16,
-   "pid": "6790",
-   "sx": 0.12,
-   "sxs": 56,
-   "mx": -0.64,
-   "mxs": 18,
-   "env": -0.31,
-   "dfac": 0.3,
-   "dfs": 65,
-   "off": 0.52,
-   "ofs": 76,
-   "cu": 94,
-   "avgm": 37.9,
-   "qf": 0.0,
-   "qfs": 50,
-   "qnote": "",
-   "qinfo": null,
-   "risk": 1,
-   "tpts": 24.2,
    "rank": 40,
-   "why": "Cleared 25+ in 11 of 11 games, by +38 on average (15 of 16 last season), Sleeper projects 45.9, JAX let 8 of 11 lead RBs reach it. His share of carries fell from 46% to 38%. CHI has a top rushing offense (4th, 143 yds a game).. CHI projected for 24 pts (O/U 45.5). Watch: JAX gives up 41% fewer rushing yds to lead RBs than average.; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 80\u00a2..",
+   "why": "Cleared 40+ in 9 of 11 games, by +17 on average (14 of 17 last season), Sleeper projects 77.4, NYG let 9 of 11 lead RBs reach it. His share of carries is up from 33% to 48%. SF favored by 6.5, should run a lot with a lead. SF projected for 26 pts (O/U 46.5).",
    "news": ""
   },
   {
@@ -9317,10 +9309,10 @@
    "st": "pass",
    "pr": "Passing Yards",
    "ln": 200,
-   "ask": 58,
-   "q": 57.0,
-   "p": 0.5658,
-   "sc": 44.5,
+   "ask": 57,
+   "q": 56.5,
+   "p": 0.5611,
+   "sc": 44.6,
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC06WASTEN-WASJDANIELS5-200",
    "ev": "KXNFLPASSYDS-26DEC06WASTEN",
@@ -9610,6 +9602,31 @@
    "pt": 29.0
   },
   {
+   "pl": "Sam Darnold",
+   "tm": "SEA",
+   "g": "DALSEA",
+   "gl": "DAL @ SEA (Mon)",
+   "st": "pass",
+   "pr": "Passing Yards",
+   "ln": 150,
+   "ask": 92,
+   "q": 87.0,
+   "p": 0.8518,
+   "sc": 64.5,
+   "est": 0,
+   "tk": "KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-150",
+   "ev": "KXNFLPASSYDS-26DEC07DALSEA",
+   "wy": "Cleared 150+ in 7 of 8 games, by +61 on average (15 of 17 last season), Sleeper projects 252, DAL let 11 of 12 QBs reach it, DAL allows the 3rd most pass yds. SEA projected for 29 pts (O/U 51.5). Trending on Sleeper (#11 most added). Watch: SEA favored by 6.5, may not need to throw late; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 87\u00a2..",
+   "id": "4943",
+   "cx": 0.08,
+   "nw": "In the news: \"Fantasy football matchup ranks: Sam Darnold, Stefon Diggs with prime matchups\"",
+   "dy": "Mon",
+   "df": 0.0,
+   "xb": 0,
+   "rk": 1,
+   "pt": 29.0
+  },
+  {
    "pl": "Chase Brown",
    "tm": "CIN",
    "g": "CINCLE",
@@ -9619,19 +9636,19 @@
    "ln": 50,
    "ask": 38,
    "q": 36.0,
-   "p": 0.3489,
-   "sc": 19.7,
+   "p": 0.3622,
+   "sc": 22.7,
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06CINCLE-CINCBROWN30-50",
    "ev": "KXNFLRSHYDS-26DEC06CINCLE",
-   "wy": "Cleared 50+ in 5 of 11 games, by -7 on average (9 of 17 last season), Sleeper projects 57, CLE let 10 of 11 lead RBs reach it. His share of carries fell from 59% to 35%. CIN favored by 7, should run a lot with a lead. CIN projected for 25 pts (O/U 42.5). Watch: CIN's offense ranks 30th in rushing (84 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 36\u00a2..",
+   "wy": "Cleared 50+ in 5 of 11 games, by -7 on average (9 of 17 last season), Sleeper projects 57, CLE let 10 of 11 lead RBs reach it. His share of carries fell from 59% to 35%. CIN favored by 7, should run a lot with a lead. CIN projected for 25 pts (O/U 42.5). Watch: CIN's offense ranks 30th in rushing (84 yds a game)..",
    "id": "9224",
    "cx": 0.05,
    "nw": "In the news: \"Chase Brown's Week 13 fantasy preview\"",
    "dy": "Sun",
    "df": 0.28,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 24.8
   },
   {
@@ -9644,19 +9661,19 @@
    "ln": 40,
    "ask": 51,
    "q": 50.0,
-   "p": 0.4878,
-   "sc": 31.1,
+   "p": 0.4996,
+   "sc": 35.6,
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06CINCLE-CINCBROWN30-40",
    "ev": "KXNFLRSHYDS-26DEC06CINCLE",
-   "wy": "Cleared 40+ in 6 of 11 games, by +3 on average (13 of 17 last season), Sleeper projects 57, CLE let 11 of 11 lead RBs reach it. His share of carries fell from 59% to 35%. CIN favored by 7, should run a lot with a lead. CIN projected for 25 pts (O/U 42.5). Watch: CIN's offense ranks 30th in rushing (84 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 50\u00a2..",
+   "wy": "Cleared 40+ in 6 of 11 games, by +3 on average (13 of 17 last season), Sleeper projects 57, CLE let 11 of 11 lead RBs reach it. His share of carries fell from 59% to 35%. CIN favored by 7, should run a lot with a lead. CIN projected for 25 pts (O/U 42.5). Watch: CIN's offense ranks 30th in rushing (84 yds a game)..",
    "id": "9224",
    "cx": 0.05,
    "nw": "In the news: \"Chase Brown's Week 13 fantasy preview\"",
    "dy": "Sun",
    "df": 0.28,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 24.8
   },
   {
@@ -9669,19 +9686,19 @@
    "ln": 30,
    "ask": 68,
    "q": 66.5,
-   "p": 0.6501,
-   "sc": 43.5,
+   "p": 0.6577,
+   "sc": 49.6,
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06CINCLE-CINCBROWN30-30",
    "ev": "KXNFLRSHYDS-26DEC06CINCLE",
-   "wy": "Cleared 30+ in 8 of 11 games, by +13 on average (14 of 17 last season), Sleeper projects 57, CLE let 11 of 11 lead RBs reach it. His share of carries fell from 59% to 35%. CIN favored by 7, should run a lot with a lead. CIN projected for 25 pts (O/U 42.5). Watch: CIN's offense ranks 30th in rushing (84 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 66\u00a2..",
+   "wy": "Cleared 30+ in 8 of 11 games, by +13 on average (14 of 17 last season), Sleeper projects 57, CLE let 11 of 11 lead RBs reach it. His share of carries fell from 59% to 35%. CIN favored by 7, should run a lot with a lead. CIN projected for 25 pts (O/U 42.5). Watch: CIN's offense ranks 30th in rushing (84 yds a game)..",
    "id": "9224",
    "cx": 0.05,
    "nw": "In the news: \"Chase Brown's Week 13 fantasy preview\"",
    "dy": "Sun",
    "df": 0.28,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 24.8
   },
   {
@@ -9694,19 +9711,19 @@
    "ln": 25,
    "ask": 75,
    "q": 74.0,
-   "p": 0.7237,
-   "sc": 50.2,
+   "p": 0.7293,
+   "sc": 57.2,
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06CINCLE-CINCBROWN30-25",
    "ev": "KXNFLRSHYDS-26DEC06CINCLE",
-   "wy": "Cleared 25+ in 9 of 11 games, by +18 on average (15 of 17 last season), Sleeper projects 57, CLE let 11 of 11 lead RBs reach it. His share of carries fell from 59% to 35%. CIN favored by 7, should run a lot with a lead. CIN projected for 25 pts (O/U 42.5). Watch: CIN's offense ranks 30th in rushing (84 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 74\u00a2..",
+   "wy": "Cleared 25+ in 9 of 11 games, by +18 on average (15 of 17 last season), Sleeper projects 57, CLE let 11 of 11 lead RBs reach it. His share of carries fell from 59% to 35%. CIN favored by 7, should run a lot with a lead. CIN projected for 25 pts (O/U 42.5). Watch: CIN's offense ranks 30th in rushing (84 yds a game)..",
    "id": "9224",
    "cx": 0.05,
    "nw": "In the news: \"Chase Brown's Week 13 fantasy preview\"",
    "dy": "Sun",
    "df": 0.28,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 24.8
   },
   {
@@ -9719,19 +9736,19 @@
    "ln": 20,
    "ask": 85,
    "q": 83.0,
-   "p": 0.8113,
-   "sc": 51.6,
+   "p": 0.8133,
+   "sc": 58.6,
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06CINCLE-CINCBROWN30-20",
    "ev": "KXNFLRSHYDS-26DEC06CINCLE",
-   "wy": "Cleared 20+ in 9 of 11 games, by +23 on average (16 of 17 last season), Sleeper projects 57, CLE let 11 of 11 lead RBs reach it. His share of carries fell from 59% to 35%. CIN favored by 7, should run a lot with a lead. CIN projected for 25 pts (O/U 42.5). Watch: CIN's offense ranks 30th in rushing (84 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 83\u00a2..",
+   "wy": "Cleared 20+ in 9 of 11 games, by +23 on average (16 of 17 last season), Sleeper projects 57, CLE let 11 of 11 lead RBs reach it. His share of carries fell from 59% to 35%. CIN favored by 7, should run a lot with a lead. CIN projected for 25 pts (O/U 42.5). Watch: CIN's offense ranks 30th in rushing (84 yds a game)..",
    "id": "9224",
    "cx": 0.05,
    "nw": "In the news: \"Chase Brown's Week 13 fantasy preview\"",
    "dy": "Sun",
    "df": 0.28,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 24.8
   },
   {
@@ -9744,19 +9761,19 @@
    "ln": 50,
    "ask": 45,
    "q": 43.5,
-   "p": 0.4167,
-   "sc": 10.1,
+   "p": 0.4192,
+   "sc": 11.5,
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06JACCHI-CHIDSWIFT4-50",
    "ev": "KXNFLRSHYDS-26DEC06JACCHI",
-   "wy": "Cleared 50+ in 7 of 11 games, by +13 on average (11 of 16 last season), JAX let 3 of 11 lead RBs reach it. His share of carries fell from 46% to 38%. CHI has a top rushing offense (4th, 143 yds a game).. CHI projected for 24 pts (O/U 45.5). Watch: JAX gives up 41% fewer rushing yds to lead RBs than average.; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 44\u00a2..",
+   "wy": "Cleared 50+ in 7 of 11 games, by +13 on average (11 of 16 last season), JAX let 3 of 11 lead RBs reach it. His share of carries fell from 46% to 38%. CHI has a top rushing offense (4th, 143 yds a game).. CHI projected for 24 pts (O/U 45.5). Watch: JAX gives up 41% fewer rushing yds to lead RBs than average..",
    "id": "6790",
    "cx": 0.05,
    "nw": "",
    "dy": "Sun",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 24.2
   },
   {
@@ -9769,19 +9786,19 @@
    "ln": 45,
    "ask": 53,
    "q": 51.0,
-   "p": 0.4905,
-   "sc": 14.4,
+   "p": 0.4911,
+   "sc": 16.4,
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06JACCHI-CHIDSWIFT4-45",
    "ev": "KXNFLRSHYDS-26DEC06JACCHI",
-   "wy": "Cleared 45+ in 8 of 11 games, by +18 on average (12 of 16 last season), Sleeper projects 45.9, JAX let 3 of 11 lead RBs reach it. His share of carries fell from 46% to 38%. CHI has a top rushing offense (4th, 143 yds a game).. CHI projected for 24 pts (O/U 45.5). Watch: JAX gives up 41% fewer rushing yds to lead RBs than average.; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 51\u00a2..",
+   "wy": "Cleared 45+ in 8 of 11 games, by +18 on average (12 of 16 last season), Sleeper projects 45.9, JAX let 3 of 11 lead RBs reach it. His share of carries fell from 46% to 38%. CHI has a top rushing offense (4th, 143 yds a game).. CHI projected for 24 pts (O/U 45.5). Watch: JAX gives up 41% fewer rushing yds to lead RBs than average..",
    "id": "6790",
    "cx": 0.05,
    "nw": "",
    "dy": "Sun",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 24.2
   },
   {
@@ -9794,19 +9811,19 @@
    "ln": 40,
    "ask": 59,
    "q": 58.5,
-   "p": 0.5652,
-   "sc": 25.4,
+   "p": 0.5656,
+   "sc": 28.8,
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06JACCHI-CHIDSWIFT4-40",
    "ev": "KXNFLRSHYDS-26DEC06JACCHI",
-   "wy": "Cleared 40+ in 10 of 11 games, by +23 on average (13 of 16 last season), Sleeper projects 45.9, JAX let 4 of 11 lead RBs reach it. His share of carries fell from 46% to 38%. CHI has a top rushing offense (4th, 143 yds a game).. CHI projected for 24 pts (O/U 45.5). Watch: JAX gives up 41% fewer rushing yds to lead RBs than average.; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 58\u00a2..",
+   "wy": "Cleared 40+ in 10 of 11 games, by +23 on average (13 of 16 last season), Sleeper projects 45.9, JAX let 4 of 11 lead RBs reach it. His share of carries fell from 46% to 38%. CHI has a top rushing offense (4th, 143 yds a game).. CHI projected for 24 pts (O/U 45.5). Watch: JAX gives up 41% fewer rushing yds to lead RBs than average..",
    "id": "6790",
    "cx": 0.05,
    "nw": "",
    "dy": "Sun",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 24.2
   },
   {
@@ -9819,19 +9836,19 @@
    "ln": 30,
    "ask": 75,
    "q": 73.0,
-   "p": 0.712,
-   "sc": 46.3,
+   "p": 0.7149,
+   "sc": 52.6,
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06JACCHI-CHIDSWIFT4-30",
    "ev": "KXNFLRSHYDS-26DEC06JACCHI",
-   "wy": "Cleared 30+ in 11 of 11 games, by +33 on average (15 of 16 last season), Sleeper projects 45.9, JAX let 8 of 11 lead RBs reach it. His share of carries fell from 46% to 38%. CHI has a top rushing offense (4th, 143 yds a game).. CHI projected for 24 pts (O/U 45.5). Watch: JAX gives up 41% fewer rushing yds to lead RBs than average.; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 73\u00a2..",
+   "wy": "Cleared 30+ in 11 of 11 games, by +33 on average (15 of 16 last season), Sleeper projects 45.9, JAX let 8 of 11 lead RBs reach it. His share of carries fell from 46% to 38%. CHI has a top rushing offense (4th, 143 yds a game).. CHI projected for 24 pts (O/U 45.5). Watch: JAX gives up 41% fewer rushing yds to lead RBs than average..",
    "id": "6790",
    "cx": 0.05,
    "nw": "",
    "dy": "Sun",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 24.2
   },
   {
@@ -9843,20 +9860,20 @@
    "pr": "Rushing Yards",
    "ln": 25,
    "ask": 81,
-   "q": 79.5,
-   "p": 0.7753,
-   "sc": 47.8,
+   "q": 80.0,
+   "p": 0.78,
+   "sc": 54.4,
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06JACCHI-CHIDSWIFT4-25",
    "ev": "KXNFLRSHYDS-26DEC06JACCHI",
-   "wy": "Cleared 25+ in 11 of 11 games, by +38 on average (15 of 16 last season), Sleeper projects 45.9, JAX let 8 of 11 lead RBs reach it. His share of carries fell from 46% to 38%. CHI has a top rushing offense (4th, 143 yds a game).. CHI projected for 24 pts (O/U 45.5). Watch: JAX gives up 41% fewer rushing yds to lead RBs than average.; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 80\u00a2..",
+   "wy": "Cleared 25+ in 11 of 11 games, by +38 on average (15 of 16 last season), Sleeper projects 45.9, JAX let 8 of 11 lead RBs reach it. His share of carries fell from 46% to 38%. CHI has a top rushing offense (4th, 143 yds a game).. CHI projected for 24 pts (O/U 45.5). Watch: JAX gives up 41% fewer rushing yds to lead RBs than average..",
    "id": "6790",
    "cx": 0.05,
    "nw": "",
    "dy": "Sun",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 24.2
   },
   {
@@ -10093,13 +10110,13 @@
    "pr": "Rushing Yards",
    "ln": 5,
    "ask": 52,
-   "q": 49.0,
-   "p": 0.4813,
-   "sc": 54.3,
+   "q": 50.0,
+   "p": 0.4906,
+   "sc": 54.5,
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC07DALSEA-SEASDARNOLD14-5",
    "ev": "KXNFLRSHYDS-26DEC07DALSEA",
-   "wy": "Cleared 5+ in 7 of 8 games, by +7 on average (7 of 17 last season), Sleeper projects 16.6, DAL allows the most rush yds. SEA projected for 29 pts (O/U 51.5). Trending on Sleeper (#11 most added). Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 49\u00a2..",
+   "wy": "Cleared 5+ in 7 of 8 games, by +7 on average (7 of 17 last season), Sleeper projects 16.6, DAL allows the most rush yds. SEA projected for 29 pts (O/U 51.5). Trending on Sleeper (#11 most added). Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 50\u00a2..",
    "id": "4943",
    "cx": 0.08,
    "nw": "In the news: \"Fantasy football matchup ranks: Sam Darnold, Stefon Diggs with prime matchups\"",
@@ -10392,14 +10409,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 50,
-   "ask": 59,
-   "q": 56.5,
-   "p": 0.5471,
+   "ask": 60,
+   "q": 57.0,
+   "p": 0.5518,
    "sc": 17.3,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06DETATL-DETJWILLIAMS1-50",
    "ev": "KXNFLRECYDS-26DEC06DETATL",
-   "wy": "Cleared 50+ in 6 of 11 games, by +12 on average (10 of 17 last season), Sleeper projects 63.6, ATL let 5 of 11 WR2s reach it, ATL allows the 8th most pass yds. DET has a top passing offense (6th, 276 yds a game).. DET projected for 30 pts (O/U 54.5). Watch: DET favored by 4.5, may not need to throw late; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 56\u00a2..",
+   "wy": "Cleared 50+ in 6 of 11 games, by +12 on average (10 of 17 last season), Sleeper projects 63.6, ATL let 5 of 11 WR2s reach it, ATL allows the 8th most pass yds. DET has a top passing offense (6th, 276 yds a game).. DET projected for 30 pts (O/U 54.5). Watch: DET favored by 4.5, may not need to throw late; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 57\u00a2..",
    "id": "8148",
    "cx": 0.0,
    "nw": "In the news: \"Jameson Williams vs. Tetairoa McMillan: Who's the better Week 13 start?\"",
@@ -10417,10 +10434,10 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 40,
-   "ask": 69,
-   "q": 67.5,
-   "p": 0.6598,
-   "sc": 43.2,
+   "ask": 70,
+   "q": 68.0,
+   "p": 0.6645,
+   "sc": 43.1,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06DETATL-DETJWILLIAMS1-40",
    "ev": "KXNFLRECYDS-26DEC06DETATL",
@@ -10443,9 +10460,9 @@
    "pr": "Receiving Yards",
    "ln": 30,
    "ask": 79,
-   "q": 78.0,
-   "p": 0.7673,
-   "sc": 69.8,
+   "q": 77.5,
+   "p": 0.7631,
+   "sc": 69.7,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06DETATL-DETJWILLIAMS1-30",
    "ev": "KXNFLRECYDS-26DEC06DETATL",
@@ -10467,10 +10484,10 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 25,
-   "ask": 83,
+   "ask": 84,
    "q": 82.0,
-   "p": 0.8057,
-   "sc": 71.4,
+   "p": 0.8062,
+   "sc": 71.3,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06DETATL-DETJWILLIAMS1-25",
    "ev": "KXNFLRECYDS-26DEC06DETATL",
@@ -10493,13 +10510,13 @@
    "pr": "Receiving Yards",
    "ln": 20,
    "ask": 88,
-   "q": 87.0,
-   "p": 0.8526,
+   "q": 86.5,
+   "p": 0.8484,
    "sc": 72.8,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06DETATL-DETJWILLIAMS1-20",
    "ev": "KXNFLRECYDS-26DEC06DETATL",
-   "wy": "Cleared 20+ in 11 of 11 games, by +42 on average (14 of 17 last season), Sleeper projects 63.6, ATL let 9 of 11 WR2s reach it, ATL allows the 8th most pass yds. DET has a top passing offense (6th, 276 yds a game).. DET projected for 30 pts (O/U 54.5). Watch: DET favored by 4.5, may not need to throw late; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 87\u00a2..",
+   "wy": "Cleared 20+ in 11 of 11 games, by +42 on average (14 of 17 last season), Sleeper projects 63.6, ATL let 9 of 11 WR2s reach it, ATL allows the 8th most pass yds. DET has a top passing offense (6th, 276 yds a game).. DET projected for 30 pts (O/U 54.5). Watch: DET favored by 4.5, may not need to throw late; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 86\u00a2..",
    "id": "8148",
    "cx": 0.0,
    "nw": "In the news: \"Jameson Williams vs. Tetairoa McMillan: Who's the better Week 13 start?\"",
@@ -10507,31 +10524,6 @@
    "df": 0.3,
    "xb": 0,
    "rk": 1,
-   "pt": 29.5
-  },
-  {
-   "pl": "Jahmyr Gibbs",
-   "tm": "DET",
-   "g": "DETATL",
-   "gl": "DET @ ATL",
-   "st": "recyds",
-   "pr": "Receiving Yards",
-   "ln": 30,
-   "ask": 57,
-   "q": 54.5,
-   "p": 0.5255,
-   "sc": 21.4,
-   "est": 0,
-   "tk": "KXNFLRECYDS-26DEC06DETATL-DETJGIBBS0-30",
-   "ev": "KXNFLRECYDS-26DEC06DETATL",
-   "wy": "Cleared 30+ in 7 of 11 games, by +11 on average (10 of 17 last season), Sleeper projects 37.6, ATL let 4 of 11 lead RBs reach it, ATL allows the 8th most pass yds. DET has a top passing offense (6th, 276 yds a game).. DET projected for 30 pts (O/U 54.5).",
-   "id": "9221",
-   "cx": 0.0,
-   "nw": "In the news: \"Lions RB Jahmyr Gibbs making case to become NFL's first non-QB MVP since 2012\"",
-   "dy": "Sun",
-   "df": 0.3,
-   "xb": 0,
-   "rk": 0,
    "pt": 29.5
   },
   {
@@ -10743,13 +10735,13 @@
    "pr": "Receiving Yards",
    "ln": 50,
    "ask": 59,
-   "q": 57.0,
-   "p": 0.5555,
-   "sc": 35.0,
+   "q": 58.5,
+   "p": 0.5696,
+   "sc": 35.2,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06GBNO-NOCOLAVE12-50",
    "ev": "KXNFLRECYDS-26DEC06GBNO",
-   "wy": "Cleared 50+ in 8 of 11 games, by +40 on average (13 of 16 last season), Sleeper projects 71.5, GB let 9 of 11 WR1s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 50+ in 6 of 7 (20, 59, 98, 98). NO a 5.5-pt underdog, trailing teams throw more. Watch: NO projected for only 19 pts (O/U 43.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 57\u00a2. His QB is playing hurt (injury news), so pass-game props lean on Kalshi..",
+   "wy": "Cleared 50+ in 8 of 11 games, by +40 on average (13 of 16 last season), Sleeper projects 71.5, GB let 9 of 11 WR1s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 50+ in 6 of 7 (20, 59, 98, 98). NO a 5.5-pt underdog, trailing teams throw more. Watch: NO projected for only 19 pts (O/U 43.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 58\u00a2. His QB is playing hurt (injury news), so pass-game props lean on Kalshi..",
    "id": "8144",
    "cx": 0,
    "nw": "",
@@ -11043,13 +11035,13 @@
    "pr": "Receiving Yards",
    "ln": 40,
    "ask": 67,
-   "q": 64.5,
-   "p": 0.6256,
+   "q": 65.0,
+   "p": 0.6303,
    "sc": 31.7,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06JACCHI-CHIRODUNZE15-40",
    "ev": "KXNFLRECYDS-26DEC06JACCHI",
-   "wy": "Cleared 40+ in 10 of 11 games, by +20 on average (7 of 12 last season), Sleeper projects 72.2, JAX let 5 of 11 WR2s reach it. His share of targets is up from 12% to 20%. CHI has a top passing offense (9th, 258 yds a game).. Colston Loveland out, more targets to go around. Watch: Rain likely (95% chance); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 64\u00a2. His QB is playing hurt (injury news), so pass-game props lean on Kalshi..",
+   "wy": "Cleared 40+ in 10 of 11 games, by +20 on average (7 of 12 last season), Sleeper projects 72.2, JAX let 5 of 11 WR2s reach it. His share of targets is up from 12% to 20%. CHI has a top passing offense (9th, 258 yds a game).. Colston Loveland out, more targets to go around. Watch: Rain likely (95% chance); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 65\u00a2. His QB is playing hurt (injury news), so pass-game props lean on Kalshi..",
    "id": "11620",
    "cx": 0.2,
    "nw": "In the news: \"Why Rome Odunze is in a great spot for fantasy in Week 13\"",
@@ -11142,14 +11134,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 65,
-   "ask": 47,
-   "q": 46.5,
-   "p": 0.4459,
-   "sc": 7.0,
+   "ask": 49,
+   "q": 47.5,
+   "p": 0.4557,
+   "sc": 6.9,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06JACCHI-CHILBURDEN10-65",
    "ev": "KXNFLRECYDS-26DEC06JACCHI",
-   "wy": "Cleared 65+ in 3 of 11 games, by -2 on average (4 of 15 last season), Sleeper projects 76.4, JAX let 7 of 11 WR1s reach it. CHI has a top passing offense (9th, 258 yds a game).. Colston Loveland out, more targets to go around. Watch: Rain likely (95% chance); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 46\u00a2. His QB is playing hurt (injury news), so pass-game props lean on Kalshi..",
+   "wy": "Cleared 65+ in 3 of 11 games, by -2 on average (4 of 15 last season), Sleeper projects 76.4, JAX let 7 of 11 WR1s reach it. CHI has a top passing offense (9th, 258 yds a game).. Colston Loveland out, more targets to go around. Watch: Rain likely (95% chance); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 48\u00a2. His QB is playing hurt (injury news), so pass-game props lean on Kalshi..",
    "id": "12519",
    "cx": 0.2,
    "nw": "",
@@ -11367,10 +11359,10 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 25,
-   "ask": 70,
-   "q": 69.0,
-   "p": 0.6718,
-   "sc": 38.3,
+   "ask": 69,
+   "q": 68.5,
+   "p": 0.6675,
+   "sc": 38.4,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06SFNYG-NYGMFIELDS88-25",
    "ev": "KXNFLRECYDS-26DEC06SFNYG",
@@ -11493,8 +11485,8 @@
    "pr": "Receiving Yards",
    "ln": 50,
    "ask": 56,
-   "q": 53.5,
-   "p": 0.5158,
+   "q": 54.0,
+   "p": 0.52,
    "sc": 24.9,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06WASTEN-TENCTATE14-50",
@@ -12093,8 +12085,8 @@
    "pr": "Receiving Yards",
    "ln": 25,
    "ask": 46,
-   "q": 44.5,
-   "p": 0.4259,
+   "q": 44.0,
+   "p": 0.4211,
    "sc": 21.1,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06HOUPIT-HOUDSCHULTZ86-25",
@@ -12143,9 +12135,9 @@
    "pr": "Receiving Yards",
    "ln": 15,
    "ask": 66,
-   "q": 64.0,
-   "p": 0.6205,
-   "sc": 32.8,
+   "q": 64.5,
+   "p": 0.6254,
+   "sc": 32.9,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06HOUPIT-HOUDSCHULTZ86-15",
    "ev": "KXNFLRECYDS-26DEC06HOUPIT",
@@ -12484,14 +12476,14 @@
     "dfac": 1.14,
     "debt": -1.2,
     "hist": true,
-    "inj": "News",
-    "news": "Chuba Hubbard and Bucky Irving Eclipse 1K Rushing Yards Stream of National Football League",
+    "inj": null,
+    "news": null,
     "prop": {
      "pr": "Rushing Yards",
      "ln": 50,
      "p": 0.837,
      "ask": 91,
-     "sc": 39.7
+     "sc": 45.2
     },
     "tags": [
      "Elite red zone role",
@@ -12508,8 +12500,7 @@
      "Active leak: gave up a RB TD in each of its last 2 games.",
      "48% red-zone role, 11% target share, 4.7% TD rate, 21.3 touches a game.",
      "11.0 TDs in 11 games, scored in 7 (4.0 in 10 last season).",
-     "TB projected for 24 pts (O/U 40.5, favored by 6.5).",
-     "Injury news: Chuba Hubbard and Bucky Irving Eclipse 1K Rushing Yards Stream of National Football League"
+     "TB projected for 24 pts (O/U 40.5, favored by 6.5)."
     ]
    },
    {
@@ -12707,14 +12698,14 @@
     "dfac": 0.95,
     "debt": 0.8,
     "hist": true,
-    "inj": "News",
-    "news": "Bijan Robinson a limited participant Wednesday",
+    "inj": null,
+    "news": null,
     "prop": {
      "pr": "Rushing Yards",
      "ln": 60,
      "p": 0.708,
      "ask": 78,
-     "sc": 31.0
+     "sc": 35.3
     },
     "tags": [
      "Elite red zone role",
@@ -12730,8 +12721,7 @@
      "Active leak: gave up a RB TD in each of its last 2 games.",
      "43% red-zone role, 15% target share, 3.1% TD rate, 23.5 touches a game.",
      "8.0 TDs in 11 games, scored in 6 (11.0 in 17 last season).",
-     "ATL projected for 25 pts (O/U 54.5, 4.5-pt underdog).",
-     "Injury news: Bijan Robinson a limited participant Wednesday"
+     "ATL projected for 25 pts (O/U 54.5, 4.5-pt underdog)."
     ]
    },
    {
@@ -12810,76 +12800,6 @@
     ]
    },
    {
-    "key": "josh allen",
-    "pl": "Josh Allen",
-    "tm": "BUF",
-    "opp": "NE",
-    "pos": "QB",
-    "role": "QB",
-    "g": "BUFNE",
-    "gl": "BUF @ NE",
-    "dy": "Sun",
-    "id": "4984",
-    "lam": 0.69,
-    "pm": 0.498,
-    "p": 0.657,
-    "q": 81.5,
-    "ask": 83,
-    "tk": "KXNFLPASSTDS-26DEC06BUFNE-BUFJALLEN17-1",
-    "ev": "KXNFLPASSTDS-26DEC06BUFNE",
-    "tds": 11.0,
-    "n": 11,
-    "games_td": 7,
-    "ptd": 14.0,
-    "pn": 16,
-    "rz": 17,
-    "tdsh": 27,
-    "ts": null,
-    "tdr": 14.9,
-    "tpg": 6.7,
-    "pts": 26.0,
-    "sp": -9.5,
-    "tot": 42.5,
-    "d": {
-     "td": 2.0,
-     "n": 11,
-     "rank": 20,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 29,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.79,
-    "debt": -7.6,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 150,
-     "p": 0.813,
-     "ask": 92,
-     "sc": 62.7
-    },
-    "tags": [
-     "Shootout script",
-     "Favored"
-    ],
-    "low": false,
-    "score": 75.8,
-    "why": [
-     "NE has allowed 2.0 QB TDs in 11 games (20th most); 1.0 all last season.",
-     "17% red-zone role, 14.9% TD rate, 6.7 touches a game.",
-     "11.0 TDs in 11 games, scored in 7 (14.0 in 16 last season).",
-     "BUF projected for 26 pts (O/U 42.5, favored by 9.5).",
-     "Kalshi 82\u00a2 vs model 50%."
-    ]
-   },
-   {
     "key": "james cook",
     "pl": "James Cook III",
     "tm": "BUF",
@@ -12952,6 +12872,76 @@
      "11.0 TDs in 11 games, scored in 10 (14.0 in 17 last season).",
      "BUF projected for 26 pts (O/U 42.5, favored by 9.5).",
      "Injury news: Jahmyr Gibbs or James Cook or Saquon Barkley: Who Should I Start in Week 13? Fantasy Football"
+    ]
+   },
+   {
+    "key": "josh allen",
+    "pl": "Josh Allen",
+    "tm": "BUF",
+    "opp": "NE",
+    "pos": "QB",
+    "role": "QB",
+    "g": "BUFNE",
+    "gl": "BUF @ NE",
+    "dy": "Sun",
+    "id": "4984",
+    "lam": 0.69,
+    "pm": 0.498,
+    "p": 0.639,
+    "q": 78.0,
+    "ask": 82,
+    "tk": "KXNFLPASSTDSPROT-26DEC06BUFNE-BUFJALLEN17-1",
+    "ev": "KXNFLPASSTDSPROT-26DEC06BUFNE",
+    "tds": 11.0,
+    "n": 11,
+    "games_td": 7,
+    "ptd": 14.0,
+    "pn": 16,
+    "rz": 17,
+    "tdsh": 27,
+    "ts": null,
+    "tdr": 14.9,
+    "tpg": 6.7,
+    "pts": 26.0,
+    "sp": -9.5,
+    "tot": 42.5,
+    "d": {
+     "td": 2.0,
+     "n": 11,
+     "rank": 20,
+     "nteams": 32,
+     "ltd": 1.0,
+     "lrank": 29,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 0.79,
+    "debt": -7.6,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 150,
+     "p": 0.813,
+     "ask": 92,
+     "sc": 62.7
+    },
+    "tags": [
+     "Shootout script",
+     "Favored"
+    ],
+    "low": false,
+    "score": 75.8,
+    "why": [
+     "NE has allowed 2.0 QB TDs in 11 games (20th most); 1.0 all last season.",
+     "17% red-zone role, 14.9% TD rate, 6.7 touches a game.",
+     "11.0 TDs in 11 games, scored in 7 (14.0 in 16 last season).",
+     "BUF projected for 26 pts (O/U 42.5, favored by 9.5).",
+     "Kalshi 78\u00a2 vs model 50%."
     ]
    },
    {
@@ -13165,76 +13155,6 @@
     ]
    },
    {
-    "key": "bo nix",
-    "pl": "Bo Nix",
-    "tm": "DEN",
-    "opp": "MIA",
-    "pos": "QB",
-    "role": "QB",
-    "g": "MIADEN",
-    "gl": "MIA @ DEN",
-    "dy": "Sun",
-    "id": "11563",
-    "lam": 0.34,
-    "pm": 0.288,
-    "p": 0.541,
-    "q": 79.5,
-    "ask": 81,
-    "tk": "KXNFLPASSTDS-26DEC06MIADEN-DENBNIX10-1",
-    "ev": "KXNFLPASSTDS-26DEC06MIADEN",
-    "tds": 2.0,
-    "n": 11,
-    "games_td": 2,
-    "ptd": 5.0,
-    "pn": 17,
-    "rz": 11,
-    "tdsh": 10,
-    "ts": null,
-    "tdr": 4.5,
-    "tpg": 4.0,
-    "pts": 26.5,
-    "sp": -16.5,
-    "tot": 36.5,
-    "d": {
-     "td": 2.0,
-     "n": 11,
-     "rank": 19,
-     "nteams": 32,
-     "ltd": 4.0,
-     "lrank": 13,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 1.05,
-    "debt": -0.3,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 150,
-     "p": 0.71,
-     "ask": 80,
-     "sc": 38.2
-    },
-    "tags": [
-     "Shootout script",
-     "Favored"
-    ],
-    "low": false,
-    "score": 60.9,
-    "why": [
-     "MIA has allowed 2.0 QB TDs in 11 games (19th most); 4.0 all last season.",
-     "11% red-zone role, 4.5% TD rate, 4 touches a game.",
-     "2.0 TDs in 11 games, scored in 2 (5.0 in 17 last season).",
-     "DEN projected for 26 pts (O/U 36.5, favored by 16.5).",
-     "Kalshi 80\u00a2 vs model 29%."
-    ]
-   },
-   {
     "key": "jayden daniels",
     "pl": "Jayden Daniels",
     "tm": "WAS",
@@ -13247,11 +13167,11 @@
     "id": "11566",
     "lam": 0.3,
     "pm": 0.261,
-    "p": 0.538,
-    "q": 81.5,
-    "ask": 84,
-    "tk": "KXNFLPASSTDS-26DEC06WASTEN-WASJDANIELS5-1",
-    "ev": "KXNFLPASSTDS-26DEC06WASTEN",
+    "p": 0.553,
+    "q": 84.5,
+    "ask": 86,
+    "tk": "KXNFLPASSTDSPROT-26DEC06WASTEN-WASJDANIELS5-1",
+    "ev": "KXNFLPASSTDSPROT-26DEC06WASTEN",
     "tds": 2.0,
     "n": 9,
     "games_td": 1,
@@ -13303,7 +13223,77 @@
      "10% red-zone role, 3.8% TD rate, 5.9 touches a game.",
      "2.0 TDs in 9 games, scored in 1 (2.0 in 7 last season).",
      "WAS projected for 24 pts (O/U 44.5, favored by 3.5).",
-     "Kalshi 82\u00a2 vs model 26%."
+     "Kalshi 84\u00a2 vs model 26%."
+    ]
+   },
+   {
+    "key": "bo nix",
+    "pl": "Bo Nix",
+    "tm": "DEN",
+    "opp": "MIA",
+    "pos": "QB",
+    "role": "QB",
+    "g": "MIADEN",
+    "gl": "MIA @ DEN",
+    "dy": "Sun",
+    "id": "11563",
+    "lam": 0.34,
+    "pm": 0.288,
+    "p": 0.539,
+    "q": 79.0,
+    "ask": 83,
+    "tk": "KXNFLPASSTDSPROT-26DEC06MIADEN-DENBNIX10-1",
+    "ev": "KXNFLPASSTDSPROT-26DEC06MIADEN",
+    "tds": 2.0,
+    "n": 11,
+    "games_td": 2,
+    "ptd": 5.0,
+    "pn": 17,
+    "rz": 11,
+    "tdsh": 10,
+    "ts": null,
+    "tdr": 4.5,
+    "tpg": 4.0,
+    "pts": 26.5,
+    "sp": -16.5,
+    "tot": 36.5,
+    "d": {
+     "td": 2.0,
+     "n": 11,
+     "rank": 19,
+     "nteams": 32,
+     "ltd": 4.0,
+     "lrank": 13,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 1.05,
+    "debt": -0.3,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 150,
+     "p": 0.71,
+     "ask": 80,
+     "sc": 38.2
+    },
+    "tags": [
+     "Shootout script",
+     "Favored"
+    ],
+    "low": false,
+    "score": 60.9,
+    "why": [
+     "MIA has allowed 2.0 QB TDs in 11 games (19th most); 4.0 all last season.",
+     "11% red-zone role, 4.5% TD rate, 4 touches a game.",
+     "2.0 TDs in 11 games, scored in 2 (5.0 in 17 last season).",
+     "DEN projected for 26 pts (O/U 36.5, favored by 16.5).",
+     "Kalshi 79\u00a2 vs model 29%."
     ]
    },
    {
@@ -13319,11 +13309,11 @@
     "id": "7523",
     "lam": 0.31,
     "pm": 0.27,
-    "p": 0.538,
-    "q": 80.5,
-    "ask": 81,
-    "tk": "KXNFLPASSTDS-26DEC06JACCHI-JACTLAWRENCE16-1",
-    "ev": "KXNFLPASSTDS-26DEC06JACCHI",
+    "p": 0.525,
+    "q": 78.0,
+    "ask": 83,
+    "tk": "KXNFLPASSTDSPROT-26DEC06JACCHI-JACTLAWRENCE16-1",
+    "ev": "KXNFLPASSTDSPROT-26DEC06JACCHI",
     "tds": 1.0,
     "n": 11,
     "games_td": 1,
@@ -13372,7 +13362,7 @@
      "3% red-zone role, 3.3% TD rate, 2.7 touches a game.",
      "1.0 TD in 11 games, scored in 1 (9.0 in 17 last season).",
      "JAX projected for 21 pts (O/U 45.5, 3-pt underdog).",
-     "Kalshi 80\u00a2 vs model 27%."
+     "Kalshi 78\u00a2 vs model 27%."
     ]
    },
    {
@@ -13453,11 +13443,11 @@
     "id": "11560",
     "lam": 0.24,
     "pm": 0.214,
-    "p": 0.515,
-    "q": 81.5,
+    "p": 0.502,
+    "q": 79.0,
     "ask": 83,
-    "tk": "KXNFLPASSTDS-26DEC06JACCHI-CHICWILLIAMS18-1",
-    "ev": "KXNFLPASSTDS-26DEC06JACCHI",
+    "tk": "KXNFLPASSTDSPROT-26DEC06JACCHI-CHICWILLIAMS18-1",
+    "ev": "KXNFLPASSTDSPROT-26DEC06JACCHI",
     "tds": 2.0,
     "n": 8,
     "games_td": 1,
@@ -13510,7 +13500,7 @@
      "2.0 TDs in 8 games, scored in 1 (3.0 in 17 last season).",
      "CHI projected for 24 pts (O/U 45.5, favored by 3).",
      "Injury news: Bears Share Encouraging Caleb Williams Update Despite New Injury",
-     "Kalshi 82\u00a2 vs model 21%."
+     "Kalshi 79\u00a2 vs model 21%."
     ]
    },
    {
@@ -13560,14 +13550,14 @@
     "dfac": 0.73,
     "debt": -3.4,
     "hist": true,
-    "inj": "News",
-    "news": "D'Andre Swift scores three times on Monday Night Football",
+    "inj": null,
+    "news": null,
     "prop": {
      "pr": "Rushing Yards",
      "ln": 25,
-     "p": 0.775,
+     "p": 0.78,
      "ask": 81,
-     "sc": 47.8
+     "sc": 54.4
     },
     "tags": [
      "Elite red zone role",
@@ -13580,8 +13570,7 @@
      "JAX has allowed 5.0 RB TDs in 11 games (30th most); 11.0 all last season.",
      "32% red-zone role, 11% target share, 5.5% TD rate, 19.7 touches a game.",
      "12.0 TDs in 11 games, scored in 7 (10.0 in 16 last season).",
-     "CHI projected for 24 pts (O/U 45.5, favored by 3).",
-     "Injury news: D'Andre Swift scores three times on Monday Night Football"
+     "CHI projected for 24 pts (O/U 45.5, favored by 3)."
     ]
    },
    {
@@ -13631,8 +13620,8 @@
     "dfac": 0.97,
     "debt": 1.8,
     "hist": true,
-    "inj": "News",
-    "news": "Fantasy Football Week 13 Running Back Projections & Rankings: Start Tyler Allgeier, Sit Quinshon Judkins",
+    "inj": null,
+    "news": null,
     "tags": [
      "Elite red zone role",
      "RZ share top-10",
@@ -13646,8 +13635,75 @@
      "40% red-zone role, 9% target share, 2.4% TD rate, 16.9 touches a game.",
      "4.0 TDs in 10 games, scored in 3 (7.0 in 15 last season).",
      "Low total: CLE projected for 18 pts (O/U 42.5, 7-pt underdog).",
-     "Due: 1.8 TD debt (his role says he should have scored more).",
-     "Injury news: Fantasy Football Week 13 Running Back Projections & Rankings: Start Tyler Allgeier, Sit Quinshon Judkins"
+     "Due: 1.8 TD debt (his role says he should have scored more)."
+    ]
+   },
+   {
+    "key": "cam ward",
+    "pl": "Cam Ward",
+    "tm": "TEN",
+    "opp": "WAS",
+    "pos": "QB",
+    "role": "QB",
+    "g": "WASTEN",
+    "gl": "WAS @ TEN",
+    "dy": "Sun",
+    "id": "12522",
+    "lam": 0.26,
+    "pm": 0.232,
+    "p": 0.494,
+    "q": 75.5,
+    "ask": 77,
+    "tk": "KXNFLPASSTDSPROT-26DEC06WASTEN-TENCWARD1-1",
+    "ev": "KXNFLPASSTDSPROT-26DEC06WASTEN",
+    "tds": 4.0,
+    "n": 11,
+    "games_td": 3,
+    "ptd": 2.0,
+    "pn": 17,
+    "rz": 12,
+    "tdsh": 15,
+    "ts": null,
+    "tdr": 10.5,
+    "tpg": 3.5,
+    "pts": 20.5,
+    "sp": 3.5,
+    "tot": 44.5,
+    "d": {
+     "td": 1.0,
+     "n": 11,
+     "rank": 26,
+     "nteams": 32,
+     "ltd": 1.0,
+     "lrank": 26,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 0.7,
+    "debt": -2.2,
+    "hist": true,
+    "inj": "News",
+    "news": "Rest-Of-Season Fantasy Football Rankings For Week 13: Cam Ward, Bhayshul Tuten & More",
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 150,
+     "p": 0.739,
+     "ask": 78,
+     "sc": 46.3
+    },
+    "tags": [],
+    "low": true,
+    "score": 44.2,
+    "why": [
+     "WAS has allowed 1.0 QB TD in 11 games (26th most); 1.0 all last season.",
+     "12% red-zone role, 10.5% TD rate, 3.5 touches a game.",
+     "4.0 TDs in 11 games, scored in 3 (2.0 in 17 last season).",
+     "Low total: TEN projected for 20 pts (O/U 44.5, 3.5-pt underdog).",
+     "Injury news: Rest-Of-Season Fantasy Football Rankings For Week 13: Cam Ward, Bhayshul Tuten & More",
+     "Kalshi 76\u00a2 vs model 23%."
     ]
    },
    {
@@ -13789,6 +13845,74 @@
     ]
    },
    {
+    "key": "patrick mahomes",
+    "pl": "Patrick Mahomes",
+    "tm": "KC",
+    "opp": "LAR",
+    "pos": "QB",
+    "role": "QB",
+    "g": "KCLAR",
+    "gl": "KC @ LAR (Thu)",
+    "dy": "Thu",
+    "id": "4046",
+    "lam": 0.15,
+    "pm": 0.135,
+    "p": 0.485,
+    "q": 83.5,
+    "ask": 85,
+    "tk": "KXNFLPASSTDSPROT-26DEC03KCLAR-KCPMAHOMES15-1",
+    "ev": "KXNFLPASSTDSPROT-26DEC03KCLAR",
+    "tds": 1.0,
+    "n": 11,
+    "games_td": 1,
+    "ptd": 5.0,
+    "pn": 14,
+    "rz": 6,
+    "tdsh": 7,
+    "ts": null,
+    "tdr": 3.6,
+    "tpg": 2.5,
+    "pts": 22.0,
+    "sp": -1.5,
+    "tot": 42.5,
+    "d": {
+     "td": 2.0,
+     "n": 11,
+     "rank": 18,
+     "nteams": 32,
+     "ltd": 1.0,
+     "lrank": 31,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 0.79,
+    "debt": 0.1,
+    "hist": true,
+    "inj": "News",
+    "news": "Chiefs vs. Rams Best NFL Prop Bets for Thursday Night Football in Week 13 (Fade Patrick Mahomes?)",
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 175,
+     "p": 0.809,
+     "ask": 86,
+     "sc": 33.8
+    },
+    "tags": [],
+    "low": false,
+    "score": 37.9,
+    "why": [
+     "LAR has allowed 2.0 QB TDs in 11 games (18th most); 1.0 all last season.",
+     "6% red-zone role, 3.6% TD rate, 2.5 touches a game.",
+     "1.0 TD in 11 games, scored in 1 (5.0 in 14 last season).",
+     "KC projected for 22 pts (O/U 42.5, favored by 1.5).",
+     "Injury news: Chiefs vs. Rams Best NFL Prop Bets for Thursday Night Football in Week 13 (Fade Patrick Mahomes?)",
+     "Kalshi 84\u00a2 vs model 14%."
+    ]
+   },
+   {
     "key": "jordan mason",
     "pl": "Jordan Mason",
     "tm": "MIN",
@@ -13858,142 +13982,6 @@
      "2.0 TDs in 7 games, scored in 2 (6.0 in 16 last season).",
      "MIN projected for 26 pts (O/U 44.5, favored by 7).",
      "Injury news: Greg Dulcich or Jordan Mason: Who Should I Start in Week 13? Fantasy Football"
-    ]
-   },
-   {
-    "key": "patrick mahomes",
-    "pl": "Patrick Mahomes",
-    "tm": "KC",
-    "opp": "LAR",
-    "pos": "QB",
-    "role": "QB",
-    "g": "KCLAR",
-    "gl": "KC @ LAR (Thu)",
-    "dy": "Thu",
-    "id": "4046",
-    "lam": 0.15,
-    "pm": 0.135,
-    "p": 0.48,
-    "q": 82.5,
-    "ask": 83,
-    "tk": "KXNFLPASSTDS-26DEC03KCLAR-KCPMAHOMES15-1",
-    "ev": "KXNFLPASSTDS-26DEC03KCLAR",
-    "tds": 1.0,
-    "n": 11,
-    "games_td": 1,
-    "ptd": 5.0,
-    "pn": 14,
-    "rz": 6,
-    "tdsh": 7,
-    "ts": null,
-    "tdr": 3.6,
-    "tpg": 2.5,
-    "pts": 22.0,
-    "sp": -1.5,
-    "tot": 42.5,
-    "d": {
-     "td": 2.0,
-     "n": 11,
-     "rank": 18,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 31,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.79,
-    "debt": 0.1,
-    "hist": true,
-    "inj": "News",
-    "news": "Chiefs vs. Rams Best NFL Prop Bets for Thursday Night Football in Week 13 (Fade Patrick Mahomes?)",
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 175,
-     "p": 0.809,
-     "ask": 86,
-     "sc": 33.8
-    },
-    "tags": [],
-    "low": false,
-    "score": 37.9,
-    "why": [
-     "LAR has allowed 2.0 QB TDs in 11 games (18th most); 1.0 all last season.",
-     "6% red-zone role, 3.6% TD rate, 2.5 touches a game.",
-     "1.0 TD in 11 games, scored in 1 (5.0 in 14 last season).",
-     "KC projected for 22 pts (O/U 42.5, favored by 1.5).",
-     "Injury news: Chiefs vs. Rams Best NFL Prop Bets for Thursday Night Football in Week 13 (Fade Patrick Mahomes?)",
-     "Kalshi 82\u00a2 vs model 14%."
-    ]
-   },
-   {
-    "key": "cam ward",
-    "pl": "Cam Ward",
-    "tm": "TEN",
-    "opp": "WAS",
-    "pos": "QB",
-    "role": "QB",
-    "g": "WASTEN",
-    "gl": "WAS @ TEN",
-    "dy": "Sun",
-    "id": "12522",
-    "lam": 0.26,
-    "pm": 0.232,
-    "p": 0.479,
-    "q": 72.5,
-    "ask": 73,
-    "tk": "KXNFLPASSTDS-26DEC06WASTEN-TENCWARD1-1",
-    "ev": "KXNFLPASSTDS-26DEC06WASTEN",
-    "tds": 4.0,
-    "n": 11,
-    "games_td": 3,
-    "ptd": 2.0,
-    "pn": 17,
-    "rz": 12,
-    "tdsh": 15,
-    "ts": null,
-    "tdr": 10.5,
-    "tpg": 3.5,
-    "pts": 20.5,
-    "sp": 3.5,
-    "tot": 44.5,
-    "d": {
-     "td": 1.0,
-     "n": 11,
-     "rank": 26,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 26,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.7,
-    "debt": -2.2,
-    "hist": true,
-    "inj": "News",
-    "news": "Rest-Of-Season Fantasy Football Rankings For Week 13: Cam Ward, Bhayshul Tuten & More",
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 150,
-     "p": 0.739,
-     "ask": 78,
-     "sc": 46.3
-    },
-    "tags": [],
-    "low": true,
-    "score": 44.2,
-    "why": [
-     "WAS has allowed 1.0 QB TD in 11 games (26th most); 1.0 all last season.",
-     "12% red-zone role, 10.5% TD rate, 3.5 touches a game.",
-     "4.0 TDs in 11 games, scored in 3 (2.0 in 17 last season).",
-     "Low total: TEN projected for 20 pts (O/U 44.5, 3.5-pt underdog).",
-     "Injury news: Rest-Of-Season Fantasy Football Rankings For Week 13: Cam Ward, Bhayshul Tuten & More",
-     "Kalshi 72\u00a2 vs model 23%."
     ]
    },
    {
@@ -14069,6 +14057,79 @@
     ]
    },
    {
+    "key": "sam darnold",
+    "pl": "Sam Darnold",
+    "tm": "SEA",
+    "opp": "DAL",
+    "pos": "QB",
+    "role": "QB",
+    "g": "DALSEA",
+    "gl": "DAL @ SEA (Mon)",
+    "dy": "Mon",
+    "id": "4943",
+    "lam": 0.02,
+    "pm": 0.021,
+    "p": 0.478,
+    "q": 93.5,
+    "ask": 95,
+    "tk": "KXNFLPASSTDSPROT-26DEC07DALSEA-SEASDARNOLD14-1",
+    "ev": "KXNFLPASSTDSPROT-26DEC07DALSEA",
+    "tds": 0,
+    "n": 8,
+    "games_td": 0,
+    "ptd": 0,
+    "pn": 17,
+    "rz": 2,
+    "tdsh": 0,
+    "ts": null,
+    "tdr": 0.0,
+    "tpg": 1.6,
+    "pts": 29.0,
+    "sp": -6.5,
+    "tot": 51.5,
+    "d": {
+     "td": 3.0,
+     "n": 12,
+     "rank": 10,
+     "nteams": 32,
+     "ltd": 8.0,
+     "lrank": 1,
+     "leak": true,
+     "recent": [
+      1.0,
+      1.0
+     ]
+    },
+    "dfac": 1.45,
+    "debt": 0.4,
+    "hist": true,
+    "inj": "News",
+    "news": "Fantasy football Week 13 Start 'Em & Sit 'Em: Sam Darnold soldifies Seahawks QB1 vs. Cowboys",
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 150,
+     "p": 0.852,
+     "ask": 92,
+     "sc": 64.5
+    },
+    "tags": [
+     "Active leak",
+     "Shootout script",
+     "Favored"
+    ],
+    "low": false,
+    "score": 38.6,
+    "why": [
+     "DAL has allowed 3.0 QB TDs in 12 games (10th most); 8.0 all last season (1st most).",
+     "Active leak: gave up a QB TD in each of its last 2 games.",
+     "2% red-zone role, 1.6 touches a game.",
+     "No TDs yet in 8 games (0 in 17 last season).",
+     "SEA projected for 29 pts (O/U 51.5, favored by 6.5).",
+     "Injury news: Fantasy football Week 13 Start 'Em & Sit 'Em: Sam Darnold soldifies Seahawks QB1 vs. Cowboys",
+     "Kalshi 94\u00a2 vs model 2%."
+    ]
+   },
+   {
     "key": "kenneth walker",
     "pl": "Kenneth Walker III",
     "tm": "KC",
@@ -14115,8 +14176,8 @@
     "dfac": 0.7,
     "debt": -2.6,
     "hist": true,
-    "inj": "News",
-    "news": "NFL Week 13 Injury Update: Kenneth Walker Returns, Purdy Practices",
+    "inj": null,
+    "news": null,
     "prop": {
      "pr": "Receptions",
      "ln": 2,
@@ -14135,81 +14196,7 @@
      "LAR has allowed 3.0 RB TDs in 11 games (32nd most); 9.0 all last season.",
      "40% red-zone role, 10% target share, 5.6% TD rate, 24.4 touches a game.",
      "11.0 TDs in 8 games, scored in 5 (5.0 in 17 last season).",
-     "KC projected for 22 pts (O/U 42.5, favored by 1.5).",
-     "Injury news: NFL Week 13 Injury Update: Kenneth Walker Returns, Purdy Practices"
-    ]
-   },
-   {
-    "key": "sam darnold",
-    "pl": "Sam Darnold",
-    "tm": "SEA",
-    "opp": "DAL",
-    "pos": "QB",
-    "role": "QB",
-    "g": "DALSEA",
-    "gl": "DAL @ SEA (Mon)",
-    "dy": "Mon",
-    "id": "4943",
-    "lam": 0.02,
-    "pm": 0.021,
-    "p": 0.458,
-    "q": 89.5,
-    "ask": 93,
-    "tk": "KXNFLPASSTDS-26DEC07DALSEA-SEASDARNOLD14-1",
-    "ev": "KXNFLPASSTDS-26DEC07DALSEA",
-    "tds": 0,
-    "n": 8,
-    "games_td": 0,
-    "ptd": 0,
-    "pn": 17,
-    "rz": 2,
-    "tdsh": 0,
-    "ts": null,
-    "tdr": 0.0,
-    "tpg": 1.6,
-    "pts": 29.0,
-    "sp": -6.5,
-    "tot": 51.5,
-    "d": {
-     "td": 3.0,
-     "n": 12,
-     "rank": 10,
-     "nteams": 32,
-     "ltd": 8.0,
-     "lrank": 1,
-     "leak": true,
-     "recent": [
-      1.0,
-      1.0
-     ]
-    },
-    "dfac": 1.45,
-    "debt": 0.4,
-    "hist": true,
-    "inj": "News",
-    "news": "Fantasy football Week 13 Start 'Em & Sit 'Em: Sam Darnold soldifies Seahawks QB1 vs. Cowboys",
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 150,
-     "p": 0.882,
-     "ask": 92,
-     "sc": 58.5
-    },
-    "tags": [
-     "Active leak",
-     "Shootout script",
-     "Favored"
-    ],
-    "low": false,
-    "score": 38.6,
-    "why": [
-     "DAL has allowed 3.0 QB TDs in 12 games (10th most); 8.0 all last season (1st most).",
-     "Active leak: gave up a QB TD in each of its last 2 games.",
-     "2% red-zone role, 1.6 touches a game.",
-     "No TDs yet in 8 games (0 in 17 last season).",
-     "SEA projected for 29 pts (O/U 51.5, favored by 6.5).",
-     "Injury news: Fantasy football Week 13 Start 'Em & Sit 'Em: Sam Darnold soldifies Seahawks QB1 vs. Cowboys",
-     "Kalshi 90\u00a2 vs model 2%."
+     "KC projected for 22 pts (O/U 42.5, favored by 1.5)."
     ]
    },
    {
@@ -14225,11 +14212,11 @@
     "id": "4892",
     "lam": 0.12,
     "pm": 0.111,
-    "p": 0.443,
-    "q": 77.5,
-    "ask": 78,
-    "tk": "KXNFLPASSTDS-26DEC06LACTB-TBBMAYFIELD6-1",
-    "ev": "KXNFLPASSTDS-26DEC06LACTB",
+    "p": 0.448,
+    "q": 78.5,
+    "ask": 80,
+    "tk": "KXNFLPASSTDSPROT-26DEC06LACTB-TBBMAYFIELD6-1",
+    "ev": "KXNFLPASSTDSPROT-26DEC06LACTB",
     "tds": 1.0,
     "n": 8,
     "games_td": 1,
@@ -14581,14 +14568,14 @@
     "dfac": 0.9,
     "debt": 2.6,
     "hist": true,
-    "inj": "News",
-    "news": "Chase Brown & Other Fantasy Football Players to Avoid in NFL Week 13",
+    "inj": null,
+    "news": null,
     "prop": {
      "pr": "Rushing Yards",
      "ln": 20,
-     "p": 0.811,
+     "p": 0.813,
      "ask": 85,
-     "sc": 51.6
+     "sc": 58.6
     },
     "tags": [
      "High volume",
@@ -14602,8 +14589,7 @@
      "19% red-zone role, 16% target share, 1.5% TD rate, 17.7 touches a game.",
      "3.0 TDs in 11 games, scored in 2 (11.0 in 17 last season).",
      "CIN projected for 25 pts (O/U 42.5, favored by 7).",
-     "Due: 2.6 TD debt (his role says he should have scored more).",
-     "Injury news: Chase Brown & Other Fantasy Football Players to Avoid in NFL Week 13"
+     "Due: 2.6 TD debt (his role says he should have scored more)."
     ]
    },
    {
@@ -14683,11 +14669,11 @@
     "id": "11565",
     "lam": 0.1,
     "pm": 0.092,
-    "p": 0.401,
-    "q": 71.0,
-    "ask": 73,
-    "tk": "KXNFLPASSTDS-26DEC06SFNYG-NYGJMCCARTHY9-1",
-    "ev": "KXNFLPASSTDS-26DEC06SFNYG",
+    "p": 0.396,
+    "q": 70.0,
+    "ask": 75,
+    "tk": "KXNFLPASSTDSPROT-26DEC06SFNYG-NYGJMCCARTHY9-1",
+    "ev": "KXNFLPASSTDSPROT-26DEC06SFNYG",
     "tds": 0,
     "n": 7,
     "games_td": 0,
@@ -14735,74 +14721,7 @@
      "No TDs yet in 7 games (4.0 in 10 last season).",
      "Low total: NYG projected for 20 pts (O/U 46.5, 6.5-pt underdog).",
      "Injury news: J.J. McCarthy Gives Honest Answer on Giants Future While Filling in for Injured Jaxson Dart",
-     "Kalshi 71\u00a2 vs model 9%."
-    ]
-   },
-   {
-    "key": "bryce young",
-    "pl": "Bryce Young",
-    "tm": "CAR",
-    "opp": "MIN",
-    "pos": "QB",
-    "role": "QB",
-    "g": "CARMIN",
-    "gl": "CAR @ MIN",
-    "dy": "Sun",
-    "id": "9228",
-    "lam": 0.07,
-    "pm": 0.066,
-    "p": 0.383,
-    "q": 70.0,
-    "ask": 71,
-    "tk": "KXNFLPASSTDS-26DEC06CARMIN-CARBYOUNG9-1",
-    "ev": "KXNFLPASSTDS-26DEC06CARMIN",
-    "tds": 1.0,
-    "n": 11,
-    "games_td": 1,
-    "ptd": 2.0,
-    "pn": 16,
-    "rz": 6,
-    "tdsh": 4,
-    "ts": null,
-    "tdr": 7.1,
-    "tpg": 1.3,
-    "pts": 18.8,
-    "sp": 7.0,
-    "tot": 44.5,
-    "d": {
-     "td": 1.0,
-     "n": 11,
-     "rank": 23,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 32,
-     "leak": false,
-     "recent": [
-      0,
-      1.0
-     ]
-    },
-    "dfac": 0.7,
-    "debt": 0.0,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 150,
-     "p": 0.847,
-     "ask": 90,
-     "sc": 60.7
-    },
-    "tags": [],
-    "low": true,
-    "score": 26.8,
-    "why": [
-     "MIN has allowed 1.0 QB TD in 11 games (23rd most); 1.0 all last season.",
-     "6% red-zone role, 7.1% TD rate, 1.3 touches a game.",
-     "1.0 TD in 11 games, scored in 1 (2.0 in 16 last season).",
-     "Low total: CAR projected for 19 pts (O/U 44.5, 7-pt underdog).",
-     "Kalshi 70\u00a2 vs model 7%."
+     "Kalshi 70\u00a2 vs model 9%."
     ]
    },
    {
@@ -15001,6 +14920,73 @@
      "4.0 TDs in 11 games, scored in 3 (5.0 in 17 last season).",
      "ATL projected for 25 pts (O/U 54.5, 4.5-pt underdog).",
      "Injury news: Fantasy Football Week 13 Tight End Projections & Rankings: Start Kyle Pitts, Sit Darren Waller"
+    ]
+   },
+   {
+    "key": "bryce young",
+    "pl": "Bryce Young",
+    "tm": "CAR",
+    "opp": "MIN",
+    "pos": "QB",
+    "role": "QB",
+    "g": "CARMIN",
+    "gl": "CAR @ MIN",
+    "dy": "Sun",
+    "id": "9228",
+    "lam": 0.07,
+    "pm": 0.066,
+    "p": 0.38,
+    "q": 69.5,
+    "ask": 72,
+    "tk": "KXNFLPASSTDSPROT-26DEC06CARMIN-CARBYOUNG9-1",
+    "ev": "KXNFLPASSTDSPROT-26DEC06CARMIN",
+    "tds": 1.0,
+    "n": 11,
+    "games_td": 1,
+    "ptd": 2.0,
+    "pn": 16,
+    "rz": 6,
+    "tdsh": 4,
+    "ts": null,
+    "tdr": 7.1,
+    "tpg": 1.3,
+    "pts": 18.8,
+    "sp": 7.0,
+    "tot": 44.5,
+    "d": {
+     "td": 1.0,
+     "n": 11,
+     "rank": 23,
+     "nteams": 32,
+     "ltd": 1.0,
+     "lrank": 32,
+     "leak": false,
+     "recent": [
+      0,
+      1.0
+     ]
+    },
+    "dfac": 0.7,
+    "debt": 0.0,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 150,
+     "p": 0.847,
+     "ask": 90,
+     "sc": 60.7
+    },
+    "tags": [],
+    "low": true,
+    "score": 26.8,
+    "why": [
+     "MIN has allowed 1.0 QB TD in 11 games (23rd most); 1.0 all last season.",
+     "6% red-zone role, 7.1% TD rate, 1.3 touches a game.",
+     "1.0 TD in 11 games, scored in 1 (2.0 in 16 last season).",
+     "Low total: CAR projected for 19 pts (O/U 44.5, 7-pt underdog).",
+     "Kalshi 70\u00a2 vs model 7%."
     ]
    },
    {
@@ -15274,11 +15260,11 @@
     "id": "11562",
     "lam": 0.01,
     "pm": 0.008,
-    "p": 0.359,
-    "q": 71.0,
-    "ask": 73,
-    "tk": "KXNFLPASSTDS-26DEC06GBNO-NOSRATTLER2-1",
-    "ev": "KXNFLPASSTDS-26DEC06GBNO",
+    "p": 0.354,
+    "q": 70.0,
+    "ask": 75,
+    "tk": "KXNFLPASSTDSPROT-26DEC06GBNO-NOSRATTLER2-1",
+    "ev": "KXNFLPASSTDSPROT-26DEC06GBNO",
     "tds": 0,
     "n": 1,
     "games_td": 0,
@@ -15319,7 +15305,7 @@
      "No TDs yet in 1 games (0 in 9 last season).",
      "Low total: NO projected for 19 pts (O/U 43.5, 5.5-pt underdog).",
      "Injury news: Saints HC Kellen Moore details Tyler Shough injury, names Spencer Rattler starter",
-     "Kalshi 71\u00a2 vs model 1%."
+     "Kalshi 70\u00a2 vs model 1%."
     ]
    },
    {
@@ -15374,7 +15360,7 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 20,
-     "p": 0.853,
+     "p": 0.848,
      "ask": 88,
      "sc": 72.8
     },
@@ -16267,8 +16253,8 @@
     "dfac": 1.15,
     "debt": 3.3,
     "hist": true,
-    "inj": "News",
-    "news": "Juwan Johnson or Travis Etienne Jr.: Who Should I Start in Week 13? Fantasy Football",
+    "inj": null,
+    "news": null,
     "tags": [
      "High volume",
      "Soft TD defense",
@@ -16283,8 +16269,7 @@
      "15% red-zone role, 6% target share, 15.2 touches a game.",
      "No TDs yet in 6 games (13.0 in 17 last season).",
      "Low total: NO projected for 19 pts (O/U 43.5, 5.5-pt underdog).",
-     "Due: 3.3 TD debt (his role says he should have scored more).",
-     "Injury news: Juwan Johnson or Travis Etienne Jr.: Who Should I Start in Week 13? Fantasy Football"
+     "Due: 3.3 TD debt (his role says he should have scored more)."
     ]
    },
    {
@@ -16546,7 +16531,7 @@
     "prop": {
      "pr": "Rushing Yards",
      "ln": 15,
-     "p": 0.745,
+     "p": 0.751,
      "ask": 81,
      "sc": 31.2
     },
@@ -16831,7 +16816,7 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 20,
-     "p": 0.804,
+     "p": 0.807,
      "ask": 87,
      "sc": 37.0
     },
@@ -17630,14 +17615,14 @@
     "dfac": 0.73,
     "debt": -1.4,
     "hist": true,
-    "inj": "News",
-    "news": "Kyle Monangai - Fantasy Football Risers, Breakouts for Week 13 (2026) - NFL News",
+    "inj": null,
+    "news": null,
     "prop": {
      "pr": "Rushing Yards",
      "ln": 15,
      "p": 0.738,
      "ask": 80,
-     "sc": 15.4
+     "sc": 17.5
     },
     "tags": [
      "Favored"
@@ -17648,8 +17633,7 @@
      "JAX has allowed 5.0 RB TDs in 11 games (30th most); 11.0 all last season.",
      "15% red-zone role, 2% target share, 6% TD rate, 14 touches a game.",
      "5.0 TDs in 6 games, scored in 3 (5.0 in 17 last season).",
-     "CHI projected for 24 pts (O/U 45.5, favored by 3).",
-     "Injury news: Kyle Monangai - Fantasy Football Risers, Breakouts for Week 13 (2026) - NFL News"
+     "CHI projected for 24 pts (O/U 45.5, favored by 3)."
     ]
    },
    {
@@ -23602,14 +23586,14 @@
     "dfac": 0.97,
     "debt": 1.1,
     "hist": true,
-    "inj": "News",
-    "news": "Dylan Sampson or Jordan Addison: Who Should I Pick Up? Fantasy Football (2026)",
+    "inj": null,
+    "news": null,
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
      "p": 0.711,
      "ask": 76,
-     "sc": 29.2
+     "sc": 33.2
     },
     "tags": [
      "Due"
@@ -23621,8 +23605,7 @@
      "5% red-zone role, 8% target share, 8.2 touches a game.",
      "No TDs yet in 6 games (2.0 in 15 last season).",
      "Low total: CLE projected for 18 pts (O/U 42.5, 7-pt underdog).",
-     "Due: 1.1 TD debt (his role says he should have scored more).",
-     "Injury news: Dylan Sampson or Jordan Addison: Who Should I Pick Up? Fantasy Football (2026)"
+     "Due: 1.1 TD debt (his role says he should have scored more)."
     ]
    },
    {
@@ -24886,12 +24869,12 @@
   "parlays": {
    "safe": [
     "jahmyr gibbs",
-    "christian mccaffrey"
+    "bucky irving"
    ],
    "code": [
     "jahmyr gibbs",
-    "jaxon smith-njigba",
-    "christian mccaffrey"
+    "bucky irving",
+    "jaxon smith-njigba"
    ]
   },
   "facts": {
@@ -26829,7 +26812,7 @@
    11,
    12
   ],
-  "generated": "2026-12-02T23:00:35-08:00",
+  "generated": "2026-12-02T23:30:36-08:00",
   "league_source": "Sleeper box-score totals (PFR was unavailable)",
   "notes": [
    "Some markets weren't open when this was pulled. BUF @ NE: no priced receptions markets yet. CAR @ MIN: no priced receptions markets yet. CIN @ CLE: no priced receptions markets yet. DET @ ATL: no priced receptions markets yet. GB @ NO: no priced receptions markets yet. HOU @ PIT: no priced receptions markets yet. JAX @ CHI: no priced receptions markets yet. LAC @ TB: no priced passing, receptions markets yet. MIA @ DEN: no priced receptions markets yet. PHI @ ARI: no priced receptions markets yet. SF @ NYG: no priced receptions markets yet. WAS @ TEN: no priced receptions markets yet. DAL @ SEA (Mon): no priced receptions markets yet."
@@ -26856,7 +26839,7 @@
    "weather": "9 outdoor games",
    "injuries": "207 players listed",
    "news": "22 players in headlines",
-   "google_news": "1 role-cut, 109 injury headlines; QB hurt: CHI, CIN, HOU, LAC, NO, SF",
+   "google_news": "1 role-cut, 100 injury headlines; QB hurt: CHI, CIN, HOU, LAC, NO, SF",
    "sleeper_trending": "35 board players trending",
    "reddit": "unavailable"
   },
