@@ -291,13 +291,9 @@
    "mid": 86.5,
    "tk": "KXNFLRECYDS-26DEC06DETATL-DETJGIBBS0-10",
    "ev": "KXNFLRECYDS-26DEC06DETATL",
-   "ctx": 0.0,
+   "ctx": 0,
    "cxs": 50,
    "reasons": [
-    [
-     0.0,
-     "In the news: \"Lions RB Jahmyr Gibbs making case to become NFL's first non-QB MVP since 2012\""
-    ],
     [
      0.5,
      "DET projected for 30 pts (O/U 54.5)"
@@ -363,7 +359,7 @@
    "tpts": 30.0,
    "rank": 2,
    "why": "Cleared 10+ in 10 of 11 games, by +31 on average (14 of 17 last season), Sleeper projects 37.6, ATL let 10 of 11 lead RBs reach it, ATL allows the 8th most pass yds. DET has a top passing offense (6th, 276 yds a game).. DET projected for 30 pts (O/U 54.5).",
-   "news": "In the news: \"Lions RB Jahmyr Gibbs making case to become NFL's first non-QB MVP since 2012\""
+   "news": ""
   },
   {
    "game": "DETATL",
@@ -377,8 +373,8 @@
    "stat": "recyds",
    "prop": "Receiving Yards",
    "line": 15,
-   "ask": 88,
-   "bid": 84,
+   "ask": 87,
+   "bid": 85,
    "vals": [
     48.0,
     52.0,
@@ -459,16 +455,16 @@
    "per": 245.9,
    "dstat": "pass yds",
    "p": 84,
-   "roi": -4,
+   "roi": -3,
    "pp": 90,
    "hs": 92,
    "dhs": 77,
    "rks": 77,
-   "vs": 46,
+   "vs": 47,
    "agree": 2,
-   "score": 73.5,
+   "score": 73.6,
    "flags": [],
-   "pc": 0.8429,
+   "pc": 0.8422,
    "praw": 0.9017,
    "rg": "TE",
    "est": false,
@@ -849,7 +845,7 @@
    "reasons": [
     [
      -0.3,
-     "Windy: about 16 mph at kickoff"
+     "Windy: about 15 mph at kickoff"
     ],
     [
      0.2,
@@ -924,17 +920,17 @@
    "stepup": 0.67,
    "safer": {
     "line": 20,
-    "ask": 88,
+    "ask": 83,
     "bid": 82,
-    "p": 83,
-    "pc": 0.8321,
-    "roi": -5,
-    "score": 72.6,
-    "mid": 85.0,
+    "p": 81,
+    "pc": 0.8087,
+    "roi": -3,
+    "score": 73.0,
+    "mid": 82.5,
     "tk": "KXNFLRECYDS-26DEC06WASTEN-WASSDIGGS3-20"
    },
    "rank": 5,
-   "why": "Cleared 25+ in 10 of 11 games, by +20 on average (14 of 17 last season), Sleeper projects 57.6, TEN let 11 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 22% more receiving yds to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "why": "Cleared 25+ in 10 of 11 games, by +20 on average (14 of 17 last season), Sleeper projects 57.6, TEN let 11 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 22% more receiving yds to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "news": ""
   },
   {
@@ -1052,7 +1048,7 @@
    "reasons": [
     [
      -0.3,
-     "Windy: about 16 mph at kickoff"
+     "Windy: about 15 mph at kickoff"
     ],
     [
      -0.04,
@@ -1112,7 +1108,7 @@
    "risk": 0,
    "tpts": 23.5,
    "rank": 6,
-   "why": "Cleared 150+ in 8 of 9 games, by +66 on average (6 of 7 last season), Sleeper projects 243.1, TEN let 10 of 11 QBs reach it, TEN allows the most pass yds. TEN gives up 26% more passing yds to QBs than average.. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "why": "Cleared 150+ in 8 of 9 games, by +66 on average (6 of 7 last season), Sleeper projects 243.1, TEN let 10 of 11 QBs reach it, TEN allows the most pass yds. TEN gives up 26% more passing yds to QBs than average.. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "news": ""
   },
   {
@@ -1884,6 +1880,203 @@
    "news": ""
   },
   {
+   "game": "DALSEA",
+   "glabel": "DAL @ SEA (Mon)",
+   "day": "Mon",
+   "player": "Cooper Kupp",
+   "team": "SEA",
+   "opp": "DAL",
+   "pos": "WR",
+   "role": "WR2",
+   "stat": "recyds",
+   "prop": "Receiving Yards",
+   "line": 10,
+   "ask": 79,
+   "bid": 75,
+   "vals": [
+    35.0,
+    20.0,
+    46.0,
+    13.0,
+    15.0,
+    50.0,
+    20.0,
+    7.0,
+    32.0,
+    34.0,
+    null,
+    38.0
+   ],
+   "over": 10,
+   "n": 11,
+   "proj": 30.6,
+   "al": [
+    [
+     1,
+     "NYG",
+     27.0
+    ],
+    [
+     2,
+     "WAS",
+     47.0
+    ],
+    [
+     3,
+     "BAL",
+     37.0
+    ],
+    [
+     4,
+     "HOU",
+     85.0
+    ],
+    [
+     5,
+     "TB",
+     38.0
+    ],
+    [
+     6,
+     "GB",
+     64.0
+    ],
+    [
+     7,
+     "PHI",
+     30.0
+    ],
+    [
+     8,
+     "ARI",
+     29.0
+    ],
+    [
+     9,
+     "IND",
+     16.0
+    ],
+    [
+     10,
+     "SF",
+     49.0
+    ],
+    [
+     11,
+     "TEN",
+     68.0
+    ],
+    [
+     12,
+     "PHI",
+     57.0
+    ]
+   ],
+   "dhit": 12,
+   "dn": 12,
+   "most": 3,
+   "per": 258.4,
+   "dstat": "pass yds",
+   "p": 76,
+   "roi": -3,
+   "pp": 89,
+   "hs": 85,
+   "dhs": 93,
+   "rks": 94,
+   "vs": 47,
+   "agree": 2,
+   "score": 67.0,
+   "flags": [],
+   "pc": 0.7628,
+   "praw": 0.8942,
+   "rg": "WR2",
+   "est": false,
+   "mid": 77.0,
+   "tk": "KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-10",
+   "ev": "KXNFLRECYDS-26DEC07DALSEA",
+   "ctx": 0.08,
+   "cxs": 54,
+   "reasons": [
+    [
+     0.08,
+     "Trending on Sleeper (#18 most added)"
+    ],
+    [
+     -0.3,
+     "SEA favored by 6.5, may not need to throw late"
+    ],
+    [
+     0.46,
+     "SEA projected for 29 pts (O/U 51.5)"
+    ],
+    [
+     -0.33,
+     "Low volume: about 3.5 targets a game as the WR2."
+    ],
+    [
+     -0.04,
+     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 77\u00a2."
+    ]
+   ],
+   "status": null,
+   "ppj": 90,
+   "pu": 89,
+   "uinfo": {
+    "share": [
+     12,
+     8,
+     11,
+     10,
+     11,
+     22,
+     7,
+     9,
+     14,
+     6,
+     21
+    ],
+    "kind": "targets",
+    "snap": 72,
+    "snaps": [
+     92,
+     73,
+     61,
+     81
+    ],
+    "snap_last": 81,
+    "mu": 28.5,
+    "opp": 3.5,
+    "note": "His share of targets is up from 12% to 21%."
+   },
+   "po": 15,
+   "pn": 16,
+   "pid": "4039",
+   "sx": 0.16,
+   "sxs": 58,
+   "mx": 0.43,
+   "mxs": 72,
+   "env": 0.38,
+   "dfac": -0.33,
+   "dfs": 34,
+   "off": -0.01,
+   "ofs": 50,
+   "cu": 84,
+   "avgm": 18.2,
+   "qf": 0.0,
+   "qfs": 50,
+   "qnote": "",
+   "qinfo": {
+    "qb": "Sam Darnold",
+    "same": true,
+    "n": 7
+   },
+   "risk": 1,
+   "tpts": 29.0,
+   "rank": 11,
+   "why": "Cleared 10+ in 10 of 11 games, by +18 on average (15 of 16 last season), Sleeper projects 30.6, DAL let 12 of 12 WR2s reach it, DAL allows the 3rd most pass yds. His share of targets is up from 12% to 21%. SEA projected for 29 pts (O/U 51.5). Trending on Sleeper (#18 most added). Watch: Low volume: about 3.5 targets a game as the WR2.; SEA favored by 6.5, may not need to throw late.",
+   "news": ""
+  },
+  {
    "game": "MIADEN",
    "glabel": "MIA @ DEN",
    "day": "Sun",
@@ -2050,205 +2243,8 @@
    "qinfo": null,
    "risk": 0,
    "tpts": 10.0,
-   "rank": 11,
-   "why": "Cleared 100+ in 3 of 3 games, by +76 on average, Sleeper projects 126.8, DEN let 10 of 11 QBs reach it. MIA a 16.5-pt underdog, trailing teams throw more. Watch: MIA's offense ranks 30th in passing (175 yds a game). First season as a regular starter.; MIA projected for only 10 pts (O/U 36.5).",
-   "news": ""
-  },
-  {
-   "game": "DALSEA",
-   "glabel": "DAL @ SEA (Mon)",
-   "day": "Mon",
-   "player": "Cooper Kupp",
-   "team": "SEA",
-   "opp": "DAL",
-   "pos": "WR",
-   "role": "WR2",
-   "stat": "recyds",
-   "prop": "Receiving Yards",
-   "line": 10,
-   "ask": 79,
-   "bid": 71,
-   "vals": [
-    35.0,
-    20.0,
-    46.0,
-    13.0,
-    15.0,
-    50.0,
-    20.0,
-    7.0,
-    32.0,
-    34.0,
-    null,
-    38.0
-   ],
-   "over": 10,
-   "n": 11,
-   "proj": 30.6,
-   "al": [
-    [
-     1,
-     "NYG",
-     27.0
-    ],
-    [
-     2,
-     "WAS",
-     47.0
-    ],
-    [
-     3,
-     "BAL",
-     37.0
-    ],
-    [
-     4,
-     "HOU",
-     85.0
-    ],
-    [
-     5,
-     "TB",
-     38.0
-    ],
-    [
-     6,
-     "GB",
-     64.0
-    ],
-    [
-     7,
-     "PHI",
-     30.0
-    ],
-    [
-     8,
-     "ARI",
-     29.0
-    ],
-    [
-     9,
-     "IND",
-     16.0
-    ],
-    [
-     10,
-     "SF",
-     49.0
-    ],
-    [
-     11,
-     "TEN",
-     68.0
-    ],
-    [
-     12,
-     "PHI",
-     57.0
-    ]
-   ],
-   "dhit": 12,
-   "dn": 12,
-   "most": 3,
-   "per": 258.4,
-   "dstat": "pass yds",
-   "p": 75,
-   "roi": -6,
-   "pp": 89,
-   "hs": 85,
-   "dhs": 93,
-   "rks": 94,
-   "vs": 44,
-   "agree": 2,
-   "score": 66.7,
-   "flags": [],
-   "pc": 0.746,
-   "praw": 0.8942,
-   "rg": "WR2",
-   "est": false,
-   "mid": 75.0,
-   "tk": "KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-10",
-   "ev": "KXNFLRECYDS-26DEC07DALSEA",
-   "ctx": 0.08,
-   "cxs": 54,
-   "reasons": [
-    [
-     0.08,
-     "Trending on Sleeper (#18 most added)"
-    ],
-    [
-     -0.3,
-     "SEA favored by 6.5, may not need to throw late"
-    ],
-    [
-     0.46,
-     "SEA projected for 29 pts (O/U 51.5)"
-    ],
-    [
-     -0.33,
-     "Low volume: about 3.5 targets a game as the WR2."
-    ],
-    [
-     -0.04,
-     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 75\u00a2."
-    ]
-   ],
-   "status": null,
-   "ppj": 90,
-   "pu": 89,
-   "uinfo": {
-    "share": [
-     12,
-     8,
-     11,
-     10,
-     11,
-     22,
-     7,
-     9,
-     14,
-     6,
-     21
-    ],
-    "kind": "targets",
-    "snap": 72,
-    "snaps": [
-     92,
-     73,
-     61,
-     81
-    ],
-    "snap_last": 81,
-    "mu": 28.5,
-    "opp": 3.5,
-    "note": "His share of targets is up from 12% to 21%."
-   },
-   "po": 15,
-   "pn": 16,
-   "pid": "4039",
-   "sx": 0.16,
-   "sxs": 58,
-   "mx": 0.43,
-   "mxs": 72,
-   "env": 0.38,
-   "dfac": -0.33,
-   "dfs": 34,
-   "off": -0.01,
-   "ofs": 50,
-   "cu": 84,
-   "avgm": 18.2,
-   "qf": 0.0,
-   "qfs": 50,
-   "qnote": "",
-   "qinfo": {
-    "qb": "Sam Darnold",
-    "same": true,
-    "n": 7
-   },
-   "risk": 1,
-   "tpts": 29.0,
    "rank": 12,
-   "why": "Cleared 10+ in 10 of 11 games, by +18 on average (15 of 16 last season), Sleeper projects 30.6, DAL let 12 of 12 WR2s reach it, DAL allows the 3rd most pass yds. His share of targets is up from 12% to 21%. SEA projected for 29 pts (O/U 51.5). Trending on Sleeper (#18 most added). Watch: Low volume: about 3.5 targets a game as the WR2.; SEA favored by 6.5, may not need to throw late.",
+   "why": "Cleared 100+ in 3 of 3 games, by +76 on average, Sleeper projects 126.8, DEN let 10 of 11 QBs reach it. MIA a 16.5-pt underdog, trailing teams throw more. Watch: MIA's offense ranks 30th in passing (175 yds a game). First season as a regular starter.; MIA projected for only 10 pts (O/U 36.5).",
    "news": ""
   },
   {
@@ -2550,7 +2546,7 @@
    "reasons": [
     [
      -0.3,
-     "Windy: about 16 mph at kickoff"
+     "Windy: about 15 mph at kickoff"
     ],
     [
      0.2,
@@ -2623,7 +2619,7 @@
    "risk": 1,
    "tpts": 23.5,
    "rank": 14,
-   "why": "Cleared 3+ in 10 of 11 games, by +1 on average (16 of 17 last season), Sleeper projects 4.8, TEN let 10 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 27% more catches to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "why": "Cleared 3+ in 10 of 11 games, by +1 on average (16 of 17 last season), Sleeper projects 4.8, TEN let 10 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 27% more catches to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "news": ""
   },
   {
@@ -3766,7 +3762,7 @@
    "stat": "pass",
    "prop": "Passing Yards",
    "line": 175,
-   "ask": 78,
+   "ask": 77,
    "bid": 75,
    "vals": [
     245.0,
@@ -3848,20 +3844,20 @@
    "per": 241.4,
    "dstat": "pass yds",
    "p": 73,
-   "roi": -6,
+   "roi": -5,
    "pp": 92,
    "hs": 90,
    "dhs": 77,
    "rks": 61,
-   "vs": 44,
+   "vs": 45,
    "agree": 2,
-   "score": 61.9,
+   "score": 62.0,
    "flags": [],
-   "pc": 0.7327,
+   "pc": 0.7281,
    "praw": 0.8772,
    "rg": "QB",
    "est": false,
-   "mid": 76.5,
+   "mid": 76.0,
    "tk": "KXNFLPASSYDS-26DEC06JACCHI-JACTLAWRENCE16-175",
    "ev": "KXNFLPASSYDS-26DEC06JACCHI",
    "ctx": -0.15,
@@ -4111,6 +4107,195 @@
    "news": ""
   },
   {
+   "game": "MIADEN",
+   "glabel": "MIA @ DEN",
+   "day": "Sun",
+   "player": "Caleb Douglas",
+   "team": "MIA",
+   "opp": "DEN",
+   "pos": "WR",
+   "role": "WR1",
+   "stat": "recyds",
+   "prop": "Receiving Yards",
+   "line": 15,
+   "ask": 83,
+   "bid": 80,
+   "vals": [
+    94.0,
+    19.0,
+    -1,
+    -1,
+    -1,
+    null,
+    70.0,
+    43.0,
+    70.0,
+    71.0,
+    30.0,
+    49.0
+   ],
+   "over": 8,
+   "n": 11,
+   "proj": 40.0,
+   "al": [
+    [
+     1,
+     "KC",
+     37.0
+    ],
+    [
+     2,
+     "JAX",
+     98.0
+    ],
+    [
+     3,
+     "LAR",
+     137.0
+    ],
+    [
+     4,
+     "SF",
+     76.0
+    ],
+    [
+     5,
+     "LAC",
+     22.0
+    ],
+    [
+     6,
+     "SEA",
+     134.0
+    ],
+    [
+     7,
+     "ARI",
+     55.0
+    ],
+    [
+     8,
+     "KC",
+     53.0
+    ],
+    [
+     9,
+     "CAR",
+     56.0
+    ],
+    [
+     11,
+     "LV",
+     88.0
+    ],
+    [
+     12,
+     "PIT",
+     58.0
+    ]
+   ],
+   "dhit": 11,
+   "dn": 11,
+   "most": 12,
+   "per": 241.6,
+   "dstat": "pass yds",
+   "p": 80,
+   "roi": -4,
+   "pp": 90,
+   "hs": 71,
+   "dhs": 92,
+   "rks": 65,
+   "vs": 46,
+   "agree": 2,
+   "score": 60.7,
+   "flags": [],
+   "pc": 0.7957,
+   "praw": 0.8476,
+   "rg": "WR1",
+   "est": false,
+   "mid": 81.5,
+   "tk": "KXNFLRECYDS-26DEC06MIADEN-MIACDOUGLAS7-15",
+   "ev": "KXNFLRECYDS-26DEC06MIADEN",
+   "ctx": 0,
+   "cxs": 50,
+   "reasons": [
+    [
+     0.8,
+     "MIA a 16.5-pt underdog, trailing teams throw more"
+    ],
+    [
+     -0.5,
+     "MIA projected for only 10 pts (O/U 36.5)"
+    ],
+    [
+     -0.6,
+     "MIA's offense ranks 30th in passing (175 yds a game)."
+    ]
+   ],
+   "status": null,
+   "ppj": 88,
+   "pu": 91,
+   "uinfo": {
+    "qbsplit": {
+     "qb": "Kyle McCord",
+     "usual": "Malik Willis",
+     "new": 26,
+     "old": 22,
+     "n": 3
+    },
+    "share": [
+     26,
+     13,
+     14,
+     19,
+     38,
+     25,
+     30,
+     22
+    ],
+    "kind": "targets",
+    "snap": 81,
+    "snaps": [
+     74,
+     84,
+     75,
+     86
+    ],
+    "snap_last": 86,
+    "mu": 57.6,
+    "opp": 7.0,
+    "note": "With McCord: 26% of targets, about the same as with Willis (22%)."
+   },
+   "po": 0,
+   "pn": 0,
+   "pid": "13296",
+   "sx": 0.3,
+   "sxs": 65,
+   "mx": 0.05,
+   "mxs": 52,
+   "env": 0.22,
+   "dfac": 0.3,
+   "dfs": 65,
+   "off": -0.6,
+   "ofs": 20,
+   "cu": 74,
+   "avgm": 25.5,
+   "qf": -0.02,
+   "qfs": 49,
+   "qnote": "QB change: Kyle McCord starts (Malik Willis isn't projected to start). With him: cleared 15+ in 3 of 3 (71, 30, 49).",
+   "qinfo": {
+    "qb": "Kyle McCord",
+    "same": false,
+    "with": 3,
+    "usual": "Malik Willis"
+   },
+   "risk": 0,
+   "tpts": 10.0,
+   "rank": 23,
+   "why": "Cleared 15+ in 8 of 11 games, by +26 on average, Sleeper projects 40, DEN let 11 of 11 WR1s reach it. QB change: Kyle McCord starts (Malik Willis isn't projected to start). With him: cleared 15+ in 3 of 3 (71, 30, 49). With McCord: 26% of targets, about the same as with Willis (22%). MIA a 16.5-pt underdog, trailing teams throw more. Watch: MIA's offense ranks 30th in passing (175 yds a game).; MIA projected for only 10 pts (O/U 36.5).",
+   "news": ""
+  },
+  {
    "game": "DALSEA",
    "glabel": "DAL @ SEA (Mon)",
    "day": "Mon",
@@ -4291,197 +4476,8 @@
    },
    "risk": 1,
    "tpts": 29.0,
-   "rank": 23,
-   "why": "Cleared 60+ in 10 of 11 games, by +62 on average (16 of 17 last season), Sleeper projects 120.1, DAL let 10 of 12 WR1s reach it, DAL allows the 3rd most pass yds. His share of targets fell from 46% to 33%. SEA projected for 29 pts (O/U 51.5). Watch: SEA favored by 6.5, may not need to throw late.",
-   "news": ""
-  },
-  {
-   "game": "MIADEN",
-   "glabel": "MIA @ DEN",
-   "day": "Sun",
-   "player": "Caleb Douglas",
-   "team": "MIA",
-   "opp": "DEN",
-   "pos": "WR",
-   "role": "WR1",
-   "stat": "recyds",
-   "prop": "Receiving Yards",
-   "line": 15,
-   "ask": 84,
-   "bid": 80,
-   "vals": [
-    94.0,
-    19.0,
-    -1,
-    -1,
-    -1,
-    null,
-    70.0,
-    43.0,
-    70.0,
-    71.0,
-    30.0,
-    49.0
-   ],
-   "over": 8,
-   "n": 11,
-   "proj": 40.0,
-   "al": [
-    [
-     1,
-     "KC",
-     37.0
-    ],
-    [
-     2,
-     "JAX",
-     98.0
-    ],
-    [
-     3,
-     "LAR",
-     137.0
-    ],
-    [
-     4,
-     "SF",
-     76.0
-    ],
-    [
-     5,
-     "LAC",
-     22.0
-    ],
-    [
-     6,
-     "SEA",
-     134.0
-    ],
-    [
-     7,
-     "ARI",
-     55.0
-    ],
-    [
-     8,
-     "KC",
-     53.0
-    ],
-    [
-     9,
-     "CAR",
-     56.0
-    ],
-    [
-     11,
-     "LV",
-     88.0
-    ],
-    [
-     12,
-     "PIT",
-     58.0
-    ]
-   ],
-   "dhit": 11,
-   "dn": 11,
-   "most": 12,
-   "per": 241.6,
-   "dstat": "pass yds",
-   "p": 80,
-   "roi": -5,
-   "pp": 90,
-   "hs": 71,
-   "dhs": 92,
-   "rks": 65,
-   "vs": 45,
-   "agree": 2,
-   "score": 60.6,
-   "flags": [],
-   "pc": 0.8002,
-   "praw": 0.8476,
-   "rg": "WR1",
-   "est": false,
-   "mid": 82.0,
-   "tk": "KXNFLRECYDS-26DEC06MIADEN-MIACDOUGLAS7-15",
-   "ev": "KXNFLRECYDS-26DEC06MIADEN",
-   "ctx": 0,
-   "cxs": 50,
-   "reasons": [
-    [
-     0.8,
-     "MIA a 16.5-pt underdog, trailing teams throw more"
-    ],
-    [
-     -0.5,
-     "MIA projected for only 10 pts (O/U 36.5)"
-    ],
-    [
-     -0.6,
-     "MIA's offense ranks 30th in passing (175 yds a game)."
-    ]
-   ],
-   "status": null,
-   "ppj": 88,
-   "pu": 91,
-   "uinfo": {
-    "qbsplit": {
-     "qb": "Kyle McCord",
-     "usual": "Malik Willis",
-     "new": 26,
-     "old": 22,
-     "n": 3
-    },
-    "share": [
-     26,
-     13,
-     14,
-     19,
-     38,
-     25,
-     30,
-     22
-    ],
-    "kind": "targets",
-    "snap": 81,
-    "snaps": [
-     74,
-     84,
-     75,
-     86
-    ],
-    "snap_last": 86,
-    "mu": 57.6,
-    "opp": 7.0,
-    "note": "With McCord: 26% of targets, about the same as with Willis (22%)."
-   },
-   "po": 0,
-   "pn": 0,
-   "pid": "13296",
-   "sx": 0.3,
-   "sxs": 65,
-   "mx": 0.05,
-   "mxs": 52,
-   "env": 0.22,
-   "dfac": 0.3,
-   "dfs": 65,
-   "off": -0.6,
-   "ofs": 20,
-   "cu": 74,
-   "avgm": 25.5,
-   "qf": -0.02,
-   "qfs": 49,
-   "qnote": "QB change: Kyle McCord starts (Malik Willis isn't projected to start). With him: cleared 15+ in 3 of 3 (71, 30, 49).",
-   "qinfo": {
-    "qb": "Kyle McCord",
-    "same": false,
-    "with": 3,
-    "usual": "Malik Willis"
-   },
-   "risk": 0,
-   "tpts": 10.0,
    "rank": 24,
-   "why": "Cleared 15+ in 8 of 11 games, by +26 on average, Sleeper projects 40, DEN let 11 of 11 WR1s reach it. QB change: Kyle McCord starts (Malik Willis isn't projected to start). With him: cleared 15+ in 3 of 3 (71, 30, 49). With McCord: 26% of targets, about the same as with Willis (22%). MIA a 16.5-pt underdog, trailing teams throw more. Watch: MIA's offense ranks 30th in passing (175 yds a game).; MIA projected for only 10 pts (O/U 36.5).",
+   "why": "Cleared 60+ in 10 of 11 games, by +62 on average (16 of 17 last season), Sleeper projects 120.1, DAL let 10 of 12 WR1s reach it, DAL allows the 3rd most pass yds. His share of targets fell from 46% to 33%. SEA projected for 29 pts (O/U 51.5). Watch: SEA favored by 6.5, may not need to throw late.",
    "news": ""
   },
   {
@@ -4723,7 +4719,7 @@
    "reasons": [
     [
      0.1,
-     "Windy (16 mph) should mean more runs"
+     "Windy (15 mph) should mean more runs"
     ]
    ],
    "status": null,
@@ -4775,7 +4771,7 @@
    "risk": 0,
    "tpts": 23.5,
    "rank": 26,
-   "why": "Cleared 15+ in 8 of 9 games, by +25 on average (7 of 7 last season), Sleeper projects 40.5. Windy (16 mph) should mean more runs.",
+   "why": "Cleared 15+ in 8 of 9 games, by +25 on average (7 of 7 last season), Sleeper projects 40.5. Windy (15 mph) should mean more runs.",
    "news": ""
   },
   {
@@ -4791,7 +4787,7 @@
    "prop": "Receiving Yards",
    "line": 10,
    "ask": 88,
-   "bid": 86,
+   "bid": 87,
    "vals": [
     37.0,
     72.0,
@@ -4872,20 +4868,20 @@
    "per": 197.7,
    "dstat": "pass yds",
    "p": 85,
-   "roi": -4,
+   "roi": -3,
    "pp": 91,
    "hs": 90,
    "dhs": 85,
    "rks": 6,
-   "vs": 46,
+   "vs": 47,
    "agree": 2,
-   "score": 58.3,
+   "score": 58.4,
    "flags": [],
-   "pc": 0.8482,
+   "pc": 0.8512,
    "praw": 0.879,
    "rg": "WR2",
    "est": false,
-   "mid": 87.0,
+   "mid": 87.5,
    "tk": "KXNFLRECYDS-26DEC03KCLAR-KCJDOWNS2-10",
    "ev": "KXNFLRECYDS-26DEC03KCLAR",
    "ctx": 0,
@@ -5326,7 +5322,7 @@
    "stat": "rec",
    "prop": "Receptions",
    "line": 2,
-   "ask": 86,
+   "ask": 85,
    "bid": 82,
    "vals": [
     5.0,
@@ -5407,7 +5403,7 @@
    "most": 12,
    "per": 241.6,
    "dstat": "pass yds",
-   "p": 81,
+   "p": 80,
    "roi": -6,
    "pp": 83,
    "hs": 63,
@@ -5415,13 +5411,13 @@
    "rks": 65,
    "vs": 44,
    "agree": 2,
-   "score": 56.9,
+   "score": 57.0,
    "flags": [],
-   "pc": 0.8062,
+   "pc": 0.8015,
    "praw": 0.7928,
    "rg": "WR1",
    "est": false,
-   "mid": 84.0,
+   "mid": 83.5,
    "tk": "KXNFLREC-26DEC06MIADEN-MIACDOUGLAS7-2",
    "ev": "KXNFLREC-26DEC06MIADEN",
    "ctx": 0,
@@ -5820,7 +5816,7 @@
    "stat": "recyds",
    "prop": "Receiving Yards",
    "line": 40,
-   "ask": 79,
+   "ask": 77,
    "bid": 62,
    "vals": [
     69.0,
@@ -5901,7 +5897,7 @@
    "most": 17,
    "per": 236.5,
    "dstat": "pass yds",
-   "p": 76,
+   "p": 74,
    "roi": -4,
    "pp": 80,
    "hs": 75,
@@ -5913,11 +5909,11 @@
    "flags": [
     "Wide bid/ask spread, thin market"
    ],
-   "pc": 0.758,
+   "pc": 0.7402,
    "praw": 0.8352,
    "rg": "WR1",
    "est": false,
-   "mid": 77.5,
+   "mid": 75.5,
    "tk": "KXNFLRECYDS-26DEC06SFNYG-NYGMNABERS1-40",
    "ev": "KXNFLRECYDS-26DEC06SFNYG",
    "ctx": -0.35,
@@ -5937,7 +5933,7 @@
     ],
     [
      -0.04,
-     "Listed questionable: rust/health risk, so the chance leans toward Kalshi's 78\u00a2."
+     "Listed questionable: rust/health risk, so the chance leans toward Kalshi's 76\u00a2."
     ]
    ],
    "status": "Questionable",
@@ -6382,7 +6378,7 @@
    "stat": "recyds",
    "prop": "Receiving Yards",
    "line": 10,
-   "ask": 77,
+   "ask": 76,
    "bid": 74,
    "vals": [
     40.0,
@@ -6464,20 +6460,20 @@
    "per": 231.7,
    "dstat": "pass yds",
    "p": 71,
-   "roi": -8,
+   "roi": -7,
    "pp": 91,
    "hs": 83,
    "dhs": 92,
    "rks": 29,
-   "vs": 42,
+   "vs": 43,
    "agree": 2,
-   "score": 53.0,
+   "score": 53.1,
    "flags": [],
-   "pc": 0.7121,
+   "pc": 0.708,
    "praw": 0.874,
    "rg": "WR2",
    "est": false,
-   "mid": 75.5,
+   "mid": 75.0,
    "tk": "KXNFLRECYDS-26DEC06LACTB-TBCGODWIN14-10",
    "ev": "KXNFLRECYDS-26DEC06LACTB",
    "ctx": 0,
@@ -6839,7 +6835,7 @@
    "reasons": [
     [
      0.1,
-     "Windy (16 mph) should mean more runs"
+     "Windy (20 mph) should mean more runs"
     ],
     [
      0.57,
@@ -7031,7 +7027,7 @@
    "reasons": [
     [
      -0.3,
-     "Windy: about 16 mph at kickoff"
+     "Windy: about 15 mph at kickoff"
     ],
     [
      -0.35,
@@ -7123,7 +7119,7 @@
    "prop": "Receptions",
    "line": 2,
    "ask": 78,
-   "bid": 75,
+   "bid": 76,
    "vals": [
     3.0,
     3.0,
@@ -7213,11 +7209,11 @@
    "agree": 1,
    "score": 51.4,
    "flags": [],
-   "pc": 0.748,
+   "pc": 0.7526,
    "praw": 0.8339,
    "rg": "TE",
    "est": false,
-   "mid": 76.5,
+   "mid": 77.0,
    "tk": "KXNFLREC-26DEC06BUFNE-NEHHENRY85-2",
    "ev": "KXNFLREC-26DEC06BUFNE",
    "ctx": 0,
@@ -7233,7 +7229,7 @@
     ],
     [
      -0.04,
-     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 76\u00a2."
+     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 77\u00a2."
     ]
    ],
    "status": null,
@@ -7299,7 +7295,7 @@
    "risk": 1,
    "tpts": 18.0,
    "rank": 40,
-   "why": "Cleared 2+ in 10 of 11 games, by +2 on average (13 of 17 last season), Sleeper projects 3.4, BUF let 10 of 11 TE1s reach it. QB change: Tommy DeVito starts (Drake Maye is out). With him: cleared 2+ in 2 of 2 (2, 5). With DeVito: 18% of targets, about the same as with Maye (15%). NE a 8.5-pt underdog, trailing teams throw more. Watch: NE projected for only 18 pts (O/U 44.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 76\u00a2..",
+   "why": "Cleared 2+ in 10 of 11 games, by +2 on average (13 of 17 last season), Sleeper projects 3.4, BUF let 10 of 11 TE1s reach it. QB change: Tommy DeVito starts (Drake Maye is out). With him: cleared 2+ in 2 of 2 (2, 5). With DeVito: 18% of targets, about the same as with Maye (15%). NE a 8.5-pt underdog, trailing teams throw more. Watch: NE projected for only 18 pts (O/U 44.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 77\u00a2..",
    "news": ""
   },
   {
@@ -7665,6 +7661,201 @@
    "news": ""
   },
   {
+   "game": "CARMIN",
+   "glabel": "CAR @ MIN",
+   "day": "Sun",
+   "player": "Justin Jefferson",
+   "team": "MIN",
+   "opp": "CAR",
+   "pos": "WR",
+   "role": "WR1",
+   "stat": "recyds",
+   "prop": "Receiving Yards",
+   "line": 40,
+   "ask": 88,
+   "bid": 87,
+   "vals": [
+    92.0,
+    55.0,
+    32.0,
+    -1,
+    79.0,
+    null,
+    44.0,
+    33.0,
+    58.0,
+    74.0,
+    86.0,
+    74.0
+   ],
+   "over": 8,
+   "n": 11,
+   "proj": 76.6,
+   "al": [
+    [
+     1,
+     "CHI",
+     84.0
+    ],
+    [
+     2,
+     "ATL",
+     51.0
+    ],
+    [
+     3,
+     "CLE",
+     41.0
+    ],
+    [
+     4,
+     "DET",
+     102.0
+    ],
+    [
+     6,
+     "PHI",
+     75.0
+    ],
+    [
+     7,
+     "TB",
+     33.0
+    ],
+    [
+     8,
+     "GB",
+     113.0
+    ],
+    [
+     9,
+     "DEN",
+     56.0
+    ],
+    [
+     10,
+     "NO",
+     80.0
+    ],
+    [
+     11,
+     "BAL",
+     97.0
+    ],
+    [
+     12,
+     "TB",
+     74.0
+    ]
+   ],
+   "dhit": 10,
+   "dn": 11,
+   "most": 22,
+   "per": 232.7,
+   "dstat": "pass yds",
+   "p": 81,
+   "roi": -8,
+   "pp": 80,
+   "hs": 70,
+   "dhs": 85,
+   "rks": 32,
+   "vs": 42,
+   "agree": 1,
+   "score": 50.4,
+   "flags": [],
+   "pc": 0.8132,
+   "praw": 0.8312,
+   "rg": "WR1",
+   "est": false,
+   "mid": 87.5,
+   "tk": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-40",
+   "ev": "KXNFLRECYDS-26DEC06CARMIN",
+   "ctx": 0,
+   "cxs": 50,
+   "reasons": [
+    [
+     -0.34,
+     "MIN favored by 7, may not need to throw late"
+    ],
+    [
+     0.23,
+     "MIN projected for 26 pts (O/U 44.5)"
+    ],
+    [
+     0.6,
+     "MIN has a top passing offense (1st, 370 yds a game)."
+    ],
+    [
+     -0.02,
+     "His QB is playing hurt (injury news), so pass-game props lean on Kalshi."
+    ]
+   ],
+   "status": null,
+   "ppj": 81,
+   "pu": 79,
+   "uinfo": {
+    "qbsplit": {
+     "qb": "Kirk Cousins",
+     "usual": "Kyler Murray",
+     "new": 37,
+     "old": 29,
+     "n": 3
+    },
+    "share": [
+     39,
+     32,
+     8,
+     24,
+     29,
+     32,
+     37,
+     43,
+     21,
+     46
+    ],
+    "kind": "targets",
+    "snap": 85,
+    "snaps": [
+     98,
+     91,
+     81,
+     89
+    ],
+    "snap_last": 89,
+    "mu": 72.0,
+    "opp": 9.7,
+    "note": "With Cousins: 37% of targets, up from 29% with Murray."
+   },
+   "po": 12,
+   "pn": 17,
+   "pid": "6794",
+   "sx": -0.11,
+   "sxs": 44,
+   "mx": -0.22,
+   "mxs": 39,
+   "env": -0.21,
+   "dfac": 0.3,
+   "dfs": 65,
+   "off": 0.6,
+   "ofs": 80,
+   "cu": 71,
+   "avgm": 17.0,
+   "qf": 0.64,
+   "qfs": 82,
+   "qnote": "QB change: Kirk Cousins starts (Kyler Murray isn't projected to start). With him: cleared 40+ in 3 of 3 (74, 86, 74).",
+   "qinfo": {
+    "qb": "Kirk Cousins",
+    "same": false,
+    "with": 3,
+    "usual": "Kyler Murray"
+   },
+   "risk": 1,
+   "tpts": 25.8,
+   "rank": 43,
+   "why": "Cleared 40+ in 8 of 11 games, by +17 on average (12 of 17 last season), Sleeper projects 76.6, CAR let 10 of 11 WR1s reach it. QB change: Kirk Cousins starts (Kyler Murray isn't projected to start). With him: cleared 40+ in 3 of 3 (74, 86, 74). With Cousins: 37% of targets, up from 29% with Murray. MIN has a top passing offense (1st, 370 yds a game).. MIN projected for 26 pts (O/U 44.5). Watch: MIN favored by 7, may not need to throw late; His QB is playing hurt (injury news), so pass-game props lean on Kalshi..",
+   "news": ""
+  },
+  {
    "game": "HOUPIT",
    "glabel": "HOU @ PIT",
    "day": "Sun",
@@ -7840,203 +8031,8 @@
    },
    "risk": 1,
    "tpts": 20.0,
-   "rank": 43,
-   "why": "Cleared 10+ in 10 of 11 games, by +28 on average (16 of 17 last season), Sleeper projects 36.5, PIT let 10 of 11 TE1s reach it. His share of targets fell from 22% to 13%. Watch: HOU projected for only 20 pts (O/U 37.5); Rain likely (97% chance).",
-   "news": ""
-  },
-  {
-   "game": "CARMIN",
-   "glabel": "CAR @ MIN",
-   "day": "Sun",
-   "player": "Justin Jefferson",
-   "team": "MIN",
-   "opp": "CAR",
-   "pos": "WR",
-   "role": "WR1",
-   "stat": "recyds",
-   "prop": "Receiving Yards",
-   "line": 40,
-   "ask": 88,
-   "bid": 86,
-   "vals": [
-    92.0,
-    55.0,
-    32.0,
-    -1,
-    79.0,
-    null,
-    44.0,
-    33.0,
-    58.0,
-    74.0,
-    86.0,
-    74.0
-   ],
-   "over": 8,
-   "n": 11,
-   "proj": 76.6,
-   "al": [
-    [
-     1,
-     "CHI",
-     84.0
-    ],
-    [
-     2,
-     "ATL",
-     51.0
-    ],
-    [
-     3,
-     "CLE",
-     41.0
-    ],
-    [
-     4,
-     "DET",
-     102.0
-    ],
-    [
-     6,
-     "PHI",
-     75.0
-    ],
-    [
-     7,
-     "TB",
-     33.0
-    ],
-    [
-     8,
-     "GB",
-     113.0
-    ],
-    [
-     9,
-     "DEN",
-     56.0
-    ],
-    [
-     10,
-     "NO",
-     80.0
-    ],
-    [
-     11,
-     "BAL",
-     97.0
-    ],
-    [
-     12,
-     "TB",
-     74.0
-    ]
-   ],
-   "dhit": 10,
-   "dn": 11,
-   "most": 22,
-   "per": 232.7,
-   "dstat": "pass yds",
-   "p": 81,
-   "roi": -8,
-   "pp": 80,
-   "hs": 70,
-   "dhs": 85,
-   "rks": 32,
-   "vs": 42,
-   "agree": 1,
-   "score": 50.3,
-   "flags": [],
-   "pc": 0.8102,
-   "praw": 0.8312,
-   "rg": "WR1",
-   "est": false,
-   "mid": 87.0,
-   "tk": "KXNFLRECYDS-26DEC06CARMIN-MINJJEFFERSON18-40",
-   "ev": "KXNFLRECYDS-26DEC06CARMIN",
-   "ctx": 0,
-   "cxs": 50,
-   "reasons": [
-    [
-     -0.34,
-     "MIN favored by 7, may not need to throw late"
-    ],
-    [
-     0.23,
-     "MIN projected for 26 pts (O/U 44.5)"
-    ],
-    [
-     0.6,
-     "MIN has a top passing offense (1st, 370 yds a game)."
-    ],
-    [
-     -0.02,
-     "His QB is playing hurt (injury news), so pass-game props lean on Kalshi."
-    ]
-   ],
-   "status": null,
-   "ppj": 81,
-   "pu": 79,
-   "uinfo": {
-    "qbsplit": {
-     "qb": "Kirk Cousins",
-     "usual": "Kyler Murray",
-     "new": 37,
-     "old": 29,
-     "n": 3
-    },
-    "share": [
-     39,
-     32,
-     8,
-     24,
-     29,
-     32,
-     37,
-     43,
-     21,
-     46
-    ],
-    "kind": "targets",
-    "snap": 85,
-    "snaps": [
-     98,
-     91,
-     81,
-     89
-    ],
-    "snap_last": 89,
-    "mu": 72.0,
-    "opp": 9.7,
-    "note": "With Cousins: 37% of targets, up from 29% with Murray."
-   },
-   "po": 12,
-   "pn": 17,
-   "pid": "6794",
-   "sx": -0.11,
-   "sxs": 44,
-   "mx": -0.22,
-   "mxs": 39,
-   "env": -0.21,
-   "dfac": 0.3,
-   "dfs": 65,
-   "off": 0.6,
-   "ofs": 80,
-   "cu": 71,
-   "avgm": 17.0,
-   "qf": 0.64,
-   "qfs": 82,
-   "qnote": "QB change: Kirk Cousins starts (Kyler Murray isn't projected to start). With him: cleared 40+ in 3 of 3 (74, 86, 74).",
-   "qinfo": {
-    "qb": "Kirk Cousins",
-    "same": false,
-    "with": 3,
-    "usual": "Kyler Murray"
-   },
-   "risk": 1,
-   "tpts": 25.8,
    "rank": 44,
-   "why": "Cleared 40+ in 8 of 11 games, by +17 on average (12 of 17 last season), Sleeper projects 76.6, CAR let 10 of 11 WR1s reach it. QB change: Kirk Cousins starts (Kyler Murray isn't projected to start). With him: cleared 40+ in 3 of 3 (74, 86, 74). With Cousins: 37% of targets, up from 29% with Murray. MIN has a top passing offense (1st, 370 yds a game).. MIN projected for 26 pts (O/U 44.5). Watch: MIN favored by 7, may not need to throw late; His QB is playing hurt (injury news), so pass-game props lean on Kalshi..",
+   "why": "Cleared 10+ in 10 of 11 games, by +28 on average (16 of 17 last season), Sleeper projects 36.5, PIT let 10 of 11 TE1s reach it. His share of targets fell from 22% to 13%. Watch: HOU projected for only 20 pts (O/U 37.5); Rain likely (97% chance).",
    "news": ""
   },
   {
@@ -8547,7 +8543,7 @@
    "stat": "recyds",
    "prop": "Receiving Yards",
    "line": 10,
-   "ask": 82,
+   "ask": 81,
    "bid": 75,
    "vals": [
     13.0,
@@ -8633,7 +8629,7 @@
    "most": 3,
    "per": 258.4,
    "dstat": "pass yds",
-   "p": 77,
+   "p": 76,
    "roi": -6,
    "pp": 89,
    "hs": 75,
@@ -8643,11 +8639,11 @@
    "agree": 1,
    "score": 49.8,
    "flags": [],
-   "pc": 0.7672,
+   "pc": 0.7623,
    "praw": 0.8478,
    "rg": "TE",
    "est": false,
-   "mid": 78.5,
+   "mid": 78.0,
    "tk": "KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-10",
    "ev": "KXNFLRECYDS-26DEC07DALSEA",
    "ctx": 0.08,
@@ -9109,8 +9105,8 @@
    "news": ""
   }
  ],
- "rows": 2542,
- "ladders": 291,
+ "rows": 2549,
+ "ladders": 292,
  "skipped": [],
  "cut_news": [],
  "started": [],
@@ -9123,10 +9119,10 @@
    "st": "pass",
    "pr": "Passing Yards",
    "ln": 225,
-   "ask": 48,
-   "q": 47.5,
-   "p": 0.4687,
-   "sc": 31.7,
+   "ask": 47,
+   "q": 46.5,
+   "p": 0.4597,
+   "sc": 31.8,
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC06JACCHI-CHICWILLIAMS18-225",
    "ev": "KXNFLPASSYDS-26DEC06JACCHI",
@@ -9149,9 +9145,9 @@
    "pr": "Passing Yards",
    "ln": 200,
    "ask": 64,
-   "q": 63.0,
-   "p": 0.6208,
-   "sc": 43.8,
+   "q": 63.5,
+   "p": 0.625,
+   "sc": 43.9,
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC06JACCHI-CHICWILLIAMS18-200",
    "ev": "KXNFLPASSYDS-26DEC06JACCHI",
@@ -9230,7 +9226,7 @@
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC06WASTEN-WASJDANIELS5-200",
    "ev": "KXNFLPASSYDS-26DEC06WASTEN",
-   "wy": "Cleared 200+ in 5 of 9 games, by +16 on average (4 of 7 last season), Sleeper projects 243.1, TEN let 10 of 11 QBs reach it, TEN allows the most pass yds. TEN gives up 26% more passing yds to QBs than average.. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "wy": "Cleared 200+ in 5 of 9 games, by +16 on average (4 of 7 last season), Sleeper projects 243.1, TEN let 10 of 11 QBs reach it, TEN allows the most pass yds. TEN gives up 26% more passing yds to QBs than average.. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "id": "11566",
    "cx": -0.3,
    "nw": "",
@@ -9255,7 +9251,7 @@
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC06WASTEN-WASJDANIELS5-175",
    "ev": "KXNFLPASSYDS-26DEC06WASTEN",
-   "wy": "Cleared 175+ in 6 of 9 games, by +41 on average (4 of 7 last season), Sleeper projects 243.1, TEN let 10 of 11 QBs reach it, TEN allows the most pass yds. TEN gives up 26% more passing yds to QBs than average.. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "wy": "Cleared 175+ in 6 of 9 games, by +41 on average (4 of 7 last season), Sleeper projects 243.1, TEN let 10 of 11 QBs reach it, TEN allows the most pass yds. TEN gives up 26% more passing yds to QBs than average.. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "id": "11566",
    "cx": -0.3,
    "nw": "",
@@ -9280,7 +9276,7 @@
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC06WASTEN-WASJDANIELS5-150",
    "ev": "KXNFLPASSYDS-26DEC06WASTEN",
-   "wy": "Cleared 150+ in 8 of 9 games, by +66 on average (6 of 7 last season), Sleeper projects 243.1, TEN let 10 of 11 QBs reach it, TEN allows the most pass yds. TEN gives up 26% more passing yds to QBs than average.. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "wy": "Cleared 150+ in 8 of 9 games, by +66 on average (6 of 7 last season), Sleeper projects 243.1, TEN let 10 of 11 QBs reach it, TEN allows the most pass yds. TEN gives up 26% more passing yds to QBs than average.. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "id": "11566",
    "cx": -0.3,
    "nw": "",
@@ -9605,7 +9601,7 @@
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06WASTEN-WASJDANIELS5-40",
    "ev": "KXNFLRSHYDS-26DEC06WASTEN",
-   "wy": "Cleared 40+ in 3 of 9 games, by +0.2 on average (3 of 7 last season), Sleeper projects 40.5. Windy (16 mph) should mean more runs.",
+   "wy": "Cleared 40+ in 3 of 9 games, by +0.2 on average (3 of 7 last season), Sleeper projects 40.5. Windy (15 mph) should mean more runs.",
    "id": "11566",
    "cx": 0.1,
    "nw": "",
@@ -9630,7 +9626,7 @@
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06WASTEN-WASJDANIELS5-30",
    "ev": "KXNFLRSHYDS-26DEC06WASTEN",
-   "wy": "Cleared 30+ in 4 of 9 games, by +10 on average (5 of 7 last season), Sleeper projects 40.5. Windy (16 mph) should mean more runs.",
+   "wy": "Cleared 30+ in 4 of 9 games, by +10 on average (5 of 7 last season), Sleeper projects 40.5. Windy (15 mph) should mean more runs.",
    "id": "11566",
    "cx": 0.1,
    "nw": "",
@@ -9655,7 +9651,7 @@
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06WASTEN-WASJDANIELS5-25",
    "ev": "KXNFLRSHYDS-26DEC06WASTEN",
-   "wy": "Cleared 25+ in 6 of 9 games, by +15 on average (5 of 7 last season), Sleeper projects 40.5. Windy (16 mph) should mean more runs.",
+   "wy": "Cleared 25+ in 6 of 9 games, by +15 on average (5 of 7 last season), Sleeper projects 40.5. Windy (15 mph) should mean more runs.",
    "id": "11566",
    "cx": 0.1,
    "nw": "",
@@ -9680,7 +9676,7 @@
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06WASTEN-WASJDANIELS5-20",
    "ev": "KXNFLRSHYDS-26DEC06WASTEN",
-   "wy": "Cleared 20+ in 7 of 9 games, by +20 on average (5 of 7 last season), Sleeper projects 40.5. Windy (16 mph) should mean more runs.",
+   "wy": "Cleared 20+ in 7 of 9 games, by +20 on average (5 of 7 last season), Sleeper projects 40.5. Windy (15 mph) should mean more runs.",
    "id": "11566",
    "cx": 0.1,
    "nw": "",
@@ -9705,7 +9701,7 @@
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC06WASTEN-WASJDANIELS5-15",
    "ev": "KXNFLRSHYDS-26DEC06WASTEN",
-   "wy": "Cleared 15+ in 8 of 9 games, by +25 on average (7 of 7 last season), Sleeper projects 40.5. Windy (16 mph) should mean more runs.",
+   "wy": "Cleared 15+ in 8 of 9 games, by +25 on average (7 of 7 last season), Sleeper projects 40.5. Windy (15 mph) should mean more runs.",
    "id": "11566",
    "cx": 0.1,
    "nw": "",
@@ -9823,10 +9819,10 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 25,
-   "ask": 74,
-   "q": 73.5,
-   "p": 0.7168,
-   "sc": 38.8,
+   "ask": 75,
+   "q": 74.0,
+   "p": 0.7215,
+   "sc": 38.7,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC03KCLAR-KCRRICE4-25",
    "ev": "KXNFLRECYDS-26DEC03KCLAR",
@@ -9849,9 +9845,9 @@
    "pr": "Receiving Yards",
    "ln": 50,
    "ask": 40,
-   "q": 38.5,
-   "p": 0.3708,
-   "sc": 4.2,
+   "q": 39.0,
+   "p": 0.3748,
+   "sc": 4.3,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06DETATL-DETSLAPORTA87-50",
    "ev": "KXNFLRECYDS-26DEC06DETATL",
@@ -9873,9 +9869,9 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 40,
-   "ask": 51,
-   "q": 50.5,
-   "p": 0.4908,
+   "ask": 52,
+   "q": 51.5,
+   "p": 0.4994,
    "sc": 22.4,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06DETATL-DETSLAPORTA87-40",
@@ -9898,9 +9894,9 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 30,
-   "ask": 67,
-   "q": 65.5,
-   "p": 0.6414,
+   "ask": 68,
+   "q": 66.5,
+   "p": 0.65,
    "sc": 44.2,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06DETATL-DETSLAPORTA87-30",
@@ -9923,9 +9919,9 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 25,
-   "ask": 73,
-   "q": 72.0,
-   "p": 0.7097,
+   "ask": 74,
+   "q": 73.0,
+   "p": 0.7183,
    "sc": 55.4,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06DETATL-DETSLAPORTA87-25",
@@ -9973,10 +9969,10 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 15,
-   "ask": 88,
+   "ask": 87,
    "q": 86.0,
-   "p": 0.8429,
-   "sc": 73.5,
+   "p": 0.8422,
+   "sc": 73.6,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06DETATL-DETSLAPORTA87-15",
    "ev": "KXNFLRECYDS-26DEC06DETATL",
@@ -10074,9 +10070,9 @@
    "pr": "Receiving Yards",
    "ln": 25,
    "ask": 83,
-   "q": 82.0,
-   "p": 0.8054,
-   "sc": 70.9,
+   "q": 82.5,
+   "p": 0.8096,
+   "sc": 71.0,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06DETATL-DETJWILLIAMS1-25",
    "ev": "KXNFLRECYDS-26DEC06DETATL",
@@ -10132,8 +10128,8 @@
    "ev": "KXNFLRECYDS-26DEC06DETATL",
    "wy": "Cleared 10+ in 10 of 11 games, by +31 on average (14 of 17 last season), Sleeper projects 37.6, ATL let 10 of 11 lead RBs reach it, ATL allows the 8th most pass yds. DET has a top passing offense (6th, 276 yds a game).. DET projected for 30 pts (O/U 54.5).",
    "id": "9221",
-   "cx": 0.0,
-   "nw": "In the news: \"Lions RB Jahmyr Gibbs making case to become NFL's first non-QB MVP since 2012\"",
+   "cx": 0,
+   "nw": "",
    "dy": "Sun",
    "df": 0.3,
    "xb": 0,
@@ -10948,9 +10944,9 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 40,
-   "ask": 79,
-   "q": 77.5,
-   "p": 0.758,
+   "ask": 77,
+   "q": 75.5,
+   "p": 0.7402,
    "sc": 53.6,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06SFNYG-NYGMNABERS1-40",
@@ -10973,14 +10969,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 60,
-   "ask": 40,
-   "q": 38.5,
-   "p": 0.3721,
-   "sc": 8.7,
+   "ask": 39,
+   "q": 38.0,
+   "p": 0.3673,
+   "sc": 8.8,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06WASTEN-WASSDIGGS3-60",
    "ev": "KXNFLRECYDS-26DEC06WASTEN",
-   "wy": "Cleared 60+ in 2 of 11 games, by -15 on average (6 of 17 last season), TEN let 9 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 22% more receiving yds to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "wy": "Cleared 60+ in 2 of 11 games, by -15 on average (6 of 17 last season), TEN let 9 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 22% more receiving yds to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "id": "2449",
    "cx": -0.1,
    "nw": "",
@@ -11005,7 +11001,7 @@
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06WASTEN-WASSDIGGS3-50",
    "ev": "KXNFLRECYDS-26DEC06WASTEN",
-   "wy": "Cleared 50+ in 4 of 11 games, by -5 on average (7 of 17 last season), Sleeper projects 57.6, TEN let 9 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 22% more receiving yds to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "wy": "Cleared 50+ in 4 of 11 games, by -5 on average (7 of 17 last season), Sleeper projects 57.6, TEN let 9 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 22% more receiving yds to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "id": "2449",
    "cx": -0.1,
    "nw": "",
@@ -11030,7 +11026,7 @@
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06WASTEN-WASSDIGGS3-40",
    "ev": "KXNFLRECYDS-26DEC06WASTEN",
-   "wy": "Cleared 40+ in 7 of 11 games, by +5 on average (9 of 17 last season), Sleeper projects 57.6, TEN let 10 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 22% more receiving yds to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "wy": "Cleared 40+ in 7 of 11 games, by +5 on average (9 of 17 last season), Sleeper projects 57.6, TEN let 10 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 22% more receiving yds to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "id": "2449",
    "cx": -0.1,
    "nw": "",
@@ -11055,7 +11051,7 @@
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06WASTEN-WASSDIGGS3-30",
    "ev": "KXNFLRECYDS-26DEC06WASTEN",
-   "wy": "Cleared 30+ in 10 of 11 games, by +15 on average (11 of 17 last season), Sleeper projects 57.6, TEN let 10 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 22% more receiving yds to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "wy": "Cleared 30+ in 10 of 11 games, by +15 on average (11 of 17 last season), Sleeper projects 57.6, TEN let 10 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 22% more receiving yds to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "id": "2449",
    "cx": -0.1,
    "nw": "",
@@ -11080,7 +11076,7 @@
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06WASTEN-WASSDIGGS3-25",
    "ev": "KXNFLRECYDS-26DEC06WASTEN",
-   "wy": "Cleared 25+ in 10 of 11 games, by +20 on average (14 of 17 last season), Sleeper projects 57.6, TEN let 11 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 22% more receiving yds to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "wy": "Cleared 25+ in 10 of 11 games, by +20 on average (14 of 17 last season), Sleeper projects 57.6, TEN let 11 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 22% more receiving yds to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "id": "2449",
    "cx": -0.1,
    "nw": "",
@@ -11098,14 +11094,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 20,
-   "ask": 88,
-   "q": 85.0,
-   "p": 0.8321,
-   "sc": 72.6,
+   "ask": 83,
+   "q": 82.5,
+   "p": 0.8087,
+   "sc": 73.0,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06WASTEN-WASSDIGGS3-20",
    "ev": "KXNFLRECYDS-26DEC06WASTEN",
-   "wy": "Cleared 20+ in 10 of 11 games, by +25 on average (16 of 17 last season), Sleeper projects 57.6, TEN let 11 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 22% more receiving yds to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "wy": "Cleared 20+ in 10 of 11 games, by +25 on average (16 of 17 last season), Sleeper projects 57.6, TEN let 11 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 22% more receiving yds to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "id": "2449",
    "cx": -0.1,
    "nw": "",
@@ -11148,10 +11144,10 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 50,
-   "ask": 37,
-   "q": 35.5,
-   "p": 0.3724,
-   "sc": 17.7,
+   "ask": 35,
+   "q": 34.5,
+   "p": 0.3636,
+   "sc": 17.9,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06MIADEN-MIACDOUGLAS7-50",
    "ev": "KXNFLRECYDS-26DEC06MIADEN",
@@ -11173,10 +11169,10 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 40,
-   "ask": 50,
-   "q": 48.0,
-   "p": 0.49,
-   "sc": 30.6,
+   "ask": 48,
+   "q": 47.0,
+   "p": 0.4814,
+   "sc": 30.8,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06MIADEN-MIACDOUGLAS7-40",
    "ev": "KXNFLRECYDS-26DEC06MIADEN",
@@ -11198,10 +11194,10 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 30,
-   "ask": 63,
-   "q": 61.5,
-   "p": 0.6165,
-   "sc": 43.8,
+   "ask": 62,
+   "q": 61.0,
+   "p": 0.6123,
+   "sc": 43.9,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06MIADEN-MIACDOUGLAS7-30",
    "ev": "KXNFLRECYDS-26DEC06MIADEN",
@@ -11223,9 +11219,9 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 25,
-   "ask": 70,
-   "q": 68.5,
-   "p": 0.6761,
+   "ask": 69,
+   "q": 68.0,
+   "p": 0.6718,
    "sc": 45.4,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06MIADEN-MIACDOUGLAS7-25",
@@ -11248,10 +11244,10 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 20,
-   "ask": 77,
-   "q": 75.5,
-   "p": 0.7416,
-   "sc": 52.6,
+   "ask": 76,
+   "q": 75.0,
+   "p": 0.7373,
+   "sc": 52.7,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06MIADEN-MIACDOUGLAS7-20",
    "ev": "KXNFLRECYDS-26DEC06MIADEN",
@@ -11273,10 +11269,10 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 15,
-   "ask": 84,
-   "q": 82.0,
-   "p": 0.8002,
-   "sc": 60.6,
+   "ask": 83,
+   "q": 81.5,
+   "p": 0.7957,
+   "sc": 60.7,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06MIADEN-MIACDOUGLAS7-15",
    "ev": "KXNFLRECYDS-26DEC06MIADEN",
@@ -11324,9 +11320,9 @@
    "pr": "Receiving Yards",
    "ln": 25,
    "ask": 51,
-   "q": 50.5,
-   "p": 0.4927,
-   "sc": 32.6,
+   "q": 50.0,
+   "p": 0.4881,
+   "sc": 32.5,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06BUFNE-NEHHENRY85-25",
    "ev": "KXNFLRECYDS-26DEC06BUFNE",
@@ -11673,9 +11669,9 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 30,
-   "ask": 40,
-   "q": 38.0,
-   "p": 0.3656,
+   "ask": 39,
+   "q": 37.5,
+   "p": 0.3607,
    "sc": 10.9,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC06CARMIN-CARDWALLER88-30",
@@ -11874,9 +11870,9 @@
    "pr": "Receiving Yards",
    "ln": 30,
    "ask": 46,
-   "q": 42.5,
-   "p": 0.4193,
-   "sc": 21.1,
+   "q": 41.5,
+   "p": 0.4109,
+   "sc": 21.0,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-30",
    "ev": "KXNFLRECYDS-26DEC07DALSEA",
@@ -11898,10 +11894,10 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 25,
-   "ask": 52,
+   "ask": 54,
    "q": 49.5,
-   "p": 0.493,
-   "sc": 31.0,
+   "p": 0.494,
+   "sc": 30.7,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-25",
    "ev": "KXNFLRECYDS-26DEC07DALSEA",
@@ -11924,9 +11920,9 @@
    "pr": "Receiving Yards",
    "ln": 20,
    "ask": 62,
-   "q": 59.0,
-   "p": 0.5873,
-   "sc": 44.1,
+   "q": 58.5,
+   "p": 0.5831,
+   "sc": 44.0,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-20",
    "ev": "KXNFLRECYDS-26DEC07DALSEA",
@@ -11949,9 +11945,9 @@
    "pr": "Receiving Yards",
    "ln": 15,
    "ask": 70,
-   "q": 67.5,
-   "p": 0.6727,
-   "sc": 58.2,
+   "q": 66.5,
+   "p": 0.6643,
+   "sc": 58.0,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-15",
    "ev": "KXNFLRECYDS-26DEC07DALSEA",
@@ -11974,9 +11970,9 @@
    "pr": "Receiving Yards",
    "ln": 10,
    "ask": 79,
-   "q": 75.0,
-   "p": 0.746,
-   "sc": 66.7,
+   "q": 77.0,
+   "p": 0.7628,
+   "sc": 67.0,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-10",
    "ev": "KXNFLRECYDS-26DEC07DALSEA",
@@ -12073,9 +12069,9 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 10,
-   "ask": 82,
-   "q": 78.5,
-   "p": 0.7672,
+   "ask": 81,
+   "q": 78.0,
+   "p": 0.7623,
    "sc": 49.8,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-10",
@@ -12280,7 +12276,7 @@
    "est": 0,
    "tk": "KXNFLREC-26DEC06WASTEN-WASSDIGGS3-5",
    "ev": "KXNFLREC-26DEC06WASTEN",
-   "wy": "Cleared 5+ in 5 of 11 games, by -0.7 on average (8 of 17 last season), TEN let 10 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 27% more catches to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "wy": "Cleared 5+ in 5 of 11 games, by -0.7 on average (8 of 17 last season), TEN let 10 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 27% more catches to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "id": "2449",
    "cx": -0.1,
    "nw": "",
@@ -12305,7 +12301,7 @@
    "est": 0,
    "tk": "KXNFLREC-26DEC06WASTEN-WASSDIGGS3-4",
    "ev": "KXNFLREC-26DEC06WASTEN",
-   "wy": "Cleared 4+ in 8 of 11 games, by +0.3 on average (9 of 17 last season), Sleeper projects 4.8, TEN let 10 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 27% more catches to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "wy": "Cleared 4+ in 8 of 11 games, by +0.3 on average (9 of 17 last season), Sleeper projects 4.8, TEN let 10 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 27% more catches to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "id": "2449",
    "cx": -0.1,
    "nw": "",
@@ -12330,7 +12326,7 @@
    "est": 0,
    "tk": "KXNFLREC-26DEC06WASTEN-WASSDIGGS3-3",
    "ev": "KXNFLREC-26DEC06WASTEN",
-   "wy": "Cleared 3+ in 10 of 11 games, by +1 on average (16 of 17 last season), Sleeper projects 4.8, TEN let 10 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 27% more catches to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 16 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
+   "wy": "Cleared 3+ in 10 of 11 games, by +1 on average (16 of 17 last season), Sleeper projects 4.8, TEN let 10 of 11 WR1s reach it, TEN allows the most pass yds. His share of targets fell from 31% to 23%. TEN gives up 27% more catches to WR1s than average.. Antonio Williams out, more targets to go around. Watch: Windy: about 15 mph at kickoff; WAS favored by 3.5, may not need to throw late.",
    "id": "2449",
    "cx": -0.1,
    "nw": "",
@@ -12374,13 +12370,13 @@
    "pr": "Receptions",
    "ln": 4,
    "ask": 35,
-   "q": 33.5,
-   "p": 0.3239,
-   "sc": 10.9,
+   "q": 33.0,
+   "p": 0.3193,
+   "sc": 10.8,
    "est": 0,
    "tk": "KXNFLREC-26DEC06BUFNE-NEHHENRY85-4",
    "ev": "KXNFLREC-26DEC06BUFNE",
-   "wy": "Cleared 4+ in 4 of 11 games, by -0.5 on average (9 of 17 last season), BUF let 8 of 11 TE1s reach it. QB change: Tommy DeVito starts (Drake Maye is out). With him: cleared 4+ in 1 of 2 (2, 5). With DeVito: 18% of targets, about the same as with Maye (15%). NE a 8.5-pt underdog, trailing teams throw more. Watch: NE projected for only 18 pts (O/U 44.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 34\u00a2..",
+   "wy": "Cleared 4+ in 4 of 11 games, by -0.5 on average (9 of 17 last season), BUF let 8 of 11 TE1s reach it. QB change: Tommy DeVito starts (Drake Maye is out). With him: cleared 4+ in 1 of 2 (2, 5). With DeVito: 18% of targets, about the same as with Maye (15%). NE a 8.5-pt underdog, trailing teams throw more. Watch: NE projected for only 18 pts (O/U 44.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 33\u00a2..",
    "id": "3214",
    "cx": 0,
    "nw": "",
@@ -12424,13 +12420,13 @@
    "pr": "Receptions",
    "ln": 2,
    "ask": 78,
-   "q": 76.5,
-   "p": 0.748,
+   "q": 77.0,
+   "p": 0.7526,
    "sc": 51.4,
    "est": 0,
    "tk": "KXNFLREC-26DEC06BUFNE-NEHHENRY85-2",
    "ev": "KXNFLREC-26DEC06BUFNE",
-   "wy": "Cleared 2+ in 10 of 11 games, by +2 on average (13 of 17 last season), Sleeper projects 3.4, BUF let 10 of 11 TE1s reach it. QB change: Tommy DeVito starts (Drake Maye is out). With him: cleared 2+ in 2 of 2 (2, 5). With DeVito: 18% of targets, about the same as with Maye (15%). NE a 8.5-pt underdog, trailing teams throw more. Watch: NE projected for only 18 pts (O/U 44.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 76\u00a2..",
+   "wy": "Cleared 2+ in 10 of 11 games, by +2 on average (13 of 17 last season), Sleeper projects 3.4, BUF let 10 of 11 TE1s reach it. QB change: Tommy DeVito starts (Drake Maye is out). With him: cleared 2+ in 2 of 2 (2, 5). With DeVito: 18% of targets, about the same as with Maye (15%). NE a 8.5-pt underdog, trailing teams throw more. Watch: NE projected for only 18 pts (O/U 44.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 77\u00a2..",
    "id": "3214",
    "cx": 0,
    "nw": "",
@@ -12645,9 +12641,9 @@
     "prop": {
      "pr": "Rushing Yards",
      "ln": 50,
-     "p": 0.829,
-     "ask": 89,
-     "sc": 39.6
+     "p": 0.834,
+     "ask": 90,
+     "sc": 39.5
     },
     "tags": [
      "Elite red zone role",
@@ -12967,76 +12963,6 @@
     ]
    },
    {
-    "key": "josh allen",
-    "pl": "Josh Allen",
-    "tm": "BUF",
-    "opp": "NE",
-    "pos": "QB",
-    "role": "QB",
-    "g": "BUFNE",
-    "gl": "BUF @ NE",
-    "dy": "Sun",
-    "id": "4984",
-    "lam": 0.7,
-    "pm": 0.505,
-    "p": 0.66,
-    "q": 81.5,
-    "ask": 83,
-    "tk": "KXNFLPASSTDSPROT-26DEC06BUFNE-BUFJALLEN17-1",
-    "ev": "KXNFLPASSTDSPROT-26DEC06BUFNE",
-    "tds": 11.0,
-    "n": 11,
-    "games_td": 7,
-    "ptd": 14.0,
-    "pn": 16,
-    "rz": 17,
-    "tdsh": 27,
-    "ts": null,
-    "tdr": 14.9,
-    "tpg": 6.7,
-    "pts": 26.5,
-    "sp": -8.5,
-    "tot": 44.5,
-    "d": {
-     "td": 2.0,
-     "n": 11,
-     "rank": 20,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 29,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.79,
-    "debt": -7.6,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 150,
-     "p": 0.837,
-     "ask": 92,
-     "sc": 66.2
-    },
-    "tags": [
-     "Shootout script",
-     "Favored"
-    ],
-    "low": false,
-    "score": 77.9,
-    "why": [
-     "NE has allowed 2.0 QB TDs in 11 games (20th most); 1.0 all last season.",
-     "17% red-zone role, 14.9% TD rate, 6.7 touches a game.",
-     "11.0 TDs in 11 games, scored in 7 (14.0 in 16 last season).",
-     "BUF projected for 26 pts (O/U 44.5, favored by 8.5).",
-     "Kalshi 82\u00a2 vs model 50%."
-    ]
-   },
-   {
     "key": "james cook",
     "pl": "James Cook III",
     "tm": "BUF",
@@ -13234,9 +13160,9 @@
     "prop": {
      "pr": "Rushing Yards",
      "ln": 30,
-     "p": 0.718,
-     "ask": 87,
-     "sc": 32.6
+     "p": 0.703,
+     "ask": 85,
+     "sc": 36.2
     },
     "tags": [
      "Elite red zone role",
@@ -13252,77 +13178,6 @@
      "15.0 TDs in 12 games, scored in 9 (13.0 in 16 last season).",
      "DAL projected for 22 pts (O/U 51.5, 6.5-pt underdog).",
      "Injury news: Javonte Williams - Fantasy Football Risers, Breakouts for Week 13 (2026) - NFL News"
-    ]
-   },
-   {
-    "key": "bo nix",
-    "pl": "Bo Nix",
-    "tm": "DEN",
-    "opp": "MIA",
-    "pos": "QB",
-    "role": "QB",
-    "g": "MIADEN",
-    "gl": "MIA @ DEN",
-    "dy": "Sun",
-    "id": "11563",
-    "lam": 0.34,
-    "pm": 0.288,
-    "p": 0.561,
-    "q": 83.5,
-    "ask": 85,
-    "tk": "KXNFLPASSTDSPROT-26DEC06MIADEN-DENBNIX10-1",
-    "ev": "KXNFLPASSTDSPROT-26DEC06MIADEN",
-    "tds": 2.0,
-    "n": 11,
-    "games_td": 2,
-    "ptd": 5.0,
-    "pn": 17,
-    "rz": 11,
-    "tdsh": 10,
-    "ts": null,
-    "tdr": 4.5,
-    "tpg": 4.0,
-    "pts": 26.5,
-    "sp": -16.5,
-    "tot": 36.5,
-    "d": {
-     "td": 2.0,
-     "n": 11,
-     "rank": 19,
-     "nteams": 32,
-     "ltd": 4.0,
-     "lrank": 13,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 1.05,
-    "debt": -0.3,
-    "hist": true,
-    "inj": "News",
-    "news": "Broncos Predicted to Land 6-Foot-7 Matchup Nightmare for Bo Nix",
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 150,
-     "p": 0.73,
-     "ask": 84,
-     "sc": 33.5
-    },
-    "tags": [
-     "Shootout script",
-     "Favored"
-    ],
-    "low": false,
-    "score": 60.9,
-    "why": [
-     "MIA has allowed 2.0 QB TDs in 11 games (19th most); 4.0 all last season.",
-     "11% red-zone role, 4.5% TD rate, 4 touches a game.",
-     "2.0 TDs in 11 games, scored in 2 (5.0 in 17 last season).",
-     "DEN projected for 26 pts (O/U 36.5, favored by 16.5).",
-     "Injury news: Broncos Predicted to Land 6-Foot-7 Matchup Nightmare for Bo Nix",
-     "Kalshi 84\u00a2 vs model 29%."
     ]
    },
    {
@@ -13377,8 +13232,8 @@
     "prop": {
      "pr": "Receptions",
      "ln": 2,
-     "p": 0.712,
-     "ask": 77,
+     "p": 0.707,
+     "ask": 76,
      "sc": 28.3
     },
     "tags": [
@@ -13397,148 +13252,6 @@
      "6.0 TDs in 7 games, scored in 4.",
      "DEN projected for 26 pts (O/U 36.5, favored by 16.5).",
      "Injury news: Harrison Wallace III or Jonah Coleman: Who Should I Start in Week 13? Fantasy Football"
-    ]
-   },
-   {
-    "key": "jayden daniels",
-    "pl": "Jayden Daniels",
-    "tm": "WAS",
-    "opp": "TEN",
-    "pos": "QB",
-    "role": "QB",
-    "g": "WASTEN",
-    "gl": "WAS @ TEN",
-    "dy": "Sun",
-    "id": "11566",
-    "lam": 0.3,
-    "pm": 0.257,
-    "p": 0.536,
-    "q": 81.5,
-    "ask": 83,
-    "tk": "KXNFLPASSTDSPROT-26DEC06WASTEN-WASJDANIELS5-1",
-    "ev": "KXNFLPASSTDSPROT-26DEC06WASTEN",
-    "tds": 2.0,
-    "n": 9,
-    "games_td": 1,
-    "ptd": 2.0,
-    "pn": 7,
-    "rz": 10,
-    "tdsh": 7,
-    "ts": null,
-    "tdr": 3.8,
-    "tpg": 5.9,
-    "pts": 23.5,
-    "sp": -3.5,
-    "tot": 43.5,
-    "d": {
-     "td": 5.0,
-     "n": 11,
-     "rank": 1,
-     "nteams": 32,
-     "ltd": 3.0,
-     "lrank": 19,
-     "leak": true,
-     "recent": [
-      1.0,
-      1.0
-     ]
-    },
-    "dfac": 1.42,
-    "debt": -0.4,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 150,
-     "p": 0.732,
-     "ask": 75,
-     "sc": 70.6
-    },
-    "tags": [
-     "Soft TD defense",
-     "Active leak",
-     "Favored"
-    ],
-    "low": false,
-    "score": 56.8,
-    "why": [
-     "TEN has allowed 5.0 QB TDs in 11 games, the most in the league; 3.0 all last season.",
-     "Active leak: gave up a QB TD in each of its last 2 games.",
-     "10% red-zone role, 3.8% TD rate, 5.9 touches a game.",
-     "2.0 TDs in 9 games, scored in 1 (2.0 in 7 last season).",
-     "WAS projected for 24 pts (O/U 43.5, favored by 3.5).",
-     "Kalshi 82\u00a2 vs model 26%."
-    ]
-   },
-   {
-    "key": "joe burrow",
-    "pl": "Joe Burrow",
-    "tm": "CIN",
-    "opp": "CLE",
-    "pos": "QB",
-    "role": "QB",
-    "g": "CINCLE",
-    "gl": "CIN @ CLE",
-    "dy": "Sun",
-    "id": "6770",
-    "lam": 0.14,
-    "pm": 0.134,
-    "p": 0.52,
-    "q": 90.5,
-    "ask": 92,
-    "tk": "KXNFLPASSTDSPROT-26DEC06CINCLE-CINJBURROW9-1",
-    "ev": "KXNFLPASSTDSPROT-26DEC06CINCLE",
-    "tds": 4.0,
-    "n": 11,
-    "games_td": 4,
-    "ptd": 0,
-    "pn": 8,
-    "rz": 13,
-    "tdsh": 7,
-    "ts": null,
-    "tdr": 11.8,
-    "tpg": 3.1,
-    "pts": 24.8,
-    "sp": -7.0,
-    "tot": 42.5,
-    "d": {
-     "td": 0,
-     "n": 11,
-     "rank": 28,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 30,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.7,
-    "debt": -2.0,
-    "hist": true,
-    "inj": "News",
-    "news": "Bengals news: Joe Burrow injury update is huge for Browns clash",
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 175,
-     "p": 0.823,
-     "ask": 90,
-     "sc": 46.0
-    },
-    "tags": [
-     "Favored"
-    ],
-    "low": false,
-    "score": 44.7,
-    "why": [
-     "CLE has allowed 0 QB TDs in 11 games (28th most); 1.0 all last season.",
-     "13% red-zone role, 11.8% TD rate, 3.1 touches a game.",
-     "4.0 TDs in 11 games, scored in 4 (0 in 8 last season).",
-     "CIN projected for 25 pts (O/U 42.5, favored by 7).",
-     "Injury news: Bengals news: Joe Burrow injury update is huge for Browns clash",
-     "Kalshi 90\u00a2 vs model 13%."
     ]
    },
    {
@@ -13614,145 +13327,72 @@
     ]
    },
    {
-    "key": "trevor lawrence",
-    "pl": "Trevor Lawrence",
-    "tm": "JAX",
-    "opp": "CHI",
+    "key": "josh allen",
+    "pl": "Josh Allen",
+    "tm": "BUF",
+    "opp": "NE",
     "pos": "QB",
     "role": "QB",
-    "g": "JAXCHI",
-    "gl": "JAX @ CHI",
+    "g": "BUFNE",
+    "gl": "BUF @ NE",
     "dy": "Sun",
-    "id": "7523",
-    "lam": 0.31,
-    "pm": 0.265,
-    "p": 0.517,
-    "q": 77.0,
-    "ask": 82,
-    "tk": "KXNFLPASSTDSPROT-26DEC06JACCHI-JACTLAWRENCE16-1",
-    "ev": "KXNFLPASSTDSPROT-26DEC06JACCHI",
-    "tds": 1.0,
+    "id": "4984",
+    "lam": 0.7,
+    "pm": 0.505,
+    "p": 0.505,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 11.0,
     "n": 11,
-    "games_td": 1,
-    "ptd": 9.0,
-    "pn": 17,
-    "rz": 3,
-    "tdsh": 9,
+    "games_td": 7,
+    "ptd": 14.0,
+    "pn": 16,
+    "rz": 17,
+    "tdsh": 27,
     "ts": null,
-    "tdr": 3.3,
-    "tpg": 2.7,
-    "pts": 20.8,
-    "sp": 3.0,
+    "tdr": 14.9,
+    "tpg": 6.7,
+    "pts": 26.5,
+    "sp": -8.5,
     "tot": 44.5,
     "d": {
-     "td": 3.0,
+     "td": 2.0,
      "n": 11,
-     "rank": 6,
+     "rank": 20,
      "nteams": 32,
-     "ltd": 5.0,
-     "lrank": 10,
+     "ltd": 1.0,
+     "lrank": 29,
      "leak": false,
      "recent": [
       0,
       0
      ]
     },
-    "dfac": 1.28,
-    "debt": -0.1,
-    "hist": true,
-    "inj": "News",
-    "news": "Fantasy Football Roundtable Week 13: Cam Ward or Trevor Lawrence",
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 175,
-     "p": 0.733,
-     "ask": 78,
-     "sc": 61.9
-    },
-    "tags": [
-     "Soft TD defense"
-    ],
-    "low": true,
-    "score": 44.9,
-    "why": [
-     "CHI has allowed 3.0 QB TDs in 11 games (6th most); 5.0 all last season (10th most).",
-     "3% red-zone role, 3.3% TD rate, 2.7 touches a game.",
-     "1.0 TD in 11 games, scored in 1 (9.0 in 17 last season).",
-     "Low total: JAX projected for 21 pts (O/U 44.5, 3-pt underdog).",
-     "Injury news: Fantasy Football Roundtable Week 13: Cam Ward or Trevor Lawrence",
-     "Kalshi 77\u00a2 vs model 26%."
-    ]
-   },
-   {
-    "key": "caleb williams",
-    "pl": "Caleb Williams",
-    "tm": "CHI",
-    "opp": "JAX",
-    "pos": "QB",
-    "role": "QB",
-    "g": "JAXCHI",
-    "gl": "JAX @ CHI",
-    "dy": "Sun",
-    "id": "11560",
-    "lam": 0.24,
-    "pm": 0.21,
-    "p": 0.513,
-    "q": 81.5,
-    "ask": 83,
-    "tk": "KXNFLPASSTDSPROT-26DEC06JACCHI-CHICWILLIAMS18-1",
-    "ev": "KXNFLPASSTDSPROT-26DEC06JACCHI",
-    "tds": 2.0,
-    "n": 8,
-    "games_td": 1,
-    "ptd": 3.0,
-    "pn": 17,
-    "rz": 7,
-    "tdsh": 6,
-    "ts": null,
-    "tdr": 5.3,
-    "tpg": 4.8,
-    "pts": 23.8,
-    "sp": -3.0,
-    "tot": 44.5,
-    "d": {
-     "td": 3.0,
-     "n": 11,
-     "rank": 7,
-     "nteams": 32,
-     "ltd": 5.0,
-     "lrank": 7,
-     "leak": true,
-     "recent": [
-      1.0,
-      1.0
-     ]
-    },
-    "dfac": 1.28,
-    "debt": -0.4,
+    "dfac": 0.79,
+    "debt": -7.6,
     "hist": true,
     "inj": null,
     "news": null,
     "prop": {
      "pr": "Passing Yards",
      "ln": 150,
-     "p": 0.851,
-     "ask": 89,
-     "sc": 64.8
+     "p": 0.837,
+     "ask": 92,
+     "sc": 66.2
     },
     "tags": [
-     "Soft TD defense",
-     "Active leak",
+     "Shootout script",
      "Favored"
     ],
     "low": false,
-    "score": 52.9,
+    "score": 77.9,
     "why": [
-     "JAX has allowed 3.0 QB TDs in 11 games (7th most); 5.0 all last season (7th most).",
-     "Active leak: gave up a QB TD in each of its last 2 games.",
-     "7% red-zone role, 5.3% TD rate, 4.8 touches a game.",
-     "2.0 TDs in 8 games, scored in 1 (3.0 in 17 last season).",
-     "CHI projected for 24 pts (O/U 44.5, favored by 3).",
-     "Kalshi 82\u00a2 vs model 21%."
+     "NE has allowed 2.0 QB TDs in 11 games (20th most); 1.0 all last season.",
+     "17% red-zone role, 14.9% TD rate, 6.7 touches a game.",
+     "11.0 TDs in 11 games, scored in 7 (14.0 in 16 last season).",
+     "BUF projected for 26 pts (O/U 44.5, favored by 8.5)."
     ]
    },
    {
@@ -13892,141 +13532,6 @@
      "Low total: CLE projected for 18 pts (O/U 42.5, 7-pt underdog).",
      "Due: 1.8 TD debt (his role says he should have scored more).",
      "Injury news: Fantasy Football: Should you start Quinshon Judkins in Week 13?"
-    ]
-   },
-   {
-    "key": "baker mayfield",
-    "pl": "Baker Mayfield",
-    "tm": "TB",
-    "opp": "LAC",
-    "pos": "QB",
-    "role": "QB",
-    "g": "LACTB",
-    "gl": "LAC @ TB",
-    "dy": "Sun",
-    "id": "4892",
-    "lam": 0.12,
-    "pm": 0.112,
-    "p": 0.494,
-    "q": 87.5,
-    "ask": 89,
-    "tk": "KXNFLPASSTDSPROT-26DEC06LACTB-TBBMAYFIELD6-1",
-    "ev": "KXNFLPASSTDSPROT-26DEC06LACTB",
-    "tds": 1.0,
-    "n": 8,
-    "games_td": 1,
-    "ptd": 1.0,
-    "pn": 17,
-    "rz": 6,
-    "tdsh": 4,
-    "ts": null,
-    "tdr": 4.0,
-    "tpg": 3.1,
-    "pts": 23.8,
-    "sp": -6.0,
-    "tot": 41.5,
-    "d": {
-     "td": 2.0,
-     "n": 11,
-     "rank": 17,
-     "nteams": 32,
-     "ltd": 4.0,
-     "lrank": 11,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 1.05,
-    "debt": 0.1,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "tags": [
-     "Favored"
-    ],
-    "low": false,
-    "score": 43.0,
-    "why": [
-     "LAC has allowed 2.0 QB TDs in 11 games (17th most); 4.0 all last season.",
-     "6% red-zone role, 4% TD rate, 3.1 touches a game.",
-     "1.0 TD in 8 games, scored in 1 (1.0 in 17 last season).",
-     "TB projected for 24 pts (O/U 41.5, favored by 6).",
-     "Kalshi 88\u00a2 vs model 11%."
-    ]
-   },
-   {
-    "key": "sam darnold",
-    "pl": "Sam Darnold",
-    "tm": "SEA",
-    "opp": "DAL",
-    "pos": "QB",
-    "role": "QB",
-    "g": "DALSEA",
-    "gl": "DAL @ SEA (Mon)",
-    "dy": "Mon",
-    "id": "4943",
-    "lam": 0.02,
-    "pm": 0.021,
-    "p": 0.493,
-    "q": 96.5,
-    "ask": 98,
-    "tk": "KXNFLPASSTDSPROT-26DEC07DALSEA-SEASDARNOLD14-1",
-    "ev": "KXNFLPASSTDSPROT-26DEC07DALSEA",
-    "tds": 0,
-    "n": 8,
-    "games_td": 0,
-    "ptd": 0,
-    "pn": 17,
-    "rz": 2,
-    "tdsh": 0,
-    "ts": null,
-    "tdr": 0.0,
-    "tpg": 1.6,
-    "pts": 29.0,
-    "sp": -6.5,
-    "tot": 51.5,
-    "d": {
-     "td": 3.0,
-     "n": 12,
-     "rank": 10,
-     "nteams": 32,
-     "ltd": 8.0,
-     "lrank": 1,
-     "leak": true,
-     "recent": [
-      1.0,
-      1.0
-     ]
-    },
-    "dfac": 1.45,
-    "debt": 0.4,
-    "hist": true,
-    "inj": "News",
-    "news": "Fantasy Football Week 13 Start 'Em, Sit 'Em: Cam Ward vs. Sam Darnold",
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 175,
-     "p": 0.825,
-     "ask": 89,
-     "sc": 55.7
-    },
-    "tags": [
-     "Active leak",
-     "Shootout script",
-     "Favored"
-    ],
-    "low": false,
-    "score": 38.6,
-    "why": [
-     "DAL has allowed 3.0 QB TDs in 12 games (10th most); 8.0 all last season (1st most).",
-     "Active leak: gave up a QB TD in each of its last 2 games.",
-     "2% red-zone role, 1.6 touches a game.",
-     "No TDs yet in 8 games (0 in 17 last season).",
-     "SEA projected for 29 pts (O/U 51.5, favored by 6.5).",
-     "Injury news: Fantasy Football Week 13 Start 'Em, Sit 'Em: Cam Ward vs. Sam Darnold",
-     "Kalshi 96\u00a2 vs model 2%."
     ]
    },
    {
@@ -14237,73 +13742,6 @@
     ]
    },
    {
-    "key": "patrick mahomes",
-    "pl": "Patrick Mahomes",
-    "tm": "KC",
-    "opp": "LAR",
-    "pos": "QB",
-    "role": "QB",
-    "g": "KCLAR",
-    "gl": "KC @ LAR (Thu)",
-    "dy": "Thu",
-    "id": "4046",
-    "lam": 0.15,
-    "pm": 0.138,
-    "p": 0.477,
-    "q": 81.5,
-    "ask": 83,
-    "tk": "KXNFLPASSTDSPROT-26DEC03KCLAR-KCPMAHOMES15-1",
-    "ev": "KXNFLPASSTDSPROT-26DEC03KCLAR",
-    "tds": 1.0,
-    "n": 11,
-    "games_td": 1,
-    "ptd": 5.0,
-    "pn": 14,
-    "rz": 6,
-    "tdsh": 7,
-    "ts": null,
-    "tdr": 3.6,
-    "tpg": 2.5,
-    "pts": 22.5,
-    "sp": -1.5,
-    "tot": 43.5,
-    "d": {
-     "td": 2.0,
-     "n": 11,
-     "rank": 18,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 31,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.79,
-    "debt": 0.1,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 175,
-     "p": 0.801,
-     "ask": 85,
-     "sc": 33.9
-    },
-    "tags": [],
-    "low": false,
-    "score": 38.1,
-    "why": [
-     "LAR has allowed 2.0 QB TDs in 11 games (18th most); 1.0 all last season.",
-     "6% red-zone role, 3.6% TD rate, 2.5 touches a game.",
-     "1.0 TD in 11 games, scored in 1 (5.0 in 14 last season).",
-     "KC projected for 22 pts (O/U 43.5, favored by 1.5).",
-     "Kalshi 82\u00a2 vs model 14%."
-    ]
-   },
-   {
     "key": "kenneth walker",
     "pl": "Kenneth Walker III",
     "tm": "KC",
@@ -14371,67 +13809,6 @@
      "40% red-zone role, 10% target share, 5.6% TD rate, 24.4 touches a game.",
      "11.0 TDs in 8 games, scored in 5 (5.0 in 17 last season).",
      "KC projected for 22 pts (O/U 43.5, favored by 1.5)."
-    ]
-   },
-   {
-    "key": "cam ward",
-    "pl": "Cam Ward",
-    "tm": "TEN",
-    "opp": "WAS",
-    "pos": "QB",
-    "role": "QB",
-    "g": "WASTEN",
-    "gl": "WAS @ TEN",
-    "dy": "Sun",
-    "id": "12522",
-    "lam": 0.26,
-    "pm": 0.227,
-    "p": 0.476,
-    "q": 72.5,
-    "ask": 74,
-    "tk": "KXNFLPASSTDSPROT-26DEC06WASTEN-TENCWARD1-1",
-    "ev": "KXNFLPASSTDSPROT-26DEC06WASTEN",
-    "tds": 4.0,
-    "n": 11,
-    "games_td": 3,
-    "ptd": 2.0,
-    "pn": 17,
-    "rz": 12,
-    "tdsh": 15,
-    "ts": null,
-    "tdr": 10.5,
-    "tpg": 3.5,
-    "pts": 20.0,
-    "sp": 3.5,
-    "tot": 43.5,
-    "d": {
-     "td": 1.0,
-     "n": 11,
-     "rank": 26,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 26,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.7,
-    "debt": -2.2,
-    "hist": true,
-    "inj": "News",
-    "news": "Fantasy football Week 13 PPR cheat sheet: Cam Ward earns playoff push trust, Emmett Johnson loses his luster",
-    "tags": [],
-    "low": true,
-    "score": 43.9,
-    "why": [
-     "WAS has allowed 1.0 QB TD in 11 games (26th most); 1.0 all last season.",
-     "12% red-zone role, 10.5% TD rate, 3.5 touches a game.",
-     "4.0 TDs in 11 games, scored in 3 (2.0 in 17 last season).",
-     "Low total: TEN projected for 20 pts (O/U 43.5, 3.5-pt underdog).",
-     "Injury news: Fantasy football Week 13 PPR cheat sheet: Cam Ward earns playoff push trust, Emmett Johnson loses his luster",
-     "Kalshi 72\u00a2 vs model 23%."
     ]
    },
    {
@@ -14557,9 +13934,9 @@
     "prop": {
      "pr": "Receptions",
      "ln": 2,
-     "p": 0.763,
-     "ask": 80,
-     "sc": 46.6
+     "p": 0.768,
+     "ask": 81,
+     "sc": 46.5
     },
     "tags": [
      "Elite red zone role"
@@ -14706,73 +14083,6 @@
      "35% red-zone role, 6% target share, 2.8% TD rate, 16.2 touches a game.",
      "5.0 TDs in 11 games, scored in 5 (5.0 in 9 last season).",
      "Low total: LAC projected for 18 pts (O/U 41.5, 6-pt underdog)."
-    ]
-   },
-   {
-    "key": "bryce young",
-    "pl": "Bryce Young",
-    "tm": "CAR",
-    "opp": "MIN",
-    "pos": "QB",
-    "role": "QB",
-    "g": "CARMIN",
-    "gl": "CAR @ MIN",
-    "dy": "Sun",
-    "id": "9228",
-    "lam": 0.07,
-    "pm": 0.066,
-    "p": 0.435,
-    "q": 80.5,
-    "ask": 82,
-    "tk": "KXNFLPASSTDSPROT-26DEC06CARMIN-CARBYOUNG9-1",
-    "ev": "KXNFLPASSTDSPROT-26DEC06CARMIN",
-    "tds": 1.0,
-    "n": 11,
-    "games_td": 1,
-    "ptd": 2.0,
-    "pn": 16,
-    "rz": 6,
-    "tdsh": 4,
-    "ts": null,
-    "tdr": 7.1,
-    "tpg": 1.3,
-    "pts": 18.8,
-    "sp": 7.0,
-    "tot": 44.5,
-    "d": {
-     "td": 1.0,
-     "n": 11,
-     "rank": 23,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 32,
-     "leak": false,
-     "recent": [
-      0,
-      1.0
-     ]
-    },
-    "dfac": 0.7,
-    "debt": 0.0,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 150,
-     "p": 0.843,
-     "ask": 89,
-     "sc": 60.8
-    },
-    "tags": [],
-    "low": true,
-    "score": 26.8,
-    "why": [
-     "MIN has allowed 1.0 QB TD in 11 games (23rd most); 1.0 all last season.",
-     "6% red-zone role, 7.1% TD rate, 1.3 touches a game.",
-     "1.0 TD in 11 games, scored in 1 (2.0 in 16 last season).",
-     "Low total: CAR projected for 19 pts (O/U 44.5, 7-pt underdog).",
-     "Kalshi 80\u00a2 vs model 7%."
     ]
    },
    {
@@ -14973,133 +14283,6 @@
      "CIN projected for 25 pts (O/U 42.5, favored by 7).",
      "Due: 2.6 TD debt (his role says he should have scored more).",
      "Injury news: Chase Brown - Fantasy Football Fallers, Bust Candidates for Week 13 (2026)? - NFL News"
-    ]
-   },
-   {
-    "key": "jj mccarthy",
-    "pl": "J.J. McCarthy",
-    "tm": "NYG",
-    "opp": "SF",
-    "pos": "QB",
-    "role": "QB",
-    "g": "SFNYG",
-    "gl": "SF @ NYG",
-    "dy": "Sun",
-    "id": "11565",
-    "lam": 0.1,
-    "pm": 0.092,
-    "p": 0.409,
-    "q": 72.5,
-    "ask": 74,
-    "tk": "KXNFLPASSTDSPROT-26DEC06SFNYG-NYGJMCCARTHY9-1",
-    "ev": "KXNFLPASSTDSPROT-26DEC06SFNYG",
-    "tds": 0,
-    "n": 7,
-    "games_td": 0,
-    "ptd": 4.0,
-    "pn": 10,
-    "rz": 2,
-    "tdsh": 5,
-    "ts": null,
-    "tdr": 0.0,
-    "tpg": 3.6,
-    "pts": 20.0,
-    "sp": 6.5,
-    "tot": 46.5,
-    "d": {
-     "td": 2.0,
-     "n": 11,
-     "rank": 21,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 28,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.79,
-    "debt": 0.6,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 150,
-     "p": 0.796,
-     "ask": 85,
-     "sc": 53.1
-    },
-    "tags": [],
-    "low": true,
-    "score": 31.8,
-    "why": [
-     "SF has allowed 2.0 QB TDs in 11 games (21st most); 1.0 all last season.",
-     "2% red-zone role, 3.6 touches a game.",
-     "No TDs yet in 7 games (4.0 in 10 last season).",
-     "Low total: NYG projected for 20 pts (O/U 46.5, 6.5-pt underdog).",
-     "Kalshi 72\u00a2 vs model 9%."
-    ]
-   },
-   {
-    "key": "spencer rattler",
-    "pl": "Spencer Rattler",
-    "tm": "NO",
-    "opp": "GB",
-    "pos": "QB",
-    "role": "QB",
-    "g": "GBNO",
-    "gl": "GB @ NO",
-    "dy": "Sun",
-    "id": "11562",
-    "lam": 0.01,
-    "pm": 0.008,
-    "p": 0.377,
-    "q": 74.5,
-    "ask": 76,
-    "tk": "KXNFLPASSTDSPROT-26DEC06GBNO-NOSRATTLER2-1",
-    "ev": "KXNFLPASSTDSPROT-26DEC06GBNO",
-    "tds": 0,
-    "n": 1,
-    "games_td": 0,
-    "ptd": 0,
-    "pn": 9,
-    "rz": 0,
-    "tdsh": 0,
-    "ts": null,
-    "tdr": null,
-    "tpg": 0.0,
-    "pts": 19.0,
-    "sp": 5.5,
-    "tot": 43.5,
-    "d": {
-     "td": 0,
-     "n": 11,
-     "rank": 29,
-     "nteams": 32,
-     "ltd": 2.0,
-     "lrank": 21,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.7,
-    "debt": 0.0,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "tags": [],
-    "low": true,
-    "score": 16.4,
-    "why": [
-     "GB has allowed 0 QB TDs in 11 games (29th most); 2.0 all last season.",
-     "0% red-zone role.",
-     "No TDs yet in 1 games (0 in 9 last season).",
-     "Low total: NO projected for 19 pts (O/U 43.5, 5.5-pt underdog).",
-     "Kalshi 74\u00a2 vs model 1%."
     ]
    },
    {
@@ -15352,9 +14535,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 20,
-     "p": 0.832,
-     "ask": 88,
-     "sc": 72.6
+     "p": 0.809,
+     "ask": 83,
+     "sc": 73.0
     },
     "tags": [
      "Soft TD defense",
@@ -15882,9 +15065,9 @@
     "prop": {
      "pr": "Rushing Yards",
      "ln": 40,
-     "p": 0.761,
-     "ask": 84,
-     "sc": 14.8
+     "p": 0.748,
+     "ask": 85,
+     "sc": 14.7
     },
     "tags": [
      "High volume",
@@ -16301,9 +15484,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
-     "p": 0.746,
+     "p": 0.763,
      "ask": 79,
-     "sc": 66.7
+     "sc": 67.0
     },
     "tags": [
      "Soft TD defense",
@@ -16441,9 +15624,9 @@
     "prop": {
      "pr": "Receptions",
      "ln": 2,
-     "p": 0.8,
-     "ask": 90,
-     "sc": 47.4
+     "p": 0.808,
+     "ask": 92,
+     "sc": 47.3
     },
     "tags": [
      "High volume",
@@ -16646,8 +15829,8 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
-     "p": 0.767,
-     "ask": 82,
+     "p": 0.762,
+     "ask": 81,
      "sc": 49.8
     },
     "tags": [
@@ -16717,9 +15900,9 @@
     "prop": {
      "pr": "Rushing Yards",
      "ln": 15,
-     "p": 0.714,
+     "p": 0.741,
      "ask": 78,
-     "sc": 35.4
+     "sc": 35.7
     },
     "tags": [
      "Soft TD defense",
@@ -16930,8 +16113,8 @@
     "prop": {
      "pr": "Rushing Yards",
      "ln": 15,
-     "p": 0.742,
-     "ask": 80,
+     "p": 0.738,
+     "ask": 79,
      "sc": 27.4
     },
     "tags": [
@@ -17071,9 +16254,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 40,
-     "p": 0.81,
+     "p": 0.813,
      "ask": 88,
-     "sc": 50.3
+     "sc": 50.4
     },
     "tags": [
      "RZ share top-10",
@@ -17144,8 +16327,8 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 40,
-     "p": 0.758,
-     "ask": 79,
+     "p": 0.74,
+     "ask": 77,
      "sc": 53.6
     },
     "tags": [
@@ -17162,6 +16345,76 @@
      "3.0 TDs in 11 games, scored in 3 (2.0 in 4 last season).",
      "Low total: NYG projected for 20 pts (O/U 46.5, 6.5-pt underdog).",
      "Injury news: Giants injury updates on Malik Nabers, Abdul Carter are worrying for Week 13"
+    ]
+   },
+   {
+    "key": "bo nix",
+    "pl": "Bo Nix",
+    "tm": "DEN",
+    "opp": "MIA",
+    "pos": "QB",
+    "role": "QB",
+    "g": "MIADEN",
+    "gl": "MIA @ DEN",
+    "dy": "Sun",
+    "id": "11563",
+    "lam": 0.34,
+    "pm": 0.288,
+    "p": 0.288,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 2.0,
+    "n": 11,
+    "games_td": 2,
+    "ptd": 5.0,
+    "pn": 17,
+    "rz": 11,
+    "tdsh": 10,
+    "ts": null,
+    "tdr": 4.5,
+    "tpg": 4.0,
+    "pts": 26.5,
+    "sp": -16.5,
+    "tot": 36.5,
+    "d": {
+     "td": 2.0,
+     "n": 11,
+     "rank": 19,
+     "nteams": 32,
+     "ltd": 4.0,
+     "lrank": 13,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 1.05,
+    "debt": -0.3,
+    "hist": true,
+    "inj": "News",
+    "news": "Broncos Predicted to Land 6-Foot-7 Matchup Nightmare for Bo Nix",
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 150,
+     "p": 0.721,
+     "ask": 82,
+     "sc": 33.6
+    },
+    "tags": [
+     "Shootout script",
+     "Favored"
+    ],
+    "low": false,
+    "score": 60.9,
+    "why": [
+     "MIA has allowed 2.0 QB TDs in 11 games (19th most); 4.0 all last season.",
+     "11% red-zone role, 4.5% TD rate, 4 touches a game.",
+     "2.0 TDs in 11 games, scored in 2 (5.0 in 17 last season).",
+     "DEN projected for 26 pts (O/U 36.5, favored by 16.5).",
+     "Injury news: Broncos Predicted to Land 6-Foot-7 Matchup Nightmare for Bo Nix"
     ]
    },
    {
@@ -17291,9 +16544,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 25,
-     "p": 0.768,
-     "ask": 88,
-     "sc": 34.8
+     "p": 0.763,
+     "ask": 87,
+     "sc": 34.9
     },
     "tags": [
      "RZ share top-10",
@@ -17556,8 +16809,15 @@
     "dfac": 0.9,
     "debt": 1.7,
     "hist": true,
-    "inj": "Questionable",
+    "inj": "News",
     "news": "Week 13 Fantasy Football FLEX Rankings: DJ Moore, Ollie Gordon II, Rome Odunze & Tyler Allgeier",
+    "prop": {
+     "pr": "Receptions",
+     "ln": 2,
+     "p": 0.706,
+     "ask": 79,
+     "sc": 20.2
+    },
     "tags": [
      "Elite red zone role",
      "High volume",
@@ -17829,8 +17089,8 @@
     "prop": {
      "pr": "Rushing Yards",
      "ln": 15,
-     "p": 0.741,
-     "ask": 91,
+     "p": 0.735,
+     "ask": 90,
      "sc": 14.5
     },
     "tags": [
@@ -17845,6 +17105,75 @@
      "Low total: PIT projected for 18 pts (O/U 37.5, 2.5-pt underdog).",
      "Due: 1.7 TD debt (his role says he should have scored more).",
      "Injury news: Rico Dowdle - Fantasy Football Risers, Breakouts for Week 13 (2026) - NFL News"
+    ]
+   },
+   {
+    "key": "trevor lawrence",
+    "pl": "Trevor Lawrence",
+    "tm": "JAX",
+    "opp": "CHI",
+    "pos": "QB",
+    "role": "QB",
+    "g": "JAXCHI",
+    "gl": "JAX @ CHI",
+    "dy": "Sun",
+    "id": "7523",
+    "lam": 0.31,
+    "pm": 0.265,
+    "p": 0.265,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 1.0,
+    "n": 11,
+    "games_td": 1,
+    "ptd": 9.0,
+    "pn": 17,
+    "rz": 3,
+    "tdsh": 9,
+    "ts": null,
+    "tdr": 3.3,
+    "tpg": 2.7,
+    "pts": 20.8,
+    "sp": 3.0,
+    "tot": 44.5,
+    "d": {
+     "td": 3.0,
+     "n": 11,
+     "rank": 6,
+     "nteams": 32,
+     "ltd": 5.0,
+     "lrank": 10,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 1.28,
+    "debt": -0.1,
+    "hist": true,
+    "inj": "News",
+    "news": "Fantasy Football Roundtable Week 13: Cam Ward or Trevor Lawrence",
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 175,
+     "p": 0.728,
+     "ask": 77,
+     "sc": 62.0
+    },
+    "tags": [
+     "Soft TD defense"
+    ],
+    "low": true,
+    "score": 44.9,
+    "why": [
+     "CHI has allowed 3.0 QB TDs in 11 games (6th most); 5.0 all last season (10th most).",
+     "3% red-zone role, 3.3% TD rate, 2.7 touches a game.",
+     "1.0 TD in 11 games, scored in 1 (9.0 in 17 last season).",
+     "Low total: JAX projected for 21 pts (O/U 44.5, 3-pt underdog).",
+     "Injury news: Fantasy Football Roundtable Week 13: Cam Ward or Trevor Lawrence"
     ]
    },
    {
@@ -17899,9 +17228,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 15,
-     "p": 0.843,
-     "ask": 88,
-     "sc": 73.5
+     "p": 0.842,
+     "ask": 87,
+     "sc": 73.6
     },
     "tags": [
      "RZ share top-10",
@@ -18109,6 +17438,77 @@
     ]
    },
    {
+    "key": "jayden daniels",
+    "pl": "Jayden Daniels",
+    "tm": "WAS",
+    "opp": "TEN",
+    "pos": "QB",
+    "role": "QB",
+    "g": "WASTEN",
+    "gl": "WAS @ TEN",
+    "dy": "Sun",
+    "id": "11566",
+    "lam": 0.3,
+    "pm": 0.257,
+    "p": 0.257,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 2.0,
+    "n": 9,
+    "games_td": 1,
+    "ptd": 2.0,
+    "pn": 7,
+    "rz": 10,
+    "tdsh": 7,
+    "ts": null,
+    "tdr": 3.8,
+    "tpg": 5.9,
+    "pts": 23.5,
+    "sp": -3.5,
+    "tot": 43.5,
+    "d": {
+     "td": 5.0,
+     "n": 11,
+     "rank": 1,
+     "nteams": 32,
+     "ltd": 3.0,
+     "lrank": 19,
+     "leak": true,
+     "recent": [
+      1.0,
+      1.0
+     ]
+    },
+    "dfac": 1.42,
+    "debt": -0.4,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 150,
+     "p": 0.732,
+     "ask": 75,
+     "sc": 70.6
+    },
+    "tags": [
+     "Soft TD defense",
+     "Active leak",
+     "Favored"
+    ],
+    "low": false,
+    "score": 56.8,
+    "why": [
+     "TEN has allowed 5.0 QB TDs in 11 games, the most in the league; 3.0 all last season.",
+     "Active leak: gave up a QB TD in each of its last 2 games.",
+     "10% red-zone role, 3.8% TD rate, 5.9 touches a game.",
+     "2.0 TDs in 9 games, scored in 1 (2.0 in 7 last season).",
+     "WAS projected for 24 pts (O/U 43.5, favored by 3.5)."
+    ]
+   },
+   {
     "key": "jaylen waddle",
     "pl": "Jaylen Waddle",
     "tm": "DEN",
@@ -18160,9 +17560,9 @@
     "prop": {
      "pr": "Receptions",
      "ln": 2,
-     "p": 0.756,
-     "ask": 86,
-     "sc": 47.0
+     "p": 0.751,
+     "ask": 85,
+     "sc": 47.1
     },
     "tags": [
      "Active leak",
@@ -18422,8 +17822,8 @@
     "prop": {
      "pr": "Rushing Yards",
      "ln": 20,
-     "p": 0.728,
-     "ask": 88,
+     "p": 0.701,
+     "ask": 83,
      "sc": 5.7
     },
     "tags": [
@@ -18491,9 +17891,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 30,
-     "p": 0.762,
-     "ask": 85,
-     "sc": 46.3
+     "p": 0.753,
+     "ask": 83,
+     "sc": 46.5
     },
     "tags": [
      "High volume"
@@ -18837,6 +18237,66 @@
     ]
    },
    {
+    "key": "cam ward",
+    "pl": "Cam Ward",
+    "tm": "TEN",
+    "opp": "WAS",
+    "pos": "QB",
+    "role": "QB",
+    "g": "WASTEN",
+    "gl": "WAS @ TEN",
+    "dy": "Sun",
+    "id": "12522",
+    "lam": 0.26,
+    "pm": 0.227,
+    "p": 0.227,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 4.0,
+    "n": 11,
+    "games_td": 3,
+    "ptd": 2.0,
+    "pn": 17,
+    "rz": 12,
+    "tdsh": 15,
+    "ts": null,
+    "tdr": 10.5,
+    "tpg": 3.5,
+    "pts": 20.0,
+    "sp": 3.5,
+    "tot": 43.5,
+    "d": {
+     "td": 1.0,
+     "n": 11,
+     "rank": 26,
+     "nteams": 32,
+     "ltd": 1.0,
+     "lrank": 26,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 0.7,
+    "debt": -2.2,
+    "hist": true,
+    "inj": "News",
+    "news": "Fantasy football Week 13 PPR cheat sheet: Cam Ward earns playoff push trust, Emmett Johnson loses his luster",
+    "tags": [],
+    "low": true,
+    "score": 43.9,
+    "why": [
+     "WAS has allowed 1.0 QB TD in 11 games (26th most); 1.0 all last season.",
+     "12% red-zone role, 10.5% TD rate, 3.5 touches a game.",
+     "4.0 TDs in 11 games, scored in 3 (2.0 in 17 last season).",
+     "Low total: TEN projected for 20 pts (O/U 43.5, 3.5-pt underdog).",
+     "Injury news: Fantasy football Week 13 PPR cheat sheet: Cam Ward earns playoff push trust, Emmett Johnson loses his luster"
+    ]
+   },
+   {
     "key": "mike gesicki",
     "pl": "Mike Gesicki",
     "tm": "CIN",
@@ -18884,14 +18344,7 @@
     "debt": -4.0,
     "hist": true,
     "inj": "News",
-    "news": "Week 13 fantasy football TE start-sit features Freiermuth, Gesicki, Henry, Okonkwo",
-    "prop": {
-     "pr": "Receiving Yards",
-     "ln": 10,
-     "p": 0.702,
-     "ask": 77,
-     "sc": 30.9
-    },
+    "news": "Jake Ferguson or Mike Gesicki or Tucker Kraft: Who Should I Start in Week 13? Fantasy Football",
     "tags": [
      "Soft TD defense",
      "Active leak",
@@ -18905,7 +18358,7 @@
      "8% red-zone role, 9% target share, 16.7% TD rate, 3.3 touches a game.",
      "6.0 TDs in 11 games, scored in 6 (2.0 in 13 last season).",
      "CIN projected for 25 pts (O/U 42.5, favored by 7).",
-     "Injury news: Week 13 fantasy football TE start-sit features Freiermuth, Gesicki, Henry, Okonkwo"
+     "Injury news: Jake Ferguson or Mike Gesicki or Tucker Kraft: Who Should I Start in Week 13? Fantasy Football"
     ]
    },
    {
@@ -19154,9 +18607,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 25,
-     "p": 0.861,
-     "ask": 92,
-     "sc": 53.0
+     "p": 0.824,
+     "ask": 90,
+     "sc": 52.7
     },
     "tags": [
      "High volume",
@@ -19233,6 +18686,77 @@
      "1.0 TD in 11 games, scored in 1 (6.0 in 17 last season).",
      "DET projected for 30 pts (O/U 54.5, favored by 5.5).",
      "Due: 1 TD debt (his role says he should have scored more)."
+    ]
+   },
+   {
+    "key": "caleb williams",
+    "pl": "Caleb Williams",
+    "tm": "CHI",
+    "opp": "JAX",
+    "pos": "QB",
+    "role": "QB",
+    "g": "JAXCHI",
+    "gl": "JAX @ CHI",
+    "dy": "Sun",
+    "id": "11560",
+    "lam": 0.24,
+    "pm": 0.21,
+    "p": 0.21,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 2.0,
+    "n": 8,
+    "games_td": 1,
+    "ptd": 3.0,
+    "pn": 17,
+    "rz": 7,
+    "tdsh": 6,
+    "ts": null,
+    "tdr": 5.3,
+    "tpg": 4.8,
+    "pts": 23.8,
+    "sp": -3.0,
+    "tot": 44.5,
+    "d": {
+     "td": 3.0,
+     "n": 11,
+     "rank": 7,
+     "nteams": 32,
+     "ltd": 5.0,
+     "lrank": 7,
+     "leak": true,
+     "recent": [
+      1.0,
+      1.0
+     ]
+    },
+    "dfac": 1.28,
+    "debt": -0.4,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 150,
+     "p": 0.851,
+     "ask": 89,
+     "sc": 64.8
+    },
+    "tags": [
+     "Soft TD defense",
+     "Active leak",
+     "Favored"
+    ],
+    "low": false,
+    "score": 52.9,
+    "why": [
+     "JAX has allowed 3.0 QB TDs in 11 games (7th most); 5.0 all last season (7th most).",
+     "Active leak: gave up a QB TD in each of its last 2 games.",
+     "7% red-zone role, 5.3% TD rate, 4.8 touches a game.",
+     "2.0 TDs in 8 games, scored in 1 (3.0 in 17 last season).",
+     "CHI projected for 24 pts (O/U 44.5, favored by 3)."
     ]
    },
    {
@@ -19878,9 +19402,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 15,
-     "p": 0.805,
-     "ask": 89,
-     "sc": 47.4
+     "p": 0.807,
+     "ask": 88,
+     "sc": 47.5
     },
     "tags": [
      "Favored"
@@ -20007,8 +19531,8 @@
     "prop": {
      "pr": "Receptions",
      "ln": 2,
-     "p": 0.866,
-     "ask": 91,
+     "p": 0.861,
+     "ask": 90,
      "sc": 53.3
     },
     "tags": [],
@@ -20139,9 +19663,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
-     "p": 0.759,
-     "ask": 84,
-     "sc": 41.8
+     "p": 0.761,
+     "ask": 83,
+     "sc": 41.9
     },
     "tags": [
      "Favored"
@@ -21454,8 +20978,8 @@
     "dfac": 1.05,
     "debt": -1.4,
     "hist": true,
-    "inj": "News",
-    "news": "Brian Thomas Jr. or Camden Brown: Who Should I Draft? Fantasy Football (2026)",
+    "inj": null,
+    "news": null,
     "tags": [],
     "low": true,
     "score": 43.1,
@@ -21463,8 +20987,7 @@
      "CHI has allowed 8.0 WR TDs in 11 games (24th most); 22.0 all last season (3rd most).",
      "5% red-zone role, 10% target share, 9.7% TD rate, 2.8 touches a game.",
      "3.0 TDs in 11 games, scored in 3 (3.0 in 14 last season).",
-     "Low total: JAX projected for 21 pts (O/U 44.5, 3-pt underdog).",
-     "Injury news: Brian Thomas Jr. or Camden Brown: Who Should I Draft? Fantasy Football (2026)"
+     "Low total: JAX projected for 21 pts (O/U 44.5, 3-pt underdog)."
     ]
    },
    {
@@ -21652,6 +21175,13 @@
     "hist": true,
     "inj": "News",
     "news": "Irvin Charles or Ryan Flournoy: Who Should I Start in Week 13? Fantasy Football",
+    "prop": {
+     "pr": "Receiving Yards",
+     "ln": 10,
+     "p": 0.706,
+     "ask": 75,
+     "sc": 43.1
+    },
     "tags": [
      "Shootout script"
     ],
@@ -21844,9 +21374,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
-     "p": 0.712,
-     "ask": 77,
-     "sc": 53.0
+     "p": 0.708,
+     "ask": 76,
+     "sc": 53.1
     },
     "tags": [
      "Soft TD defense",
@@ -22057,6 +21587,72 @@
      "4% red-zone role, 8% target share, 6.9% TD rate, 4.1 touches a game.",
      "2.0 TDs in 7 games, scored in 2 (1.0 in 15 last season).",
      "DEN projected for 26 pts (O/U 36.5, favored by 16.5)."
+    ]
+   },
+   {
+    "key": "patrick mahomes",
+    "pl": "Patrick Mahomes",
+    "tm": "KC",
+    "opp": "LAR",
+    "pos": "QB",
+    "role": "QB",
+    "g": "KCLAR",
+    "gl": "KC @ LAR (Thu)",
+    "dy": "Thu",
+    "id": "4046",
+    "lam": 0.15,
+    "pm": 0.138,
+    "p": 0.138,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 1.0,
+    "n": 11,
+    "games_td": 1,
+    "ptd": 5.0,
+    "pn": 14,
+    "rz": 6,
+    "tdsh": 7,
+    "ts": null,
+    "tdr": 3.6,
+    "tpg": 2.5,
+    "pts": 22.5,
+    "sp": -1.5,
+    "tot": 43.5,
+    "d": {
+     "td": 2.0,
+     "n": 11,
+     "rank": 18,
+     "nteams": 32,
+     "ltd": 1.0,
+     "lrank": 31,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 0.79,
+    "debt": 0.1,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 175,
+     "p": 0.801,
+     "ask": 85,
+     "sc": 33.9
+    },
+    "tags": [],
+    "low": false,
+    "score": 38.1,
+    "why": [
+     "LAR has allowed 2.0 QB TDs in 11 games (18th most); 1.0 all last season.",
+     "6% red-zone role, 3.6% TD rate, 2.5 touches a game.",
+     "1.0 TD in 11 games, scored in 1 (5.0 in 14 last season).",
+     "KC projected for 22 pts (O/U 43.5, favored by 1.5)."
     ]
    },
    {
@@ -22383,6 +21979,75 @@
      "WAS projected for 24 pts (O/U 43.5, favored by 3.5).",
      "Due: 1.1 TD debt (his role says he should have scored more).",
      "Injury news: Week 13 fantasy football TE start-sit features Freiermuth, Gesicki, Henry, Okonkwo"
+    ]
+   },
+   {
+    "key": "joe burrow",
+    "pl": "Joe Burrow",
+    "tm": "CIN",
+    "opp": "CLE",
+    "pos": "QB",
+    "role": "QB",
+    "g": "CINCLE",
+    "gl": "CIN @ CLE",
+    "dy": "Sun",
+    "id": "6770",
+    "lam": 0.14,
+    "pm": 0.134,
+    "p": 0.134,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 4.0,
+    "n": 11,
+    "games_td": 4,
+    "ptd": 0,
+    "pn": 8,
+    "rz": 13,
+    "tdsh": 7,
+    "ts": null,
+    "tdr": 11.8,
+    "tpg": 3.1,
+    "pts": 24.8,
+    "sp": -7.0,
+    "tot": 42.5,
+    "d": {
+     "td": 0,
+     "n": 11,
+     "rank": 28,
+     "nteams": 32,
+     "ltd": 1.0,
+     "lrank": 30,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 0.7,
+    "debt": -2.0,
+    "hist": true,
+    "inj": "News",
+    "news": "Bengals news: Joe Burrow injury update is huge for Browns clash",
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 200,
+     "p": 0.733,
+     "ask": 82,
+     "sc": 29.4
+    },
+    "tags": [
+     "Favored"
+    ],
+    "low": false,
+    "score": 44.7,
+    "why": [
+     "CLE has allowed 0 QB TDs in 11 games (28th most); 1.0 all last season.",
+     "13% red-zone role, 11.8% TD rate, 3.1 touches a game.",
+     "4.0 TDs in 11 games, scored in 4 (0 in 8 last season).",
+     "CIN projected for 25 pts (O/U 42.5, favored by 7).",
+     "Injury news: Bengals news: Joe Burrow injury update is huge for Browns clash"
     ]
    },
    {
@@ -23323,6 +22988,67 @@
     ]
    },
    {
+    "key": "baker mayfield",
+    "pl": "Baker Mayfield",
+    "tm": "TB",
+    "opp": "LAC",
+    "pos": "QB",
+    "role": "QB",
+    "g": "LACTB",
+    "gl": "LAC @ TB",
+    "dy": "Sun",
+    "id": "4892",
+    "lam": 0.12,
+    "pm": 0.112,
+    "p": 0.112,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 1.0,
+    "n": 8,
+    "games_td": 1,
+    "ptd": 1.0,
+    "pn": 17,
+    "rz": 6,
+    "tdsh": 4,
+    "ts": null,
+    "tdr": 4.0,
+    "tpg": 3.1,
+    "pts": 23.8,
+    "sp": -6.0,
+    "tot": 41.5,
+    "d": {
+     "td": 2.0,
+     "n": 11,
+     "rank": 17,
+     "nteams": 32,
+     "ltd": 4.0,
+     "lrank": 11,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 1.05,
+    "debt": 0.1,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "tags": [
+     "Favored"
+    ],
+    "low": false,
+    "score": 43.0,
+    "why": [
+     "LAC has allowed 2.0 QB TDs in 11 games (17th most); 4.0 all last season.",
+     "6% red-zone role, 4% TD rate, 3.1 touches a game.",
+     "1.0 TD in 8 games, scored in 1 (1.0 in 17 last season).",
+     "TB projected for 24 pts (O/U 41.5, favored by 6)."
+    ]
+   },
+   {
     "key": "sione vaki",
     "pl": "Sione Vaki",
     "tm": "DET",
@@ -24125,9 +23851,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
-     "p": 0.712,
-     "ask": 80,
-     "sc": 29.7
+     "p": 0.716,
+     "ask": 81,
+     "sc": 29.6
     },
     "tags": [
      "Favored",
@@ -24196,9 +23922,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 15,
-     "p": 0.8,
-     "ask": 84,
-     "sc": 60.6
+     "p": 0.796,
+     "ask": 83,
+     "sc": 60.7
     },
     "tags": [
      "Active leak"
@@ -24276,6 +24002,72 @@
      "Low total: LAC projected for 18 pts (O/U 41.5, 6-pt underdog).",
      "Due: 1.7 TD debt (his role says he should have scored more).",
      "Injury: listed questionable."
+    ]
+   },
+   {
+    "key": "jj mccarthy",
+    "pl": "J.J. McCarthy",
+    "tm": "NYG",
+    "opp": "SF",
+    "pos": "QB",
+    "role": "QB",
+    "g": "SFNYG",
+    "gl": "SF @ NYG",
+    "dy": "Sun",
+    "id": "11565",
+    "lam": 0.1,
+    "pm": 0.092,
+    "p": 0.092,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 0,
+    "n": 7,
+    "games_td": 0,
+    "ptd": 4.0,
+    "pn": 10,
+    "rz": 2,
+    "tdsh": 5,
+    "ts": null,
+    "tdr": 0.0,
+    "tpg": 3.6,
+    "pts": 20.0,
+    "sp": 6.5,
+    "tot": 46.5,
+    "d": {
+     "td": 2.0,
+     "n": 11,
+     "rank": 21,
+     "nteams": 32,
+     "ltd": 1.0,
+     "lrank": 28,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 0.79,
+    "debt": 0.6,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 150,
+     "p": 0.796,
+     "ask": 85,
+     "sc": 53.1
+    },
+    "tags": [],
+    "low": true,
+    "score": 31.8,
+    "why": [
+     "SF has allowed 2.0 QB TDs in 11 games (21st most); 1.0 all last season.",
+     "2% red-zone role, 3.6 touches a game.",
+     "No TDs yet in 7 games (4.0 in 10 last season).",
+     "Low total: NYG projected for 20 pts (O/U 46.5, 6.5-pt underdog)."
     ]
    },
    {
@@ -24513,8 +24305,8 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
-     "p": 0.752,
-     "ask": 78,
+     "p": 0.756,
+     "ask": 79,
      "sc": 42.8
     },
     "tags": [
@@ -24894,9 +24686,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
-     "p": 0.848,
+     "p": 0.851,
      "ask": 88,
-     "sc": 58.3
+     "sc": 58.4
     },
     "tags": [],
     "low": false,
@@ -27223,7 +27015,7 @@
    11,
    12
   ],
-  "generated": "2026-12-03T15:00:34-08:00",
+  "generated": "2026-12-03T15:30:36-08:00",
   "league_source": "Sleeper box-score totals (PFR was unavailable)",
   "notes": [
    "Some markets weren't open when this was pulled. HOU @ PIT: no priced receptions markets yet. LAC @ TB: no priced passing markets yet. DAL @ SEA (Mon): no priced receptions markets yet."
@@ -27248,8 +27040,8 @@
   "ctx_sources": {
    "lines": "14 games",
    "weather": "9 outdoor games",
-   "injuries": "210 players listed",
-   "news": "19 players in headlines",
+   "injuries": "209 players listed",
+   "news": "17 players in headlines",
    "google_news": "0 role-cut, 111 injury headlines; QB hurt: CIN, LAC, MIN, PIT, SF",
    "sleeper_trending": "37 board players trending",
    "reddit": "unavailable"
