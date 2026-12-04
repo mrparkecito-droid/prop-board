@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:01:14+00:00",
+ "generated": "2026-12-04T18:31:16+00:00",
  "games": {
   "DETATL": {
    "home": "ATL",
@@ -31,13 +31,6 @@
    "espn_wx": {
     "desc": "Rain",
     "temp": 50
-   },
-   "wx": {
-    "wind": 6,
-    "gust": 21,
-    "pop": 99,
-    "rain": 2.7,
-    "temp": 49
    }
   },
   "CINCLE": {
@@ -54,13 +47,6 @@
    "espn_wx": {
     "desc": "Rain",
     "temp": 59
-   },
-   "wx": {
-    "wind": 18,
-    "gust": 45,
-    "pop": 97,
-    "rain": 4.1,
-    "temp": 57
    }
   },
   "WASTEN": {
@@ -77,13 +63,6 @@
    "espn_wx": {
     "desc": "Cloudy",
     "temp": 68
-   },
-   "wx": {
-    "wind": 15,
-    "gust": 42,
-    "pop": 94,
-    "rain": 3.7,
-    "temp": 71
    }
   },
   "GBNO": {
@@ -116,13 +95,6 @@
    "espn_wx": {
     "desc": "Intermittent clouds",
     "temp": 45
-   },
-   "wx": {
-    "wind": 11,
-    "gust": 21,
-    "pop": 9,
-    "rain": 0.0,
-    "temp": 49
    }
   },
   "LACTB": {
@@ -139,13 +111,6 @@
    "espn_wx": {
     "desc": "Partly sunny",
     "temp": 84
-   },
-   "wx": {
-    "wind": 9,
-    "gust": 13,
-    "pop": 1,
-    "rain": 0.0,
-    "temp": 85
    }
   },
   "MIADEN": {
@@ -161,13 +126,6 @@
    "total": 36.5,
    "espn_wx": {
     "desc": "Flurries",
-    "temp": 33
-   },
-   "wx": {
-    "wind": 4,
-    "gust": 7,
-    "pop": 32,
-    "rain": 0.1,
     "temp": 33
    }
   },
@@ -217,13 +175,6 @@
    "espn_wx": {
     "desc": "Intermittent clouds",
     "temp": 42
-   },
-   "wx": {
-    "wind": 5,
-    "gust": 14,
-    "pop": 0,
-    "rain": 0.0,
-    "temp": 39
    }
   },
   "HOUPIT": {
@@ -240,13 +191,6 @@
    "espn_wx": {
     "desc": "Rain",
     "temp": 55
-   },
-   "wx": {
-    "wind": 13,
-    "gust": 39,
-    "pop": 95,
-    "rain": 13.9,
-    "temp": 60
    }
   },
   "DALSEA": {
@@ -263,18 +207,16 @@
    "espn_wx": {
     "desc": "Intermittent clouds",
     "temp": 49
-   },
-   "wx": {
-    "wind": 9,
-    "gust": 19,
-    "pop": 18,
-    "rain": 0.0,
-    "temp": 48
    }
   }
  },
  "inj": {
   "ARI": [
+   {
+    "name": "Bam Knight",
+    "pos": "RB",
+    "status": "Out"
+   },
    {
     "name": "Carson Beck",
     "pos": "QB",
@@ -294,11 +236,6 @@
     "name": "Zaven Collins",
     "pos": "LB",
     "status": "Questionable"
-   },
-   {
-    "name": "Bam Knight",
-    "pos": "RB",
-    "status": "Out"
    },
    {
     "name": "Eku Leota",
@@ -394,13 +331,13 @@
   ],
   "CAR": [
    {
-    "name": "Rasheed Walker",
-    "pos": "OT",
+    "name": "Feleipe Franks",
+    "pos": "TE",
     "status": "Questionable"
    },
    {
-    "name": "Jaelan Phillips",
-    "pos": "LB",
+    "name": "Rasheed Walker",
+    "pos": "OT",
     "status": "Questionable"
    },
    {
@@ -450,6 +387,16 @@
   ],
   "CLE": [
    {
+    "name": "Malachi Corley",
+    "pos": "WR",
+    "status": "Out"
+   },
+   {
+    "name": "Derek Barnett",
+    "pos": "DE",
+    "status": "Out"
+   },
+   {
     "name": "Harold Fannin Jr.",
     "pos": "TE",
     "status": "Questionable"
@@ -475,11 +422,6 @@
     "status": "Questionable"
    },
    {
-    "name": "Malachi Corley",
-    "pos": "WR",
-    "status": "Questionable"
-   },
-   {
     "name": "Elgton Jenkins",
     "pos": "C",
     "status": "Questionable"
@@ -487,11 +429,6 @@
    {
     "name": "Austin Barber",
     "pos": "OT",
-    "status": "Questionable"
-   },
-   {
-    "name": "Derek Barnett",
-    "pos": "DE",
     "status": "Questionable"
    }
   ],
@@ -571,6 +508,11 @@
   ],
   "GB": [
    {
+    "name": "Christian Watson",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
     "name": "Jonnu Smith",
     "pos": "TE",
     "status": "Questionable"
@@ -592,11 +534,6 @@
    },
    {
     "name": "Matthew Golden",
-    "pos": "WR",
-    "status": "Questionable"
-   },
-   {
-    "name": "Christian Watson",
     "pos": "WR",
     "status": "Questionable"
    },
@@ -1004,12 +941,12 @@
   ],
   "MIN": [
    {
-    "name": "Myles Price",
+    "name": "Jordan Addison",
     "pos": "WR",
     "status": "Questionable"
    },
    {
-    "name": "Jordan Addison",
+    "name": "Myles Price",
     "pos": "WR",
     "status": "Questionable"
    },
@@ -1031,9 +968,14 @@
   ],
   "NE": [
    {
+    "name": "Christian Barmore",
+    "pos": "DT",
+    "status": "Out"
+   },
+   {
     "name": "Carlton Davis III",
     "pos": "CB",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "name": "Mack Hollins",
@@ -1048,11 +990,6 @@
    {
     "name": "Christian Elliss",
     "pos": "LB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Christian Barmore",
-    "pos": "DT",
     "status": "Questionable"
    },
    {
@@ -1241,12 +1178,12 @@
   ],
   "PIT": [
    {
-    "name": "DK Metcalf",
+    "name": "Michael Pittman Jr.",
     "pos": "WR",
     "status": "Questionable"
    },
    {
-    "name": "Michael Pittman Jr.",
+    "name": "DK Metcalf",
     "pos": "WR",
     "status": "Questionable"
    },
@@ -1394,6 +1331,16 @@
   ],
   "TEN": [
    {
+    "name": "Dan Moore Jr.",
+    "pos": "OT",
+    "status": "Out"
+   },
+   {
+    "name": "Chandler Zavala",
+    "pos": "G",
+    "status": "Out"
+   },
+   {
     "name": "Chimere Dike",
     "pos": "WR",
     "status": "Out"
@@ -1409,30 +1356,20 @@
     "status": "Questionable"
    },
    {
-    "name": "Dan Moore Jr.",
-    "pos": "OT",
-    "status": "Questionable"
-   },
-   {
     "name": "Terrell Burgess",
     "pos": "S",
-    "status": "Questionable"
-   },
-   {
-    "name": "Chandler Zavala",
-    "pos": "G",
     "status": "Questionable"
    }
   ],
   "WAS": [
    {
-    "name": "Amik Robertson",
-    "pos": "CB",
+    "name": "Ale Kaho",
+    "pos": "LB",
     "status": "Out"
    },
    {
-    "name": "Ale Kaho",
-    "pos": "LB",
+    "name": "Amik Robertson",
+    "pos": "CB",
     "status": "Out"
    },
    {
@@ -1491,160 +1428,160 @@
  "trend": {
   "sean tucker": {
    "rank": 1,
-   "adds": 1247868
+   "adds": 1257687
   },
   "sam roush": {
    "rank": 2,
-   "adds": 709751
+   "adds": 711970
   },
   "aj barner": {
    "rank": 4,
-   "adds": 430638
+   "adds": 432438
   },
   "malachi fields": {
    "rank": 5,
-   "adds": 416925
+   "adds": 419795
   },
   "konata mumpfield": {
    "rank": 8,
-   "adds": 308601
-  },
-  "spencer rattler": {
-   "rank": 11,
-   "adds": 277216
+   "adds": 308934
   },
   "kyle pitts": {
+   "rank": 11,
+   "adds": 278530
+  },
+  "spencer rattler": {
    "rank": 12,
-   "adds": 277200
+   "adds": 278168
   },
   "joe milton": {
    "rank": 13,
-   "adds": 267332
+   "adds": 268760
   },
   "treylon burks": {
    "rank": 14,
-   "adds": 256760
+   "adds": 259413
   },
   "cooper kupp": {
    "rank": 15,
-   "adds": 253002
+   "adds": 254100
   },
   "shedeur sanders": {
    "rank": 16,
-   "adds": 236000
+   "adds": 236912
   },
   "jerry jeudy": {
    "rank": 17,
-   "adds": 235485
+   "adds": 236583
   },
   "devaughn vele": {
    "rank": 18,
-   "adds": 220052
+   "adds": 222257
   },
   "jacory croskey merritt": {
    "rank": 20,
-   "adds": 207063
+   "adds": 207954
   },
   "sam darnold": {
    "rank": 21,
-   "adds": 203205
+   "adds": 204042
   },
   "tyler higbee": {
    "rank": 23,
-   "adds": 179838
+   "adds": 179955
   },
   "rj harvey": {
    "rank": 25,
-   "adds": 175716
+   "adds": 176720
   },
   "simi fehoko": {
    "rank": 26,
-   "adds": 164688
+   "adds": 166584
   },
   "jordan addison": {
    "rank": 27,
-   "adds": 164421
+   "adds": 165744
   },
   "tank bigsby": {
    "rank": 28,
-   "adds": 158291
+   "adds": 159488
   },
   "kedon slovis": {
    "rank": 29,
-   "adds": 146042
+   "adds": 147330
   },
   "tyler allgeier": {
    "rank": 30,
-   "adds": 143430
+   "adds": 143950
   },
   "josh cameron": {
    "rank": 31,
-   "adds": 135562
+   "adds": 136540
   },
   "samaje perine": {
    "rank": 32,
-   "adds": 131032
+   "adds": 131796
   },
   "dylan sampson": {
    "rank": 34,
-   "adds": 127795
-  },
-  "jadarian price": {
-   "rank": 36,
-   "adds": 107919
+   "adds": 128765
   },
   "pat bryant": {
+   "rank": 36,
+   "adds": 109000
+  },
+  "jadarian price": {
    "rank": 37,
-   "adds": 107648
-  },
-  "austin ekeler": {
-   "rank": 39,
-   "adds": 101380
-  },
-  "michael penix": {
-   "rank": 42,
-   "adds": 87627
+   "adds": 108243
   },
   "devin singletary": {
+   "rank": 38,
+   "adds": 104364
+  },
+  "austin ekeler": {
+   "rank": 40,
+   "adds": 101900
+  },
+  "michael penix": {
    "rank": 43,
-   "adds": 87111
+   "adds": 88017
   },
   "evan hull": {
    "rank": 44,
-   "adds": 85904
+   "adds": 86667
   },
   "makai lemon": {
    "rank": 45,
-   "adds": 83272
+   "adds": 83708
   },
   "romeo doubs": {
    "rank": 46,
-   "adds": 82488
+   "adds": 83136
   },
   "khalil shakir": {
    "rank": 47,
-   "adds": 80046
+   "adds": 80775
   },
   "tank dell": {
    "rank": 48,
-   "adds": 79312
+   "adds": 80416
   },
   "jordan mason": {
    "rank": 49,
-   "adds": 78110
+   "adds": 78435
   },
   "chris rodriguez": {
    "rank": 50,
-   "adds": 76599
+   "adds": 76950
   }
  },
  "buzz": {},
  "sources": {
   "lines": "13 games",
-  "weather": "9 outdoor games",
+  "weather": "0 outdoor games",
   "injuries": "225 players listed",
   "news": "6 players in headlines",
-  "google_news": "3 role-cut, 105 injury headlines; QB hurt: ARI, ATL, CIN, CLE, LAC, LAR, MIN, SEA, SF",
+  "google_news": "3 role-cut, 106 injury headlines; QB hurt: ARI, ATL, CIN, CLE, LAC, LAR, MIN, SEA, SF",
   "sleeper_trending": "37 board players trending",
   "reddit": "unavailable"
  },
@@ -2186,6 +2123,14 @@
    "inj": true,
    "worst": "Anthony Tyusiii or Javonte Williams: Who Should I Start in Week 13? Fantasy Football"
   },
+  "tylan wallace": {
+   "h": [
+    "Chris Bell or Tylan Wallace: Who Should I Start in Week 13? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Chris Bell or Tylan Wallace: Who Should I Start in Week 13? Fantasy Football"
+  },
   "dohnte meyers": {
    "h": [
     "Dohnte Meyers or KaVontae Turpin: Who Should I Start in Week 13?",
@@ -2521,6 +2466,24 @@
    "cut": false,
    "inj": true,
    "worst": "Calvin Ridley or Christian Kirk or Darnell Mooney or Rashid Shaheed: Who Should I Start in Week 13? Fantasy Football"
+  },
+  "calvin ridley": {
+   "h": [
+    "Should the Titans Keep Calvin Ridley at a $29.75 Million Cap Hit in 2027?"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Should the Titans Keep Calvin Ridley at a $29.75 Million Cap Hit in 2027?"
+  },
+  "elic ayomanor": {
+   "h": [
+    "Who Should I Start for Week 13? George Pickens, Jordyn Tyson, Austin Ekeler, Romeo Doubs, Jadarian Price, Bhayshul Tuten, Elic Ayomanor, RJ Harvey, MarShawn Lloyd",
+    "Should I Trade (PPR) Brian Thomas Jr. for Elic Ayomanor (2026)?",
+    "Cam Ward threads a perfect 1-yard TD pass to Elic Ayomanor in the red zone, trimming the Jaguars' lead in Week 12. His first TD pass of the day comes after a rushing score earlier. Is the Ward-Ayomanor duo Tennessee's bright fu..."
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Who Should I Start for Week 13? George Pickens, Jordyn Tyson, Austin Ekeler, Romeo Doubs, Jadarian Price, Bhayshul Tuten, Elic Ayomanor, RJ Harvey, MarShawn Lloyd"
   },
   "chig okonkwo": {
    "h": [
