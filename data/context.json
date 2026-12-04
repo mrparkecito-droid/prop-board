@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T00:01:14+00:00",
+ "generated": "2026-12-04T00:31:20+00:00",
  "games": {
   "KCLAR": {
    "home": "LAR",
@@ -11,10 +11,10 @@
     "KC": -1.5,
     "LAR": 1.5
    },
-   "total": 43.5,
+   "total": 42.5,
    "espn_wx": {
     "desc": "Cloudy",
-    "temp": 60
+    "temp": 65
    }
   },
   "DETATL": {
@@ -50,7 +50,7 @@
    },
    "wx": {
     "wind": 10,
-    "gust": 9,
+    "gust": 25,
     "pop": 100,
     "rain": 1.8,
     "temp": 48
@@ -73,7 +73,7 @@
    },
    "wx": {
     "wind": 20,
-    "gust": 36,
+    "gust": 45,
     "pop": 94,
     "rain": 5.3,
     "temp": 57
@@ -96,7 +96,7 @@
    },
    "wx": {
     "wind": 15,
-    "gust": 42,
+    "gust": 50,
     "pop": 99,
     "rain": 8.9,
     "temp": 70
@@ -135,7 +135,7 @@
    },
    "wx": {
     "wind": 11,
-    "gust": 16,
+    "gust": 17,
     "pop": 7,
     "rain": 0.0,
     "temp": 50
@@ -181,7 +181,7 @@
    },
    "wx": {
     "wind": 10,
-    "gust": 12,
+    "gust": 11,
     "pop": 46,
     "rain": 0.0,
     "temp": 38
@@ -236,7 +236,7 @@
    },
    "wx": {
     "wind": 5,
-    "gust": 14,
+    "gust": 13,
     "pop": 0,
     "rain": 0.0,
     "temp": 38
@@ -259,7 +259,7 @@
    },
    "wx": {
     "wind": 13,
-    "gust": 37,
+    "gust": 39,
     "pop": 97,
     "rain": 18.7,
     "temp": 62
@@ -282,7 +282,7 @@
    },
    "wx": {
     "wind": 4,
-    "gust": 6,
+    "gust": 8,
     "pop": 8,
     "rain": 0.0,
     "temp": 46
@@ -291,6 +291,11 @@
  },
  "inj": {
   "ARI": [
+   {
+    "name": "Harrison Wallace III",
+    "pos": "WR",
+    "status": "Questionable"
+   },
    {
     "name": "Max Melton",
     "pos": "CB",
@@ -310,11 +315,6 @@
     "name": "Carson Beck",
     "pos": "QB",
     "status": "Doubtful"
-   },
-   {
-    "name": "Harrison Wallace III",
-    "pos": "WR",
-    "status": "Questionable"
    },
    {
     "name": "Eku Leota",
@@ -780,8 +780,18 @@
     "status": "Out"
    },
    {
+    "name": "Harrison Butker",
+    "pos": "PK",
+    "status": "Out"
+   },
+   {
     "name": "Peter Woods",
     "pos": "DT",
+    "status": "Out"
+   },
+   {
+    "name": "Garrett Nussmeier",
+    "pos": "QB",
     "status": "Out"
    },
    {
@@ -839,6 +849,16 @@
   ],
   "LAC": [
    {
+    "name": "David Njoku",
+    "pos": "TE",
+    "status": "Questionable"
+   },
+   {
+    "name": "Kimani Vidal",
+    "pos": "RB",
+    "status": "Doubtful"
+   },
+   {
     "name": "Tre' Harris",
     "pos": "WR",
     "status": "Questionable"
@@ -884,18 +904,8 @@
     "status": "Questionable"
    },
    {
-    "name": "Kimani Vidal",
-    "pos": "RB",
-    "status": "Doubtful"
-   },
-   {
     "name": "Keaton Mitchell",
     "pos": "RB",
-    "status": "Questionable"
-   },
-   {
-    "name": "David Njoku",
-    "pos": "TE",
     "status": "Questionable"
    },
    {
@@ -906,8 +916,28 @@
   ],
   "LAR": [
    {
+    "name": "Ty Simpson",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
     "name": "Coleman Shelton",
     "pos": "C",
+    "status": "Out"
+   },
+   {
+    "name": "Desjuan Johnson",
+    "pos": "DE",
+    "status": "Out"
+   },
+   {
+    "name": "Larrell Murchison",
+    "pos": "DE",
+    "status": "Out"
+   },
+   {
+    "name": "Darryl Peterson III",
+    "pos": "LB",
     "status": "Out"
    }
   ],
@@ -1007,6 +1037,11 @@
   ],
   "NE": [
    {
+    "name": "Mack Hollins",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
     "name": "Jared Wilson",
     "pos": "C",
     "status": "Questionable"
@@ -1024,11 +1059,6 @@
    {
     "name": "Christian Barmore",
     "pos": "DT",
-    "status": "Questionable"
-   },
-   {
-    "name": "Mack Hollins",
-    "pos": "WR",
     "status": "Questionable"
    },
    {
@@ -1301,6 +1331,11 @@
   ],
   "SEA": [
    {
+    "name": "Jadarian Price",
+    "pos": "RB",
+    "status": "Questionable"
+   },
+   {
     "name": "Leonard Williams",
     "pos": "DT",
     "status": "Questionable"
@@ -1328,11 +1363,6 @@
    {
     "name": "DeMarcus Lawrence",
     "pos": "LB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Jadarian Price",
-    "pos": "RB",
     "status": "Questionable"
    },
    {
@@ -1434,6 +1464,10 @@
   ]
  },
  "news": {
+  "sam darnold": {
+   "h": "Seahawks' Drew Lock might need surgery, likely done for season",
+   "t": "2026-12-03T23:45:14Z"
+  },
   "ceedee lamb": {
    "h": "Jaxon Smith-Njigba and CeeDee Lamb headline pivotal Cowboys-Seahawks matchup on Monday night",
    "t": "2026-12-03T23:05:33Z"
@@ -1444,7 +1478,7 @@
   },
   "kirk cousins": {
    "h": "QB Kyler Murray understands Vikings' decision to bring back Kirk Cousins",
-   "t": "2026-12-03T22:58:12Z"
+   "t": "2026-12-03T23:27:49Z"
   },
   "bryce young": {
    "h": "Bryce Young and the surging Panthers face their biggest challenge yet, with the Vikings on the road",
@@ -1473,6 +1507,10 @@
   "cam ward": {
    "h": "Fantasy football buzz: Cam Ward, CeeDee Lamb and the top 10 stats to know",
    "t": "2026-12-03T18:40:39Z"
+  },
+  "omarion hampton": {
+   "h": "Mike Clay outlines the pros and cons of Omarion Hampton in Week 13",
+   "t": "2026-12-03T16:15:07Z"
   },
   "spencer rattler": {
    "h": "With Tyler Shough out, pressure mounts for coach Kellen Moore, Saints",
@@ -1505,169 +1543,165 @@
   "carnell tate": {
    "h": "Titans no-huddle offense seems to be working for Tennessee",
    "t": "2026-12-03T11:00:02Z"
-  },
-  "travis kelce": {
-   "h": "Taylor Swift talks Travis Kelce, wedding photos, first date in new interview",
-   "t": "2026-12-03T02:01:16Z"
   }
  },
  "trend": {
   "sam roush": {
    "rank": 1,
-   "adds": 1961120
+   "adds": 1994496
   },
   "spencer rattler": {
    "rank": 2,
-   "adds": 1055648
+   "adds": 1068808
   },
   "malachi fields": {
    "rank": 3,
-   "adds": 1026010
+   "adds": 1040465
   },
   "sean tucker": {
    "rank": 4,
-   "adds": 828198
+   "adds": 894573
   },
   "chimere dike": {
    "rank": 6,
-   "adds": 747153
+   "adds": 761535
   },
   "shedeur sanders": {
    "rank": 7,
-   "adds": 635952
+   "adds": 646808
   },
   "joe milton": {
    "rank": 8,
-   "adds": 607504
+   "adds": 620864
   },
   "aj barner": {
    "rank": 9,
-   "adds": 577776
+   "adds": 604692
   },
   "konata mumpfield": {
    "rank": 10,
-   "adds": 547092
+   "adds": 567801
   },
   "jerry jeudy": {
-   "rank": 11,
-   "adds": 518283
+   "rank": 12,
+   "adds": 523458
   },
   "kyle pitts": {
    "rank": 14,
-   "adds": 437584
+   "adds": 453894
   },
   "sam darnold": {
    "rank": 15,
-   "adds": 402129
+   "adds": 411357
   },
   "treylon burks": {
    "rank": 16,
-   "adds": 379708
-  },
-  "cooper kupp": {
-   "rank": 17,
-   "adds": 350688
+   "adds": 390187
   },
   "jacory croskey merritt": {
    "rank": 18,
-   "adds": 348957
+   "adds": 360522
+  },
+  "cooper kupp": {
+   "rank": 19,
+   "adds": 359526
   },
   "devaughn vele": {
    "rank": 20,
-   "adds": 298032
+   "adds": 305865
   },
   "jordan addison": {
    "rank": 21,
-   "adds": 276516
+   "adds": 280818
   },
   "will shipley": {
    "rank": 22,
-   "adds": 268838
+   "adds": 270416
   },
   "josh cameron": {
    "rank": 23,
-   "adds": 264834
+   "adds": 268946
   },
   "simi fehoko": {
    "rank": 24,
-   "adds": 260144
+   "adds": 265520
   },
   "tyler allgeier": {
    "rank": 25,
-   "adds": 226955
+   "adds": 233225
   },
   "makai lemon": {
-   "rank": 28,
-   "adds": 203076
+   "rank": 30,
+   "adds": 205420
   },
   "samaje perine": {
    "rank": 31,
-   "adds": 188128
-  },
-  "tank bigsby": {
-   "rank": 32,
-   "adds": 180348
-  },
-  "romeo doubs": {
-   "rank": 34,
-   "adds": 169376
+   "adds": 195136
   },
   "tyler higbee": {
-   "rank": 35,
-   "adds": 167436
+   "rank": 33,
+   "adds": 185436
   },
-  "jadarian price": {
-   "rank": 36,
-   "adds": 157608
+  "tank bigsby": {
+   "rank": 34,
+   "adds": 183750
+  },
+  "romeo doubs": {
+   "rank": 35,
+   "adds": 171656
   },
   "austin ekeler": {
+   "rank": 36,
+   "adds": 162588
+  },
+  "jadarian price": {
    "rank": 37,
-   "adds": 157056
+   "adds": 161361
   },
   "dylan sampson": {
-   "rank": 39,
-   "adds": 150105
+   "rank": 38,
+   "adds": 157530
   },
   "tyrone tracy": {
    "rank": 40,
-   "adds": 146718
+   "adds": 148548
   },
   "andrei iosivas": {
    "rank": 41,
-   "adds": 142542
+   "adds": 144243
   },
   "rj harvey": {
-   "rank": 43,
-   "adds": 132616
+   "rank": 42,
+   "adds": 140448
   },
   "pat bryant": {
-   "rank": 44,
-   "adds": 129080
+   "rank": 45,
+   "adds": 133136
   },
   "kedon slovis": {
    "rank": 46,
-   "adds": 127350
+   "adds": 132560
   },
   "michael penix": {
    "rank": 47,
-   "adds": 120081
-  },
-  "marvin harrison": {
-   "rank": 48,
-   "adds": 118544
+   "adds": 124980
   },
   "jordan mason": {
+   "rank": 49,
+   "adds": 119550
+  },
+  "marvin harrison": {
    "rank": 50,
-   "adds": 115595
+   "adds": 119168
   }
  },
  "buzz": {},
  "sources": {
   "lines": "14 games",
   "weather": "9 outdoor games",
-  "injuries": "216 players listed",
-  "news": "19 players in headlines",
-  "google_news": "0 role-cut, 109 injury headlines; QB hurt: CHI, CLE, LAC, MIN, NO, PIT, SF",
+  "injuries": "222 players listed",
+  "news": "20 players in headlines",
+  "google_news": "0 role-cut, 111 injury headlines; QB hurt: CHI, CLE, LAC, MIN, NO, PIT, SF",
   "sleeper_trending": "37 board players trending",
   "reddit": "unavailable"
  },
@@ -1761,6 +1795,16 @@
    "cut": false,
    "inj": true,
    "worst": "Fantasy Football Roundtable Week 13: Cam Ward or Trevor Lawrence"
+  },
+  "baker mayfield": {
+   "h": [
+    "Baker Mayfield falls well short of preseason expectations",
+    "NFL Fans Call Baker Mayfield's Bucs Situation 'Cleveland 2.0' as Emily Mayfield Takes Issue With Fans",
+    "\u2018It\u2019s Never Been Darker for Baker Mayfield,\u2019 \u2018A Real QB\u2019 \u2014 NFL Fans React to Bryce Young Downplaying Poor Field Conditions in Bucs-Panthers Game"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Baker Mayfield falls well short of preseason expectations"
   },
   "jj mccarthy": {
    "h": [
@@ -2022,15 +2066,15 @@
    "inj": true,
    "worst": "D'Andre Swift - Fantasy Football Risers, Breakouts for Week 13 (2026) - NFL News"
   },
-  "baker mayfield": {
+  "omarion hampton": {
    "h": [
-    "Baker Mayfield falls well short of preseason expectations",
-    "NFL Fans Call Baker Mayfield's Bucs Situation 'Cleveland 2.0' as Emily Mayfield Takes Issue With Fans",
-    "\u2018It\u2019s Never Been Darker for Baker Mayfield,\u2019 \u2018A Real QB\u2019 \u2014 NFL Fans React to Bryce Young Downplaying Poor Field Conditions in Bucs-Panthers Game"
+    "Omarion Hampton Week 13 Outlook - Chargers at Buccaneers",
+    "Fantasy Football Roundtable Week 13: Blake Corum or Omarion Hampton",
+    "Omarion Hampton - Fantasy Football Risers, Breakouts for Week 13 (2026) - NFL News"
    ],
    "cut": false,
-   "inj": false,
-   "worst": "Baker Mayfield falls well short of preseason expectations"
+   "inj": true,
+   "worst": "Fantasy Football Roundtable Week 13: Blake Corum or Omarion Hampton"
   },
   "bucky irving": {
    "h": [
@@ -2097,16 +2141,6 @@
     "Ollie Gordon II Upgrades to full practice Thursday",
     "Week 13 Fantasy Football FLEX Rankings: DJ Moore, Ollie Gordon II, Rome Odunze & Tyler Allgeier",
     "Ollie Gordon II Week 13 Outlook - Dolphins at Broncos"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Week 13 Fantasy Football FLEX Rankings: DJ Moore, Ollie Gordon II, Rome Odunze & Tyler Allgeier"
-  },
-  "tyler allgeier": {
-   "h": [
-    "Week 13 Fantasy Football FLEX Rankings: DJ Moore, Ollie Gordon II, Rome Odunze & Tyler Allgeier",
-    "Tyler Allgeier Week 13 Outlook - Eagles at Cardinals",
-    "Tyler Allgeier Makes His Case for Cardinals' Lead Back Role After 21-Carry Game"
    ],
    "cut": false,
    "inj": true,
@@ -2357,12 +2391,12 @@
   "mike gesicki": {
    "h": [
     "Who Should I Start for Week 13? Colby Parkinson, Kyle Pitts Sr., Sam Roush, T.J. Hockenson, Evan Engram, Mike Gesicki, Harold Fannin Jr., Juwan Johnson, Brevyn Spann-Ford",
-    "Should I Trade (Half PPR) Dalton Kincaid for Mike Gesicki (2026)?",
-    "Jake Ferguson or Mike Gesicki or Tucker Kraft: Who Should I Start in Week 13? Fantasy Football"
+    "Mike Gesicki Week 13 Outlook - Bengals at Browns",
+    "Should I Trade (Half PPR) Dalton Kincaid for Mike Gesicki (2026)?"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Jake Ferguson or Mike Gesicki or Tucker Kraft: Who Should I Start in Week 13? Fantasy Football"
+   "worst": "Week 13 fantasy football TE start-sit features Freiermuth, Gesicki, Henry, Okonkwo"
   },
   "jamarr chase": {
    "h": [
@@ -2493,12 +2527,13 @@
   },
   "brian thomas": {
    "h": [
-    "Who Should I Start for Week 13? Devaughn Vele, Tony Pollard, Stefon Diggs, Keenan Allen, Tank Dell, Brian Thomas Jr., Emeka Egbuka, Luther Burden III, Jordan Mason",
-    "Ted Hurst III or Brian Thomas Jr. | Who Should I Start? - Week 13"
+    "Should I Trade (PPR) Brian Thomas Jr. for Kaleb Johnson (2026)?",
+    "Should I Trade (PPR) Brian Thomas Jr. for Elic Ayomanor (2026)?",
+    "Should I Trade (Half PPR) Brian Thomas Jr. for Bryce Lance (2026)?"
    ],
    "cut": false,
-   "inj": false,
-   "worst": "Who Should I Start for Week 13? Devaughn Vele, Tony Pollard, Stefon Diggs, Keenan Allen, Tank Dell, Brian Thomas Jr., Emeka Egbuka, Luther Burden III, Jordan Mason"
+   "inj": true,
+   "worst": "Brian Thomas Jr. or Camden Brown: Who Should I Draft? Fantasy Football (2026)"
   },
   "josh cameron": {
    "h": [
@@ -2549,6 +2584,26 @@
    "cut": false,
    "inj": true,
    "worst": "Bears WR Luther Burden is off to a good start, but team needs more from him as injuries pile up - Chicago Sun-Times"
+  },
+  "ladd mcconkey": {
+   "h": [
+    "Week 13 Fantasy Football Wide Receiver Start \u2018Em, Sit \u2018Em: Emeka Egbuka vs. Ladd McConkey",
+    "Ladd McConkey - Fantasy Football Risers, Breakouts for Week 13 (2026) - NFL News",
+    "Who Should I Start for Fantasy Football Week 13? Deebo Samuel Sr., Ladd McConkey, Rhamondre Stevenson, Chase Brown, Drake London, DeVonta Smith, David Montgomery, Khalil Shakir"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Week 13 Fantasy Football Wide Receiver Start \u2018Em, Sit \u2018Em: Emeka Egbuka vs. Ladd McConkey"
+  },
+  "quentin johnston": {
+   "h": [
+    "Should I Trade (Half PPR) Cade Otton for Quentin Johnston (2026)?",
+    "Should I Trade (PPR) Cade Otton for Quentin Johnston (2026)?",
+    "Calvin Ridley or Josh Downs or Quentin Johnston: Who Should I Start in Week 13? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Calvin Ridley or Josh Downs or Quentin Johnston: Who Should I Start in Week 13? Fantasy Football"
   },
   "cade otton": {
    "h": [
@@ -2767,12 +2822,11 @@
   },
   "simi fehoko": {
    "h": [
-    "Simi Fehoko or Xavier Smith: Who Should I Start in Week 13? Fantasy Football",
-    "Ameer Abdullah or Simi Fehoko: Who Should I Start in Week 13?"
+    "Should I Trade (Half PPR) Alec Pierce for Simi Fehoko (2026)?"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Simi Fehoko or Xavier Smith: Who Should I Start in Week 13? Fantasy Football"
+   "inj": false,
+   "worst": "Should I Trade (Half PPR) Alec Pierce for Simi Fehoko (2026)?"
   },
   "makai lemon": {
    "h": [
