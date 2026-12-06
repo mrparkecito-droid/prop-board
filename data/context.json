@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:01:10+00:00",
+ "generated": "2026-12-06T14:31:09+00:00",
  "games": {
   "DETATL": {
    "home": "ATL",
@@ -109,8 +109,8 @@
    "indoor": false,
    "neutral": false,
    "spread": {
-    "SF": -7.0,
-    "NYG": 7.0
+    "SF": -7.5,
+    "NYG": 7.5
    },
    "total": 47.5,
    "espn_wx": {
@@ -158,7 +158,7 @@
     "DEN": -17.5,
     "MIA": 17.5
    },
-   "total": 36.5,
+   "total": 37.5,
    "espn_wx": {
     "desc": "Snow",
     "temp": 35
@@ -1033,16 +1033,6 @@
   ],
   "PIT": [
    {
-    "name": "Jack Sawyer",
-    "pos": "LB",
-    "status": "Out"
-   },
-   {
-    "name": "Brandin Echols",
-    "pos": "CB",
-    "status": "Out"
-   },
-   {
     "name": "Michael Pittman Jr.",
     "pos": "WR",
     "status": "Questionable"
@@ -1051,9 +1041,24 @@
     "name": "Pat Freiermuth",
     "pos": "TE",
     "status": "Questionable"
+   },
+   {
+    "name": "Jack Sawyer",
+    "pos": "LB",
+    "status": "Out"
+   },
+   {
+    "name": "Brandin Echols",
+    "pos": "CB",
+    "status": "Out"
    }
   ],
   "SF": [
+   {
+    "name": "Mike Evans",
+    "pos": "WR",
+    "status": "Questionable"
+   },
    {
     "name": "Dominick Puni",
     "pos": "G",
@@ -1073,11 +1078,6 @@
     "name": "Deebo Samuel Sr.",
     "pos": "WR",
     "status": "Out"
-   },
-   {
-    "name": "Mike Evans",
-    "pos": "WR",
-    "status": "Questionable"
    }
   ],
   "SEA": [
@@ -1170,9 +1170,13 @@
   ]
  },
  "news": {
+  "michael penix": {
+   "h": "Falcons QB Michael Penix Jr. expected to start vs. Lions, sources say",
+   "t": "2026-12-06T12:37:16Z"
+  },
   "shedeur sanders": {
    "h": "Deshaun Watson set for March surgery after LCL repair, but QB's future in doubt",
-   "t": "2026-12-06T12:30:04Z"
+   "t": "2026-12-06T13:29:02Z"
   },
   "eli raridon": {
    "h": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
@@ -1186,11 +1190,11 @@
    "h": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
    "t": "2026-12-05T11:41:31Z"
   },
-  "jahmyr gibbs": {
+  "bijan robinson": {
    "h": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
    "t": "2026-12-05T11:00:08Z"
   },
-  "bijan robinson": {
+  "jahmyr gibbs": {
    "h": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
    "t": "2026-12-05T11:00:08Z"
   },
@@ -1202,10 +1206,6 @@
    "h": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
    "t": "2026-12-04T22:13:30Z"
   },
-  "michael penix": {
-   "h": "Falcons' Michael Penix getting MRI on back, iffy vs. Lions",
-   "t": "2026-12-04T20:23:35Z"
-  },
   "kedon slovis": {
    "h": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
    "t": "2026-12-04T18:55:12Z"
@@ -1214,179 +1214,171 @@
  "trend": {
   "devin singletary": {
    "rank": 1,
-   "adds": 2219751
+   "adds": 2249559
   },
   "emanuel wilson": {
    "rank": 2,
-   "adds": 893142
+   "adds": 913113
   },
   "sean tucker": {
    "rank": 3,
-   "adds": 478566
+   "adds": 483417
   },
   "treylon burks": {
    "rank": 4,
-   "adds": 263977
+   "adds": 267190
   },
   "aj barner": {
    "rank": 5,
-   "adds": 230202
+   "adds": 235560
   },
   "chris rodriguez": {
    "rank": 6,
-   "adds": 210753
+   "adds": 213930
   },
   "elic ayomanor": {
    "rank": 7,
-   "adds": 194596
+   "adds": 195932
   },
   "sam roush": {
    "rank": 8,
-   "adds": 186571
+   "adds": 189728
   },
   "malachi fields": {
    "rank": 9,
-   "adds": 176195
+   "adds": 177710
   },
   "devaughn vele": {
    "rank": 10,
-   "adds": 166229
+   "adds": 169253
   },
   "jerry jeudy": {
    "rank": 11,
-   "adds": 135513
+   "adds": 139707
   },
   "keenan allen": {
    "rank": 12,
-   "adds": 132476
+   "adds": 135824
   },
   "joe milton": {
    "rank": 13,
-   "adds": 128924
+   "adds": 131584
   },
   "simi fehoko": {
    "rank": 14,
-   "adds": 127904
+   "adds": 130248
   },
   "romeo doubs": {
    "rank": 15,
-   "adds": 125192
+   "adds": 128600
   },
   "jordan addison": {
    "rank": 16,
-   "adds": 123525
+   "adds": 125226
   },
   "pat bryant": {
    "rank": 17,
-   "adds": 117728
+   "adds": 121048
   },
   "ameer abdullah": {
    "rank": 18,
-   "adds": 117720
+   "adds": 120612
   },
   "cooper kupp": {
    "rank": 19,
-   "adds": 109464
+   "adds": 115236
   },
   "kyle pitts": {
    "rank": 21,
-   "adds": 107394
+   "adds": 109585
   },
   "gunnar helm": {
    "rank": 22,
-   "adds": 91756
+   "adds": 93870
   },
   "shedeur sanders": {
    "rank": 24,
-   "adds": 89424
-  },
-  "tank bigsby": {
-   "rank": 25,
-   "adds": 88032
+   "adds": 90760
   },
   "nate boerkircher": {
-   "rank": 26,
-   "adds": 83764
+   "rank": 27,
+   "adds": 85964
   },
   "sam darnold": {
    "rank": 28,
-   "adds": 82113
+   "adds": 83658
   },
   "spencer rattler": {
    "rank": 30,
-   "adds": 74448
+   "adds": 75912
   },
   "rj harvey": {
    "rank": 31,
-   "adds": 71280
+   "adds": 72568
   },
   "austin ekeler": {
    "rank": 32,
-   "adds": 70136
+   "adds": 72052
   },
   "samaje perine": {
    "rank": 33,
-   "adds": 68808
+   "adds": 69988
   },
   "dylan sampson": {
    "rank": 34,
-   "adds": 65960
-  },
-  "josh cameron": {
-   "rank": 35,
-   "adds": 64054
+   "adds": 67065
   },
   "khalil shakir": {
+   "rank": 35,
+   "adds": 64962
+  },
+  "josh cameron": {
    "rank": 36,
-   "adds": 63657
+   "adds": 64818
   },
   "jacory croskey merritt": {
-   "rank": 37,
-   "adds": 58275
+   "rank": 38,
+   "adds": 59328
   },
   "jakobi meyers": {
    "rank": 40,
-   "adds": 54186
+   "adds": 55182
   },
   "tyler allgeier": {
    "rank": 41,
-   "adds": 51950
+   "adds": 52710
   },
   "zach ertz": {
    "rank": 42,
-   "adds": 50445
+   "adds": 52065
   },
   "keon coleman": {
    "rank": 43,
-   "adds": 50148
+   "adds": 51687
   },
   "gregory desrosiers": {
    "rank": 44,
-   "adds": 48984
+   "adds": 50224
   },
   "kedon slovis": {
    "rank": 45,
-   "adds": 48314
+   "adds": 49018
   },
   "chris godwin": {
    "rank": 46,
-   "adds": 47712
+   "adds": 48774
   },
   "darren waller": {
    "rank": 47,
-   "adds": 46116
+   "adds": 47601
   },
   "tank dell": {
    "rank": 48,
-   "adds": 44624
+   "adds": 45344
   },
   "ryan flournoy": {
    "rank": 49,
-   "adds": 40872
-  },
-  "bo nix": {
-   "rank": 50,
-   "adds": 39582
+   "adds": 41976
   }
  },
  "buzz": {},
@@ -1396,7 +1388,7 @@
   "injuries": "166 players listed",
   "news": "10 players in headlines",
   "google_news": "1 role-cut, 162 injury headlines; QB hurt: ATL, CAR, CHI, CIN, LAC, NE, SF, WAS",
-  "sleeper_trending": "44 board players trending",
+  "sleeper_trending": "42 board players trending",
   "reddit": "unavailable"
  },
  "gnews": {
