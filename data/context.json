@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:01:00+00:00",
+ "generated": "2026-12-06T17:31:05+00:00",
  "games": {
   "DETATL": {
    "home": "ATL",
@@ -30,12 +30,12 @@
    "total": 42.5,
    "espn_wx": {
     "desc": "Rain",
-    "temp": 52
+    "temp": 50
    },
    "wx": {
     "wind": 10,
     "gust": 24,
-    "pop": 98,
+    "pop": 95,
     "rain": 6.5,
     "temp": 49
    }
@@ -58,7 +58,7 @@
    "wx": {
     "wind": 15,
     "gust": 37,
-    "pop": 91,
+    "pop": 89,
     "rain": 1.5,
     "temp": 61
    }
@@ -76,12 +76,12 @@
    "total": 42.5,
    "espn_wx": {
     "desc": "Thunderstorms",
-    "temp": 71
+    "temp": 69
    },
    "wx": {
     "wind": 8,
     "gust": 28,
-    "pop": 77,
+    "pop": 69,
     "rain": 0.4,
     "temp": 71
    }
@@ -109,18 +109,18 @@
    "indoor": false,
    "neutral": false,
    "spread": {
-    "SF": -7.5,
-    "NYG": 7.5
+    "SF": -7.0,
+    "NYG": 7.0
    },
    "total": 47.5,
    "espn_wx": {
     "desc": "Intermittent clouds",
-    "temp": 48
+    "temp": 46
    },
    "wx": {
     "wind": 9,
     "gust": 21,
-    "pop": 2,
+    "pop": 1,
     "rain": 0.0,
     "temp": 46
    }
@@ -137,8 +137,8 @@
    },
    "total": 41.5,
    "espn_wx": {
-    "desc": "Mostly sunny",
-    "temp": 82
+    "desc": "Partly sunny",
+    "temp": 81
    },
    "wx": {
     "wind": 8,
@@ -267,7 +267,7 @@
    "wx": {
     "wind": 11,
     "gust": 29,
-    "pop": 19,
+    "pop": 40,
     "rain": 0.0,
     "temp": 48
    }
@@ -401,6 +401,11 @@
     "status": "Out"
    },
    {
+    "name": "Kyler Gordon",
+    "pos": "CB",
+    "status": "Out"
+   },
+   {
     "name": "Colston Loveland",
     "pos": "TE",
     "status": "Out"
@@ -418,11 +423,6 @@
    {
     "name": "Keyshaun Elliott",
     "pos": "LB",
-    "status": "Out"
-   },
-   {
-    "name": "Kyler Gordon",
-    "pos": "CB",
     "status": "Out"
    }
   ],
@@ -460,17 +460,12 @@
   ],
   "CLE": [
    {
-    "name": "Malachi Corley",
-    "pos": "WR",
-    "status": "Out"
-   },
-   {
     "name": "Taylen Green",
     "pos": "QB",
     "status": "Out"
    },
    {
-    "name": "Jimmy Horn Jr.",
+    "name": "Malachi Corley",
     "pos": "WR",
     "status": "Out"
    },
@@ -492,6 +487,11 @@
    {
     "name": "Parker Brailsford",
     "pos": "C",
+    "status": "Out"
+   },
+   {
+    "name": "Jimmy Horn Jr.",
+    "pos": "WR",
     "status": "Out"
    }
   ],
@@ -536,6 +536,11 @@
   ],
   "DET": [
    {
+    "name": "Derrick Moore",
+    "pos": "DE",
+    "status": "Out"
+   },
+   {
     "name": "Nick Whiteside",
     "pos": "CB",
     "status": "Out"
@@ -546,17 +551,17 @@
     "status": "Out"
    },
    {
-    "name": "Derrick Moore",
-    "pos": "DE",
-    "status": "Out"
-   },
-   {
     "name": "Keith Abney II",
     "pos": "CB",
     "status": "Out"
    }
   ],
   "GB": [
+   {
+    "name": "MarShawn Lloyd",
+    "pos": "RB",
+    "status": "Out"
+   },
    {
     "name": "Kevin Zeitler",
     "pos": "G",
@@ -575,11 +580,6 @@
    {
     "name": "Donovan Jennings",
     "pos": "G",
-    "status": "Out"
-   },
-   {
-    "name": "MarShawn Lloyd",
-    "pos": "RB",
     "status": "Out"
    },
    {
@@ -654,6 +654,11 @@
   ],
   "JAX": [
    {
+    "name": "Kaevon Merriweather",
+    "pos": "S",
+    "status": "Out"
+   },
+   {
     "name": "Albert Regis",
     "pos": "DT",
     "status": "Out"
@@ -675,11 +680,6 @@
    },
    {
     "name": "Jalen Huskey",
-    "pos": "S",
-    "status": "Out"
-   },
-   {
-    "name": "Kaevon Merriweather",
     "pos": "S",
     "status": "Out"
    },
@@ -770,6 +770,11 @@
   ],
   "LAC": [
    {
+    "name": "Jake Browning",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
     "name": "Logan Taylor",
     "pos": "G",
     "status": "Out"
@@ -797,11 +802,6 @@
    {
     "name": "Daiyan Henley",
     "pos": "LB",
-    "status": "Out"
-   },
-   {
-    "name": "Jake Browning",
-    "pos": "QB",
     "status": "Out"
    }
   ],
@@ -997,6 +997,16 @@
   ],
   "NYG": [
    {
+    "name": "Abdul Carter",
+    "pos": "LB",
+    "status": "Out"
+   },
+   {
+    "name": "Theo Johnson",
+    "pos": "TE",
+    "status": "Out"
+   },
+   {
     "name": "Cam Skattebo",
     "pos": "RB",
     "status": "Out"
@@ -1007,11 +1017,6 @@
     "status": "Out"
    },
    {
-    "name": "Theo Johnson",
-    "pos": "TE",
-    "status": "Out"
-   },
-   {
     "name": "Francis Mauigoa",
     "pos": "OT",
     "status": "Out"
@@ -1019,11 +1024,6 @@
    {
     "name": "J.C. Davis",
     "pos": "OT",
-    "status": "Out"
-   },
-   {
-    "name": "Abdul Carter",
-    "pos": "LB",
     "status": "Out"
    }
   ],
@@ -1134,13 +1134,13 @@
   ],
   "TB": [
    {
-    "name": "Antoine Winfield Jr.",
-    "pos": "S",
+    "name": "Easton Stick",
+    "pos": "QB",
     "status": "Out"
    },
    {
-    "name": "Easton Stick",
-    "pos": "QB",
+    "name": "Antoine Winfield Jr.",
+    "pos": "S",
     "status": "Out"
    },
    {
@@ -1198,6 +1198,16 @@
   ],
   "WAS": [
    {
+    "name": "Athan Kaliakmanis",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
+    "name": "Robert Henry Jr.",
+    "pos": "RB",
+    "status": "Out"
+   },
+   {
     "name": "Antonio Williams",
     "pos": "WR",
     "status": "Out"
@@ -1213,11 +1223,6 @@
     "status": "Out"
    },
    {
-    "name": "Athan Kaliakmanis",
-    "pos": "QB",
-    "status": "Out"
-   },
-   {
     "name": "Luke McCaffrey",
     "pos": "WR",
     "status": "Out"
@@ -1226,20 +1231,14 @@
     "name": "Esa Pole",
     "pos": "OT",
     "status": "Out"
-   },
-   {
-    "name": "Robert Henry Jr.",
-    "pos": "RB",
-    "status": "Out"
-   },
-   {
-    "name": "Lucas Patrick",
-    "pos": "G",
-    "status": "Questionable"
    }
   ]
  },
  "news": {
+  "rome odunze": {
+   "h": "NFL Week 13 arrivals: Rome Odunze leads pregame fashion",
+   "t": "2026-12-06T16:51:55Z"
+  },
   "michael penix": {
    "h": "Falcons QB Michael Penix Jr. expected to start vs. Lions, sources say",
    "t": "2026-12-06T16:33:01Z"
@@ -1255,6 +1254,10 @@
   "brock purdy": {
    "h": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
    "t": "2026-12-06T01:29:16Z"
+  },
+  "justin herbert": {
+   "h": "Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+   "t": "2026-12-06T16:35:18Z"
   },
   "chuba hubbard": {
    "h": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
@@ -1280,180 +1283,180 @@
  "trend": {
   "devin singletary": {
    "rank": 1,
-   "adds": 2500686
+   "adds": 2613276
   },
   "emanuel wilson": {
    "rank": 2,
-   "adds": 1079208
+   "adds": 1149930
   },
   "sean tucker": {
    "rank": 3,
-   "adds": 487368
-  },
-  "treylon burks": {
-   "rank": 4,
-   "adds": 297360
+   "adds": 504810
   },
   "aj barner": {
+   "rank": 4,
+   "adds": 320868
+  },
+  "treylon burks": {
    "rank": 5,
-   "adds": 285474
+   "adds": 314251
   },
   "chris rodriguez": {
    "rank": 6,
-   "adds": 241515
+   "adds": 258102
+  },
+  "cooper kupp": {
+   "rank": 7,
+   "adds": 247560
   },
   "sam roush": {
-   "rank": 7,
-   "adds": 209958
-  },
-  "elic ayomanor": {
    "rank": 8,
-   "adds": 206324
+   "adds": 228123
   },
   "devaughn vele": {
    "rank": 9,
-   "adds": 197792
+   "adds": 220850
   },
-  "cooper kupp": {
+  "elic ayomanor": {
    "rank": 10,
-   "adds": 193104
-  },
-  "malachi fields": {
-   "rank": 11,
-   "adds": 184505
+   "adds": 210336
   },
   "jerry jeudy": {
+   "rank": 11,
+   "adds": 194949
+  },
+  "malachi fields": {
    "rank": 12,
-   "adds": 176976
+   "adds": 191575
   },
   "keenan allen": {
    "rank": 13,
-   "adds": 169616
-  },
-  "romeo doubs": {
-   "rank": 14,
-   "adds": 159824
+   "adds": 186792
   },
   "pat bryant": {
+   "rank": 14,
+   "adds": 174288
+  },
+  "romeo doubs": {
    "rank": 15,
-   "adds": 155128
+   "adds": 172056
   },
   "joe milton": {
    "rank": 16,
-   "adds": 152404
+   "adds": 164480
   },
   "simi fehoko": {
-   "rank": 17,
-   "adds": 147816
+   "rank": 18,
+   "adds": 158488
   },
   "ameer abdullah": {
-   "rank": 18,
-   "adds": 144873
+   "rank": 19,
+   "adds": 155898
   },
   "jordan addison": {
    "rank": 20,
-   "adds": 141138
+   "adds": 149670
   },
   "kyle pitts": {
    "rank": 21,
-   "adds": 127246
+   "adds": 140616
   },
   "gunnar helm": {
-   "rank": 24,
-   "adds": 111055
+   "rank": 25,
+   "adds": 119574
   },
   "nate boerkircher": {
    "rank": 26,
-   "adds": 104072
+   "adds": 113228
   },
   "shedeur sanders": {
    "rank": 27,
-   "adds": 99616
+   "adds": 106216
   },
   "sam darnold": {
    "rank": 28,
-   "adds": 94353
+   "adds": 100674
   },
   "austin ekeler": {
-   "rank": 30,
-   "adds": 87844
+   "rank": 29,
+   "adds": 95700
   },
   "spencer rattler": {
-   "rank": 31,
-   "adds": 85072
+   "rank": 30,
+   "adds": 90104
   },
   "khalil shakir": {
    "rank": 32,
-   "adds": 80226
-  },
-  "rj harvey": {
-   "rank": 33,
-   "adds": 79848
+   "adds": 89424
   },
   "samaje perine": {
    "rank": 34,
-   "adds": 79444
+   "adds": 86584
+  },
+  "rj harvey": {
+   "rank": 35,
+   "adds": 84708
   },
   "dylan sampson": {
    "rank": 36,
-   "adds": 73615
-  },
-  "josh cameron": {
-   "rank": 37,
-   "adds": 69300
-  },
-  "zach ertz": {
-   "rank": 39,
-   "adds": 66258
-  },
-  "jakobi meyers": {
-   "rank": 40,
-   "adds": 65736
-  },
-  "jacory croskey merritt": {
-   "rank": 41,
-   "adds": 65439
+   "adds": 79310
   },
   "keon coleman": {
-   "rank": 42,
-   "adds": 65367
+   "rank": 38,
+   "adds": 73449
   },
-  "gregory desrosiers": {
-   "rank": 43,
-   "adds": 60416
+  "josh cameron": {
+   "rank": 39,
+   "adds": 72680
+  },
+  "zach ertz": {
+   "rank": 40,
+   "adds": 72558
+  },
+  "jakobi meyers": {
+   "rank": 41,
+   "adds": 72294
+  },
+  "jacory croskey merritt": {
+   "rank": 42,
+   "adds": 70596
   },
   "darren waller": {
+   "rank": 43,
+   "adds": 67293
+  },
+  "gregory desrosiers": {
    "rank": 44,
-   "adds": 60048
+   "adds": 64904
   },
   "tyler allgeier": {
    "rank": 45,
-   "adds": 59525
+   "adds": 64465
   },
   "chris godwin": {
    "rank": 46,
-   "adds": 58296
+   "adds": 64320
+  },
+  "andrei iosivas": {
+   "rank": 47,
+   "adds": 60309
   },
   "ryan flournoy": {
-   "rank": 47,
-   "adds": 53440
+   "rank": 48,
+   "adds": 59456
   },
   "kedon slovis": {
-   "rank": 48,
-   "adds": 52686
-  },
-  "tank dell": {
-   "rank": 50,
-   "adds": 49416
+   "rank": 49,
+   "adds": 55208
   }
  },
  "buzz": {},
  "sources": {
   "lines": "13 games",
   "weather": "9 outdoor games",
-  "injuries": "180 players listed",
-  "news": "9 players in headlines",
-  "google_news": "1 role-cut, 164 injury headlines; QB hurt: ATL, CIN, LAC, WAS",
+  "injuries": "179 players listed",
+  "news": "11 players in headlines",
+  "google_news": "1 role-cut, 169 injury headlines; QB hurt: ATL, CIN, LAC, WAS",
   "sleeper_trending": "42 board players trending",
   "reddit": "unavailable"
  },
@@ -1527,6 +1530,16 @@
    "cut": false,
    "inj": true,
    "worst": "Nick Kallerup or Trevor Lawrence: Who Should I Start in Week 13? Fantasy Football"
+  },
+  "justin herbert": {
+   "h": [
+    "Justin Herbert Net Worth: The Surprising Gap Between His NFL Earnings And Personal Fortune",
+    "Is Justin Herbert Playing Today? Chargers vs. Buccaneers Updates for Week 13",
+    "Is Justin Herbert playing today? Chargers QB concussion update"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Is Justin Herbert playing today? Chargers QB concussion update"
   },
   "baker mayfield": {
    "h": [
@@ -1758,13 +1771,13 @@
   },
   "josh jacobs": {
    "h": [
-    "Packers injury report status for Josh Jacobs, Christian Watson and Matthew Golden vs. Saints",
-    "Saints vs Packers: Are Christian Watson and Josh Jacobs playing today?",
-    "Josh Jacobs, Matthew Golden in same injury boat as Christian Watson Week 13"
+    "Packers get great news on Josh Jacobs, Matthew Golden, and Christian Watson for Week 13",
+    "Josh Jacobs Cleared to play after two-game absence",
+    "Is this Jacobs\u2019 final chance to fix Packers\u2019 run game?"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Packers injury report status for Josh Jacobs, Christian Watson and Matthew Golden vs. Saints"
+   "inj": false,
+   "worst": "Packers get great news on Josh Jacobs, Matthew Golden, and Christian Watson for Week 13"
   },
   "travis etienne": {
    "h": [
@@ -2132,6 +2145,16 @@
    "inj": true,
    "worst": "Ben Yurosek or Javonte Williams: Who Should I Start in Week 13? Fantasy Football"
   },
+  "denzel boston": {
+   "h": [
+    "Denzel Boston Listed as active Sunday",
+    "Browns injury update: Is Denzel Boston playing in Week 13?",
+    "Denzel Boston News: Listed as active Sunday"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Browns injury update: Is Denzel Boston playing in Week 13?"
+  },
   "harold fannin": {
    "h": [
     "Browns vs. Bengals Injury Report: Harold Fannin Jr., Joe Burrow Cleared To Play",
@@ -2221,6 +2244,25 @@
    "inj": true,
    "worst": "Darnell Mooney or Ja'Marr Chase or Jonnu Smith: Who Should I Start in Week 13? Fantasy Football"
   },
+  "olamide zaccheaus": {
+   "h": [
+    "Jordan Watkins or Olamide Zaccheaus: Who Should I Pick Up? Fantasy Football (2026)",
+    "Chris Godwin Jr. or Olamide Zaccheaus: Who Should I Start in Week 13? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Jordan Watkins or Olamide Zaccheaus: Who Should I Pick Up? Fantasy Football (2026)"
+  },
+  "zachariah branch": {
+   "h": [
+    "Falcons' Zachariah Branch: Active for Week 13",
+    "Zachariah Branch (hamstring) officially active for Week 13",
+    "Tylan Wallace or Zachariah Branch: Who Should I Start in Week 13? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Tylan Wallace or Zachariah Branch: Who Should I Start in Week 13? Fantasy Football"
+  },
   "sam laporta": {
    "h": [
     "Corey Kiner or Sam LaPorta: Who Should I Start in Week 13? Fantasy Football",
@@ -2270,13 +2312,13 @@
   },
   "christian watson": {
    "h": [
-    "Saints vs Packers: Are Christian Watson and Josh Jacobs playing today?",
-    "Final Injury Report for Packers-Saints: Will Christian Watson, Tyler Shough Play?",
-    "Josh Jacobs, Matthew Golden in same injury boat as Christian Watson Week 13"
+    "Christian Watson Cleared to play Week 13",
+    "Josh Jacobs, Christian Watson set to play in Packers' Week 13 game vs Saints",
+    "Christian Watson Receiving Yards Pick for Packers at Saints"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Final Injury Report for Packers-Saints: Will Christian Watson, Tyler Shough Play?"
+   "worst": "Is Christian Watson playing? Packers\u2019 worrying injury update"
   },
   "juwan johnson": {
    "h": [
@@ -2440,6 +2482,26 @@
    "inj": true,
    "worst": "Kalif Raymond or Max Klare: Who Should I Start in Week 13? Fantasy Football"
   },
+  "david njoku": {
+   "h": [
+    "David Njoku Good to go for Week 13",
+    "Chargers' David Njoku: Good to go for Week 13",
+    "Who Should I Start for Week 13? Sam LaPorta, Cade Otton, Tucker Kraft, David Njoku, George Kittle, Dalton Kincaid, Hunter Henry, Isaiah Likely, Greg Dulcich"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "David Njoku or Jonnu Smith or Kyle Pitts or Mark Andrews: Who Should I Start in Week 13? Fantasy Football"
+  },
+  "tre harris": {
+   "h": [
+    "Tre' Harris Available versus Tampa Bay",
+    "Tre' Harris News: Available versus Tampa Bay",
+    "Chargers' Tre' Harris: Available versus Tampa Bay"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Ben Yurosek or Tre' Harris: Who Should I Start in Week 13? Fantasy Football"
+  },
   "charlie kolar": {
    "h": [
     "Charlie Kolar or DeMario Douglas: Who Should I Start in Week 13? Fantasy Football",
@@ -2518,6 +2580,16 @@
    "cut": false,
    "inj": true,
    "worst": "Fantasy Football Week 13 Start \u2018Em, Sit \u2018Em: Rome Odunze vs. Emeka Egbuka"
+  },
+  "mike evans": {
+   "h": [
+    "Mike Evans Will Play For 49ers vs Giants Despite Achilles Injury And Questionable Tag",
+    "Mike Evans Active Sunday",
+    "49ers make it official: Mike Evans, DeForest Buckner in vs. Giants"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Final 49ers\u2019 Mike Evans, DeForest Buckner Week 13 injury update for Giants clash"
   },
   "kyle juszczyk": {
    "h": [
@@ -3215,16 +3287,6 @@
    "cut": false,
    "inj": false,
    "worst": "Steelers Once Considered Patrick Mahomes"
-  },
-  "justin herbert": {
-   "h": [
-    "Justin Herbert Net Worth: The Surprising Gap Between His NFL Earnings And Personal Fortune",
-    "Is Justin Herbert Playing Today? Chargers vs. Buccaneers Updates for Week 13",
-    "Is Justin Herbert playing today? Chargers QB concussion update"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Is Justin Herbert playing today? Chargers QB concussion update"
   }
  },
  "qbhurt": [
