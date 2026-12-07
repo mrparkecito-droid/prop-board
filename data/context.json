@@ -1,39 +1,6 @@
 {
- "generated": "2026-12-07T00:01:05+00:00",
+ "generated": "2026-12-07T00:30:54+00:00",
  "games": {
-  "MIADEN": {
-   "home": "DEN",
-   "away": "MIA",
-   "kick": "2026-12-06T21:05Z",
-   "indoor": false,
-   "neutral": false,
-   "spread": {},
-   "total": null,
-   "espn_wx": {
-    "desc": "38",
-    "temp": 32
-   },
-   "wx": {
-    "wind": 4,
-    "gust": 5,
-    "pop": 0,
-    "rain": 0.0,
-    "temp": 33
-   }
-  },
-  "PHIARI": {
-   "home": "ARI",
-   "away": "PHI",
-   "kick": "2026-12-06T21:05Z",
-   "indoor": true,
-   "neutral": false,
-   "spread": {},
-   "total": null,
-   "espn_wx": {
-    "desc": "1",
-    "temp": 63
-   }
-  },
   "CARMIN": {
    "home": "MIN",
    "away": "CAR",
@@ -43,8 +10,8 @@
    "spread": {},
    "total": null,
    "espn_wx": {
-    "desc": "33",
-    "temp": 36
+    "desc": "34",
+    "temp": 34
    }
   },
   "BUFNE": {
@@ -57,7 +24,7 @@
    "total": null,
    "espn_wx": {
     "desc": "7",
-    "temp": 40
+    "temp": 41
    },
    "wx": {
     "wind": 4,
@@ -222,6 +189,11 @@
    }
   ],
   "BUF": [
+   {
+    "name": "Terrel Bernard",
+    "pos": "LB",
+    "status": "Questionable"
+   },
    {
     "name": "T.J. Sanders",
     "pos": "DT",
@@ -1054,18 +1026,28 @@
   ],
   "PIT": [
    {
-    "name": "Michael Pittman Jr.",
-    "pos": "WR",
-    "status": "Questionable"
-   },
-   {
-    "name": "Pat Freiermuth",
-    "pos": "TE",
-    "status": "Questionable"
+    "name": "Drew Allar",
+    "pos": "QB",
+    "status": "Out"
    },
    {
     "name": "Jack Sawyer",
     "pos": "LB",
+    "status": "Out"
+   },
+   {
+    "name": "Kaden Wetjen",
+    "pos": "WR",
+    "status": "Out"
+   },
+   {
+    "name": "Esezi Otomewo",
+    "pos": "DT",
+    "status": "Out"
+   },
+   {
+    "name": "Eli Heidenreich",
+    "pos": "RB",
     "status": "Out"
    },
    {
@@ -1245,211 +1227,176 @@
    }
   ]
  },
- "news": {
-  "eli raridon": {
-   "h": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
-   "t": "2026-12-06T11:00:01Z"
-  }
- },
+ "news": {},
  "trend": {
   "devin singletary": {
    "rank": 1,
-   "adds": 1984257
+   "adds": 1985976
   },
   "emanuel wilson": {
    "rank": 2,
-   "adds": 1411263
+   "adds": 1421064
   },
   "cooper kupp": {
    "rank": 3,
-   "adds": 369306
+   "adds": 373596
   },
   "aj barner": {
    "rank": 4,
-   "adds": 335364
+   "adds": 337710
   },
   "sean tucker": {
    "rank": 5,
-   "adds": 330525
+   "adds": 330588
   },
   "pat bryant": {
    "rank": 6,
-   "adds": 277792
+   "adds": 290088
   },
   "sione vaki": {
    "rank": 7,
-   "adds": 258391
+   "adds": 265279
   },
   "treylon burks": {
    "rank": 8,
-   "adds": 256151
+   "adds": 256319
   },
   "keenan allen": {
    "rank": 9,
-   "adds": 210400
-  },
-  "romeo doubs": {
-   "rank": 10,
-   "adds": 197672
+   "adds": 211844
   },
   "devaughn vele": {
+   "rank": 10,
+   "adds": 199129
+  },
+  "romeo doubs": {
    "rank": 11,
-   "adds": 197610
+   "adds": 197880
   },
   "chris rodriguez": {
    "rank": 12,
-   "adds": 196785
+   "adds": 196848
   },
   "jerry jeudy": {
    "rank": 13,
-   "adds": 191961
+   "adds": 192942
   },
   "sam roush": {
    "rank": 14,
-   "adds": 181041
-  },
-  "joe milton": {
-   "rank": 15,
-   "adds": 172788
+   "adds": 181181
   },
   "shedeur sanders": {
+   "rank": 15,
+   "adds": 174920
+  },
+  "joe milton": {
    "rank": 16,
-   "adds": 168152
+   "adds": 173272
   },
   "jordan addison": {
    "rank": 18,
-   "adds": 155376
+   "adds": 155880
   },
   "simi fehoko": {
    "rank": 19,
-   "adds": 152568
+   "adds": 152640
   },
   "ameer abdullah": {
    "rank": 20,
-   "adds": 147537
+   "adds": 147855
   },
   "malachi fields": {
    "rank": 23,
-   "adds": 129160
+   "adds": 129250
   },
   "elic ayomanor": {
    "rank": 25,
-   "adds": 123236
+   "adds": 123396
   },
   "kyle pitts": {
    "rank": 27,
-   "adds": 122241
+   "adds": 122528
   },
   "nate boerkircher": {
    "rank": 28,
-   "adds": 110252
+   "adds": 110308
   },
   "sam darnold": {
    "rank": 29,
-   "adds": 100077
+   "adds": 100683
   },
   "gunnar helm": {
    "rank": 30,
-   "adds": 99449
+   "adds": 99491
   },
   "zach ertz": {
    "rank": 31,
-   "adds": 96831
+   "adds": 96921
   },
   "khalil shakir": {
    "rank": 32,
-   "adds": 94113
+   "adds": 95211
   },
   "austin ekeler": {
    "rank": 33,
-   "adds": 90188
+   "adds": 90244
   },
   "rj harvey": {
    "rank": 34,
-   "adds": 84152
+   "adds": 85272
   },
   "darren waller": {
    "rank": 36,
-   "adds": 81531
+   "adds": 83637
   },
   "spencer rattler": {
    "rank": 37,
-   "adds": 81368
+   "adds": 81744
   },
   "andrei iosivas": {
    "rank": 38,
-   "adds": 80370
+   "adds": 80586
   },
   "samaje perine": {
    "rank": 41,
-   "adds": 75548
+   "adds": 75628
   },
   "ryan flournoy": {
    "rank": 42,
-   "adds": 72656
+   "adds": 73368
   },
   "dylan sampson": {
    "rank": 44,
-   "adds": 71710
+   "adds": 72100
   },
   "jakobi meyers": {
    "rank": 46,
-   "adds": 68700
-  },
-  "gregory desrosiers": {
-   "rank": 47,
-   "adds": 65288
+   "adds": 69126
   },
   "eli raridon": {
-   "rank": 49,
-   "adds": 63952
+   "rank": 47,
+   "adds": 66367
+  },
+  "gregory desrosiers": {
+   "rank": 48,
+   "adds": 65400
   },
   "tyler allgeier": {
    "rank": 50,
-   "adds": 60165
+   "adds": 60905
   }
  },
  "buzz": {},
  "sources": {
   "lines": "2 games",
-  "weather": "4 outdoor games",
-  "injuries": "213 players listed",
-  "news": "1 players in headlines",
-  "google_news": "4 role-cut, 76 injury headlines; QB hurt: ATL, CHI, DET, WAS",
+  "weather": "3 outdoor games",
+  "injuries": "216 players listed",
+  "news": "0 players in headlines",
+  "google_news": "2 role-cut, 60 injury headlines; QB hurt: ATL, CHI, DET, WAS",
   "sleeper_trending": "39 board players trending",
   "reddit": "unavailable"
  },
  "gnews": {
-  "kyle mccord": {
-   "h": [
-    "Kyle McCord vs. Broncos Week 13: Three Expectations for Dolphins QB",
-    "Snow in the Forecast Shapes Our Broncos Score Prediction Against Kyle McCord and the Dolphins",
-    "Who Should I Start for Week 13? Trevor Lawrence, Tommy DeVito, Spencer Rattler, Mason Rudolph, Kedon Slovis, Kyle McCord, Michael Penix Jr., Brock Purdy, Justin Herbert"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Kyle McCord or Miami Dolphins: Who Should I Start in Week 13? Fantasy Football"
-  },
-  "bo nix": {
-   "h": [
-    "Bo Nix finds RJ Harvey for 27-yard catch-and-run TD, extending Broncos' lead over Dolphins | NFL Highlights",
-    "Broncos QB Bo Nix Becomes First Since Peyton Manning to Reach Passing Milestone",
-    "Bo Nix links up with Pat Bryant for three-yard TD, extending Broncos' lead over Dolphins | NFL Highlights"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Bo Nix finds RJ Harvey for 27-yard catch-and-run TD, extending Broncos' lead over Dolphins | NFL Highlights"
-  },
-  "joe milton": {
-   "h": [
-    "Joe Milton III scrambles to his left before slinging 20-yard dart to DeVonta Smith",
-    "Only Joe Milton could throw this TD off his back foot while getting blasted",
-    "Eagles' Joe Milton III connects with DeVonta Smith for 14-yard TD to tie game against Cardinals | NFL Highlights"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Only Joe Milton could throw this TD off his back foot while getting blasted"
-  },
   "tommy devito": {
    "h": [
     "Touchdown New England Patriots! Hunter Henry 25 yd pass from Tommy DeVito 7-13 Q2 13:19",
@@ -1529,66 +1476,6 @@
    "cut": false,
    "inj": true,
    "worst": "Caleb Williams or Caleb Williams or Dak Prescott: Who Should I Start in Week 13? Fantasy Football"
-  },
-  "ollie gordon": {
-   "h": [
-    "Ollie Gordon II Injures ankle, questionable to return",
-    "Fake flea-flicker alert! Ollie Gordon II dekes Broncos' defense with sleight of hand",
-    "Dolphins List Ollie Gordon Questionable After Ankle Injury"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Ollie Gordon II Injures ankle, questionable to return"
-  },
-  "rj harvey": {
-   "h": [
-    "Bo Nix finds RJ Harvey for 27-yard catch-and-run TD, extending Broncos' lead over Dolphins | NFL Highlights",
-    "Touchdown Denver Broncos! RJ Harvey 26 yd pass from Bo Nix 3-33 Q3 5:32",
-    "RJ Harvey (knee) active for Week 13"
-   ],
-   "cut": true,
-   "inj": false,
-   "worst": "Broncos-Dolphins inactives: RJ Harvey good to go \u2013 Denver Sports"
-  },
-  "saquon barkley": {
-   "h": [
-    "Saquon Barkley scores twice as Eagles take 28-17 lead over Cardinals",
-    "Eagles take 28-17 halftime lead behind Saquon Barkley and Jalen Carter",
-    "Can't-Miss Play: 40-yard TD for Saquon! Barkley burns Cardinals for speedy score in Week 13"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Saquon Barkley scores twice as Eagles take 28-17 lead over Cardinals"
-  },
-  "tyler allgeier": {
-   "h": [
-    "Cardinals RB Tyler Allgeier Just Cashed in $250K Bonus",
-    "Allgeier Takes Lead in Cardinals Backfield Before Eagles Game",
-    "Allgeier Leads Iosivas in Week 13 Fantasy Projections"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Cardinals RB Tyler Allgeier Just Cashed in $250K Bonus"
-  },
-  "will shipley": {
-   "h": [
-    "Why is Eagles RB Will Shipley wearing custom-made cleats against the Cardinals? What are the words on them?",
-    "Will Shipley Downplays Argument With Coach Nick Sirianni",
-    "Will Shipley Fantasy Football Start or Sit Advice for Week 13"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Will Shipley Fantasy Football Start or Sit Advice for Week 13"
-  },
-  "evan hull": {
-   "h": [
-    "Evan Hull or Zach Charbonnet: Who Should I Start in Week 13? Fantasy Football",
-    "Evan Hull or Gregory Desrosiers: Who Should I Start in Week 13? Fantasy Football",
-    "Evan Hull or Khalil Herbert: Who Should I Start in Week 13? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Evan Hull or Zach Charbonnet: Who Should I Start in Week 13? Fantasy Football"
   },
   "james cook": {
    "h": [
@@ -1728,154 +1615,15 @@
    "inj": true,
    "worst": "Ben Yurosek or Javonte Williams: Who Should I Start in Week 13? Fantasy Football"
   },
-  "courtland sutton": {
+  "demario douglas": {
    "h": [
+    "DeVito dials Douglas' number for 41-yard gain with access to Buffalo territory",
     "Who Should I Start for Week 13? Jaylen Waddle, Caleb Douglas, Rhamondre Stevenson, Jalen Coker, DeVonta Smith, Khalil Shakir, Aaron Jones Sr., Courtland Sutton, Makai Lemon",
-    "Courtland Sutton or Malik Mcclain: Who Should I Start in Week 13? Fantasy Football",
-    "Courtland Sutton Week 13 Outlook for Fantasy Football (2026)"
+    "Charlie Kolar or DeMario Douglas: Who Should I Start in Week 13? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Courtland Sutton or Malik Mcclain: Who Should I Start in Week 13? Fantasy Football"
-  },
-  "greg dulcich": {
-   "h": [
-    "Greg Dulcich or Pat Bryant",
-    "Who Should I Start for Week 13? Sam LaPorta, Cade Otton, Tucker Kraft, David Njoku, George Kittle, Dalton Kincaid, Hunter Henry, Isaiah Likely, Greg Dulcich",
-    "Dulcich Breaks Out and Other Bold Predictions for the Dolphins in Week 13"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Greg Dulcich Week 13 Outlook for Fantasy Football (2026)"
-  },
-  "chris bell": {
-   "h": [
-    "Broncos absolutely engulf Chris Bell upon WR's retrieval of pitch in backfield",
-    "Blake Whiteheart or Chris Bell: Who Should I Start in Week 13? Fantasy Football",
-    "Chris Bell or Jam Miller: Who Should I Start in Week 13? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Blake Whiteheart or Chris Bell: Who Should I Start in Week 13? Fantasy Football"
-  },
-  "pat bryant": {
-   "h": [
-    "Touchdown Denver Broncos! Pat Bryant 1 yd pass from Bo Nix 3-27 Q3 12:17",
-    "Bo Nix links up with Pat Bryant for three-yard TD, extending Broncos' lead over Dolphins | NFL Highlights",
-    "Denver Broncos quarterback Bo Nix rolls out left before lasering a pass deep to the right for 29-yard gain to Pat Bryant"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Touchdown Denver Broncos! Pat Bryant 1 yd pass from Bo Nix 3-27 Q3 12:17"
-  },
-  "jaylen waddle": {
-   "h": [
-    "Jaylen Waddle Faces Dolphins in Broncos Home Matchup",
-    "Denver Broncos wide receiver Jaylen Waddle snags a 10-yard reception against his former team in the early going",
-    "Revisiting the Jaylen Waddle Trade: Did Miami or Denver Win the Deal?"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Jaylen Waddle Faces Dolphins in Broncos Home Matchup"
-  },
-  "kevin coleman": {
-   "h": [
-    "Britain Covey or Kevin Coleman Jr.: Who Should I Start in Week 13? Fantasy Football",
-    "Dalton Schultz or Kevin Coleman Jr.: Who Should I Start in Week 13? Fantasy Football",
-    "Dylan Sampson or Kevin Coleman Jr.: Who Should I Start in Week 13? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Britain Covey or Kevin Coleman Jr.: Who Should I Start in Week 13? Fantasy Football"
-  },
-  "caleb douglas": {
-   "h": [
-    "Caleb Douglas and Malachi Fields Lead Week 13 Fantasy Debate",
-    "Caleb Douglas Fantasy Outlook & Stats",
-    "Ryan Flournoy or Caleb Douglas | Who Should I Start Week 13"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Caleb Douglas or Marvin Harrison Jr.: Who Should I Start in Week 13? Fantasy Football"
-  },
-  "simi fehoko": {
-   "h": [
-    "Cole Wisniewski lowers the boom on Simi Fehoko during hit-stick tackle",
-    "Simi Fehoko is showing Cardinals he's more than a special teams player",
-    "Simi Fehoko or Ted Hurst III: Who Should I Start in Week 13? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Simi Fehoko or Ted Hurst III: Who Should I Start in Week 13? Fantasy Football"
-  },
-  "harrison wallace": {
-   "h": [
-    "Harrison Wallace III Leads Cardinals Receivers Against Chiefs",
-    "Harrison Wallace III Leads Cardinals Receivers Against Chiefs",
-    "Harrison Wallace III Emerges as Cardinals Receiving Option"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Harrison Wallace III or Malik Nabers: Who Should I Start in Week 13? Fantasy Football"
-  },
-  "devonta smith": {
-   "h": [
-    "Eagles' Joe Milton III connects with DeVonta Smith for 14-yard TD to tie game against Cardinals | NFL Highlights",
-    "Eagles' Joe Milton III connects with DeVonta Smith for 14-yard TD to tie game against Cardinals | NFL Highlights",
-    "Joe Milton III's 14-yard TD strike to DeVonta Smith trims Cardinals' lead to 7-6"
-   ],
-   "cut": true,
-   "inj": true,
-   "worst": "Fantasy football Week 13 inactives and injuries: Saquon Barkley, DeVonta Smith in play"
-  },
-  "makai lemon": {
-   "h": [
-    "Makai Lemon Fantasy Football Start or Sit Advice for Week 13",
-    "Best NFL Anytime TD Scorer Predictions for Week 13 \u2013 Makai Lemon, More",
-    "Makai Lemon Prop Bets: Receiving Over/Under Lines vs. Cardinals"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Makai Lemon Fantasy Football Start or Sit Advice for Week 13"
-  },
-  "darius cooper": {
-   "h": [
-    "Can't-Miss Play: Milton finds paradise in Arizona on 21-yard TD heave to Darius Cooper",
-    "NFL: Darius Cooper scores unbelievable toe-tap touchdown!",
-    "Eagles QB Joe Milton\u2019s heater continues with ridiculous TD pass to Darius Cooper"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "NFL: Darius Cooper scores unbelievable toe-tap touchdown!"
-  },
-  "trey mcbride": {
-   "h": [
-    "What happened to Trey McBride? Live injury updates for Eagles vs. Cardinals on Sunday 12/6/26",
-    "Kedon Slovis Throws Touchdown to Trey McBride Against Eagles",
-    "Kedon Slovis, Trey McBride picking up where they left off vs. Eagles"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "What happened to Trey McBride? Live injury updates for Eagles vs. Cardinals on Sunday 12/6/26"
-  },
-  "zach ertz": {
-   "h": [
-    "Jordyn Tyson or Zach Ertz: Who Should I Start in Week 13? Fantasy Football",
-    "DeMario Douglas or Zach Ertz: Who Should I Start in Week 13? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jordyn Tyson or Zach Ertz: Who Should I Start in Week 13? Fantasy Football"
-  },
-  "eli stowers": {
-   "h": [
-    "Eagles Weigh Expanded Role for Eli Stowers After Goedert Injury",
-    "Eagles Consider Eli Stowers After Dallas Goedert Injury",
-    "Eagles Rookie Eli Stowers Gains Confidence Ahead of Bigger Role"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Eagles Weigh Expanded Role for Eli Stowers After Goedert Injury"
+   "worst": "Charlie Kolar or DeMario Douglas: Who Should I Start in Week 13? Fantasy Football"
   },
   "dj moore": {
    "h": [
@@ -1934,16 +1682,6 @@
    "cut": false,
    "inj": false,
    "worst": "Buffalo Bills quarterback Josh Allen and tight end Dawson Knox team up for 20-yard gain"
-  },
-  "demario douglas": {
-   "h": [
-    "DeVito dials Douglas' number for 41-yard gain with access to Buffalo territory",
-    "Who Should I Start for Week 13? Jaylen Waddle, Caleb Douglas, Rhamondre Stevenson, Jalen Coker, DeVonta Smith, Khalil Shakir, Aaron Jones Sr., Courtland Sutton, Makai Lemon",
-    "Charlie Kolar or DeMario Douglas: Who Should I Start in Week 13? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Charlie Kolar or DeMario Douglas: Who Should I Start in Week 13? Fantasy Football"
   },
   "hunter henry": {
    "h": [
@@ -2314,6 +2052,16 @@
    "inj": false,
    "worst": "Spencer Rattler finds Devaughn Vele in the end zone for Saints TD"
   },
+  "bo nix": {
+   "h": [
+    "Bo Nix finds RJ Harvey for 27-yard catch-and-run TD, extending Broncos' lead over Dolphins | NFL Highlights",
+    "Broncos QB Bo Nix Becomes First Since Peyton Manning to Reach Passing Milestone",
+    "Bo Nix links up with Pat Bryant for three-yard TD, extending Broncos' lead over Dolphins | NFL Highlights"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Bo Nix finds RJ Harvey for 27-yard catch-and-run TD, extending Broncos' lead over Dolphins | NFL Highlights"
+  },
   "jayden daniels": {
    "h": [
     "Why Did Jayden Daniels Go Back In vs. Titans? Answering 5 Questions Commanders Fans Are Asking",
@@ -2343,6 +2091,16 @@
    "cut": false,
    "inj": true,
    "worst": "Jacksonville Jaguars QB Trevor Lawrence Has a Problem Injuries Can\u2019t Explain"
+  },
+  "joe milton": {
+   "h": [
+    "Joe Milton III scrambles to his left before slinging 20-yard dart to DeVonta Smith",
+    "Only Joe Milton could throw this TD off his back foot while getting blasted",
+    "Eagles' Joe Milton III connects with DeVonta Smith for 14-yard TD to tie game against Cardinals | NFL Highlights"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Only Joe Milton could throw this TD off his back foot while getting blasted"
   },
   "jj mccarthy": {
    "h": [
@@ -2393,6 +2151,16 @@
    "cut": false,
    "inj": false,
    "worst": "Brock Purdy & 49ers react to 11th win vs Giants as Purdy celebrates birth of second child"
+  },
+  "kyle mccord": {
+   "h": [
+    "Kyle McCord vs. Broncos Week 13: Three Expectations for Dolphins QB",
+    "Snow in the Forecast Shapes Our Broncos Score Prediction Against Kyle McCord and the Dolphins",
+    "Who Should I Start for Week 13? Trevor Lawrence, Tommy DeVito, Spencer Rattler, Mason Rudolph, Kedon Slovis, Kyle McCord, Michael Penix Jr., Brock Purdy, Justin Herbert"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Kyle McCord or Miami Dolphins: Who Should I Start in Week 13? Fantasy Football"
   },
   "shedeur sanders": {
    "h": [
