@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T23:31:08+00:00",
+ "generated": "2026-12-11T00:01:19+00:00",
  "games": {
   "MINNE": {
    "home": "NE",
@@ -17,8 +17,8 @@
     "temp": 33
    },
    "wx": {
-    "wind": 6,
-    "gust": 12,
+    "wind": 5,
+    "gust": 13,
     "pop": 0,
     "rain": 0.0,
     "temp": 36
@@ -82,7 +82,7 @@
    },
    "total": 53.5,
    "espn_wx": {
-    "desc": "Intermittent clouds",
+    "desc": "Mostly cloudy",
     "temp": 46
    }
   },
@@ -513,6 +513,11 @@
   ],
   "CLE": [
    {
+    "name": "KC Concepcion",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
     "name": "Denzel Boston",
     "pos": "WR",
     "status": "Questionable"
@@ -560,11 +565,6 @@
    {
     "name": "Elgton Jenkins",
     "pos": "C",
-    "status": "Questionable"
-   },
-   {
-    "name": "KC Concepcion",
-    "pos": "WR",
     "status": "Questionable"
    },
    {
@@ -858,28 +858,18 @@
     "status": "Questionable"
    },
    {
-    "name": "Kam Curl",
-    "pos": "S",
+    "name": "Omar Speights",
+    "pos": "LB",
     "status": "Questionable"
    },
    {
-    "name": "Tutu Atwell",
-    "pos": "WR",
+    "name": "Emmanuel Forbes Jr.",
+    "pos": "CB",
     "status": "Questionable"
    },
    {
     "name": "Myles Garrett",
     "pos": "DE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Omar Speights",
-    "pos": "LB",
-    "status": "Doubtful"
-   },
-   {
-    "name": "Coleman Shelton",
-    "pos": "C",
     "status": "Questionable"
    }
   ],
@@ -927,9 +917,9 @@
   ],
   "MIN": [
    {
-    "name": "Blake Cashman",
-    "pos": "LB",
-    "status": "Questionable"
+    "name": "Myles Price",
+    "pos": "WR",
+    "status": "Out"
    },
    {
     "name": "Isaiah Rodgers",
@@ -937,20 +927,55 @@
     "status": "Out"
    },
    {
-    "name": "Myles Price",
-    "pos": "WR",
+    "name": "Jakobe Thomas",
+    "pos": "S",
     "status": "Out"
    },
    {
     "name": "Andrew Van Ginkel",
     "pos": "LB",
     "status": "Out"
+   },
+   {
+    "name": "Carson Wentz",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
+    "name": "Max Brosmer",
+    "pos": "QB",
+    "status": "Out"
    }
   ],
   "NE": [
    {
+    "name": "Kyle Williams",
+    "pos": "WR",
+    "status": "Out"
+   },
+   {
     "name": "Drake Maye",
     "pos": "QB",
+    "status": "Out"
+   },
+   {
+    "name": "Marcus Bryant",
+    "pos": "OT",
+    "status": "Out"
+   },
+   {
+    "name": "Channing Canada",
+    "pos": "CB",
+    "status": "Out"
+   },
+   {
+    "name": "Dametrious Crownover",
+    "pos": "OT",
+    "status": "Out"
+   },
+   {
+    "name": "Eric Gregory",
+    "pos": "DT",
     "status": "Out"
    }
   ],
@@ -1193,11 +1218,6 @@
     "status": "Questionable"
    },
    {
-    "name": "Patrick O'Connell",
-    "pos": "LB",
-    "status": "Questionable"
-   },
-   {
     "name": "Abraham Lucas",
     "pos": "OT",
     "status": "Questionable"
@@ -1286,9 +1306,13 @@
   ]
  },
  "news": {
+  "mack hollins": {
+   "h": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
+   "t": "2026-12-10T23:31:28Z"
+  },
   "tee higgins": {
    "h": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
-   "t": "2026-12-10T22:16:19Z"
+   "t": "2026-12-10T23:27:45Z"
   },
   "malik nabers": {
    "h": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
@@ -1314,11 +1338,11 @@
    "h": "Why Bowen expects C.J. Stroud to bounce back vs. the Commanders",
    "t": "2026-12-10T19:02:06Z"
   },
-  "braelon allen": {
+  "breece hall": {
    "h": "Daniel Dopp: Jets' RB room 'absolutely awful' since Breece Hall has come back",
    "t": "2026-12-10T18:54:41Z"
   },
-  "breece hall": {
+  "braelon allen": {
    "h": "Daniel Dopp: Jets' RB room 'absolutely awful' since Breece Hall has come back",
    "t": "2026-12-10T18:54:41Z"
   },
@@ -1342,11 +1366,11 @@
    "h": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
    "t": "2026-12-10T14:22:52Z"
   },
-  "kirk cousins": {
+  "tj hockenson": {
    "h": "How Vikings unlocked Hockenson even before Cousins arrived",
    "t": "2026-12-10T11:00:01Z"
   },
-  "tj hockenson": {
+  "kirk cousins": {
    "h": "How Vikings unlocked Hockenson even before Cousins arrived",
    "t": "2026-12-10T11:00:01Z"
   }
@@ -1354,163 +1378,163 @@
  "trend": {
   "sione vaki": {
    "rank": 1,
-   "adds": 2374435
+   "adds": 2302174
   },
   "pat bryant": {
    "rank": 3,
-   "adds": 1363248
+   "adds": 1300376
   },
   "shedeur sanders": {
    "rank": 5,
-   "adds": 738136
+   "adds": 720544
   },
   "audric estime": {
    "rank": 6,
-   "adds": 692595
+   "adds": 675837
   },
   "isiah pacheco": {
    "rank": 7,
-   "adds": 654664
+   "adds": 653976
   },
   "darren waller": {
    "rank": 8,
-   "adds": 642393
+   "adds": 629658
   },
   "fernando mendoza": {
    "rank": 9,
-   "adds": 599752
+   "adds": 592536
   },
   "emanuel wilson": {
    "rank": 11,
-   "adds": 511632
-  },
-  "eli raridon": {
-   "rank": 13,
-   "adds": 323155
+   "adds": 495693
   },
   "jordan addison": {
+   "rank": 13,
+   "adds": 326700
+  },
+  "eli raridon": {
    "rank": 14,
-   "adds": 323001
+   "adds": 319809
   },
   "brenton strange": {
    "rank": 16,
-   "adds": 260028
+   "adds": 261783
   },
   "omar cooper": {
    "rank": 17,
-   "adds": 257360
+   "adds": 257392
   },
   "konata mumpfield": {
    "rank": 19,
-   "adds": 240570
+   "adds": 239679
   },
   "xavier restrepo": {
    "rank": 20,
-   "adds": 227050
+   "adds": 220852
   },
   "devaughn vele": {
    "rank": 22,
-   "adds": 192080
-  },
-  "aj barner": {
-   "rank": 23,
-   "adds": 186894
+   "adds": 187936
   },
   "dylan sampson": {
-   "rank": 24,
-   "adds": 183390
+   "rank": 23,
+   "adds": 184970
   },
-  "michael mayer": {
-   "rank": 25,
-   "adds": 168849
+  "aj barner": {
+   "rank": 24,
+   "adds": 183156
   },
   "tyler higbee": {
+   "rank": 25,
+   "adds": 168984
+  },
+  "michael mayer": {
    "rank": 26,
-   "adds": 168669
+   "adds": 165942
   },
   "tre tucker": {
    "rank": 27,
-   "adds": 159258
+   "adds": 158280
   },
   "bryce young": {
    "rank": 28,
-   "adds": 155660
+   "adds": 152824
   },
   "caleb douglas": {
-   "rank": 29,
-   "adds": 145864
+   "rank": 30,
+   "adds": 142224
   },
   "justice hill": {
    "rank": 31,
-   "adds": 143649
+   "adds": 141534
   },
   "cade otton": {
    "rank": 33,
-   "adds": 133098
-  },
-  "keenan allen": {
-   "rank": 34,
-   "adds": 132760
+   "adds": 130860
   },
   "kyle monangai": {
+   "rank": 34,
+   "adds": 130332
+  },
+  "keenan allen": {
    "rank": 35,
-   "adds": 132042
+   "adds": 128872
   },
   "mack hollins": {
-   "rank": 38,
-   "adds": 122394
+   "rank": 37,
+   "adds": 123429
   },
   "xavier hutchinson": {
    "rank": 40,
-   "adds": 120288
+   "adds": 118412
   },
   "andy dalton": {
    "rank": 41,
-   "adds": 112608
+   "adds": 110758
   },
   "kirk cousins": {
    "rank": 42,
-   "adds": 112192
+   "adds": 110696
   },
   "anthony gould": {
    "rank": 43,
-   "adds": 110544
+   "adds": 110432
   },
   "marvin harrison": {
    "rank": 44,
-   "adds": 103920
+   "adds": 102284
   },
   "keaton mitchell": {
    "rank": 45,
-   "adds": 99855
+   "adds": 101646
   },
   "adonai mitchell": {
    "rank": 46,
-   "adds": 97912
+   "adds": 96960
   },
   "woody marks": {
    "rank": 47,
-   "adds": 95395
+   "adds": 96270
   },
   "spencer rattler": {
    "rank": 48,
-   "adds": 90312
+   "adds": 90128
   },
   "josh downs": {
    "rank": 49,
-   "adds": 88190
+   "adds": 85300
   },
   "kc concepcion": {
    "rank": 50,
-   "adds": 86283
+   "adds": 84519
   }
  },
  "buzz": {},
  "sources": {
   "lines": "15 games",
   "weather": "13 outdoor games",
-  "injuries": "178 players listed",
-  "news": "16 players in headlines",
+  "injuries": "182 players listed",
+  "news": "17 players in headlines",
   "google_news": "6 role-cut, 155 injury headlines; QB hurt: CIN, MIA, NE, SF, WAS",
   "sleeper_trending": "38 board players trending",
   "reddit": "unavailable"
