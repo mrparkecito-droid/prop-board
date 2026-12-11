@@ -9611,8 +9611,8 @@
    "pr": "Passing Yards",
    "ln": 225,
    "ask": 39,
-   "q": 38.0,
-   "p": 0.3646,
+   "q": 37.5,
+   "p": 0.3599,
    "sc": 5.0,
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC13LARSF-LARMSTAFFORD9-225",
@@ -11435,10 +11435,10 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 25,
-   "ask": 43,
+   "ask": 42,
    "q": 41.0,
-   "p": 0.4062,
-   "sc": 31.1,
+   "p": 0.4056,
+   "sc": 31.3,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC13TBBAL-TBCGODWIN14-25",
    "ev": "KXNFLRECYDS-26DEC13TBBAL",
@@ -12460,9 +12460,9 @@
    "st": "rec",
    "pr": "Receptions",
    "ln": 6,
-   "ask": 38,
-   "q": 37.5,
-   "p": 0.3583,
+   "ask": 39,
+   "q": 38.0,
+   "p": 0.3631,
    "sc": 4.6,
    "est": 0,
    "tk": "KXNFLREC-26DEC13HOUWAS-HOUNCOLLINS12-6",
@@ -14031,6 +14031,79 @@
     ]
    },
    {
+    "key": "bijan robinson",
+    "pl": "Bijan Robinson",
+    "tm": "ATL",
+    "opp": "CLE",
+    "pos": "RB",
+    "role": "RB1",
+    "g": "ATLCLE",
+    "gl": "ATL @ CLE",
+    "dy": "Sun",
+    "id": "9509",
+    "lam": 0.71,
+    "pm": 0.508,
+    "p": 0.402,
+    "q": 29.5,
+    "ask": 32,
+    "tk": "KXNFL1HTD-26DEC13ATLCLE-ATLBROBINSON7-1",
+    "ev": "KXNFL1HTD-26DEC13ATLCLE",
+    "tds": 8.0,
+    "n": 12,
+    "games_td": 6,
+    "ptd": 11.0,
+    "pn": 17,
+    "rz": 41,
+    "tdsh": 31,
+    "ts": 17,
+    "tdr": 2.8,
+    "tpg": 23.8,
+    "pts": 16.2,
+    "sp": 3.0,
+    "tot": 35.5,
+    "d": {
+     "td": 8.0,
+     "n": 12,
+     "rank": 24,
+     "nteams": 32,
+     "ltd": 16.0,
+     "lrank": 13,
+     "leak": false,
+     "recent": [
+      0,
+      1.0
+     ]
+    },
+    "dfac": 0.92,
+    "debt": 1.3,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "prop": {
+     "pr": "Rushing Yards",
+     "ln": 50,
+     "p": 0.718,
+     "ask": 85,
+     "sc": 43.8
+    },
+    "tags": [
+     "Elite red zone role",
+     "RZ share top-10",
+     "High volume",
+     "Due"
+    ],
+    "low": true,
+    "score": 73.3,
+    "why": [
+     "CLE has allowed 8.0 RB TDs in 12 games (24th most); 16.0 all last season.",
+     "41% red-zone role, 17% target share, 2.8% TD rate, 23.8 touches a game.",
+     "8.0 TDs in 12 games, scored in 6 (11.0 in 17 last season).",
+     "Low total: ATL projected for 16 pts (O/U 35.5, 3-pt underdog).",
+     "Due: 1.3 TD debt (his role says he should have scored more).",
+     "Kalshi 30\u00a2 vs model 51%."
+    ]
+   },
+   {
     "key": "bhayshul tuten",
     "pl": "Bhayshul Tuten",
     "tm": "JAX",
@@ -14092,79 +14165,6 @@
      "8.0 TDs in 10 games, scored in 6 (7.0 in 15 last season).",
      "JAX projected for 22 pts (O/U 38.5, favored by 6.5).",
      "Injury: listed questionable."
-    ]
-   },
-   {
-    "key": "bijan robinson",
-    "pl": "Bijan Robinson",
-    "tm": "ATL",
-    "opp": "CLE",
-    "pos": "RB",
-    "role": "RB1",
-    "g": "ATLCLE",
-    "gl": "ATL @ CLE",
-    "dy": "Sun",
-    "id": "9509",
-    "lam": 0.71,
-    "pm": 0.508,
-    "p": 0.399,
-    "q": 29.0,
-    "ask": 32,
-    "tk": "KXNFL1HTD-26DEC13ATLCLE-ATLBROBINSON7-1",
-    "ev": "KXNFL1HTD-26DEC13ATLCLE",
-    "tds": 8.0,
-    "n": 12,
-    "games_td": 6,
-    "ptd": 11.0,
-    "pn": 17,
-    "rz": 41,
-    "tdsh": 31,
-    "ts": 17,
-    "tdr": 2.8,
-    "tpg": 23.8,
-    "pts": 16.2,
-    "sp": 3.0,
-    "tot": 35.5,
-    "d": {
-     "td": 8.0,
-     "n": 12,
-     "rank": 24,
-     "nteams": 32,
-     "ltd": 16.0,
-     "lrank": 13,
-     "leak": false,
-     "recent": [
-      0,
-      1.0
-     ]
-    },
-    "dfac": 0.92,
-    "debt": 1.3,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "prop": {
-     "pr": "Rushing Yards",
-     "ln": 50,
-     "p": 0.718,
-     "ask": 85,
-     "sc": 43.8
-    },
-    "tags": [
-     "Elite red zone role",
-     "RZ share top-10",
-     "High volume",
-     "Due"
-    ],
-    "low": true,
-    "score": 73.3,
-    "why": [
-     "CLE has allowed 8.0 RB TDs in 12 games (24th most); 16.0 all last season.",
-     "41% red-zone role, 17% target share, 2.8% TD rate, 23.8 touches a game.",
-     "8.0 TDs in 12 games, scored in 6 (11.0 in 17 last season).",
-     "Low total: ATL projected for 16 pts (O/U 35.5, 3-pt underdog).",
-     "Due: 1.3 TD debt (his role says he should have scored more).",
-     "Kalshi 29\u00a2 vs model 51%."
     ]
    },
    {
@@ -14380,6 +14380,79 @@
     ]
    },
    {
+    "key": "woody marks",
+    "pl": "Woody Marks",
+    "tm": "HOU",
+    "opp": "WAS",
+    "pos": "RB",
+    "role": "RB1",
+    "g": "HOUWAS",
+    "gl": "HOU @ WAS",
+    "dy": "Sun",
+    "id": "12474",
+    "lam": 0.61,
+    "pm": 0.454,
+    "p": 0.375,
+    "q": 29.5,
+    "ask": 31,
+    "tk": "KXNFL1HTD-26DEC13HOUWAS-HOUWMARKS4-1",
+    "ev": "KXNFL1HTD-26DEC13HOUWAS",
+    "tds": 2.0,
+    "n": 11,
+    "games_td": 2,
+    "ptd": 5.0,
+    "pn": 16,
+    "rz": 27,
+    "tdsh": 10,
+    "ts": 8,
+    "tdr": 1.3,
+    "tpg": 14.2,
+    "pts": 23.8,
+    "sp": -3.0,
+    "tot": 44.5,
+    "d": {
+     "td": 9.0,
+     "n": 12,
+     "rank": 22,
+     "nteams": 32,
+     "ltd": 20.0,
+     "lrank": 5,
+     "leak": false,
+     "recent": [
+      1.0,
+      0
+     ]
+    },
+    "dfac": 1.02,
+    "debt": 3.2,
+    "hist": true,
+    "inj": "News",
+    "news": "Montgomery's injury puts fantasy focus on Marks",
+    "prop": {
+     "pr": "Rushing Yards",
+     "ln": 20,
+     "p": 0.861,
+     "ask": 92,
+     "sc": 31.5
+    },
+    "tags": [
+     "Elite red zone role",
+     "Favored",
+     "Due"
+    ],
+    "low": false,
+    "score": 74.4,
+    "why": [
+     "WAS has allowed 9.0 RB TDs in 12 games (22nd most); 20.0 all last season (5th most).",
+     "27% red-zone role, 8% target share, 1.3% TD rate, 14.2 touches a game.",
+     "2.0 TDs in 11 games, scored in 2 (5.0 in 16 last season).",
+     "HOU projected for 24 pts (O/U 44.5, favored by 3).",
+     "Due: 3.2 TD debt (his role says he should have scored more).",
+     "Injury news: Montgomery's injury puts fantasy focus on Marks",
+     "Kalshi 30\u00a2 vs model 45%."
+    ]
+   },
+   {
     "key": "zach charbonnet",
     "pl": "Zach Charbonnet",
     "tm": "SEA",
@@ -14452,79 +14525,6 @@
      "Due: 1.2 TD debt (his role says he should have scored more).",
      "Injury news: Zach Charbonnet Is a Fantasy Football League Winner",
      "Kalshi 36\u00a2 vs model 37%."
-    ]
-   },
-   {
-    "key": "woody marks",
-    "pl": "Woody Marks",
-    "tm": "HOU",
-    "opp": "WAS",
-    "pos": "RB",
-    "role": "RB1",
-    "g": "HOUWAS",
-    "gl": "HOU @ WAS",
-    "dy": "Sun",
-    "id": "12474",
-    "lam": 0.61,
-    "pm": 0.454,
-    "p": 0.36,
-    "q": 26.5,
-    "ask": 30,
-    "tk": "KXNFL1HTD-26DEC13HOUWAS-HOUWMARKS4-1",
-    "ev": "KXNFL1HTD-26DEC13HOUWAS",
-    "tds": 2.0,
-    "n": 11,
-    "games_td": 2,
-    "ptd": 5.0,
-    "pn": 16,
-    "rz": 27,
-    "tdsh": 10,
-    "ts": 8,
-    "tdr": 1.3,
-    "tpg": 14.2,
-    "pts": 23.8,
-    "sp": -3.0,
-    "tot": 44.5,
-    "d": {
-     "td": 9.0,
-     "n": 12,
-     "rank": 22,
-     "nteams": 32,
-     "ltd": 20.0,
-     "lrank": 5,
-     "leak": false,
-     "recent": [
-      1.0,
-      0
-     ]
-    },
-    "dfac": 1.02,
-    "debt": 3.2,
-    "hist": true,
-    "inj": "News",
-    "news": "Montgomery's injury puts fantasy focus on Marks",
-    "prop": {
-     "pr": "Rushing Yards",
-     "ln": 20,
-     "p": 0.861,
-     "ask": 92,
-     "sc": 31.5
-    },
-    "tags": [
-     "Elite red zone role",
-     "Favored",
-     "Due"
-    ],
-    "low": false,
-    "score": 74.4,
-    "why": [
-     "WAS has allowed 9.0 RB TDs in 12 games (22nd most); 20.0 all last season (5th most).",
-     "27% red-zone role, 8% target share, 1.3% TD rate, 14.2 touches a game.",
-     "2.0 TDs in 11 games, scored in 2 (5.0 in 16 last season).",
-     "HOU projected for 24 pts (O/U 44.5, favored by 3).",
-     "Due: 3.2 TD debt (his role says he should have scored more).",
-     "Injury news: Montgomery's injury puts fantasy focus on Marks",
-     "Kalshi 26\u00a2 vs model 45%."
     ]
    },
    {
@@ -15003,6 +15003,77 @@
     ]
    },
    {
+    "key": "nico collins",
+    "pl": "Nico Collins",
+    "tm": "HOU",
+    "opp": "WAS",
+    "pos": "WR",
+    "role": "WR1",
+    "g": "HOUWAS",
+    "gl": "HOU @ WAS",
+    "dy": "Sun",
+    "id": "7569",
+    "lam": 0.44,
+    "pm": 0.357,
+    "p": 0.311,
+    "q": 26.5,
+    "ask": 28,
+    "tk": "KXNFL1HTD-26DEC13HOUWAS-HOUNCOLLINS12-1",
+    "ev": "KXNFL1HTD-26DEC13HOUWAS",
+    "tds": 6.0,
+    "n": 10,
+    "games_td": 5,
+    "ptd": 7.0,
+    "pn": 15,
+    "rz": 10,
+    "tdsh": 20,
+    "ts": 18,
+    "tdr": 7.8,
+    "tpg": 7.7,
+    "pts": 23.8,
+    "sp": -3.0,
+    "tot": 44.5,
+    "d": {
+     "td": 12.0,
+     "n": 12,
+     "rank": 13,
+     "nteams": 32,
+     "ltd": 17.0,
+     "lrank": 9,
+     "leak": false,
+     "recent": [
+      0,
+      2.0
+     ]
+    },
+    "dfac": 1.07,
+    "debt": -3.2,
+    "hist": true,
+    "inj": "News",
+    "news": "Adam Thielen or Isiah Pacheco or Jakobi Meyers or Nico Collins: Who Should I Start in Week 14? Fantasy Football",
+    "prop": {
+     "pr": "Receptions",
+     "ln": 3,
+     "p": 0.833,
+     "ask": 88,
+     "sc": 58.6
+    },
+    "tags": [
+     "High volume",
+     "Favored"
+    ],
+    "low": false,
+    "score": 69.3,
+    "why": [
+     "WAS has allowed 12.0 WR TDs in 12 games (13th most); 17.0 all last season (9th most).",
+     "10% red-zone role, 18% target share, 7.8% TD rate, 7.7 touches a game.",
+     "6.0 TDs in 10 games, scored in 5 (7.0 in 15 last season).",
+     "HOU projected for 24 pts (O/U 44.5, favored by 3).",
+     "Injury news: Adam Thielen or Isiah Pacheco or Jakobi Meyers or Nico Collins: Who Should I Start in Week 14? Fantasy Football",
+     "Kalshi 26\u00a2 vs model 36%."
+    ]
+   },
+   {
     "key": "travis etienne",
     "pl": "Travis Etienne Jr.",
     "tm": "NO",
@@ -15139,77 +15210,6 @@
      "Low total: NYJ projected for 20 pts (O/U 42.5, 3-pt underdog).",
      "Due: 2.6 TD debt (his role says he should have scored more).",
      "Kalshi 24\u00a2 vs model 35%."
-    ]
-   },
-   {
-    "key": "nico collins",
-    "pl": "Nico Collins",
-    "tm": "HOU",
-    "opp": "WAS",
-    "pos": "WR",
-    "role": "WR1",
-    "g": "HOUWAS",
-    "gl": "HOU @ WAS",
-    "dy": "Sun",
-    "id": "7569",
-    "lam": 0.44,
-    "pm": 0.357,
-    "p": 0.296,
-    "q": 23.5,
-    "ask": 27,
-    "tk": "KXNFL1HTD-26DEC13HOUWAS-HOUNCOLLINS12-1",
-    "ev": "KXNFL1HTD-26DEC13HOUWAS",
-    "tds": 6.0,
-    "n": 10,
-    "games_td": 5,
-    "ptd": 7.0,
-    "pn": 15,
-    "rz": 10,
-    "tdsh": 20,
-    "ts": 18,
-    "tdr": 7.8,
-    "tpg": 7.7,
-    "pts": 23.8,
-    "sp": -3.0,
-    "tot": 44.5,
-    "d": {
-     "td": 12.0,
-     "n": 12,
-     "rank": 13,
-     "nteams": 32,
-     "ltd": 17.0,
-     "lrank": 9,
-     "leak": false,
-     "recent": [
-      0,
-      2.0
-     ]
-    },
-    "dfac": 1.07,
-    "debt": -3.2,
-    "hist": true,
-    "inj": "News",
-    "news": "Adam Thielen or Isiah Pacheco or Jakobi Meyers or Nico Collins: Who Should I Start in Week 14? Fantasy Football",
-    "prop": {
-     "pr": "Receptions",
-     "ln": 3,
-     "p": 0.833,
-     "ask": 88,
-     "sc": 58.6
-    },
-    "tags": [
-     "High volume",
-     "Favored"
-    ],
-    "low": false,
-    "score": 69.3,
-    "why": [
-     "WAS has allowed 12.0 WR TDs in 12 games (13th most); 17.0 all last season (9th most).",
-     "10% red-zone role, 18% target share, 7.8% TD rate, 7.7 touches a game.",
-     "6.0 TDs in 10 games, scored in 5 (7.0 in 15 last season).",
-     "HOU projected for 24 pts (O/U 44.5, favored by 3).",
-     "Injury news: Adam Thielen or Isiah Pacheco or Jakobi Meyers or Nico Collins: Who Should I Start in Week 14? Fantasy Football",
-     "Kalshi 24\u00a2 vs model 36%."
     ]
    },
    {
@@ -15825,80 +15825,6 @@
     ]
    },
    {
-    "key": "luther burden",
-    "pl": "Luther Burden III",
-    "tm": "CHI",
-    "opp": "MIA",
-    "pos": "WR",
-    "role": "WR2",
-    "g": "CHIMIA",
-    "gl": "CHI @ MIA",
-    "dy": "Sun",
-    "id": "12519",
-    "lam": 0.35,
-    "pm": 0.298,
-    "p": 0.261,
-    "q": 22.5,
-    "ask": 25,
-    "tk": "KXNFL1HTD-26DEC13CHIMIA-CHILBURDEN10-1",
-    "ev": "KXNFL1HTD-26DEC13CHIMIA",
-    "tds": 4.0,
-    "n": 12,
-    "games_td": 4,
-    "ptd": 2.0,
-    "pn": 15,
-    "rz": 10,
-    "tdsh": 8,
-    "ts": 21,
-    "tdr": 4.3,
-    "tpg": 7.7,
-    "pts": 28.0,
-    "sp": -15.5,
-    "tot": 40.5,
-    "d": {
-     "td": 10.0,
-     "n": 12,
-     "rank": 21,
-     "nteams": 32,
-     "ltd": 17.0,
-     "lrank": 12,
-     "leak": true,
-     "recent": [
-      1.0,
-      2.0
-     ]
-    },
-    "dfac": 1.01,
-    "debt": -0.3,
-    "hist": true,
-    "inj": "News",
-    "news": "Luther Burden III or Max Hurleman: Who Should I Start in Week 14? Fantasy Football",
-    "prop": {
-     "pr": "Receiving Yards",
-     "ln": 20,
-     "p": 0.825,
-     "ask": 90,
-     "sc": 59.8
-    },
-    "tags": [
-     "High volume",
-     "Active leak",
-     "Shootout script",
-     "Favored"
-    ],
-    "low": false,
-    "score": 67.0,
-    "why": [
-     "MIA has allowed 10.0 WR TDs in 12 games (21st most); 17.0 all last season.",
-     "Active leak: gave up a WR TD in each of its last 2 games.",
-     "10% red-zone role, 21% target share, 4.3% TD rate, 7.7 touches a game.",
-     "4.0 TDs in 12 games, scored in 4 (2.0 in 15 last season).",
-     "CHI projected for 28 pts (O/U 40.5, favored by 15.5).",
-     "Injury news: Luther Burden III or Max Hurleman: Who Should I Start in Week 14? Fantasy Football",
-     "Kalshi 22\u00a2 vs model 30%."
-    ]
-   },
-   {
     "key": "jamarr chase",
     "pl": "Ja'Marr Chase",
     "tm": "CIN",
@@ -15968,6 +15894,80 @@
      "7.0 TDs in 12 games, scored in 6 (8.0 in 16 last season).",
      "CIN projected for 22 pts (O/U 47.5, 2.5-pt underdog).",
      "Kalshi 28\u00a2 vs model 24%."
+    ]
+   },
+   {
+    "key": "luther burden",
+    "pl": "Luther Burden III",
+    "tm": "CHI",
+    "opp": "MIA",
+    "pos": "WR",
+    "role": "WR2",
+    "g": "CHIMIA",
+    "gl": "CHI @ MIA",
+    "dy": "Sun",
+    "id": "12519",
+    "lam": 0.35,
+    "pm": 0.298,
+    "p": 0.259,
+    "q": 22.0,
+    "ask": 25,
+    "tk": "KXNFL1HTD-26DEC13CHIMIA-CHILBURDEN10-1",
+    "ev": "KXNFL1HTD-26DEC13CHIMIA",
+    "tds": 4.0,
+    "n": 12,
+    "games_td": 4,
+    "ptd": 2.0,
+    "pn": 15,
+    "rz": 10,
+    "tdsh": 8,
+    "ts": 21,
+    "tdr": 4.3,
+    "tpg": 7.7,
+    "pts": 28.0,
+    "sp": -15.5,
+    "tot": 40.5,
+    "d": {
+     "td": 10.0,
+     "n": 12,
+     "rank": 21,
+     "nteams": 32,
+     "ltd": 17.0,
+     "lrank": 12,
+     "leak": true,
+     "recent": [
+      1.0,
+      2.0
+     ]
+    },
+    "dfac": 1.01,
+    "debt": -0.3,
+    "hist": true,
+    "inj": "News",
+    "news": "Luther Burden III or Max Hurleman: Who Should I Start in Week 14? Fantasy Football",
+    "prop": {
+     "pr": "Receiving Yards",
+     "ln": 20,
+     "p": 0.825,
+     "ask": 90,
+     "sc": 59.8
+    },
+    "tags": [
+     "High volume",
+     "Active leak",
+     "Shootout script",
+     "Favored"
+    ],
+    "low": false,
+    "score": 67.0,
+    "why": [
+     "MIA has allowed 10.0 WR TDs in 12 games (21st most); 17.0 all last season.",
+     "Active leak: gave up a WR TD in each of its last 2 games.",
+     "10% red-zone role, 21% target share, 4.3% TD rate, 7.7 touches a game.",
+     "4.0 TDs in 12 games, scored in 4 (2.0 in 15 last season).",
+     "CHI projected for 28 pts (O/U 40.5, favored by 15.5).",
+     "Injury news: Luther Burden III or Max Hurleman: Who Should I Start in Week 14? Fantasy Football",
+     "Kalshi 22\u00a2 vs model 30%."
     ]
    },
    {
@@ -20485,7 +20485,7 @@
     "prop": {
      "pr": "Passing Yards",
      "ln": 150,
-     "p": 0.818,
+     "p": 0.815,
      "ask": 89,
      "sc": 56.6
     },
@@ -20839,76 +20839,6 @@
     ]
    },
    {
-    "key": "marvin harrison",
-    "pl": "Marvin Harrison Jr.",
-    "tm": "HOU",
-    "opp": "WAS",
-    "pos": "WR",
-    "role": "WR2",
-    "g": "HOUWAS",
-    "gl": "HOU @ WAS",
-    "dy": "Sun",
-    "id": "11628",
-    "lam": 0.16,
-    "pm": 0.148,
-    "p": 0.137,
-    "q": 12.5,
-    "ask": 16,
-    "tk": "KXNFL1HTD-26DEC13HOUWAS-HOUMHARRISON18-1",
-    "ev": "KXNFL1HTD-26DEC13HOUWAS",
-    "tds": 2.0,
-    "n": 5,
-    "games_td": 2,
-    "ptd": 4.0,
-    "pn": 12,
-    "rz": 3,
-    "tdsh": 8,
-    "ts": 5,
-    "tdr": 9.5,
-    "tpg": 4.2,
-    "pts": 23.8,
-    "sp": -3.0,
-    "tot": 44.5,
-    "d": {
-     "td": 12.0,
-     "n": 12,
-     "rank": 13,
-     "nteams": 32,
-     "ltd": 17.0,
-     "lrank": 9,
-     "leak": false,
-     "recent": [
-      0,
-      2.0
-     ]
-    },
-    "dfac": 1.07,
-    "debt": -1.1,
-    "hist": true,
-    "inj": "News",
-    "news": "Jordyn Tyson or Marvin Harrison Jr.: Who Should I Start in Week 14? Fantasy Football",
-    "prop": {
-     "pr": "Receiving Yards",
-     "ln": 10,
-     "p": 0.796,
-     "ask": 83,
-     "sc": 42.9
-    },
-    "tags": [
-     "Favored"
-    ],
-    "low": false,
-    "score": 47.2,
-    "why": [
-     "WAS has allowed 12.0 WR TDs in 12 games (13th most); 17.0 all last season (9th most).",
-     "3% red-zone role, 5% target share, 9.5% TD rate, 4.2 touches a game.",
-     "2.0 TDs in 5 games, scored in 2 (4.0 in 12 last season).",
-     "HOU projected for 24 pts (O/U 44.5, favored by 3).",
-     "Injury news: Jordyn Tyson or Marvin Harrison Jr.: Who Should I Start in Week 14? Fantasy Football",
-     "Kalshi 12\u00a2 vs model 15%."
-    ]
-   },
-   {
     "key": "audric estime",
     "pl": "Audric Estime",
     "tm": "NO",
@@ -21033,6 +20963,76 @@
      "3.0 TDs in 12 games, scored in 3.",
      "JAX projected for 22 pts (O/U 38.5, favored by 6.5).",
      "Kalshi 14\u00a2 vs model 14%."
+    ]
+   },
+   {
+    "key": "marvin harrison",
+    "pl": "Marvin Harrison Jr.",
+    "tm": "HOU",
+    "opp": "WAS",
+    "pos": "WR",
+    "role": "WR2",
+    "g": "HOUWAS",
+    "gl": "HOU @ WAS",
+    "dy": "Sun",
+    "id": "11628",
+    "lam": 0.16,
+    "pm": 0.148,
+    "p": 0.134,
+    "q": 12.0,
+    "ask": 15,
+    "tk": "KXNFL1HTD-26DEC13HOUWAS-HOUMHARRISON18-1",
+    "ev": "KXNFL1HTD-26DEC13HOUWAS",
+    "tds": 2.0,
+    "n": 5,
+    "games_td": 2,
+    "ptd": 4.0,
+    "pn": 12,
+    "rz": 3,
+    "tdsh": 8,
+    "ts": 5,
+    "tdr": 9.5,
+    "tpg": 4.2,
+    "pts": 23.8,
+    "sp": -3.0,
+    "tot": 44.5,
+    "d": {
+     "td": 12.0,
+     "n": 12,
+     "rank": 13,
+     "nteams": 32,
+     "ltd": 17.0,
+     "lrank": 9,
+     "leak": false,
+     "recent": [
+      0,
+      2.0
+     ]
+    },
+    "dfac": 1.07,
+    "debt": -1.1,
+    "hist": true,
+    "inj": "News",
+    "news": "Jordyn Tyson or Marvin Harrison Jr.: Who Should I Start in Week 14? Fantasy Football",
+    "prop": {
+     "pr": "Receiving Yards",
+     "ln": 10,
+     "p": 0.786,
+     "ask": 81,
+     "sc": 43.0
+    },
+    "tags": [
+     "Favored"
+    ],
+    "low": false,
+    "score": 47.2,
+    "why": [
+     "WAS has allowed 12.0 WR TDs in 12 games (13th most); 17.0 all last season (9th most).",
+     "3% red-zone role, 5% target share, 9.5% TD rate, 4.2 touches a game.",
+     "2.0 TDs in 5 games, scored in 2 (4.0 in 12 last season).",
+     "HOU projected for 24 pts (O/U 44.5, favored by 3).",
+     "Injury news: Jordyn Tyson or Marvin Harrison Jr.: Who Should I Start in Week 14? Fantasy Football",
+     "Kalshi 12\u00a2 vs model 15%."
     ]
    },
    {
@@ -27542,7 +27542,7 @@
    12,
    13
   ],
-  "generated": "2026-12-11T02:00:37-08:00",
+  "generated": "2026-12-11T02:06:44-08:00",
   "league_source": "Sleeper box-score totals (PFR was unavailable)",
   "notes": [
    "Some markets weren't open when this was pulled. PIT @ JAX (Mon): no priced receptions markets yet."
@@ -27578,13 +27578,374 @@
  "kalshi": {
   "status": "ok",
   "K": {
-   "b": 0.0284,
-   "k": 0.017,
-   "s": 0.0789,
+   "b": 0.0137,
+   "k": 0.02,
+   "s": 0.1025,
    "n": 1500
   },
-  "quoted": [],
-  "asked": 19,
-  "ts": "2026-12-06T14:30:12-08:00"
+  "quoted": [
+   {
+    "key": "Dalton Schultz~recyds~20|Elic Ayomanor~recyds~10|Tetairoa McMillan~recyds~25",
+    "price": 0.372,
+    "src": "quote",
+    "nq": 10
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Tetairoa McMillan~recyds~25",
+    "price": 0.374,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Dalton Schultz~recyds~10|Rashee Rice~recyds~40",
+    "price": 0.367,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Tetairoa McMillan~recyds~30|Travis Kelce~recyds~50",
+    "price": 0.379,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Devaughn Vele~rec~2|Elic Ayomanor~recyds~10|Tetairoa McMillan~recyds~30|Xavier Worthy~recyds~10",
+    "price": 0.385,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Elic Ayomanor~recyds~10|Zay Flowers~recyds~90",
+    "price": 0.316,
+    "src": "quote",
+    "nq": 7
+   },
+   {
+    "key": "Chris Olave~recyds~70|Tetairoa McMillan~recyds~30",
+    "price": 0.324,
+    "src": "quote",
+    "nq": 7
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Elic Ayomanor~recyds~10|Tetairoa McMillan~recyds~25",
+    "price": 0.313,
+    "src": "quote",
+    "nq": 11
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Tetairoa McMillan~recyds~30|Travis Kelce~recyds~15",
+    "price": 0.32,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "D'Andre Swift~rush~30|Zay Flowers~recyds~90",
+    "price": 0.319,
+    "src": "quote",
+    "nq": 6
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Devaughn Vele~rec~2|Elic Ayomanor~recyds~10",
+    "price": 0.27,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Chris Olave~recyds~30|Dalton Schultz~recyds~25|Elic Ayomanor~recyds~10",
+    "price": 0.271,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Dalton Schultz~recyds~10|Zay Flowers~recyds~90",
+    "price": 0.271,
+    "src": "quote",
+    "nq": 7
+   },
+   {
+    "key": "Chris Olave~recyds~70|Elic Ayomanor~recyds~10|Tetairoa McMillan~recyds~30",
+    "price": 0.269,
+    "src": "quote",
+    "nq": 7
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Devaughn Vele~rec~2|Tetairoa McMillan~recyds~30",
+    "price": 0.276,
+    "src": "quote",
+    "nq": 5
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Devaughn Vele~rec~2|Elic Ayomanor~recyds~10|Tetairoa McMillan~recyds~30",
+    "price": 0.237,
+    "src": "quote",
+    "nq": 6
+   },
+   {
+    "key": "Chris Olave~recyds~30|Dalton Schultz~recyds~25|Elic Ayomanor~recyds~10|Tetairoa McMillan~recyds~30",
+    "price": 0.243,
+    "src": "quote",
+    "nq": 7
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Devaughn Vele~rec~2|Elic Ayomanor~recyds~10|Tetairoa McMillan~recyds~25",
+    "price": 0.239,
+    "src": "quote",
+    "nq": 7
+   },
+   {
+    "key": "Darren Waller~recyds~10|Elic Ayomanor~recyds~10|Zay Flowers~recyds~90",
+    "price": 0.233,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Dalton Schultz~recyds~10|Tetairoa McMillan~recyds~30|Zay Flowers~recyds~90",
+    "price": 0.235,
+    "src": "quote",
+    "nq": 10
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Rashee Rice~recyds~40|Tetairoa McMillan~recyds~30",
+    "price": 0.188,
+    "src": "quote",
+    "nq": 7
+   },
+   {
+    "key": "Dalton Schultz~recyds~20|Zay Flowers~recyds~90",
+    "price": 0.188,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Rashee Rice~recyds~40|Tetairoa McMillan~recyds~25",
+    "price": 0.191,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Emmett Johnson~recyds~15|Tetairoa McMillan~recyds~30",
+    "price": 0.188,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Dalton Schultz~recyds~10|Devaughn Vele~rec~2|Tetairoa McMillan~recyds~25|Zay Flowers~recyds~90",
+    "price": 0.195,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Zay Flowers~recyds~90",
+    "price": 0.17,
+    "src": "quote",
+    "nq": 5
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Rashee Rice~recyds~50",
+    "price": 0.155,
+    "src": "quote",
+    "nq": 6
+   },
+   {
+    "key": "Chris Olave~rec~6|Zay Flowers~recyds~90",
+    "price": 0.158,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Dalton Schultz~recyds~20|Elic Ayomanor~recyds~10|Tetairoa McMillan~recyds~25",
+    "price": 0.156,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~20|Chris Olave~recyds~70|Elic Ayomanor~recyds~10",
+    "price": 0.157,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Tetairoa McMillan~recyds~30|Zay Flowers~recyds~90",
+    "price": 0.145,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Elic Ayomanor~recyds~10|Rashee Rice~recyds~50",
+    "price": 0.136,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Tetairoa McMillan~recyds~25|Zay Flowers~recyds~90",
+    "price": 0.135,
+    "src": "quote",
+    "nq": 11
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Rashee Rice~recyds~50|Tetairoa McMillan~recyds~30",
+    "price": 0.134,
+    "src": "quote",
+    "nq": 10
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Darren Waller~recyds~30|Elic Ayomanor~recyds~10",
+    "price": 0.136,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Elic Ayomanor~recyds~10|Tetairoa McMillan~recyds~30|Zay Flowers~recyds~90",
+    "price": 0.11,
+    "src": "quote",
+    "nq": 10
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Dalton Schultz~recyds~25|Devaughn Vele~rec~2|Tetairoa McMillan~recyds~30",
+    "price": 0.116,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Chris Olave~recyds~70|Dalton Schultz~recyds~25|Elic Ayomanor~recyds~10|Tetairoa McMillan~recyds~25",
+    "price": 0.115,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Elic Ayomanor~recyds~10|Rashee Rice~recyds~50|Tetairoa McMillan~recyds~25|Zay Flowers~recyds~90",
+    "price": 0.11,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Dalton Schultz~recyds~25|Xavier Worthy~recyds~10",
+    "price": 0.111,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Devaughn Vele~rec~2|Elic Ayomanor~recyds~10|Tetairoa McMillan~recyds~30|Zay Flowers~recyds~90",
+    "price": 0.089,
+    "src": "quote",
+    "nq": 11
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Elic Ayomanor~recyds~10|Xavier Worthy~recyds~10|Zay Flowers~recyds~90",
+    "price": 0.085,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Darren Waller~recyds~20|Zay Flowers~recyds~90",
+    "price": 0.094,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Dalton Schultz~recyds~25|Devaughn Vele~rec~2|Xavier Worthy~recyds~10",
+    "price": 0.087,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Devaughn Vele~recyds~25|Zay Flowers~recyds~90",
+    "price": 0.086,
+    "src": "quote",
+    "nq": 6
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Chris Olave~rec~6|Dalton Schultz~recyds~25",
+    "price": 0.07,
+    "src": "quote",
+    "nq": 10
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Dalton Schultz~recyds~20|Rashee Rice~recyds~50|Tetairoa McMillan~recyds~30",
+    "price": 0.07,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Darren Waller~recyds~25|Zay Flowers~recyds~90",
+    "price": 0.071,
+    "src": "quote",
+    "nq": 10
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Rashee Rice~recyds~40|Tetairoa McMillan~recyds~30|Zay Flowers~recyds~90",
+    "price": 0.07,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Chris Olave~recyds~70|Rashee Rice~recyds~40|Tetairoa McMillan~recyds~30",
+    "price": 0.073,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Rashee Rice~recyds~50|Zay Flowers~recyds~90",
+    "price": 0.059,
+    "src": "quote",
+    "nq": 7
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Chris Olave~recyds~70|Rashee Rice~recyds~50",
+    "price": 0.06,
+    "src": "quote",
+    "nq": 7
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Chris Olave~rec~6|Dalton Schultz~recyds~25|Elic Ayomanor~recyds~10",
+    "price": 0.059,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Dalton Schultz~recyds~20|Elic Ayomanor~recyds~10|Rashee Rice~recyds~50|Tetairoa McMillan~recyds~30",
+    "price": 0.059,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Elic Ayomanor~recyds~10|Rashee Rice~recyds~40|Tetairoa McMillan~recyds~30|Zay Flowers~recyds~90",
+    "price": 0.059,
+    "src": "quote",
+    "nq": 9
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Chris Olave~recyds~70|Dalton Schultz~recyds~25|Elic Ayomanor~recyds~10|Tetairoa McMillan~recyds~30",
+    "price": 0.048,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Elic Ayomanor~recyds~10|Rashee Rice~recyds~50|Tetairoa McMillan~recyds~30|Zay Flowers~recyds~90",
+    "price": 0.049,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Dalton Schultz~recyds~25|Elic Ayomanor~recyds~10|Rashee Rice~recyds~50|Tetairoa McMillan~recyds~25|Zay Flowers~recyds~90",
+    "price": 0.045,
+    "src": "quote",
+    "nq": 8
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|Dalton Schultz~recyds~25|Devaughn Vele~rec~2|Rashee Rice~recyds~50|Tetairoa McMillan~recyds~25",
+    "price": 0.048,
+    "src": "quote",
+    "nq": 6
+   },
+   {
+    "key": "Chris Godwin Jr.~recyds~25|D'Andre Swift~rush~30|Dalton Schultz~recyds~25|Elic Ayomanor~recyds~10|Zay Flowers~recyds~90",
+    "price": 0.049,
+    "src": "quote",
+    "nq": 9
+   }
+  ],
+  "asked": 60,
+  "ts": "2026-12-11T02:07:25-08:00"
  }
 }
