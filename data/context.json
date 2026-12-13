@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-13T21:01:11+00:00",
+ "generated": "2026-12-13T21:31:03+00:00",
  "games": {
+  "LACLV": {
+   "home": "LV",
+   "away": "LAC",
+   "kick": "2026-12-13T21:05Z",
+   "indoor": true,
+   "neutral": false,
+   "spread": {},
+   "total": null,
+   "espn_wx": {
+    "desc": "1",
+    "temp": 47
+   }
+  },
   "KCCIN": {
    "home": "CIN",
    "away": "KC",
@@ -9,48 +22,11 @@
    "neutral": false,
    "spread": {},
    "total": null,
-   "espn_wx": {
-    "desc": "18",
-    "temp": 47
-   },
    "wx": {
     "wind": 4,
     "gust": 9,
-    "pop": 49,
+    "pop": 38,
     "rain": 0.0,
-    "temp": 48
-   }
-  },
-  "ATLCLE": {
-   "home": "CLE",
-   "away": "ATL",
-   "kick": "2026-12-13T18:00Z",
-   "indoor": false,
-   "neutral": false,
-   "spread": {},
-   "total": null,
-   "espn_wx": {
-    "desc": "12",
-    "temp": 49
-   },
-   "wx": {
-    "wind": 9,
-    "gust": 19,
-    "pop": 22,
-    "rain": 0.0,
-    "temp": 49
-   }
-  },
-  "TENDET": {
-   "home": "DET",
-   "away": "TEN",
-   "kick": "2026-12-13T18:00Z",
-   "indoor": true,
-   "neutral": false,
-   "spread": {},
-   "total": null,
-   "espn_wx": {
-    "desc": "3",
     "temp": 48
    }
   },
@@ -62,10 +38,6 @@
    "neutral": false,
    "spread": {},
    "total": null,
-   "espn_wx": {
-    "desc": "15",
-    "temp": 80
-   },
    "wx": {
     "wind": 17,
     "gust": 26,
@@ -82,10 +54,6 @@
    "neutral": false,
    "spread": {},
    "total": null,
-   "espn_wx": {
-    "desc": "6",
-    "temp": 53
-   },
    "wx": {
     "wind": 11,
     "gust": 20,
@@ -102,10 +70,6 @@
    "neutral": false,
    "spread": {},
    "total": null,
-   "espn_wx": {
-    "desc": "6",
-    "temp": 53
-   },
    "wx": {
     "wind": 10,
     "gust": 18,
@@ -122,14 +86,10 @@
    "neutral": false,
    "spread": {},
    "total": null,
-   "espn_wx": {
-    "desc": "7",
-    "temp": 54
-   },
    "wx": {
     "wind": 3,
     "gust": 8,
-    "pop": 12,
+    "pop": 16,
     "rain": 0.0,
     "temp": 56
    }
@@ -142,10 +102,6 @@
    "neutral": false,
    "spread": {},
    "total": null,
-   "espn_wx": {
-    "desc": "6",
-    "temp": 56
-   },
    "wx": {
     "wind": 9,
     "gust": 18,
@@ -154,35 +110,16 @@
     "temp": 57
    }
   },
-  "LACLV": {
-   "home": "LV",
-   "away": "LAC",
-   "kick": "2026-12-13T21:05Z",
-   "indoor": true,
-   "neutral": false,
-   "spread": {
-    "LV": -3.0,
-    "LAC": 3.0
-   },
-   "total": 43.5,
-   "espn_wx": {
-    "desc": "Mostly sunny",
-    "temp": 48
-   }
-  },
   "LARSF": {
    "home": "SF",
    "away": "LAR",
    "kick": "2026-12-13T21:25Z",
    "indoor": false,
    "neutral": false,
-   "spread": {
-    "SF": -4.5,
-    "LAR": 4.5
-   },
-   "total": 46.5,
+   "spread": {},
+   "total": null,
    "espn_wx": {
-    "desc": "Mostly sunny",
+    "desc": "1",
     "temp": 57
    },
    "wx": {
@@ -199,19 +136,16 @@
    "kick": "2026-12-13T21:25Z",
    "indoor": false,
    "neutral": false,
-   "spread": {
-    "SEA": -9.5,
-    "NYG": 9.5
-   },
-   "total": 39.5,
+   "spread": {},
+   "total": null,
    "espn_wx": {
-    "desc": "Rain",
+    "desc": "18",
     "temp": 46
    },
    "wx": {
     "wind": 5,
     "gust": 9,
-    "pop": 53,
+    "pop": 42,
     "rain": 0.0,
     "temp": 46
    }
@@ -229,7 +163,7 @@
    "total": 51.5,
    "espn_wx": {
     "desc": "Mostly clear",
-    "temp": 26
+    "temp": 28
    },
    "wx": {
     "wind": 6,
@@ -257,7 +191,7 @@
    "wx": {
     "wind": 3,
     "gust": 7,
-    "pop": 81,
+    "pop": 85,
     "rain": 3.0,
     "temp": 65
    }
@@ -334,6 +268,16 @@
    }
   ],
   "BAL": [
+   {
+    "name": "Keyon Martin",
+    "pos": "CB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Nate Wiggins",
+    "pos": "CB",
+    "status": "Questionable"
+   },
    {
     "name": "Chuma Edoga",
     "pos": "OT",
@@ -502,7 +446,7 @@
    {
     "name": "Denzel Boston",
     "pos": "WR",
-    "status": "Out"
+    "status": "Questionable"
    },
    {
     "name": "Taylen Green",
@@ -679,6 +623,11 @@
    }
   ],
   "HOU": [
+   {
+    "name": "Blake Fisher",
+    "pos": "OT",
+    "status": "Questionable"
+   },
    {
     "name": "Ed Ingram",
     "pos": "G",
@@ -1060,6 +1009,11 @@
     "status": "Out"
    },
    {
+    "name": "Pete Werner",
+    "pos": "LB",
+    "status": "Questionable"
+   },
+   {
     "name": "Bryce Lance",
     "pos": "WR",
     "status": "Out"
@@ -1360,7 +1314,7 @@
    {
     "name": "Dyami Brown",
     "pos": "WR",
-    "status": "Out"
+    "status": "Questionable"
    },
    {
     "name": "Athan Kaliakmanis",
@@ -1404,10 +1358,6 @@
    "h": "NFL Week 14 arrivals: Raiders' Fernando Mendoza wears silver and black suit",
    "t": "2026-12-13T19:55:46Z"
   },
-  "denzel boston": {
-   "h": "Browns WR Denzel Boston (concussion) ruled out vs. Falcons",
-   "t": "2026-12-13T20:17:47Z"
-  },
   "brock purdy": {
    "h": "Brock Purdy opens up about being present for birth of 2nd child",
    "t": "2026-12-13T16:29:49Z"
@@ -1428,21 +1378,9 @@
    "h": "How long will Breece Hall remain Jets' RB1 with Braelon Allen's production?",
    "t": "2026-12-13T11:00:10Z"
   },
-  "isiah pacheco": {
-   "h": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR",
-   "t": "2026-12-12T23:32:28Z"
-  },
-  "caleb williams": {
-   "h": "How Rome Odunze's rise unlocked a new ceiling for Caleb Williams, Bears offense",
-   "t": "2026-12-12T12:14:36Z"
-  },
   "rome odunze": {
    "h": "How Rome Odunze's rise unlocked a new ceiling for Caleb Williams, Bears offense",
    "t": "2026-12-12T12:14:36Z"
-  },
-  "cam ward": {
-   "h": "Despite contention for No. 1 pick, Titans backing Cam Ward",
-   "t": "2026-12-12T11:30:16Z"
   },
   "ashton jeanty": {
    "h": "Where Raiders RB Ashton Jeanty has excelled -- and struggled -- in 2026",
@@ -1451,352 +1389,178 @@
   "zach charbonnet": {
    "h": "Can the Seahawks' run game hit its stride with Zach Charbonnet?",
    "t": "2026-12-11T23:27:34Z"
-  },
-  "sam laporta": {
-   "h": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
-   "t": "2026-12-11T23:45:30Z"
   }
  },
  "trend": {
   "raheim sanders": {
    "rank": 1,
-   "adds": 1656008
+   "adds": 1640152
   },
   "isiah pacheco": {
    "rank": 2,
-   "adds": 978424
+   "adds": 982928
   },
   "sione vaki": {
    "rank": 3,
-   "adds": 861567
+   "adds": 852523
   },
   "dylan sampson": {
    "rank": 4,
-   "adds": 556075
+   "adds": 526745
   },
   "brenton strange": {
    "rank": 5,
-   "adds": 356193
+   "adds": 353628
   },
   "salvon ahmed": {
    "rank": 6,
-   "adds": 261723
+   "adds": 261520
   },
   "cade otton": {
    "rank": 7,
-   "adds": 218286
+   "adds": 222192
   },
   "kyle monangai": {
    "rank": 8,
-   "adds": 199740
+   "adds": 198918
   },
   "fernando mendoza": {
    "rank": 11,
-   "adds": 179424
+   "adds": 177960
   },
   "tyler higbee": {
    "rank": 13,
-   "adds": 153756
+   "adds": 154368
   },
   "konata mumpfield": {
    "rank": 14,
-   "adds": 147258
+   "adds": 149085
   },
   "tre tucker": {
    "rank": 15,
-   "adds": 139026
+   "adds": 138852
   },
   "shedeur sanders": {
    "rank": 16,
-   "adds": 136088
+   "adds": 135840
   },
   "emanuel wilson": {
    "rank": 17,
-   "adds": 117648
+   "adds": 121050
   },
   "michael mayer": {
    "rank": 18,
-   "adds": 108324
+   "adds": 107199
   },
   "omar cooper": {
    "rank": 21,
-   "adds": 104216
+   "adds": 100744
   },
   "pat bryant": {
    "rank": 22,
-   "adds": 98624
+   "adds": 99192
   },
   "xavier hutchinson": {
    "rank": 23,
-   "adds": 93793
+   "adds": 97027
   },
   "jaylen wright": {
    "rank": 24,
-   "adds": 89922
+   "adds": 86400
   },
   "audric estime": {
    "rank": 25,
-   "adds": 86469
-  },
-  "treylon burks": {
-   "rank": 27,
-   "adds": 73934
+   "adds": 83325
   },
   "keaton mitchell": {
+   "rank": 27,
+   "adds": 74772
+  },
+  "treylon burks": {
    "rank": 28,
-   "adds": 73368
+   "adds": 72898
   },
   "aj barner": {
    "rank": 29,
-   "adds": 70128
-  },
-  "justice hill": {
-   "rank": 30,
-   "adds": 60417
+   "adds": 69732
   },
   "josh cameron": {
+   "rank": 30,
+   "adds": 61632
+  },
+  "justice hill": {
    "rank": 31,
-   "adds": 60172
+   "adds": 60417
   },
   "chris rodriguez": {
    "rank": 32,
-   "adds": 57825
+   "adds": 59067
   },
   "xavier restrepo": {
    "rank": 33,
-   "adds": 56872
-  },
-  "caleb douglas": {
-   "rank": 38,
-   "adds": 41640
-  },
-  "mike gesicki": {
-   "rank": 39,
-   "adds": 41472
-  },
-  "anthony gould": {
-   "rank": 40,
-   "adds": 40439
+   "adds": 55818
   },
   "spencer rattler": {
-   "rank": 41,
-   "adds": 40120
+   "rank": 38,
+   "adds": 41704
+  },
+  "caleb douglas": {
+   "rank": 39,
+   "adds": 41448
+  },
+  "mike gesicki": {
+   "rank": 40,
+   "adds": 41164
   },
   "jakobi meyers": {
+   "rank": 41,
+   "adds": 40434
+  },
+  "anthony gould": {
    "rank": 42,
-   "adds": 39516
+   "adds": 39907
   },
   "mark andrews": {
    "rank": 43,
-   "adds": 38799
+   "adds": 38079
   },
   "marvin harrison": {
    "rank": 44,
-   "adds": 38288
-  },
-  "kc concepcion": {
-   "rank": 45,
-   "adds": 35739
-  },
-  "gunnar helm": {
-   "rank": 46,
-   "adds": 35567
+   "adds": 37544
   },
   "tommy tremble": {
-   "rank": 48,
-   "adds": 34932
+   "rank": 45,
+   "adds": 36908
+  },
+  "kc concepcion": {
+   "rank": 46,
+   "adds": 35874
+  },
+  "gunnar helm": {
+   "rank": 47,
+   "adds": 35861
   },
   "devaughn vele": {
-   "rank": 49,
-   "adds": 34818
+   "rank": 50,
+   "adds": 33838
   }
  },
  "buzz": {},
  "sources": {
-  "lines": "5 games",
-  "weather": "11 outdoor games",
-  "injuries": "214 players listed",
-  "news": "14 players in headlines",
-  "google_news": "8 role-cut, 161 injury headlines; QB hurt: ATL, BUF, GB, JAX, LAR, NE, WAS",
+  "lines": "2 games",
+  "weather": "10 outdoor games",
+  "injuries": "218 players listed",
+  "news": "9 players in headlines",
+  "google_news": "7 role-cut, 125 injury headlines; QB hurt: GB, IND, JAX, LAR, NE, NO, WAS",
   "sleeper_trending": "38 board players trending",
   "reddit": "unavailable"
  },
  "gnews": {
-  "andy dalton": {
-   "h": [
-    "Easton Mascarenas-Arnold plants Dalton for a huge sack",
-    "NFL Experts Pick Browns Over Falcons in Week 14 With Andy Dalton Starting for Atlanta",
-    "Falcons to Start Andy Dalton Against Browns on Sunday, Dec. 13, After Penix Injury"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Falcons to Start Andy Dalton Against Browns on Sunday, Dec. 13, After Penix Injury"
-  },
-  "shedeur sanders": {
-   "h": [
-    "Pilar Sanders sets social media ablaze with a sizzling swimsuit photo ahead of her son Shedeur's game with the Browns",
-    "Deion Sanders reacts to Shedeur Sanders' TD pass to Harold Fannin against Falcons",
-    "Shedeur Sanders makes Browns history by absolutely roasting Falcons to start Week 14 matchup"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Pilar Sanders sets social media ablaze with a sizzling swimsuit photo ahead of her son Shedeur's game with the Browns"
-  },
-  "kyle mccord": {
-   "h": [
-    "Dolphins Keep Malik Willis on IR and Start Kyle McCord",
-    "Dolphins Keep Malik Willis on IR and Start Kyle McCord",
-    "Chicago Bears linebacker Noah Sewell wraps up Miami Dolphins quarterback Kyle McCord for sack"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Kyle McCord or Washington Commanders: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "caleb williams": {
-   "h": [
-    "Caleb Williams stunned even himself with his latest touchdown pass",
-    "Can't-Miss Play: Wildest TD of the year? Caleb Williams and Luther Burden III might have it on 58-yard score in Miami",
-    "Miami Dolphins allow circus touchdown to Caleb Williams, Chicago Bears"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Caleb Williams stunned even himself with his latest touchdown pass"
-  },
-  "geno smith": {
-   "h": [
-    "Geno Smith Prop Bets: Passing Over/Under Lines vs. Broncos",
-    "'Save yourself from the Chargers' - NFL fans urge Jeremiah Smith to stay with Ohio State in 2027",
-    "Geno Smith or Xavier Gipson: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Geno Smith or Xavier Gipson: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "bo nix": {
-   "h": [
-    "Bo Nix Connects with Evan Engram for Big Gain",
-    "Bo Nix Finds Pat Bryant for Broncos Touchdown",
-    "Bo Nix skipped the usual lavish O-line Christmas gifts. He gathered their mentors from youth instead"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Bo Nix Connects with Evan Engram for Big Gain"
-  },
-  "jayden daniels": {
-   "h": [
-    "Jayden Daniels\u2019 Commanders WR room takes another injury hit with Dyami Brown getting carted to locker room",
-    "Jayden Daniels' 23-yard laser beam to Stefon Diggs gets Commanders into Houston territory",
-    "Washington needs to plan for Jayden Daniels to push the ball downfield."
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jayden Daniels\u2019 Commanders WR room takes another injury hit with Dyami Brown getting carted to locker room"
-  },
-  "cj stroud": {
-   "h": [
-    "WATCH: C.J. Stroud connects with Xavier Hutchinson for TD vs Commanders",
-    "Texans vs. Commanders Prediction, Week 14 Picks & Odds: Stroud Without Both Starting Tackles",
-    "C.J. Stroud or Anthony Richardson Sr."
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "WATCH: C.J. Stroud connects with Xavier Hutchinson for TD vs Commanders"
-  },
-  "patrick mahomes": {
-   "h": [
-    "Patrick Mahomes connects with Cyrus Allen for 38-yard TD to tie the game against the Bengals | NFL Highlights",
-    "Mahomes scrambles WAY outide to the right before pinpointing Kelce for 22-yard gain",
-    "Can't-Miss Play: Mahomes-to-Kelce TD connection trims Bengals' lead to 13-12"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Patrick Mahomes connects with Cyrus Allen for 38-yard TD to tie the game against the Bengals | NFL Highlights"
-  },
-  "joe burrow": {
-   "h": [
-    "Patrick Mahomes and Kansas City Chiefs face their biggest problem as Joe Burrow awaits in test of Super Bowl prospects - NFL Gameday Guide",
-    "FOX NFL Sunday viewers concerned for 'slurring' Terry Bradshaw as Joe Burrow error made",
-    "Burrow can\u2019t hang on to the football and Kansas City pounces!"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Burrow can\u2019t hang on to the football and Kansas City pounces!"
-  },
-  "spencer rattler": {
-   "h": [
-    "Watch: Spencer Rattler rushes for two TD's in first half vs. Panthers",
-    "Spencer Rattler Faces 1-15 Record Against Panthers",
-    "Spencer Rattler Faces 1-15 Start Record With Saints"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Watch: Spencer Rattler rushes for two TD's in first half vs. Panthers"
-  },
-  "bryce young": {
-   "h": [
-    "Bryce Young finds Kaden Elliss' pass rush unavoidable on LB's third sack of '26",
-    "Panthers, QB Bryce Young Expected To Pursue Extension In Offseason",
-    "Bryce Young Has a Chance to Change the Narrative Against the Saints"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Fantasy Football Start or Sit Week 14: Jalen Coker, Bryce Young, Chuba Hubbard"
-  },
-  "baker mayfield": {
-   "h": [
-    "Baker Mayfield completes off-balance TD during Buccaneers\u2019 clash with Ravens",
-    "Baker Mayfield Breaks The Internet With One Of The Craziest TD Passes In Recent Memory [VIDEO]",
-    "Baker Mayfield finds Ted Hurst for a TD while going to the ground #NFL #buccaneers"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Baker Mayfield completes off-balance TD during Buccaneers\u2019 clash with Ravens"
-  },
-  "jacoby brissett": {
-   "h": [
-    "Jacoby Brissett shines in efficient first half against Buccaneers",
-    "Jacoby Brissett finds Josh Cuevas for four-yard TD, giving Ravens the lead over Buccaneers | NFL Highlights",
-    "Jacoby Brissett vs. Buccaneers Week 14: 3 Expectations for Ravens QB as Lamar Jackson Sits"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jacoby Brissett or Ricky Pearsall: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "cam ward": {
-   "h": [
-    "Cam Ward and Carnell Tate combine forces for their fourth TD connection of 2026 season",
-    "Tennessee Titans quarterback Cam Ward sacked by Detroit Lions defensive end Derrick Moore for 6-yard loss",
-    "Cam Ward vs. Lions: What to Expect From the Titans QB in Week 14"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Titans vs. Lions odds and predictions: banged-up Detroit priced at 82% against a surging Cam Ward"
-  },
-  "jared goff": {
-   "h": [
-    "Jared Goff finds Jameson Williams in the end zone for his 7th TD of the season",
-    "Jared Goff connects with Jameson Williams for 8-yard TD, extending Lions' lead over Titans | NFL Highlights",
-    "Titans get the sack on Jared Goff for 9-yard loss"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Jared Goff finds Jameson Williams in the end zone for his 7th TD of the season"
-  },
-  "fernando mendoza": {
-   "h": [
-    "Chargers vs. Raiders prediction, picks: Fernando Mendoza will outplay Justin Herbert",
-    "QB Fernando Mendoza Ignores Do Not Touch Sign To Touch Trophy",
-    "Fernando Mendoza could finally have both key Raiders weapons healthy at the same time"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Brock Bowers Injury Update Is the News Fernando Mendoza Has Waited For Before Chargers Game"
-  },
   "justin herbert": {
    "h": [
+    "NFL Insider Fuels Speculation of Justin Herbert Trade",
     "Chargers vs. Raiders prediction, picks: Fernando Mendoza will outplay Justin Herbert",
-    "Fantasy Football Start or Sit: Expect Chargers' Justin Herbert Big Game vs. Raiders",
-    "\"That\u2019s how much he doesn\u2019t want to play with Justin Herbert\": NFL fans react as Jeremiah Smith expresses interest in playing for NY Jets"
+    "Fantasy Football Start or Sit: Expect Chargers' Justin Herbert Big Game vs. Raiders"
    ],
    "cut": false,
    "inj": true,
@@ -1814,13 +1578,13 @@
   },
   "brock purdy": {
    "h": [
-    "49ers\u2019 Brock Purdy receives strong endorsement from Tom Brady",
-    "Tom Brady reveals the ability that makes quarterback Brock Purdy elite",
-    "Tom Brady shares what makes 49ers QB Brock Purdy so special"
+    "Brock Purdy admits regret over leaving newborn daughter to play in 49ers game",
+    "Rams vs. 49ers Best NFL Prop Bets for Week 14 (Bet on Brock Purdy to Stay Hot vs. Rams)",
+    "49ers\u2019 Brock Purdy receives strong endorsement from Tom Brady"
    ],
    "cut": false,
    "inj": false,
-   "worst": "49ers\u2019 Brock Purdy receives strong endorsement from Tom Brady"
+   "worst": "Brock Purdy admits regret over leaving newborn daughter to play in 49ers game"
   },
   "sam darnold": {
    "h": [
@@ -1854,9 +1618,9 @@
   },
   "josh allen": {
    "h": [
-    "Josh Allen is not the problem and needs more help from Buffalo Bills amid concerning form, says Neil Reynolds",
-    "Russell Wilson Puts Josh Allen on Notice Ahead of Bills vs. Packers, 'It's Decision Time'",
-    "Is Josh Allen playing against the Green Bay Packers today? Latest injury update on the Buffalo Bills star"
+    "Bills\u2019 Week 14 Stat Predictions for Josh Allen, James Cook, Dalton Kincaid vs. Packers",
+    "Josh Allen Passing Completions Pick for Bills vs. Packers",
+    "Josh Allen, Buffalo Bills to host Chicago Bears in Saturday NFL game, get tickets now"
    ],
    "cut": false,
    "inj": true,
@@ -1864,13 +1628,13 @@
   },
   "mason rudolph": {
    "h": [
-    "Steelers have 1 path for quarterbacks Mason Rudolph, Drew Allar and Will Howard",
     "Steelers insider reveals potential $20 million quarterback plan for Mason Rudolph, Drew Allar, and Will Howard in 2027 | See link below \u2b07\ufe0f\n\n\ud83d\udcf8 Barry Reeger, IMAGN IMAGES via Reuters Connect",
-    "Steelers insider reveals potential $20 million quarterback plan for Mason Rudolph, Drew Allar, and Will Howard in 2027"
+    "'Need A Little Bit More': Former NFL HC Doesn't 'Trust' Mason Rudolph Leading Steelers' Offense",
+    "Mason Rudolph Becomes Pittsburgh Steelers Starting Quarterback Over Aaron Rodgers"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Steelers have 1 path for quarterbacks Mason Rudolph, Drew Allar and Will Howard"
+   "worst": "Steelers insider reveals potential $20 million quarterback plan for Mason Rudolph, Drew Allar, and Will Howard in 2027 | See link below \u2b07\ufe0f\n\n\ud83d\udcf8 Barry Reeger, IMAGN IMAGES via Reuters Connect"
   },
   "trevor lawrence": {
    "h": [
@@ -1882,85 +1646,15 @@
    "inj": true,
    "worst": "Jaguars Trevor Lawrence named fantasy football \"sit of the week\""
   },
-  "raheim sanders": {
-   "h": [
-    "Raheim Sanders Scores Browns Touchdown vs. Falcons",
-    "Cleveland Browns running back Raheim Sanders\u2019 creates space to get Browns into scoring position",
-    "Raheim Sanders finds pay dirt a second time on short tuddy run"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Raheim Sanders Scores Browns Touchdown vs. Falcons"
-  },
-  "bijan robinson": {
-   "h": [
-    "Why Falcons Not Playing Bijan Robinson Made Bad History",
-    "Bijan Robinson Faces Browns Defense After Falcons Rushing Struggles",
-    "Bijan Robinson Leads Falcons Against Browns in Cleveland"
-   ],
-   "cut": true,
-   "inj": false,
-   "worst": "Why Falcons Not Playing Bijan Robinson Made Bad History"
-  },
-  "dylan sampson": {
-   "h": [
-    "Browns Expand Dylan Sampson Role Against Falcons",
-    "Browns Expand Dylan Sampson Role Against Falcons in Week 14",
-    "Browns Expand Dylan Sampson Role After Judkins Injury"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Browns Expand Dylan Sampson Role After Judkins Injury"
-  },
-  "salvon ahmed": {
-   "h": [
-    "Salvon Ahmed Sit Start Fantasy Football Advice Week 14 (2026) - NFL News",
-    "Salvon Ahmed Looks headed for larger role in Week 14",
-    "Fantasy Football Start or Sit Week 14: Monangai, Ahmed, Williams, Burden, Odunze"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Salvon Ahmed Sit Start Fantasy Football Advice Week 14 (2026) - NFL News"
-  },
-  "jaylen wright": {
-   "h": [
-    "Miami Dolphins running back Jaylen Wright takes screen for 28 yards in final minute of first half",
-    "Miami Dolphins running back Jaylen Wright takes sweep and powers into end zone for 6-yard score vs. Chicago Bears",
-    "Jaylen Wright Slated to see added work Sunday"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Miami Dolphins running back Jaylen Wright takes screen for 28 yards in final minute of first half"
-  },
-  "kaytron allen": {
-   "h": [
-    "Kaytron Allen uses elusive moves for 12-yard run vs. Bears",
-    "Kaytron Allen On track to see added work Sunday",
-    "Caleb Douglas or Kaytron Allen: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Caleb Douglas or Kaytron Allen: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "kyle monangai": {
-   "h": [
-    "Kyle Monangai Scores Rushing TD for the Bears",
-    "Chicago Bears enter red zone via quarterback Caleb Williams\u2019 10-yard completion to running back Kyle Monangai",
-    "Kyle Monangai Locked into lead role in Week 14"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Kyle Monangai Scores Rushing TD for the Bears"
-  },
   "jonah coleman": {
    "h": [
-    "Defensive tackle Darrell Jackson leads New York Jets charge of fourth down stonewall on Jonah Coleman",
-    "Bhayshul Tuten or Jonah Coleman | Who Should I Start Week 14",
-    "Are We Overpaying for Jonah Coleman in Dynasty?"
+    "Denver Broncos running back Jonah Coleman will not be denied on go-ahead rushing TD",
+    "Denver Broncos @ New York Jets: Touchdown Denver Broncos! Jonah Coleman 4 yd 21-15 Q4 1:55",
+    "Jonah Coleman Strengthens Broncos Backfield Role Ahead of Jets Clash"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Defensive tackle Darrell Jackson leads New York Jets charge of fourth down stonewall on Jonah Coleman"
+   "worst": "Denver Broncos running back Jonah Coleman will not be denied on go-ahead rushing TD"
   },
   "rj harvey": {
    "h": [
@@ -1972,11 +1666,31 @@
    "inj": true,
    "worst": "Fantasy Football Start/Sit: Kyle Monangai, RJ Harvey, Sione Vaki"
   },
+  "bo nix": {
+   "h": [
+    "Denver Broncos quarterback Bo Nix connects with wide receiver Courtland Sutton via corner route for two points",
+    "Sean Payton and Bo Nix make history in Broncos' 24-22 comeback win over Jets",
+    "New York Jets defensive end David Bailey boosts his 2026 sack total to 12.5 via takedown of Bo Nix"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Denver Broncos quarterback Bo Nix connects with wide receiver Courtland Sutton via corner route for two points"
+  },
+  "geno smith": {
+   "h": [
+    "Touchdown New York Jets! Adonai Mitchell 1 yd pass from Geno Smith 21-22 Q4 0:37",
+    "Bryce Lance or Geno Smith: Who Should I Start in Week 14? Fantasy Football",
+    "Geno Smith Prop Bets: Passing Over/Under Lines vs. Broncos"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Bryce Lance or Geno Smith: Who Should I Start in Week 14? Fantasy Football"
+  },
   "breece hall": {
    "h": [
     "Braelon Allen Challenges Breece Hall for Jets RB1 Role",
-    "Braelon Allen Challenges Breece Hall for Jets Starting Role",
-    "Jets Face Breece Hall Decision as Braelon Allen Emerges"
+    "Jets Face Breece Hall Trade Questions as Braelon Allen Emerges",
+    "Braelon Allen Challenges Breece Hall for Jets Starting Role"
    ],
    "cut": false,
    "inj": true,
@@ -1985,160 +1699,32 @@
   "braelon allen": {
    "h": [
     "Braelon Allen Challenges Breece Hall for Jets RB1 Role",
-    "Braelon Allen Challenges Breece Hall for Jets Starting Role",
-    "Braelon Allen Challenges Jets Over Breece Hall's Starting Role"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Braelon Allen or Jam Miller: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "jacory croskey merritt": {
-   "h": [
-    "Can't-Miss Play: 56-yard burst from Croskey-Merritt gets Commanders inside the 5 vs. Texans",
-    "Adam Randall or Jacory Croskey-Merritt: Who Should I Start in Week 14? Fantasy Football",
-    "Carnell Tate or Jacory Croskey-Merritt: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Adam Randall or Jacory Croskey-Merritt: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "jawhar jordan": {
-   "h": [
-    "Texans Elevate Jawhar Jordan as Backfield Enters a New Test Against Washington",
-    "Jawhar Jordan or Laquon Treadwell: Who Should I Start in Week 14? Fantasy Football",
-    "Jawhar Jordan elevated by Texans"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jawhar Jordan or Laquon Treadwell: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "austin ekeler": {
-   "h": [
-    "NFL Highlights Showcase Ekeler Touchdown and Week 14 Action",
-    "WATCH: Commanders RB Austin Ekeler runs over Texans' defender for a touchdown",
-    "Austin Ekeler Scores First Touchdown of 2026 Season"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Austin Ekeler or Stephen Carlson: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "woody marks": {
-   "h": [
-    "Week 14 Fantasy Football Start/Sit Advice: What to do with Drake London, Woody Marks, more players",
-    "Woody Marks Sit Start Fantasy Football Advice Week 14 (2026) - NFL News",
-    "Should You Start Woody Marks Against the Commanders in Week 14?"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Week 14 Fantasy Football Start/Sit Advice: What to do with Drake London, Woody Marks, more players"
-  },
-  "samaje perine": {
-   "h": [
-    "Bengals Face Running Back Decisions as Brown and Perine Near Free Agency",
-    "Samaje Perine Gains Waiver Appeal Ahead of Week 14",
-    "Samaje Perine Gains Waiver Appeal Ahead of Week 14"
+    "Jets Face Breece Hall Trade Questions as Braelon Allen Emerges",
+    "Braelon Allen Challenges Breece Hall for Jets Starting Role"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Bengals Face Running Back Decisions as Brown and Perine Near Free Agency"
-  },
-  "chase brown": {
-   "h": [
-    "Bengals Face Running Back Decisions as Brown and Perine Near Free Agency",
-    "Chase Brown Fantasy Outlook & Stats",
-    "Etienne Edges Brown in Week 14 Fantasy Football Rankings"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Etienne Edges Brown in Week 14 Fantasy Football Rankings"
-  },
-  "emmett johnson": {
-   "h": [
-    "Best NFL Prop Bets Today for Week 14 (How to Bet on Emmett Johnson)",
-    "James Cook III or Emmett Johnson | Who Should I Start? - Week 14",
-    "Chris Brazzellii or Emmett Johnson: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Chris Brazzellii or Emmett Johnson: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "kenneth walker": {
-   "h": [
-    "Kenneth Walker III's hurdle doesn't produce the intended result on 19-yard gain against Bengals",
-    "Chiefs vs Bengals Same Game Parlay Picks, Week 14: Chiefs Spread, Walker Rush Attempts, Under",
-    "Chiefs\u2019 Kenneth Walker III Drops Critical Injury Update Before Bengals Game"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Chiefs\u2019 Kenneth Walker III Drops Critical Injury Update Before Bengals Game"
-  },
-  "audric estime": {
-   "h": [
-    "Saints vs. Panthers prediction, props: Audric Estime finds rushing success in Week 14",
-    "Travis Etienne Jr. or Audric Estime Start or Sit Advice for Week 14",
-    "Shedeur Sanders or Audric Estime"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Saints vs. Panthers prediction, props: Audric Estime finds rushing success in Week 14"
-  },
-  "travis etienne": {
-   "h": [
-    "Etienne Edges Brown in Week 14 Fantasy Football Rankings",
-    "Should You Start Travis Etienne Jr. Against the Panthers in Week 14?",
-    "Travis Etienne Jr. or Audric Estime Start or Sit Advice for Week 14"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Etienne Edges Brown in Week 14 Fantasy Football Rankings"
-  },
-  "chuba hubbard": {
-   "h": [
-    "Chuba Hubbard sets all-time Canadian NFL touchdown record",
-    "Carolina Panthers running back Chuba Hubbard shows his shiftiness en route to second 1-yard TD rush vs. Saints",
-    "Carolina Panthers vs New Orleans Saints: Touchdown Carolina Panthers! Chuba Hubbard 1 yd 7-21 Q2 13:45"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Fantasy Football Start or Sit Week 14: Jalen Coker, Bryce Young, Chuba Hubbard"
-  },
-  "alvin kamara": {
-   "h": [
-    "Alvin Kamara Fantasy Outlook & Stats"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Alvin Kamara Fantasy Outlook & Stats"
-  },
-  "jonathon brooks": {
-   "h": [
-    "Jonathon Brooks' first NFL touchdown of the season",
-    "Jonathan Brooks' first NFL touchdown marks Bryce Young's fourth scoring strike of day",
-    "Bryce Young's third-down loft perfectly finds Jonathon Brooks' hands for 22 yards"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Gunnar Helm or Jonathon Brooks: Who Should I Start in Week 14? Fantasy Football"
+   "worst": "Braelon Allen Challenges Breece Hall for Jets RB1 Role"
   },
   "bucky irving": {
    "h": [
+    "Bucs' Bucky Irving erupts in heated sideline exchange vs Ravens: watch",
     "Buccaneers\u2019 Bucky Irving Passes Warrick Dunn in Bucs History",
-    "Bucs RB Bucky Irving Loses Cool on Sideline vs. Ravens",
-    "Bucky Irving Loses Temper on Sideline in Buccaneers' Week 14 Loss to Ravens"
+    "Bucs RB Bucky Irving Loses Cool on Sideline vs. Ravens"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Buccaneers\u2019 Bucky Irving Passes Warrick Dunn in Bucs History"
+   "worst": "Bucs' Bucky Irving erupts in heated sideline exchange vs Ravens: watch"
   },
   "derrick henry": {
    "h": [
+    "Derrick Henry makes history and is atop esteemed NFL rushing list",
     "Derrick Henry Makes NFL History, Ravens RB Breaks TD Record Held by LaDainian Tomlinson",
-    "Derrick Henry Joins Jerry Rice With 9 Straight 1,000-Yard Seasons",
-    "Derrick Henry becomes first running back in NFL history to do this"
+    "Derrick Henry Joins Jerry Rice With 9 Straight 1,000-Yard Seasons"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Derrick Henry Makes NFL History, Ravens RB Breaks TD Record Held by LaDainian Tomlinson"
+   "worst": "Derrick Henry makes history and is atop esteemed NFL rushing list"
   },
   "justice hill": {
    "h": [
@@ -2150,45 +1736,25 @@
    "inj": true,
    "worst": "Justice Hill is a Fantasy Football MUST START for Week 14"
   },
-  "tony pollard": {
+  "baker mayfield": {
    "h": [
-    "Tanner Conner or Tony Pollard: Who Should I Start in Week 14? Fantasy Football",
-    "Kurtis Rourke or Tony Pollard: Who Should I Start in Week 14? Fantasy Football",
-    "What Titans RB Tony Pollard Has to Do to Make NFL History in 2026"
+    "Touchdown Tampa Bay Buccaneers! Ted Hurst III 5 yd pass from Baker Mayfield 27-30 Q4 4:31",
+    "Baker Mayfield completes off-balance TD during Buccaneers\u2019 clash with Ravens",
+    "Baker Mayfield Breaks The Internet With One Of The Craziest TD Passes In Recent Memory [VIDEO]"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Tanner Conner or Tony Pollard: Who Should I Start in Week 14? Fantasy Football"
+   "inj": false,
+   "worst": "Touchdown Tampa Bay Buccaneers! Ted Hurst III 5 yd pass from Baker Mayfield 27-30 Q4 4:31"
   },
-  "isiah pacheco": {
+  "jacoby brissett": {
    "h": [
-    "Isiah Pacheco Making season debut",
-    "Bobby Wagner, Isiah Pacheco in for Lions vs Titans as Jahmyr Gibbs out - Fort Worth Star-Telegram",
-    "Bobby Wagner, Isiah Pacheco in for Lions vs Titans as Jahmyr Gibbs out"
-   ],
-   "cut": true,
-   "inj": true,
-   "worst": "Sione Vaki, Isiah Pacheco start or sit advice with Jahmyr Gibbs not expected to play in Week 14"
-  },
-  "sione vaki": {
-   "h": [
-    "Detroit Lions Release Troubling Injury Update on Sione Vaki",
-    "Lions RB Sione Vaki questionable to return with ribs, neck injuries",
-    "Will Sione Vaki bets be refunded after injury during Lions vs. Titans NFL Week 14?"
+    "Baltimore Ravens quarterback Jacoby Brissett throws TD dime on the run to tight end Josh Cuevas",
+    "Baltimore Ravens wide receiver JaKobi Lane snags deep launch from quarterback Jacoby Brissett for 45 yards",
+    "Touchdown Baltimore Ravens! Josh Cuevas 6 yd pass from Jacoby Brissett 21-29 Q4 10:00"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Detroit Lions Release Troubling Injury Update on Sione Vaki"
-  },
-  "nicholas singleton": {
-   "h": [
-    "Jake Bates or Nicholas Singleton: Who Should I Start in Week 14? Fantasy Football",
-    "Kenneth Walker or Nicholas Singleton: Who Should I Start in Week 14? Fantasy Football",
-    "Darius Cooper or Nicholas Singleton: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jake Bates or Nicholas Singleton: Who Should I Start in Week 14? Fantasy Football"
+   "inj": false,
+   "worst": "Baltimore Ravens quarterback Jacoby Brissett throws TD dime on the run to tight end Josh Cuevas"
   },
   "keaton mitchell": {
    "h": [
@@ -2242,13 +1808,13 @@
   },
   "kaelon black": {
    "h": [
-    "Breece Hall or Kaelon Black: Who Should I Start in Week 14? Fantasy Football",
     "Kaelon Black or Tank Dell: Who Should I Start in Week 14? Fantasy Football",
-    "Kaelon Black - Fantasy Football Waiver Wire Pickups for Week 14 (2026) - NFL News"
+    "Kaelon Black - Fantasy Football Waiver Wire Pickups for Week 14 (2026) - NFL News",
+    "Jawhar Jordan or Kaelon Black: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Breece Hall or Kaelon Black: Who Should I Start in Week 14? Fantasy Football"
+   "worst": "Kaelon Black or Tank Dell: Who Should I Start in Week 14? Fantasy Football"
   },
   "kyren williams": {
    "h": [
@@ -2263,8 +1829,8 @@
   "christian mccaffrey": {
    "h": [
     "Rams vs 49ers Same Game Parlay Picks, Week 14: 49ers Spread, McCaffrey and Kittle TD",
-    "Watch Christian McCaffrey details his relentless passion and mindset for football - FOX NFL Sunday",
-    "Christian McCaffrey Prop Bets: Rushing Over/Under Lines vs. Rams"
+    "Christian McCaffrey or Spencer Rattler | Who Should I Start? - Week 14",
+    "Watch Christian McCaffrey details his relentless passion and mindset for football - FOX NFL Sunday"
    ],
    "cut": false,
    "inj": true,
@@ -2302,23 +1868,23 @@
   },
   "cam skattebo": {
    "h": [
-    "Giants Announce Decision on Cam Skattebo Before Seahawks Game",
-    "Is Cam Skattebo Playing Today? (Injury Update, Betting Impact for Giants vs. Seahawks in NFL Week 14)",
-    "Is Cam Skattebo Playing Today vs Seahawks? Latest on Giants RB\u2019s Status"
+    "Giants Get Cam Skattebo, Tyrone Tracy Back vs. Seahawks; All Inactives Healthy Scratches",
+    "Rain, peanut punches: How the Seahawks can attack Cam Skattebo",
+    "Giants Announce Decision on Cam Skattebo Before Seahawks Game"
    ],
-   "cut": false,
+   "cut": true,
    "inj": true,
-   "worst": "Is Cam Skattebo Playing Today? (Injury Update, Betting Impact for Giants vs. Seahawks in NFL Week 14)"
+   "worst": "Giants Get Cam Skattebo, Tyrone Tracy Back vs. Seahawks; All Inactives Healthy Scratches"
   },
   "zach charbonnet": {
    "h": [
     "3 Dallas Cowboys players fined for illegal tackles on Seahawks\u2019 Zach Charbonnet",
     "Who Should I Start for Week 14? Malik Nabers, Zach Charbonnet, Ladd McConkey, Blake Corum, Mike Evans, Omarion Hampton, Kyren Williams, Tre' Harris, Cooper Kupp, Tyrone Tracy Jr.",
-    "Fantasy Football Week 14 Bold Predictions: Cam Ward, Zach Charbonnet Have Career Performances"
+    "Stephen Carlson or Zach Charbonnet: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Fantasy Football Week 14 Bold Predictions: Cam Ward, Zach Charbonnet Have Career Performances"
+   "worst": "Stephen Carlson or Zach Charbonnet: Who Should I Start in Week 14? Fantasy Football"
   },
   "savion williams": {
    "h": [
@@ -2357,19 +1923,19 @@
   },
   "josh jacobs": {
    "h": [
-    "FINAL Packers vs Bills Injury Reports: Latest Updates on Jacobs, Parsons, Rousseau",
-    "Packers Receive Stellar Josh Jacobs News Ahead of Sunday Night Football",
-    "Josh Jacobs Injury Update: Is Packers RB Playing on SNF vs. Bills in Week 14?"
+    "Packers Josh Jacobs good to go, but Bills will miss sack king Greg Rousseau",
+    "Final Injury Report for Bills-Packers: Will Josh Jacobs Play?",
+    "FINAL Packers vs Bills Injury Reports: Latest Updates on Jacobs, Parsons, Rousseau"
    ],
    "cut": false,
    "inj": true,
-   "worst": "FINAL Packers vs Bills Injury Reports: Latest Updates on Jacobs, Parsons, Rousseau"
+   "worst": "Final Injury Report for Bills-Packers: Will Josh Jacobs Play?"
   },
   "james cook": {
    "h": [
+    "Buffalo Bills RB James Cook III can take NFL rushing lead in Week 14",
     "Bills\u2019 James Cook Given Strong Message by Packers Coach",
-    "James Cook Prop Picks on Rushing for Sunday Night Football, December 13, 2026",
-    "Week 14 Sunday Night Football DFS Showdown Strategies: James Cook is the Pick Over Josh Allen"
+    "James Cook Prop Picks on Rushing for Sunday Night Football, December 13, 2026"
    ],
    "cut": false,
    "inj": true,
@@ -2385,93 +1951,35 @@
    "inj": true,
    "worst": "Jacob Saylors or Jaylen Warren: Who Should I Start in Week 14? Fantasy Football"
   },
-  "jerry jeudy": {
+  "jaylen wright": {
    "h": [
-    "Jerry Jeudy or Jordan Addison or Mike Evans or Tony Pollard: Who Should I Start in Week 14? Fantasy Football",
-    "Bucky Irving or Calvin Ridley or Jerry Jeudy or Quentin Johnston: Who Should I Start in Week 14? Fantasy Football"
+    "Miami Dolphins running back Jaylen Wright takes screen for 28 yards in final minute of first half",
+    "Miami Dolphins running back Jaylen Wright takes sweep and powers into end zone for 6-yard score vs. Chicago Bears",
+    "Dolphins Turn to Jaylen Wright and Kaytron Allen Against Bears"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Miami Dolphins running back Jaylen Wright takes screen for 28 yards in final minute of first half"
+  },
+  "kaytron allen": {
+   "h": [
+    "Kaytron Allen uses elusive moves for 12-yard run vs. Bears",
+    "Kaytron Allen On track to see added work Sunday",
+    "Caleb Douglas or Kaytron Allen: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Jerry Jeudy or Jordan Addison or Mike Evans or Tony Pollard: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "zachariah branch": {
-   "h": [
-    "Dynasty Rookie Film Review: Zachariah Branch, Cyrus Allen and Max Klare",
-    "Zachariah Branch Week 14 Outlook for Fantasy Football (2026)"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Zachariah Branch Week 14 Outlook for Fantasy Football (2026)"
-  },
-  "denzel boston": {
-   "h": [
-    "Fantasy Football Injury Impact: Denzel Boston Injury Boosts Rookie Wide Receiver",
-    "Browns' Denzel Boston ruled out against the Falcons with a concussion",
-    "Denzel Boston Injury Update: Browns WR Exits Game in Second Quarter With Concussion"
-   ],
-   "cut": true,
-   "inj": true,
-   "worst": "Browns' Denzel Boston ruled out against the Falcons with a concussion"
-  },
-  "jahan dotson": {
-   "h": [
-    "Falcons | Jahan Dotson returns to the lineup against Browns\u2019 man-heavy coverage",
-    "Erick all Jr. or Jahan Dotson: Who Should I Start in Week 14? Fantasy Football",
-    "Jahan Dotson or Jawhar Jordan: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Erick all Jr. or Jahan Dotson: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "drake london": {
-   "h": [
-    "Drake London ends Falcons scoring drought with perfect toe-tap TD",
-    "Drake London ends Falcons scoring drought with perfect toe-tap TD",
-    "Atlanta Falcons wide receiver Drake London makes a sliding grab for 18 yards"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Drake London ends Falcons scoring drought with perfect toe-tap TD"
-  },
-  "kc concepcion": {
-   "h": [
-    "Fantasy Football Start/Sit: Josh Downs, Rashee Rice, KC Concepcion Jr.",
-    "Audric Estim\u00e9 or KC Concepcion Jr.: Who Should I Start in Week 14? Fantasy Football",
-    "Craig Reynolds or KC Concepcion Jr.: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Fantasy Football Start/Sit: Josh Downs, Rashee Rice, KC Concepcion Jr."
-  },
-  "harold fannin": {
-   "h": [
-    "Harold Fannin Jr. Clears Injury Report for Browns Week 14",
-    "Browns Weigh Harold Fannin Jr. Extension After LaPorta Deal",
-    "Deion Sanders reacts to Shedeur Sanders' TD pass to Harold Fannin against Falcons"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Harold Fannin Jr. Clears Injury Report for Browns Week 14"
-  },
-  "kyle pitts": {
-   "h": [
-    "Kyle Pitts Sr. Active for Sunday's game",
-    "Kyle Pitts Sr. (foot) officially active for Week 14",
-    "Falcons\u2019 Kyle Pitts Injury Update Arrives Before Week 14"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Falcons\u2019 Kyle Pitts Injury Update Arrives Before Week 14"
+   "worst": "Caleb Douglas or Kaytron Allen: Who Should I Start in Week 14? Fantasy Football"
   },
   "luther burden": {
    "h": [
-    "Bears news: Caleb Williams, Luther Burden III hook up for 'most insane TD'",
-    "Can't-Miss Play: Wildest TD of the year? Caleb Williams and Luther Burden III might have it on 58-yard score in Miami",
-    "Luther Burden scores one of wildest touchdowns you'll ever see"
+    "Caleb Williams, Luther Burden III connect for unbelievable TD vs. Dolphins",
+    "Caleb Williams links up with Luther Burden III for miraculous touchdown in Miami",
+    "Luther Burden III snatches wild touchdown for Bears"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Fantasy Football Start or Sit Week 14: Monangai, Ahmed, Williams, Burden, Odunze"
+   "inj": false,
+   "worst": "Caleb Williams, Luther Burden III connect for unbelievable TD vs. Dolphins"
   },
   "kevin coleman": {
    "h": [
@@ -2483,12 +1991,13 @@
   },
   "jalen tolbert": {
    "h": [
-    "Caleb Douglas answers Bears with wild 17-yard TD after collision with Jalen Tolbert",
-    "Must See: Tolbert makes falling catch to complete Dolphins flea flicker"
+    "Miami Dolphins wide receiver Jalen Tolbert makes sideline grab for 23 yards vs. Chicago Bears",
+    "Must See: Tolbert makes falling catch to complete Dolphins flea flicker",
+    "Jalen Tolbert or Kc concepcion Jr.: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
-   "inj": false,
-   "worst": "Caleb Douglas answers Bears with wild 17-yard TD after collision with Jalen Tolbert"
+   "inj": true,
+   "worst": "Jalen Tolbert or Kc concepcion Jr.: Who Should I Start in Week 14? Fantasy Football"
   },
   "stephen carlson": {
    "h": [
@@ -2499,6 +2008,16 @@
    "cut": true,
    "inj": true,
    "worst": "Bears TE Stephen Carlson doubtful to return with knee injury"
+  },
+  "kyle monangai": {
+   "h": [
+    "Kyle Monangai Scores Rushing TD for the Bears",
+    "Chicago Bears enter red zone via quarterback Caleb Williams\u2019 10-yard completion to running back Kyle Monangai",
+    "Kyle Monangai Locked into lead role in Week 14"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Kyle Monangai Scores Rushing TD for the Bears"
   },
   "sam roush": {
    "h": [
@@ -2531,13 +2050,13 @@
   },
   "caleb douglas": {
    "h": [
-    "Dolphins\u2019 Caleb Douglas Injury Update Follows Wacky Play",
-    "Caleb Douglas answers Bears with wild 17-yard TD after collision with Jalen Tolbert",
-    "Caleb Douglas or Tre' Harris: Who Should I Start in Week 14? Fantasy Football"
+    "Dolphins rookie instant grades: Caleb Douglas catches TD vs. Bears",
+    "Caleb Douglas injury update: Dolphins rookie WR questionable to return",
+    "Dolphins\u2019 Caleb Douglas Injury Update Follows Wacky Play"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Dolphins\u2019 Caleb Douglas Injury Update Follows Wacky Play"
+   "worst": "Caleb Douglas injury update: Dolphins rookie WR questionable to return"
   },
   "chris bell": {
    "h": [
@@ -2547,7 +2066,7 @@
    ],
    "cut": false,
    "inj": true,
-   "worst": "Chris Bell or Jawhar Jordan: Who Should I Start in Week 14? Fantasy Football"
+   "worst": "Chris Bell or Xavier Smith: Who Should I Start in Week 14? Fantasy Football"
   },
   "zavion thomas": {
    "h": [
@@ -2560,9 +2079,9 @@
   },
   "rome odunze": {
    "h": [
+    "Caleb Williams finds Rome Odunze for 30-yard gain",
     "Odunze Powers Bears Offense With Career High Against Jaguars",
-    "Rome Odunze has found a groove after consecutive multi-TD games",
-    "Rome Odunze Fantasy Outlook & Stats"
+    "Rome Odunze has found a groove after consecutive multi-TD games"
    ],
    "cut": false,
    "inj": true,
@@ -2571,8 +2090,8 @@
   "omar cooper": {
    "h": [
     "Final Injury Report for Broncos-Jets: Will Omar Cooper Jr. Play?",
-    "Brandon Aiyuk or Omar Cooper Jr.: Who Should I Start in Week 14? Fantasy Football",
-    "Omar Cooper Jr. or Stefon Diggs: Who Should I Start in Week 14? Fantasy Football"
+    "Omar Cooper Jr. or Stefon Diggs: Who Should I Start in Week 14? Fantasy Football",
+    "Brandon Aiyuk or Omar Cooper Jr.: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -2590,9 +2109,9 @@
   },
   "adonai mitchell": {
    "h": [
+    "Touchdown New York Jets! Adonai Mitchell 1 yd pass from Geno Smith 21-22 Q4 0:37",
     "Week 14 Fantasy Football Start \u2018Em, Sit \u2018Em: Pat Bryant vs. Adonai Mitchell",
-    "Who Should I Start for Week 14? Parker Washington, Sione Vaki, Bhayshul Tuten, Deebo Samuel Sr., Denzel Boston, DK Metcalf, Konata Mumpfield, Justice Hill, Adonai Mitchell",
-    "Sione Vaki or Adonai Mitchell"
+    "Who Should I Start for Week 14? Parker Washington, Sione Vaki, Bhayshul Tuten, Deebo Samuel Sr., Denzel Boston, DK Metcalf, Konata Mumpfield, Justice Hill, Adonai Mitchell"
    ],
    "cut": false,
    "inj": true,
@@ -2600,19 +2119,19 @@
   },
   "courtland sutton": {
    "h": [
+    "Denver Broncos quarterback Bo Nix connects with wide receiver Courtland Sutton via corner route for two points",
     "Courtland Sutton Reclaims the Spotlight: 5 Bold Broncos Predictions vs. Jets",
-    "Cedric Tillman or Courtland Sutton or Khalil Shakir or Ladd McConkey: Who Should I Start for Week 14?",
-    "Denzel Boston or Courtland Sutton"
+    "Courtland Sutton or Marquise Brown or Odell beckham Jr.: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Courtland Sutton Week 14 Outlook for Fantasy Football (2026)"
+   "worst": "Courtland Sutton or Marquise Brown or Odell beckham Jr.: Who Should I Start in Week 14? Fantasy Football"
   },
   "evan engram": {
    "h": [
     "Bo Nix Connects with Evan Engram for Big Gain",
     "Denver Broncos tight end Evan Engram shows speed on crossing route for 27 yards",
-    "Evan Engram or Max Hurleman: Who Should I Start in Week 14? Fantasy Football"
+    "Evan Engram Prop Bets: Receiving Over/Under Lines vs. Jets"
    ],
    "cut": false,
    "inj": true,
@@ -2620,13 +2139,13 @@
   },
   "pat bryant": {
    "h": [
+    "Denver Broncos quarterback Bo Nix's deep heave locates wide receiver Pat Bryant for 33 yards",
     "Bo Nix Finds Pat Bryant for Broncos Touchdown",
-    "Bo Nix Connects With Pat Bryant for Broncos Touchdown Against Jets",
-    "Pat Bryant Tops NFL Targeted Passer Rating for Broncos"
+    "Bo Nix Connects With Pat Bryant for Broncos Touchdown Against Jets"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Bo Nix Finds Pat Bryant for Broncos Touchdown"
+   "worst": "Denver Broncos quarterback Bo Nix's deep heave locates wide receiver Pat Bryant for 33 yards"
   },
   "jaylen waddle": {
    "h": [
@@ -2658,26 +2177,6 @@
    "inj": true,
    "worst": "Beaux Collins or Kenyon Sadiq: Who Should I Start in Week 14? Fantasy Football"
   },
-  "marvin harrison": {
-   "h": [
-    "Marvin Harrison Jr. vs. Commanders Week 14: Three Expectations for Texans WR Facing the Blitz",
-    "Marvin Harrison Jr.: what do the numbers say about his gloves?",
-    "Brian Thomas Jr. or Garrett Wilson or Marvin Harrison Jr. or Wandale Robinson: Who Should I Start for Week 14?"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "DeMario Douglas or Ladd McConkey or Marvin Harrison Jr.: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "tank dell": {
-   "h": [
-    "C.J. Stroud's pass placement is 100 on 24-yard completion to Tank Dell",
-    "Tank Dell All clear for Week 14",
-    "Texans' Tank Dell: All clear for Week 14"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "C.J. Stroud's pass placement is 100 on 24-yard completion to Tank Dell"
-  },
   "marlin klein": {
    "h": [
     "Texans' Marlin Klein: Being evaluated for concussion",
@@ -2701,61 +2200,12 @@
   "chig okonkwo": {
    "h": [
     "Sione Vaki or Chig Okonkwo",
-    "Bo Melton or Chig Okonkwo: Who Should I Start in Week 14? Fantasy Football",
-    "Commanders Must Shift Tight End Snaps From Chig Okonkwo to Ben Sinnott"
+    "Hunter Henry or Chig Okonkwo or Dalton Schultz: Who Should I Start in Week 14? Fantasy Football",
+    "Bo Melton or Chig Okonkwo: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Bo Melton or Chig Okonkwo: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "stefon diggs": {
-   "h": [
-    "Jayden Daniels' 23-yard laser beam to Stefon Diggs gets Commanders into Houston territory",
-    "Stefon Diggs Criticizes Washington Commanders After Loss to Tennessee Titans",
-    "Stefon Diggs' history of falling out with teammates after public Commanders criticism"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Nate Boerkircher or Stefon Diggs: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "treylon burks": {
-   "h": [
-    "Treylon Burks Set for expanded role again Sunday",
-    "Treylon Burks News: Set for expanded role again Sunday",
-    "Why WR Treylon Burks is the Commanders' X factor against the Texans"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Makai Lemon or Treylon Burks: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "xavier hutchinson": {
-   "h": [
-    "Stroud Finds Hutchinson for Texans Touchdown in Washington",
-    "Stroud Finds Hutchinson for Texans Touchdown in Week 14",
-    "Stroud Finds Hutchinson for Texans Touchdown in Washington"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Caleb Douglas or Xavier Hutchinson: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "nico collins": {
-   "h": [
-    "WATCH: Texans star Nico Collins makes jaw-dropping 38-yard catch vs. Commanders",
-    "Can't-Miss Play: Nico Collins Mosses a Commander to snag Stroud's 38-yard deep ball",
-    "Nico Collins or Omar Cooper Jr.: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Nico Collins or Omar Cooper Jr.: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "dalton schultz": {
-   "h": [
-    "Who Should I Start for Week 14? Travis Kelce, Dalton Schultz, Kyle Pitts Sr., Mark Andrews, Sam Roush, Juwan Johnson, Brock Bowers, Mason Taylor, Michael Mayer, Gunnar Helm",
-    "Dalton Schultz Week 14 Outlook for Fantasy Football (2026)"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Dalton Schultz Week 14 Outlook for Fantasy Football (2026)"
+   "worst": "Hunter Henry or Chig Okonkwo or Dalton Schultz: Who Should I Start in Week 14? Fantasy Football"
   },
   "rashee rice": {
    "h": [
@@ -2769,13 +2219,13 @@
   },
   "travis kelce": {
    "h": [
-    "Travis Kelce rips Andy Reid, Eric Bieniemy in Chiefs sideline exchange",
-    "Mahomes scrambles WAY outide to the right before pinpointing Kelce for 22-yard gain",
-    "Can't-Miss Play: Mahomes-to-Kelce TD connection trims Bengals' lead to 13-12"
+    "Travis Kelce Moves up All-Time Touchdown List Sunday",
+    "Travis Kelce scores touchdown on Taylor Swift's 37th birthday as singer misses Chiefs vs Bengals",
+    "Travis Kelce celebrates Taylor Swift\u2019s birthday by delivering big game vs. Bengals"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Travis Kelce rips Andy Reid, Eric Bieniemy in Chiefs sideline exchange"
+   "worst": "Travis Kelce Moves up All-Time Touchdown List Sunday"
   },
   "xavier worthy": {
    "h": [
@@ -2788,13 +2238,13 @@
   },
   "tee higgins": {
    "h": [
-    "Can't-Miss Play: Tee Higgins' insane one-handed catch places Bengals inside Chiefs' 1-yard line",
-    "Just INCREDIBLE from Tee Higgins!",
-    "Crazy One-Handed Tee Higgins Catch Sets Up Bengals' Second TD Against Chiefs"
+    "'That's just a huge mistake.' Tom Brady slams Tee Higgins' decision",
+    "NFL: Tee Higgins takes unreal one-handed grab to set up Bengals TD",
+    "Is Tee Higgins Playing Today? (Injury Update, Betting Impact for Chiefs vs. Bengals in NFL Week 14)"
    ],
    "cut": false,
-   "inj": false,
-   "worst": "Can't-Miss Play: Tee Higgins' insane one-handed catch places Bengals inside Chiefs' 1-yard line"
+   "inj": true,
+   "worst": "Is Tee Higgins Playing Today? (Injury Update, Betting Impact for Chiefs vs. Bengals in NFL Week 14)"
   },
   "josh downs": {
    "h": [
@@ -2814,6 +2264,16 @@
    "inj": true,
    "worst": "Andrei Iosivas or James Cook: Who Should I Start in Week 14? Fantasy Football"
   },
+  "kenneth walker": {
+   "h": [
+    "Kenneth Walker III a Non-Factor in Week 14 Loss",
+    "Kenneth Walker III's hurdle doesn't produce the intended result on 19-yard gain against Bengals",
+    "Chiefs vs Bengals Same Game Parlay Picks, Week 14: Chiefs Spread, Walker Rush Attempts, Under"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Chiefs\u2019 Kenneth Walker III Drops Critical Injury Update Before Bengals Game"
+  },
   "drew sample": {
    "h": [
     "Marlin Klein or Drew Sample: Who Should I Start in Week 14?"
@@ -2822,25 +2282,45 @@
    "inj": false,
    "worst": "Marlin Klein or Drew Sample: Who Should I Start in Week 14?"
   },
+  "emmett johnson": {
+   "h": [
+    "Best NFL Prop Bets Today for Week 14 (How to Bet on Emmett Johnson)",
+    "James Cook III or Emmett Johnson | Who Should I Start? - Week 14",
+    "Chris Brazzellii or Emmett Johnson: Who Should I Start in Week 14? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Chris Brazzellii or Emmett Johnson: Who Should I Start in Week 14? Fantasy Football"
+  },
   "cyrus allen": {
    "h": [
+    "Can't-Miss Play: Mahomes' 38-yard TD strike to Cyrus Allen cuts Bengals' lead to 20-19",
     "Patrick Mahomes connects with Cyrus Allen for 38-yard TD to tie the game against the Bengals | NFL Highlights",
-    "Touchdown Kansas City Chiefs! Cyrus Allen 38 yd pass from Patrick Mahomes 20-20 Q3 0:14",
     "Touchdown Kansas City Chiefs! Cyrus Allen 38 yd pass from Patrick Mahomes 20-20 Q3 0:14"
    ],
    "cut": false,
    "inj": true,
    "worst": "Cyrus Allen or Isaac TeSlaa: Who Should I Start in Week 14? Fantasy Football"
   },
+  "samaje perine": {
+   "h": [
+    "Bengals Face Running Back Decisions as Brown and Perine Near Free Agency",
+    "Bengals Face Running Back Decisions as Brown and Perine Near Free Agency",
+    "Samaje Perine Gains Waiver Appeal Ahead of Week 14"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Bengals Face Running Back Decisions as Brown and Perine Near Free Agency"
+  },
   "mike gesicki": {
    "h": [
     "Cincinnati Bengals quarterback Joe Burrow finds tight end Mike Gesicki across middle for 22 yards",
     "Mike Gesicki or Emeka Egbuka",
-    "Charlie Smyth or Mike Gesicki: Who Should I Start in Week 14? Fantasy Football"
+    "Mike Gesicki or San Francisco 49ers: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Charlie Smyth or Mike Gesicki: Who Should I Start in Week 14? Fantasy Football"
+   "worst": "Mike Gesicki or San Francisco 49ers: Who Should I Start in Week 14? Fantasy Football"
   },
   "jack endries": {
    "h": [
@@ -2854,23 +2334,33 @@
   },
   "jamarr chase": {
    "h": [
-    "\u201cNFL officials need to be investigated\u201d: Fans slam officials as \u201cJa\u2019Marr Chase OPI gets called as DPI\u201d vs. Chiefs",
-    "Kansas City Chiefs rookie CB Mansoor Delane gets a taste of playing against Bengals WR Ja'Marr Chase in the worst way possible after egregious call",
-    "Ja'Marr Chase gets Bengals inside Chiefs' 20-yard line on sideline reception"
+    "Bengals' Ja'Marr Chase Draws 33-Yard Pass Interference Flag Against Chiefs' Mansoor Delane",
+    "Mindblowing Joe Burrow & Ja\u2019Marr Chase stat reveals just how historic Bengals duo is",
+    "\u201cNFL officials need to be investigated\u201d: Fans slam officials as \u201cJa\u2019Marr Chase OPI gets called as DPI\u201d vs. Chiefs"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Bengals' Ja'Marr Chase Draws 33-Yard Pass Interference Flag Against Chiefs' Mansoor Delane"
+  },
+  "chase brown": {
+   "h": [
+    "Cincinnati Bengals running back Chase Brown runs straight through Chiefs' D for TD",
+    "Bengals Face Running Back Decisions as Brown and Perine Near Free Agency",
+    "Chase Brown Fantasy Outlook & Stats"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Ja'Marr Chase & Tee Higgins potentially have a special celebration coming #nfl #football #touchdown"
+   "worst": "Etienne Edges Brown in Week 14 Fantasy Football Rankings"
   },
   "chris olave": {
    "h": [
-    "Spencer Rattler's 33-yard connection with Chris Olave grants Saints red-zone access",
-    "Chris Olave or Jack Endries: Who Should I Start in Week 14? Fantasy Football",
-    "Chris Olave or Nate Carter: Who Should I Start in Week 14? Fantasy Football"
+    "WATCH: Chris Olave catches his third touchdown pass of 2026",
+    "Spencer Rattler, Chris Olave turn a broken play into a 33-yard TD to trim Panthers' lead",
+    "Chris Olave surpasses Jimmy Graham in Saints career receiving yards"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Chris Olave or Jack Endries: Who Should I Start in Week 14? Fantasy Football"
+   "worst": "Spencer Rattler, Chris Olave turn a broken play into a 33-yard TD to trim Panthers' lead"
   },
   "juwan johnson": {
    "h": [
@@ -2900,6 +2390,16 @@
    "inj": false,
    "worst": "John Metchie III has made his Panthers future a fascinating offseason subplot"
   },
+  "travis etienne": {
+   "h": [
+    "WATCH: Travis Etienne Jr. scores his first TD in a Saints uniform",
+    "Travis Etienne Jr. takes the direct snap for a touchdown | Saints vs. Panthers Highlights",
+    "Etienne Edges Brown in Week 14 Fantasy Football Rankings"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Etienne Edges Brown in Week 14 Fantasy Football Rankings"
+  },
   "mitchell evans": {
    "h": [
     "Should I Trade (Half PPR) Ja'Tavion Sanders for Mitchell Evans (2026)?",
@@ -2910,10 +2410,19 @@
    "inj": true,
    "worst": "Mitchell Evans or Omar Cooper Jr.: Who Should I Start in Week 14? Fantasy Football"
   },
+  "alvin kamara": {
+   "h": [
+    "Alvin Kamara Fantasy Outlook & Stats",
+    "Alvin Kamara or Jonah Coleman"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Alvin Kamara Fantasy Outlook & Stats"
+  },
   "noah fant": {
    "h": [
     "Lew Nichols or Noah Fant: Who Should I Start in Week 14? Fantasy Football",
-    "Noah Fant or Travis Etienne Jr.: Who Should I Start in Week 14? Fantasy Football",
+    "Nate Carter or Noah Fant: Who Should I Start in Week 14? Fantasy Football",
     "Noah Fant Week 14 Outlook for Fantasy Football (2026)"
    ],
    "cut": false,
@@ -2924,17 +2433,17 @@
    "h": [
     "Jordyn Tyson and Tetairoa McMillan trade touchdowns in Saints-Panthers matchup",
     "Rattler fires a strike to Jordyn Tyson for first career TD | Saints vs. Panthers Highlights",
-    "Jordyn Tyson or Max Hurleman: Who Should I Start in Week 14? Fantasy Football"
+    "Jacory Croskey-Merritt or Jordyn Tyson: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Jordyn Tyson or Max Hurleman: Who Should I Start in Week 14? Fantasy Football"
+   "worst": "Jacory Croskey-Merritt or Jordyn Tyson: Who Should I Start in Week 14? Fantasy Football"
   },
   "devaughn vele": {
    "h": [
     "Malik Nabers or Devaughn Vele",
-    "Who Should I Start for Week 14? Makai Lemon, Tre Tucker, Jordyn Tyson, Xavier Hutchinson, Cam Skattebo, Emanuel Wilson, Treylon Burks, DeVaughn Vele, Emmett Johnson",
-    "Kenny Gainwell or Devaughn Vele"
+    "Brock Bowers or Devaughn Vele | Who Should I Start Week 14",
+    "Who Should I Start for Week 14? Makai Lemon, Tre Tucker, Jordyn Tyson, Xavier Hutchinson, Cam Skattebo, Emanuel Wilson, Treylon Burks, DeVaughn Vele, Emmett Johnson"
    ],
    "cut": false,
    "inj": true,
@@ -2944,7 +2453,7 @@
    "h": [
     "Jordyn Tyson and Tetairoa McMillan trade touchdowns in Saints-Panthers matchup",
     "Carolina Panthers vs New Orleans Saints: Touchdown Carolina Panthers! Tetairoa McMillan 12 yd pass from Bryce\u2026",
-    "Tetairoa McMillan Prop Bets: Receiving Over/Under Lines vs. Saints"
+    "Carolina Panthers quarterback Bryce Young dots wide receiver Tetairoa McMillan to set up Panthers in red zone"
    ],
    "cut": false,
    "inj": true,
@@ -2960,63 +2469,15 @@
    "inj": true,
    "worst": "Fantasy Football Start or Sit Week 14: Jalen Coker, Bryce Young, Chuba Hubbard"
   },
-  "ted hurst": {
+  "chuba hubbard": {
    "h": [
-    "Buccaneers\u2019 Ted Hurst Proves Bucs Right With Special Moment",
-    "Can't-Miss Play: Mayfield is being engulfed by a Raven as he uncorks 7-yard TD pass to Ted Hurst III",
-    "Mayfield Magic! QB Throws Toe-Tap TD to Hurst III While Being Tackled | Bucs vs. Ravens Highlights"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Mayfield Magic! QB Throws Toe-Tap TD to Hurst III While Being Tackled | Bucs vs. Ravens Highlights"
-  },
-  "mark andrews": {
-   "h": [
-    "Can't-Miss Play: 67-YARD TD! Zyon McCollum scoops Andrews' fumble and races to long-range score",
-    "Who Should I Start for Week 14? Travis Kelce, Dalton Schultz, Kyle Pitts Sr., Mark Andrews, Sam Roush, Juwan Johnson, Brock Bowers, Mason Taylor, Michael Mayer, Gunnar Helm",
-    "Ravens' Mark Andrews must outmuscle Bucs' Alex Anzalone in Week 14"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Mark Andrews Week 14 Outlook for Fantasy Football (2026)"
-  },
-  "matt hibner": {
-   "h": [
-    "RotoBaller Favors Sam Roush Over Matt Hibner for Week 14",
-    "Bears Rookie Sam Roush Edges Matt Hibner in Week 14 Rankings",
-    "Sam Roush Leads Matt Hibner in Week 14 Fantasy Rankings"
+    "Big League Chu! Hubbard slams in third TD rush as Panthers top 50 points for first time since '02",
+    "New Orleans Saints @ Carolina Panthers: Touchdown Carolina Panthers! Chuba Hubbard 2 yd 35-52 Q4 4:12",
+    "Chuba Hubbard sets all-time Canadian NFL touchdown record"
    ],
    "cut": false,
    "inj": false,
-   "worst": "RotoBaller Favors Sam Roush Over Matt Hibner for Week 14"
-  },
-  "devontez walker": {
-   "h": [
-    "Devontez Walker or Oronde Gadsden: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Devontez Walker or Oronde Gadsden: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "jalen mcmillan": {
-   "h": [
-    "Tampa Bay Buccaneers WR Jalen McMillan couldn\u2019t possibly be more open to snag his first TD of 2026",
-    "Jalen McMillan Catches Wide Open TD | Bucs vs. Ravens Highlights",
-    "Touchdown Tampa Bay Buccaneers! Jalen McMillan 13 yd pass from Baker Mayfield 13-16 Q2 0:13"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jalen McMillan or Nikko Remigio: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "josh cuevas": {
-   "h": [
-    "Baltimore Ravens tight end Josh Cuevas\u2019 second NFL touchdown opens scoring in Bucs-Ravens game",
-    "Jacoby Brissett finds Josh Cuevas for four-yard TD, giving Ravens the lead over Buccaneers | NFL Highlights",
-    "Josh Cuevas or Tank Bigsby: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Josh Cuevas or Tank Bigsby: Who Should I Start in Week 14? Fantasy Football"
+   "worst": "Big League Chu! Hubbard slams in third TD rush as Panthers top 50 points for first time since '02"
   },
   "jakobi lane": {
    "h": [
@@ -3038,11 +2499,71 @@
    "inj": true,
    "worst": "Brady Cook or Emeka Egbuka: Who Should I Start in Week 14? Fantasy Football"
   },
+  "ted hurst": {
+   "h": [
+    "Touchdown Tampa Bay Buccaneers! Ted Hurst III 5 yd pass from Baker Mayfield 27-30 Q4 4:31",
+    "Buccaneers\u2019 Ted Hurst Proves Bucs Right With Special Moment",
+    "Can't-Miss Play: Mayfield is being engulfed by a Raven as he uncorks 7-yard TD pass to Ted Hurst III"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Mayfield Magic! QB Throws Toe-Tap TD to Hurst III While Being Tackled | Bucs vs. Ravens Highlights"
+  },
+  "mark andrews": {
+   "h": [
+    "Ravens Rely on Mark Andrews Against Buccaneers in Week 14",
+    "Mark Andrews Faces Key Test Against Buccaneers in Week 14",
+    "Ravens Rely on Mark Andrews Against Buccaneers in Week 14"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Ben Yurosek or Mark Andrews: Who Should I Start in Week 14? Fantasy Football"
+  },
+  "matt hibner": {
+   "h": [
+    "RotoBaller Favors Sam Roush Over Matt Hibner for Week 14",
+    "Bears Rookie Sam Roush Edges Matt Hibner in Week 14 Rankings",
+    "Sam Roush Leads Matt Hibner in Week 14 Fantasy Rankings"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Matt Hibner or Sam Roush: Who Should I Start in Week 14? Fantasy Football"
+  },
+  "devontez walker": {
+   "h": [
+    "Ravens' Devontez Walker: Questionable to return",
+    "Devontez Walker Injury: Questionable to return",
+    "Devontez Walker or Oronde Gadsden: Who Should I Start in Week 14? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Ravens' Devontez Walker: Questionable to return"
+  },
+  "jalen mcmillan": {
+   "h": [
+    "Mayfield, McMillan keep late-game drive alive on fourth down",
+    "Tampa Bay Buccaneers WR Jalen McMillan couldn\u2019t possibly be more open to snag his first TD of 2026",
+    "Touchdown Tampa Bay Buccaneers! Jalen McMillan 13 yd pass from Baker Mayfield 13-16 Q2 0:13"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Jalen McMillan or Kameron Johnson: Who Should I Start in Week 14? Fantasy Football"
+  },
+  "josh cuevas": {
+   "h": [
+    "Baltimore Ravens quarterback Jacoby Brissett throws TD dime on the run to tight end Josh Cuevas",
+    "Touchdown Baltimore Ravens! Josh Cuevas 6 yd pass from Jacoby Brissett 21-29 Q4 10:00",
+    "Baltimore Ravens tight end Josh Cuevas\u2019 second NFL touchdown opens scoring in Bucs-Ravens game"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Josh Cuevas or Tank Bigsby: Who Should I Start in Week 14? Fantasy Football"
+  },
   "cade otton": {
    "h": [
     "Predicted Stat Line: Buccaneers TE Cade Otton vs Baltimore",
-    "Cade Otton Prop Bets: Receiving Over/Under Lines vs. Ravens",
-    "Who Should I Start for Week 14? Chig Okonkwo, Sam LaPorta, Cade Otton, Isaiah Likely, Travis Kelce, Harold Fannin Jr., Tyler Warren, Darren Waller, Tyler Higbee, Max Klare"
+    "Who Should I Start for Week 14? Chig Okonkwo, Sam LaPorta, Cade Otton, Isaiah Likely, Travis Kelce, Harold Fannin Jr., Tyler Warren, Darren Waller, Tyler Higbee, Max Klare",
+    "Anthony Richardson, Treylon Burks and Cade Otton Among Week 14 Fantasy Football Streaming Options"
    ],
    "cut": false,
    "inj": true,
@@ -3050,111 +2571,30 @@
   },
   "zay flowers": {
    "h": [
+    "Can't-Miss Play: 47-yard TD! Zay Flowers treats Bucs tacklers like turnstiles on long-range score",
     "Zay Flowers Sets Ravens Reception Record",
-    "Tampa Bay Buccaneers linebacker Josiah Trotter recovers fumble coughed up by Ravens wide receiver Zay Flowers",
-    "Zay Flowers Sets Ravens Record With 300 Career Receptions"
+    "Tampa Bay Buccaneers linebacker Josiah Trotter recovers fumble coughed up by Ravens wide receiver Zay Flowers"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Zay Flowers Sets Ravens Reception Record"
+   "worst": "Can't-Miss Play: 47-yard TD! Zay Flowers treats Bucs tacklers like turnstiles on long-range score"
   },
-  "xavier restrepo": {
+  "david njoku": {
    "h": [
-    "2 Bold Predictions for Titans' Duel vs. Lions: WR Xavier Restrepo Catches First Career Touchdown",
-    "James Cook III or Xavier Restrepo: Who Should I Start in Week 14? Fantasy Football",
-    "Carnell Tate or Xavier Restrepo: Who Should I Start in Week 14? Fantasy Football"
+    "Should I Trade (Half PPR) Brevyn Spann-Ford for David Njoku (2026)?",
+    "David Njoku or Jawhar Jordan: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "James Cook III or Xavier Restrepo: Who Should I Start in Week 14? Fantasy Football"
+   "worst": "David Njoku or Jawhar Jordan: Who Should I Start in Week 14? Fantasy Football"
   },
-  "sam laporta": {
+  "jalen nailor": {
    "h": [
-    "Detroit Lions quarterback Jared Goff finds tight end Sam LaPorta on 17-yard connection at home",
-    "Sam LaPorta extension may have gift-wrapped the Jets their ideal free agent",
-    "Sam LaPorta signs Lions deal after voicing contract frustration"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Detroit Lions quarterback Jared Goff finds tight end Sam LaPorta on 17-yard connection at home"
-  },
-  "isaac teslaa": {
-   "h": [
-    "Brandon McManus or Isaac TeSlaa: Who Should I Start in Week 14? Fantasy Football",
-    "Cyrus Allen or Isaac TeSlaa: Who Should I Start in Week 14? Fantasy Football"
+    "Chris Manhertz or Jalen Nailor: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Brandon McManus or Isaac TeSlaa: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "daniel bellinger": {
-   "h": [
-    "Daniel Bellinger or James Cook III: Who Should I Start in Week 14? Fantasy Football",
-    "Daniel Bellinger or Rashee Rice: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Daniel Bellinger or James Cook III: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "calvin ridley": {
-   "h": [
-    "Calvin Ridley or Jaxon Smith-Njigba or Jayden Reed or Ladd McConkey: Who Should I Start for Week 14?",
-    "Calvin Ridley or Jauan Jennings or Jordan Addison or Keenan Allen: Who Should I Start in Week 14? Fantasy Football",
-    "Bucky Irving or Calvin Ridley or Jerry Jeudy or Quentin Johnston: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Calvin Ridley or Jauan Jennings or Jordan Addison or Keenan Allen: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "gunnar helm": {
-   "h": [
-    "Tennessee Titans quarterback Cam Ward finds tight end Gunnar Helm on 14-yard dart vs. Detroit Lions",
-    "Gunnar Helm Is an Overlooked Fantasy Football Sleeper in Week 14",
-    "Gunnar Helm or Kaytron Allen: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Gunnar Helm Is an Overlooked Fantasy Football Sleeper in Week 14"
-  },
-  "elic ayomanor": {
-   "h": [
-    "Elic Ayomanor or Ameer Abdullah",
-    "Elic Ayomanor or New Orleans Saints: Who Should I Start in Week 14? Fantasy Football",
-    "Daniel Carlson or Elic Ayomanor: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Elic Ayomanor or New Orleans Saints: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "jameson williams": {
-   "h": [
-    "Jameson Williams' second TD of the day increases the Lions' lead to 30-10",
-    "Jared Goff connects with Jameson Williams for 8-yard TD, extending Lions' lead over Titans | NFL Highlights",
-    "Detroit Lions vs Tennessee Titans: Touchdown Detroit Lions! Jameson Williams 3 yd 10-30 Q3 4:17"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Jameson Williams' second TD of the day increases the Lions' lead to 30-10"
-  },
-  "carnell tate": {
-   "h": [
-    "Cam Ward and Carnell Tate combine forces for their fourth TD connection of 2026 season",
-    "Brock Bowers or Carnell Tate",
-    "Carnell Tate Fantasy Football Start or Sit Advice for Week 14"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Carnell Tate Fantasy Football Start or Sit Advice for Week 14"
-  },
-  "amon ra st brown": {
-   "h": [
-    "NFL: Amon-Ra St Brown takes spectacular juggling catch for Lions!",
-    "Lions WR Amon-Ra St. Brown makes unreal catch for touchdown",
-    "Jared Goff finds Amon-Ra St. Brown for 3-yard TD to extend Lions' lead over Titans | NFL Highlights"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jared Goff's sideline strike to toe-tapping St. Brown gets Lions inside the 5 against Titans"
+   "worst": "Chris Manhertz or Jalen Nailor: Who Should I Start in Week 14? Fantasy Football"
   },
   "brock bowers": {
    "h": [
@@ -3165,14 +2605,6 @@
    "cut": true,
    "inj": true,
    "worst": "Fantasy football Week 14 inactives and injuries: Brock Bowers, Deebo Samuel are back - The Athletic"
-  },
-  "jalen nailor": {
-   "h": [
-    "Chris Manhertz or Jalen Nailor: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Chris Manhertz or Jalen Nailor: Who Should I Start in Week 14? Fantasy Football"
   },
   "michael mayer": {
    "h": [
@@ -3185,8 +2617,7 @@
   "jack bech": {
    "h": [
     "Jack Bech or Kaytron Allen: Who Should I Start in Week 14? Fantasy Football",
-    "Las Vegas Raiders HC Klint Kubiak Jack Bech Sets the Standard",
-    "Jack Bech Makes Candid Admission on Raiders\u2019 Playoff Hopes Before Week 14"
+    "Las Vegas Raiders HC Klint Kubiak Jack Bech Sets the Standard"
    ],
    "cut": false,
    "inj": true,
@@ -3205,25 +2636,17 @@
    "h": [
     "Alex Bachman or Tre Tucker: Who Should I Start in Week 14? Fantasy Football",
     "Who Should I Start for Week 14? Makai Lemon, Tre Tucker, Jordyn Tyson, Xavier Hutchinson, Cam Skattebo, Emanuel Wilson, Treylon Burks, DeVaughn Vele, Emmett Johnson",
-    "Kenny Pickett or Tre Tucker: Who Should I Start in Week 14? Fantasy Football"
+    "Bo Melton or Tre Tucker: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
    "worst": "Alex Bachman or Tre Tucker: Who Should I Start in Week 14? Fantasy Football"
   },
-  "david njoku": {
-   "h": [
-    "David Njoku or Jawhar Jordan: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "David Njoku or Jawhar Jordan: Who Should I Start in Week 14? Fantasy Football"
-  },
   "quentin johnston": {
    "h": [
-    "Who Should I Start? Quentin Johnston or Kyle Monangai",
     "Allen Lazard or Brock Purdy or Quentin Johnston or Sam Darnold: Who Should I Start in Week 14? Fantasy Football",
-    "Camden Brown or Quentin Johnston: Who Should I Start in Week 14? Fantasy Football"
+    "Erick all Jr. or Quentin Johnston: Who Should I Start in Week 14? Fantasy Football",
+    "Ben Sinnott or Quentin Johnston: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -3233,7 +2656,7 @@
    "h": [
     "Ladd McConkey Fantasy Football Start or Sit Advice for Week 14",
     "Jonnu Smith or Jordan Addison or Khalil Shakir or Ladd McConkey: Who Should I Start in Week 14? Fantasy Football",
-    "Ladd McConkey or Max Hurleman: Who Should I Start in Week 14? Fantasy Football"
+    "Davante Adams or George Pickens or Khalil Shakir or Ladd McConkey: Who Should I Start for Week 14?"
    ],
    "cut": false,
    "inj": true,
@@ -3260,9 +2683,9 @@
   },
   "mike evans": {
    "h": [
+    "Deebo Samuel, Mike Evans, Myles Garrett all active for 49ers-Rams",
     "Mike Evans Active Against Rams Despite Achilles Injury - NFL News | Fantasy Football",
-    "Mike Evans Active in Week 14",
-    "49ers inactives have good news for Mike Evans, Deebo Samuel"
+    "Mike Evans Active in Week 14"
    ],
    "cut": true,
    "inj": true,
@@ -3334,20 +2757,11 @@
   },
   "cj daniels": {
    "h": [
-    "CJ Daniels or Jawhar Jordan: Who Should I Start in Week 14? Fantasy Football",
-    "CJ Daniels or D'Andre Swift: Who Should I Start in Week 14? Fantasy Football"
+    "CJ Daniels or Jawhar Jordan: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
    "worst": "CJ Daniels or Jawhar Jordan: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "darnell mooney": {
-   "h": [
-    "Should I Trade (PPR) Darnell Mooney for Tommy Tremble (2026)?"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Should I Trade (PPR) Darnell Mooney for Tommy Tremble (2026)?"
   },
   "malik nabers": {
    "h": [
@@ -3373,7 +2787,7 @@
    "h": [
     "Eric Saubert or Malachi Fields: Who Should I Start in Week 14? Fantasy Football",
     "Dyami Brown or Malachi Fields: Who Should I Start in Week 14? Fantasy Football",
-    "Malachi Fields or Sam LaPorta: Who Should I Start in Week 14? Fantasy Football"
+    "Deion Burks or Malachi Fields: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -3389,9 +2803,9 @@
   },
   "jaxon smith njigba": {
    "h": [
+    "Jaxon Smith-Njigba Recognized For His Walter Payton NFL Man Of The Year Award Nomination",
     "Jaxon Smith-Njigba or Cam Skattebo | Who Should I Start? - Week 14",
-    "Ex-49ers receiver says Jaxon Smith-Njigba is best in the NFL",
-    "Jaxon Smith-Njigba Fantasy Outlook & Stats"
+    "Ex-49ers receiver says Jaxon Smith-Njigba is best in the NFL"
    ],
    "cut": false,
    "inj": true,
@@ -3437,9 +2851,9 @@
   },
   "tucker kraft": {
    "h": [
+    "Best Tucker Kraft Prop Bet for Packers vs. Bills on Sunday 12/13/26",
     "Josh Cameron or Tucker Kraft: Who Should I Start in Week 14? Fantasy Football",
-    "Daniel Jones or Tucker Kraft: Who Should I Start in Week 14? Fantasy Football",
-    "Bills-Packers Touchdown Picks: DJ Moore & Tucker Kraft Anytime TD Bets, NFL Week 14"
+    "Daniel Jones or Tucker Kraft: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -3449,7 +2863,7 @@
    "h": [
     "Khalil Shakir or Sione Vaki",
     "Jonnu Smith or Jordan Addison or Khalil Shakir or Ladd McConkey: Who Should I Start in Week 14? Fantasy Football",
-    "Chris Blair or Khalil Shakir: Who Should I Start in Week 14? Fantasy Football"
+    "Jeshaun Jones or Khalil Shakir: Who Should I Start in Week 14? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -3457,9 +2871,9 @@
   },
   "keon coleman": {
    "h": [
+    "Keon Coleman Prop Bets: Receiving Over/Under Lines vs. Packers",
     "Is Keon Coleman Playing Today? Bills WR Status Seems Set for Week 14",
-    "Bills Predicted to Replace Keon Coleman With New Weapon for Josh Allen",
-    "Is Keon Coleman Playing Today? Bills WR Status Seems Set for Week 14"
+    "Bills Predicted to Replace Keon Coleman With New Weapon for Josh Allen"
    ],
    "cut": true,
    "inj": false,
@@ -3468,12 +2882,12 @@
   "dj moore": {
    "h": [
     "DJ Moore Sends Message to Josh Allen Amid Struggles Before Bills-Packers Game",
-    "Chris Blair or DJ Moore: Who Should I Start in Week 14? Fantasy Football",
+    "Corey Kiner or DJ Moore: Who Should I Start in Week 14? Fantasy Football",
     "Why DJ Moore could be quiet in the fantasy playoffs"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Chris Blair or DJ Moore: Who Should I Start in Week 14? Fantasy Football"
+   "worst": "Corey Kiner or DJ Moore: Who Should I Start in Week 14? Fantasy Football"
   },
   "dawson knox": {
    "h": [
@@ -3485,9 +2899,9 @@
   },
   "dalton kincaid": {
    "h": [
+    "Bills' Week 14 Stat Predictions for Josh Allen, James Cook, Dalton Kincaid vs. Packers",
     "Adam Randall or Dalton Kincaid: Who Should I Start in Week 14? Fantasy Football",
-    "Bills vs Packers Player Props for Matthew Golden, Josh Allen, Dalton Kincaid",
-    "Patriots' Robert Spillane Fined $17,911 for Hit on Bills' Dalton Kincaid"
+    "Bills vs Packers Player Props for Matthew Golden, Josh Allen, Dalton Kincaid"
    ],
    "cut": false,
    "inj": true,
@@ -3577,7 +2991,7 @@
    "h": [
     "Steelers Rookie Germie Bernard Named Team Captain as First Rookie Offensive Captain",
     "Germie Bernard or Juwan Johnson: Who Should I Start in Week 14? Fantasy Football",
-    "Germie Bernard or Rico Dowdle: Who Should I Start in Week 14? Fantasy Football"
+    "Jonah Coleman or Germie Bernard"
    ],
    "cut": false,
    "inj": true,
@@ -3595,13 +3009,13 @@
   },
   "dk metcalf": {
    "h": [
+    "Steelers' DK Metcalf Identifies Glaring Third-Down Issue Behind Road Struggles",
     "DK Metcalf or Irvin Charles: Who Should I Start in Week 14? Fantasy Football",
-    "D.K. Metcalf Week 14 Preview vs. the Jaguars",
-    "Steelers' DK Metcalf Faces Intriguing Two-Way Test As Travis Hunter Sizes Him Up"
+    "D.K. Metcalf Week 14 Preview vs. the Jaguars"
    ],
    "cut": false,
    "inj": true,
-   "worst": "DK Metcalf or Irvin Charles: Who Should I Start in Week 14? Fantasy Football"
+   "worst": "Steelers' DK Metcalf Identifies Glaring Third-Down Issue Behind Road Struggles"
   },
   "kirk cousins": {
    "h": [
@@ -3615,42 +3029,162 @@
   },
   "tommy devito": {
    "h": [
+    "Report: Patriots QB Tommy DeVito could miss time with rib injury",
     "Tommy DeVito Injury Update: Patriots QB's Status In Doubt For Chiefs Game",
-    "The Patriots\u2019 Path to the Playoffs Just Narrowed With Latest Tommy DeVito News",
-    "Patriots QB Tommy DeVito dealing with ribs injury, per report"
+    "The Patriots\u2019 Path to the Playoffs Just Narrowed With Latest Tommy DeVito News"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Tommy DeVito Injury Update: Patriots QB's Status In Doubt For Chiefs Game"
+   "worst": "Report: Patriots QB Tommy DeVito could miss time with rib injury"
   },
-  "anthony richardson": {
+  "jayden daniels": {
    "h": [
-    "Colts\u2019 Anthony Richardson future conversations are happening as he slices up Eagles",
-    "Anthony Richardson shines, Joe Milton does not as Colts take 17-0 lead",
-    "Anthony Richardson finds Quez Watkins for 41-yard TD, extending Colts' lead over Eagles | NFL Highlights"
+    "Jayden Daniels leads Commanders' winning drive in OT for 22-19 victory over Texans",
+    "Jayden Daniels' 11th TD pass of 2026 brings the Texans-Commanders game into a 19-19 tie",
+    "Jayden Daniels\u2019 Commanders WR room takes another injury hit with Dyami Brown getting carted to locker room"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Jayden Daniels\u2019 Commanders WR room takes another injury hit with Dyami Brown getting carted to locker room"
+  },
+  "shedeur sanders": {
+   "h": [
+    "Shedeur Sanders Shines as Browns Stifle Falcons",
+    "Shedeur Sanders shreds Falcons' defense in Browns' win",
+    "Cleveland Browns quarterback Shedeur Sanders' best plays from 258-yard, 1-TD game vs. Atlanta Falcons | Week 14"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Colts\u2019 Anthony Richardson future conversations are happening as he slices up Eagles"
+   "worst": "Shedeur Sanders Shines as Browns Stifle Falcons"
   },
-  "joe milton": {
+  "cam ward": {
    "h": [
-    "Joe Milton III's laser of a pass locates A.J. Haulcy's mitts for DB's third INT of 2026",
-    "Philadelphia Eagles quarterback Joe Milton III's 23-yard laser finds wide receiver Makai Lemon",
-    "Eagles Prepare for Colts as Joe Milton Makes Fifth Start"
+    "Tennessee Titans quarterback Cam Ward finds wide receiver Carnell Tate on 20-yard connection vs. Detroit Lions",
+    "Tennessee Titans quarterback Cam Ward sacked by Detroit Lions for 10-yard loss",
+    "Tennessee Titans quarterback Cam Ward sacked by Detroit Lions defensive end Derrick Moore for 6-yard loss"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Tennessee Titans quarterback Cam Ward finds wide receiver Carnell Tate on 20-yard connection vs. Detroit Lions"
+  },
+  "patrick mahomes": {
+   "h": [
+    "Joe Burrow Outduels Patrick Mahomes: 3 Takeaways From The Bengals' Win Over The Chiefs",
+    "Patrick Mahomes' INT Seals Bengals' Win vs. Chiefs, Stats, Highlights for Burrow, Kelce, Top Players",
+    "Dexter Lawrence strip-sacks Patrick Mahomes and recovers fumble for TD to seal Bengals' win over Chiefs | NFL Highlights"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Joe Burrow Outduels Patrick Mahomes: 3 Takeaways From The Bengals' Win Over The Chiefs"
+  },
+  "andy dalton": {
+   "h": [
+    "Kevin Stefanski Makes Andy Dalton Announcement After Browns Game",
+    "Easton Mascarenas-Arnold plants Dalton for a huge sack",
+    "Andy Dalton Embraces Falcons Starting Quarterback Role"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Jaylen Wright or Joe Milton III: Who Should I Start in Week 14? Fantasy Football"
+   "worst": "Falcons to Start Andy Dalton Against Browns on Sunday, Dec. 13, After Penix Injury"
+  },
+  "caleb williams": {
+   "h": [
+    "Miami Dolphins defensive end Chop Robinson drops Chicago Bears quarterback Caleb Williams for 12-yard loss",
+    "Bears' Caleb Williams, Luther Burden show off playmaking skills on improbable TD",
+    "WATCH: Bears score wild touchdown after Caleb Williams avoids sack, Luther Burden III steals away interception"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Miami Dolphins defensive end Chop Robinson drops Chicago Bears quarterback Caleb Williams for 12-yard loss"
+  },
+  "joe burrow": {
+   "h": [
+    "Joe Burrow Outduels Patrick Mahomes: 3 Takeaways From The Bengals' Win Over The Chiefs",
+    "Burrow and Chase Tie Montana and Rice for Third-Most Passing Touchdowns by a Duo Through 75 Games",
+    "Mindblowing Joe Burrow & Ja\u2019Marr Chase stat reveals just how historic Bengals duo is"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Burrow can\u2019t hang on to the football and Kansas City pounces!"
+  },
+  "spencer rattler": {
+   "h": [
+    "Spencer Rattler Nears Rare 1-15 NFL Starting Record",
+    "Spencer Rattler, Chris Olave turn a broken play into a 33-yard TD to trim Panthers' lead",
+    "Watch: Spencer Rattler rushes for two TD's in first half vs. Panthers"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Spencer Rattler, Chris Olave turn a broken play into a 33-yard TD to trim Panthers' lead"
+  },
+  "kyle mccord": {
+   "h": [
+    "Dolphins Keep Malik Willis on IR and Start Kyle McCord",
+    "Dolphins Keep Malik Willis on IR and Start Kyle McCord",
+    "Chicago Bears linebacker Noah Sewell wraps up Miami Dolphins quarterback Kyle McCord for sack"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Kyle McCord or Washington Commanders: Who Should I Start in Week 14? Fantasy Football"
+  },
+  "jared goff": {
+   "h": [
+    "Jared Goff, Jameson Williams lead Lions past Titans 31-24",
+    "Detroit Lions quarterback Jared Goff dials launch codes to wide receiver Jameson Williams for 33-yard gain",
+    "Jared Goff Prop Bets: Passing Over/Under Lines vs. Titans"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Jared Goff, Jameson Williams lead Lions past Titans 31-24"
+  },
+  "bryce young": {
+   "h": [
+    "NFL: Bryce Young throws a career-high four touchdown passes against Saints",
+    "Bryce Young sets new career high in touchdown passes during Week 14 vs. Saints",
+    "Bryce Young finds Kaden Elliss' pass rush unavoidable on LB's third sack of '26"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Fantasy Football Start or Sit Week 14: Jalen Coker, Bryce Young, Chuba Hubbard"
+  },
+  "anthony richardson": {
+   "h": [
+    "Anthony Richardson Sr., Colts cruise to 27-0 win over Eagles",
+    "Anthony Richardson and the Colts dominate Eagles, handing Philly its worst loss in Nick Sirianni era",
+    "Colts\u2019 Anthony Richardson Sends Message to NFL, Indy Decision Makers"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Anthony Richardson Sr., Colts cruise to 27-0 win over Eagles"
+  },
+  "joe milton": {
+   "h": [
+    "We can all finally agree that Joe Milton is NOT an NFL QB (let alone the Eagles QB of the future) - YouTube",
+    "Eagles vs. Colts final score: Joe Milton benched in 27-0 shutout loss",
+    "Eagles embarrassed vs Colts in Joe Milton, defense clunker. 5 takeaways"
+   ],
+   "cut": true,
+   "inj": false,
+   "worst": "Eagles vs. Colts final score: Joe Milton benched in 27-0 shutout loss"
+  },
+  "cj stroud": {
+   "h": [
+    "C.J. Stroud has high-level football IQ as he throws the football toward a defender who's holding",
+    "WATCH: C.J. Stroud connects with Xavier Hutchinson for TD vs Commanders",
+    "C.J. Stroud or Anthony Richardson Sr."
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "C.J. Stroud has high-level football IQ as he throws the football toward a defender who's holding"
   }
  },
  "qbhurt": [
-  "ATL",
-  "BUF",
   "GB",
+  "IND",
   "JAX",
   "LAR",
   "NE",
+  "NO",
   "WAS"
  ]
 }
