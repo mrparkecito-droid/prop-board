@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:31:14+00:00",
+ "generated": "2026-12-13T21:01:11+00:00",
  "games": {
   "KCCIN": {
    "home": "CIN",
@@ -10,12 +10,12 @@
    "spread": {},
    "total": null,
    "espn_wx": {
-    "desc": "7",
+    "desc": "18",
     "temp": 47
    },
    "wx": {
     "wind": 4,
-    "gust": 10,
+    "gust": 9,
     "pop": 49,
     "rain": 0.0,
     "temp": 48
@@ -34,7 +34,7 @@
     "temp": 49
    },
    "wx": {
-    "wind": 10,
+    "wind": 9,
     "gust": 19,
     "pop": 22,
     "rain": 0.0,
@@ -50,8 +50,8 @@
    "spread": {},
    "total": null,
    "espn_wx": {
-    "desc": "1",
-    "temp": 51
+    "desc": "3",
+    "temp": 48
    }
   },
   "CHIMIA": {
@@ -63,8 +63,15 @@
    "spread": {},
    "total": null,
    "espn_wx": {
-    "desc": "7",
+    "desc": "15",
     "temp": 80
+   },
+   "wx": {
+    "wind": 17,
+    "gust": 26,
+    "pop": 9,
+    "rain": 0.0,
+    "temp": 81
    }
   },
   "DENNYJ": {
@@ -76,32 +83,12 @@
    "spread": {},
    "total": null,
    "espn_wx": {
-    "desc": "1",
-    "temp": 55
-   },
-   "wx": {
-    "wind": 10,
-    "gust": 17,
-    "pop": 1,
-    "rain": 0.0,
-    "temp": 55
-   }
-  },
-  "INDPHI": {
-   "home": "PHI",
-   "away": "IND",
-   "kick": "2026-12-13T18:00Z",
-   "indoor": false,
-   "neutral": false,
-   "spread": {},
-   "total": null,
-   "espn_wx": {
-    "desc": "3",
+    "desc": "6",
     "temp": 53
    },
    "wx": {
-    "wind": 10,
-    "gust": 21,
+    "wind": 11,
+    "gust": 20,
     "pop": 1,
     "rain": 0.0,
     "temp": 55
@@ -116,12 +103,12 @@
    "spread": {},
    "total": null,
    "espn_wx": {
-    "desc": "2",
-    "temp": 55
+    "desc": "6",
+    "temp": 53
    },
    "wx": {
-    "wind": 11,
-    "gust": 21,
+    "wind": 10,
+    "gust": 18,
     "pop": 1,
     "rain": 0.0,
     "temp": 57
@@ -136,15 +123,15 @@
    "spread": {},
    "total": null,
    "espn_wx": {
-    "desc": "18",
-    "temp": 59
+    "desc": "7",
+    "temp": 54
    },
    "wx": {
-    "wind": 4,
-    "gust": 10,
+    "wind": 3,
+    "gust": 8,
     "pop": 12,
     "rain": 0.0,
-    "temp": 57
+    "temp": 56
    }
   },
   "TBBAL": {
@@ -156,12 +143,12 @@
    "spread": {},
    "total": null,
    "espn_wx": {
-    "desc": "3",
-    "temp": 55
+    "desc": "6",
+    "temp": 56
    },
    "wx": {
-    "wind": 10,
-    "gust": 19,
+    "wind": 9,
+    "gust": 18,
     "pop": 1,
     "rain": 0.0,
     "temp": 57
@@ -180,7 +167,7 @@
    "total": 43.5,
    "espn_wx": {
     "desc": "Mostly sunny",
-    "temp": 49
+    "temp": 48
    }
   },
   "LARSF": {
@@ -200,7 +187,7 @@
    },
    "wx": {
     "wind": 8,
-    "gust": 13,
+    "gust": 12,
     "pop": 0,
     "rain": 0.0,
     "temp": 58
@@ -218,15 +205,15 @@
    },
    "total": 39.5,
    "espn_wx": {
-    "desc": "Showers",
+    "desc": "Rain",
     "temp": 46
    },
    "wx": {
     "wind": 5,
-    "gust": 14,
+    "gust": 9,
     "pop": 53,
     "rain": 0.0,
-    "temp": 45
+    "temp": 46
    }
   },
   "BUFGB": {
@@ -245,11 +232,11 @@
     "temp": 26
    },
    "wx": {
-    "wind": 5,
-    "gust": 14,
+    "wind": 6,
+    "gust": 17,
     "pop": 0,
     "rain": 0.0,
-    "temp": 30
+    "temp": 31
    }
   },
   "PITJAX": {
@@ -348,6 +335,16 @@
   ],
   "BAL": [
    {
+    "name": "Chuma Edoga",
+    "pos": "OT",
+    "status": "Questionable"
+   },
+   {
+    "name": "Devontez Walker",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
     "name": "Olaivavega Ioane",
     "pos": "G",
     "status": "Out"
@@ -428,6 +425,11 @@
    }
   ],
   "CHI": [
+   {
+    "name": "Austin Booker",
+    "pos": "DE",
+    "status": "Questionable"
+   },
    {
     "name": "Devin Bush",
     "pos": "LB",
@@ -572,6 +574,11 @@
   ],
   "DEN": [
    {
+    "name": "Jonathon Cooper",
+    "pos": "LB",
+    "status": "Questionable"
+   },
+   {
     "name": "Sam Ehlinger",
     "pos": "QB",
     "status": "Out"
@@ -673,6 +680,11 @@
   ],
   "HOU": [
    {
+    "name": "Ed Ingram",
+    "pos": "G",
+    "status": "Questionable"
+   },
+   {
     "name": "Marlin Klein",
     "pos": "TE",
     "status": "Questionable"
@@ -714,6 +726,11 @@
    }
   ],
   "IND": [
+   {
+    "name": "Ashton Dulin",
+    "pos": "WR",
+    "status": "Questionable"
+   },
    {
     "name": "Sauce Gardner",
     "pos": "CB",
@@ -880,6 +897,11 @@
   ],
   "LAR": [
    {
+    "name": "Josh Wallace",
+    "pos": "CB",
+    "status": "Out"
+   },
+   {
     "name": "Ty Simpson",
     "pos": "QB",
     "status": "Out"
@@ -900,11 +922,6 @@
     "status": "Out"
    },
    {
-    "name": "Josh Wallace",
-    "pos": "CB",
-    "status": "Out"
-   },
-   {
     "name": "Desjuan Johnson",
     "pos": "DE",
     "status": "Out"
@@ -917,13 +934,18 @@
   ],
   "MIA": [
    {
-    "name": "Caleb Douglas",
-    "pos": "WR",
+    "name": "Will Kacmarek",
+    "pos": "TE",
     "status": "Questionable"
    },
    {
     "name": "Jaylin Simpson",
     "pos": "S",
+    "status": "Questionable"
+   },
+   {
+    "name": "Caleb Douglas",
+    "pos": "WR",
     "status": "Questionable"
    },
    {
@@ -1198,23 +1220,23 @@
   ],
   "SF": [
    {
-    "name": "Ephesians Prysock",
-    "pos": "CB",
-    "status": "Out"
-   },
-   {
     "name": "Kurtis Rourke",
     "pos": "QB",
     "status": "Out"
    },
    {
-    "name": "Khalid Kareem",
-    "pos": "DE",
+    "name": "Brandin Cooks",
+    "pos": "WR",
     "status": "Out"
    },
    {
-    "name": "Brandin Cooks",
-    "pos": "WR",
+    "name": "Ephesians Prysock",
+    "pos": "CB",
+    "status": "Out"
+   },
+   {
+    "name": "Khalid Kareem",
+    "pos": "DE",
     "status": "Out"
    },
    {
@@ -1384,7 +1406,7 @@
   },
   "denzel boston": {
    "h": "Browns WR Denzel Boston (concussion) ruled out vs. Falcons",
-   "t": "2026-12-13T19:50:04Z"
+   "t": "2026-12-13T20:17:47Z"
   },
   "brock purdy": {
    "h": "Brock Purdy opens up about being present for birth of 2nd child",
@@ -1392,7 +1414,7 @@
   },
   "matthew stafford": {
    "h": "Sources: Rams QB Matthew Stafford dealing with UCL sprain",
-   "t": "2026-12-13T13:58:56Z"
+   "t": "2026-12-13T20:04:41Z"
   },
   "kyle monangai": {
    "h": "Bears RB D'Andre Swift (knee) inactive vs. Dolphins",
@@ -1438,164 +1460,164 @@
  "trend": {
   "raheim sanders": {
    "rank": 1,
-   "adds": 1639328
+   "adds": 1656008
   },
   "isiah pacheco": {
    "rank": 2,
-   "adds": 975816
+   "adds": 978424
   },
   "sione vaki": {
    "rank": 3,
-   "adds": 861406
+   "adds": 861567
   },
   "dylan sampson": {
    "rank": 4,
-   "adds": 555655
+   "adds": 556075
   },
   "brenton strange": {
    "rank": 5,
-   "adds": 354627
+   "adds": 356193
   },
   "salvon ahmed": {
    "rank": 6,
-   "adds": 261569
+   "adds": 261723
   },
   "cade otton": {
    "rank": 7,
-   "adds": 217542
+   "adds": 218286
   },
   "kyle monangai": {
    "rank": 8,
-   "adds": 199476
+   "adds": 199740
   },
   "fernando mendoza": {
    "rank": 11,
-   "adds": 176944
+   "adds": 179424
   },
   "tyler higbee": {
    "rank": 13,
-   "adds": 152100
+   "adds": 153756
   },
   "konata mumpfield": {
    "rank": 14,
-   "adds": 145431
+   "adds": 147258
   },
   "tre tucker": {
    "rank": 15,
-   "adds": 137316
+   "adds": 139026
   },
   "shedeur sanders": {
    "rank": 16,
-   "adds": 134048
+   "adds": 136088
   },
   "emanuel wilson": {
    "rank": 17,
-   "adds": 115767
+   "adds": 117648
   },
   "michael mayer": {
-   "rank": 19,
-   "adds": 107622
+   "rank": 18,
+   "adds": 108324
   },
   "omar cooper": {
    "rank": 21,
-   "adds": 104160
+   "adds": 104216
   },
   "pat bryant": {
    "rank": 22,
-   "adds": 97888
+   "adds": 98624
   },
   "xavier hutchinson": {
    "rank": 23,
-   "adds": 91483
+   "adds": 93793
   },
   "jaylen wright": {
    "rank": 24,
-   "adds": 89754
+   "adds": 89922
   },
   "audric estime": {
    "rank": 25,
-   "adds": 86457
+   "adds": 86469
   },
   "treylon burks": {
    "rank": 27,
-   "adds": 73899
+   "adds": 73934
   },
   "keaton mitchell": {
    "rank": 28,
-   "adds": 71019
+   "adds": 73368
   },
   "aj barner": {
    "rank": 29,
-   "adds": 69606
+   "adds": 70128
   },
   "justice hill": {
    "rank": 30,
-   "adds": 59634
+   "adds": 60417
   },
   "josh cameron": {
    "rank": 31,
-   "adds": 59504
+   "adds": 60172
   },
   "chris rodriguez": {
    "rank": 32,
-   "adds": 57177
+   "adds": 57825
   },
   "xavier restrepo": {
    "rank": 33,
-   "adds": 56860
-  },
-  "mike gesicki": {
-   "rank": 38,
-   "adds": 41428
+   "adds": 56872
   },
   "caleb douglas": {
+   "rank": 38,
+   "adds": 41640
+  },
+  "mike gesicki": {
    "rank": 39,
-   "adds": 41344
+   "adds": 41472
   },
   "anthony gould": {
    "rank": 40,
-   "adds": 40061
-  },
-  "jakobi meyers": {
-   "rank": 41,
-   "adds": 39138
-  },
-  "mark andrews": {
-   "rank": 42,
-   "adds": 38781
-  },
-  "marvin harrison": {
-   "rank": 43,
-   "adds": 38252
+   "adds": 40439
   },
   "spencer rattler": {
+   "rank": 41,
+   "adds": 40120
+  },
+  "jakobi meyers": {
+   "rank": 42,
+   "adds": 39516
+  },
+  "mark andrews": {
+   "rank": 43,
+   "adds": 38799
+  },
+  "marvin harrison": {
    "rank": 44,
-   "adds": 37856
+   "adds": 38288
   },
   "kc concepcion": {
    "rank": 45,
-   "adds": 35433
+   "adds": 35739
   },
   "gunnar helm": {
    "rank": 46,
-   "adds": 35322
-  },
-  "devaughn vele": {
-   "rank": 48,
-   "adds": 34727
+   "adds": 35567
   },
   "tommy tremble": {
+   "rank": 48,
+   "adds": 34932
+  },
+  "devaughn vele": {
    "rank": 49,
-   "adds": 33844
+   "adds": 34818
   }
  },
  "buzz": {},
  "sources": {
   "lines": "5 games",
   "weather": "11 outdoor games",
-  "injuries": "207 players listed",
+  "injuries": "214 players listed",
   "news": "14 players in headlines",
-  "google_news": "8 role-cut, 168 injury headlines; QB hurt: ATL, BUF, GB, JAX, LAR, NE, WAS",
+  "google_news": "8 role-cut, 161 injury headlines; QB hurt: ATL, BUF, GB, JAX, LAR, NE, WAS",
   "sleeper_trending": "38 board players trending",
   "reddit": "unavailable"
  },
@@ -1679,26 +1701,6 @@
    "cut": false,
    "inj": false,
    "worst": "WATCH: C.J. Stroud connects with Xavier Hutchinson for TD vs Commanders"
-  },
-  "joe milton": {
-   "h": [
-    "Joe Milton III's laser of a pass locates A.J. Haulcy's mitts for DB's third INT of 2026",
-    "Philadelphia Eagles quarterback Joe Milton III's 23-yard laser finds wide receiver Makai Lemon",
-    "Eagles Prepare for Colts as Joe Milton Makes Fifth Start"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jaylen Wright or Joe Milton III: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "anthony richardson": {
-   "h": [
-    "Colts\u2019 Anthony Richardson future conversations are happening as he slices up Eagles",
-    "Anthony Richardson shines, Joe Milton does not as Colts take 17-0 lead",
-    "Anthony Richardson finds Quez Watkins for 41-yard TD, extending Colts' lead over Eagles | NFL Highlights"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Colts\u2019 Anthony Richardson future conversations are happening as he slices up Eagles"
   },
   "patrick mahomes": {
    "h": [
@@ -1880,16 +1882,6 @@
    "inj": true,
    "worst": "Jaguars Trevor Lawrence named fantasy football \"sit of the week\""
   },
-  "bijan robinson": {
-   "h": [
-    "Why Falcons Not Playing Bijan Robinson Made Bad History",
-    "Bijan Robinson Faces Browns Defense After Falcons Rushing Struggles",
-    "Bijan Robinson Leads Falcons Against Browns in Cleveland"
-   ],
-   "cut": true,
-   "inj": false,
-   "worst": "Why Falcons Not Playing Bijan Robinson Made Bad History"
-  },
   "raheim sanders": {
    "h": [
     "Raheim Sanders Scores Browns Touchdown vs. Falcons",
@@ -1899,6 +1891,16 @@
    "cut": false,
    "inj": false,
    "worst": "Raheim Sanders Scores Browns Touchdown vs. Falcons"
+  },
+  "bijan robinson": {
+   "h": [
+    "Why Falcons Not Playing Bijan Robinson Made Bad History",
+    "Bijan Robinson Faces Browns Defense After Falcons Rushing Struggles",
+    "Bijan Robinson Leads Falcons Against Browns in Cleveland"
+   ],
+   "cut": true,
+   "inj": false,
+   "worst": "Why Falcons Not Playing Bijan Robinson Made Bad History"
   },
   "dylan sampson": {
    "h": [
@@ -2030,34 +2032,15 @@
    "inj": true,
    "worst": "Week 14 Fantasy Football Start/Sit Advice: What to do with Drake London, Woody Marks, more players"
   },
-  "will shipley": {
+  "samaje perine": {
    "h": [
-    "NFL player props today led by Will Shipley on Dec. 13, 2026",
-    "Mo Aliecox or Will Shipley: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Mo Aliecox or Will Shipley: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "saquon barkley": {
-   "h": [
-    "Philadelphia Eagles running back Saquon Barkley finds a crease in the Indianapolis Colts\u2019 defense for 21-yard gain",
-    "Joe Milton or Saquon Barkley",
-    "Sione Vaki or Saquon Barkley"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Is Saquon Barkley Playing Today? (Injury Update, Betting Impact for Eagles vs. Colts in NFL Week 14)"
-  },
-  "jonathan taylor": {
-   "h": [
-    "Jonathan Taylor takes it for five-yard touchdown, extending Colts' lead over Eagles | NFL Highlights",
-    "Colts vs Eagles Same Game Parlay Picks, Week 14: Taylor Rushing Yards, Over, Smith Receiving Yards",
-    "Sione Vaki or Jonathan Taylor"
+    "Bengals Face Running Back Decisions as Brown and Perine Near Free Agency",
+    "Samaje Perine Gains Waiver Appeal Ahead of Week 14",
+    "Samaje Perine Gains Waiver Appeal Ahead of Week 14"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Jonathan Taylor takes it for five-yard touchdown, extending Colts' lead over Eagles | NFL Highlights"
+   "worst": "Bengals Face Running Back Decisions as Brown and Perine Near Free Agency"
   },
   "chase brown": {
    "h": [
@@ -2068,16 +2051,6 @@
    "cut": false,
    "inj": true,
    "worst": "Etienne Edges Brown in Week 14 Fantasy Football Rankings"
-  },
-  "samaje perine": {
-   "h": [
-    "Bengals Face Running Back Decisions as Brown and Perine Near Free Agency",
-    "Samaje Perine Gains Waiver Appeal Ahead of Week 14",
-    "Samaje Perine Gains Waiver Appeal Ahead of Week 14"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Bengals Face Running Back Decisions as Brown and Perine Near Free Agency"
   },
   "emmett johnson": {
    "h": [
@@ -2099,6 +2072,16 @@
    "inj": true,
    "worst": "Chiefs\u2019 Kenneth Walker III Drops Critical Injury Update Before Bengals Game"
   },
+  "audric estime": {
+   "h": [
+    "Saints vs. Panthers prediction, props: Audric Estime finds rushing success in Week 14",
+    "Travis Etienne Jr. or Audric Estime Start or Sit Advice for Week 14",
+    "Shedeur Sanders or Audric Estime"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Saints vs. Panthers prediction, props: Audric Estime finds rushing success in Week 14"
+  },
   "travis etienne": {
    "h": [
     "Etienne Edges Brown in Week 14 Fantasy Football Rankings",
@@ -2119,16 +2102,6 @@
    "inj": true,
    "worst": "Fantasy Football Start or Sit Week 14: Jalen Coker, Bryce Young, Chuba Hubbard"
   },
-  "audric estime": {
-   "h": [
-    "Saints vs. Panthers prediction, props: Audric Estime finds rushing success in Week 14",
-    "Travis Etienne Jr. or Audric Estime Start or Sit Advice for Week 14",
-    "Shedeur Sanders or Audric Estime"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Saints vs. Panthers prediction, props: Audric Estime finds rushing success in Week 14"
-  },
   "alvin kamara": {
    "h": [
     "Alvin Kamara Fantasy Outlook & Stats"
@@ -2146,6 +2119,16 @@
    "cut": false,
    "inj": true,
    "worst": "Gunnar Helm or Jonathon Brooks: Who Should I Start in Week 14? Fantasy Football"
+  },
+  "bucky irving": {
+   "h": [
+    "Buccaneers\u2019 Bucky Irving Passes Warrick Dunn in Bucs History",
+    "Bucs RB Bucky Irving Loses Cool on Sideline vs. Ravens",
+    "Bucky Irving Loses Temper on Sideline in Buccaneers' Week 14 Loss to Ravens"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Buccaneers\u2019 Bucky Irving Passes Warrick Dunn in Bucs History"
   },
   "derrick henry": {
    "h": [
@@ -2166,16 +2149,6 @@
    "cut": false,
    "inj": true,
    "worst": "Justice Hill is a Fantasy Football MUST START for Week 14"
-  },
-  "bucky irving": {
-   "h": [
-    "Buccaneers\u2019 Bucky Irving Passes Warrick Dunn in Bucs History",
-    "Bucs RB Bucky Irving Loses Cool on Sideline vs. Ravens",
-    "Bucky Irving Loses Temper on Sideline in Buccaneers' Week 14 Loss to Ravens"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Buccaneers\u2019 Bucky Irving Passes Warrick Dunn in Bucs History"
   },
   "tony pollard": {
    "h": [
@@ -2257,6 +2230,16 @@
    "inj": true,
    "worst": "Ashton Jeanty or Jam Miller: Who Should I Start in Week 14? Fantasy Football"
   },
+  "deebo samuel": {
+   "h": [
+    "Deebo Samuel Sr. Back in action Sunday",
+    "Deebo Samuel Sr. (shoulder) active for Week 14",
+    "49ers have shot to clinch after Mike Evans, Deebo Samuel injury update"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "49ers have shot to clinch after Mike Evans, Deebo Samuel injury update"
+  },
   "kaelon black": {
    "h": [
     "Breece Hall or Kaelon Black: Who Should I Start in Week 14? Fantasy Football",
@@ -2296,6 +2279,16 @@
    "cut": false,
    "inj": true,
    "worst": "Blake Corum or Jaylen Warren or Rico Dowdle: Who Should I Start in Week 14? Fantasy Football"
+  },
+  "tyrone tracy": {
+   "h": [
+    "Tyrone Tracy Jr. Active in Week 14",
+    "Tyrone Tracy Jr. (hamstring) activated from IR",
+    "Tyrone Tracy Jr. is Activated from Injured Reserve - NFL News | Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Tyrone Tracy Jr. (hamstring) activated from IR"
   },
   "emanuel wilson": {
    "h": [
@@ -2764,94 +2757,6 @@
    "inj": true,
    "worst": "Dalton Schultz Week 14 Outlook for Fantasy Football (2026)"
   },
-  "eli stowers": {
-   "h": [
-    "Darius Cooper or Eli Stowers: Who Should I Start in Week 14? Fantasy Football",
-    "Eli Stowers or Woody Marks: Who Should I Start in Week 14? Fantasy Football",
-    "Eli Stowers or Max Klare: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Darius Cooper or Eli Stowers: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "devonta smith": {
-   "h": [
-    "Colts vs Eagles Same Game Parlay Picks, Week 14: Taylor Rushing Yards, Over, Smith Receiving Yards",
-    "Sione Vaki or DeVonta Smith",
-    "DeVonta Smith ranks third in PFF receiving grade as Eagles prepare for Colts"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Colts vs Eagles Same Game Parlay Picks, Week 14: Taylor Rushing Yards, Over, Smith Receiving Yards"
-  },
-  "darius cooper": {
-   "h": [
-    "Darius Cooper or Nick Westbrook-Ikhine: Who Should I Start in Week 14? Fantasy Football",
-    "Darius Cooper or Savion Williams: Who Should I Start in Week 14?",
-    "Darius Cooper or Eli Stowers: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Darius Cooper or Nick Westbrook-Ikhine: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "ashton dulin": {
-   "h": [
-    "Ashton Dulin or Chris Godwin Jr.: Who Should I Start in Week 14? Fantasy Football",
-    "Ashton Dulin or Ladd McConkey: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Ashton Dulin or Chris Godwin Jr.: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "anthony gould": {
-   "h": [
-    "Richardson's second TD pass of day comes on high-arching loft to Gould",
-    "Anthony Gould or Audric Estim\u00e9: Who Should I Start in Week 14? Fantasy Football",
-    "Anthony Gould or David Moore: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Anthony Gould or Audric Estim\u00e9: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "deion burks": {
-   "h": [
-    "Philadelphia Eagles safety Marcus Epps big hit forces Indianapolis Colts wide receiver Deion Burks' lost fumble",
-    "Deion Burks or Jaxson Dart: Who Should I Start in Week 14? Fantasy Football",
-    "Deion Burks or Isaiah Likely: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Deion Burks or Jaxson Dart: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "makai lemon": {
-   "h": [
-    "Philadelphia Eagles quarterback Joe Milton III's 23-yard laser finds wide receiver Makai Lemon",
-    "Makai Lemon or Treylon Burks: Who Should I Start in Week 14? Fantasy Football",
-    "Who Should I Start for Week 14? Makai Lemon, Tre Tucker, Jordyn Tyson, Xavier Hutchinson, Cam Skattebo, Emanuel Wilson, Treylon Burks, DeVaughn Vele, Emmett Johnson"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Makai Lemon or Treylon Burks: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "tyler warren": {
-   "h": [
-    "Indianapolis Colts tight end Tyler Warren infiltrates Philadelphia Eagles\u2019 territory on 11-yard catch and run",
-    "Who Should I Start for Week 14? Chig Okonkwo, Sam LaPorta, Cade Otton, Isaiah Likely, Travis Kelce, Harold Fannin Jr., Tyler Warren, Darren Waller, Tyler Higbee, Max Klare"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Indianapolis Colts tight end Tyler Warren infiltrates Philadelphia Eagles\u2019 territory on 11-yard catch and run"
-  },
-  "laquon treadwell": {
-   "h": [
-    "Richardson locates Treadwell inside the red zone for 16-yard gain against Eagles",
-    "Laquon Treadwell or Rico Dowdle: Who Should I Start in Week 14? Fantasy Football",
-    "Jawhar Jordan or Laquon Treadwell: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Laquon Treadwell or Rico Dowdle: Who Should I Start in Week 14? Fantasy Football"
-  },
   "rashee rice": {
    "h": [
     "Rashee Rice Puts Super Bowl Ring Up For Legal Fees",
@@ -2957,6 +2862,16 @@
    "inj": true,
    "worst": "Ja'Marr Chase & Tee Higgins potentially have a special celebration coming #nfl #football #touchdown"
   },
+  "chris olave": {
+   "h": [
+    "Spencer Rattler's 33-yard connection with Chris Olave grants Saints red-zone access",
+    "Chris Olave or Jack Endries: Who Should I Start in Week 14? Fantasy Football",
+    "Chris Olave or Nate Carter: Who Should I Start in Week 14? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Chris Olave or Jack Endries: Who Should I Start in Week 14? Fantasy Football"
+  },
   "juwan johnson": {
    "h": [
     "Juwan Johnson or Kyle Pitts or Pat Freiermuth or Zach Ertz: Who Should I Start in Week 14? Fantasy Football",
@@ -3024,16 +2939,6 @@
    "cut": false,
    "inj": true,
    "worst": "Devaughn Vele Week 14 Outlook for Fantasy Football (2026)"
-  },
-  "chris olave": {
-   "h": [
-    "Spencer Rattler's 33-yard connection with Chris Olave grants Saints red-zone access",
-    "Chris Olave or Jack Endries: Who Should I Start in Week 14? Fantasy Football",
-    "Chris Olave or Nate Carter: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Chris Olave or Jack Endries: Who Should I Start in Week 14? Fantasy Football"
   },
   "tetairoa mcmillan": {
    "h": [
@@ -3153,6 +3058,16 @@
    "inj": false,
    "worst": "Zay Flowers Sets Ravens Reception Record"
   },
+  "xavier restrepo": {
+   "h": [
+    "2 Bold Predictions for Titans' Duel vs. Lions: WR Xavier Restrepo Catches First Career Touchdown",
+    "James Cook III or Xavier Restrepo: Who Should I Start in Week 14? Fantasy Football",
+    "Carnell Tate or Xavier Restrepo: Who Should I Start in Week 14? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "James Cook III or Xavier Restrepo: Who Should I Start in Week 14? Fantasy Football"
+  },
   "sam laporta": {
    "h": [
     "Detroit Lions quarterback Jared Goff finds tight end Sam LaPorta on 17-yard connection at home",
@@ -3190,16 +3105,6 @@
    "cut": false,
    "inj": true,
    "worst": "Calvin Ridley or Jauan Jennings or Jordan Addison or Keenan Allen: Who Should I Start in Week 14? Fantasy Football"
-  },
-  "xavier restrepo": {
-   "h": [
-    "2 Bold Predictions for Titans' Duel vs. Lions: WR Xavier Restrepo Catches First Career Touchdown",
-    "James Cook III or Xavier Restrepo: Who Should I Start in Week 14? Fantasy Football",
-    "Carnell Tate or Xavier Restrepo: Who Should I Start in Week 14? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "James Cook III or Xavier Restrepo: Who Should I Start in Week 14? Fantasy Football"
   },
   "gunnar helm": {
    "h": [
@@ -3717,6 +3622,26 @@
    "cut": false,
    "inj": true,
    "worst": "Tommy DeVito Injury Update: Patriots QB's Status In Doubt For Chiefs Game"
+  },
+  "anthony richardson": {
+   "h": [
+    "Colts\u2019 Anthony Richardson future conversations are happening as he slices up Eagles",
+    "Anthony Richardson shines, Joe Milton does not as Colts take 17-0 lead",
+    "Anthony Richardson finds Quez Watkins for 41-yard TD, extending Colts' lead over Eagles | NFL Highlights"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Colts\u2019 Anthony Richardson future conversations are happening as he slices up Eagles"
+  },
+  "joe milton": {
+   "h": [
+    "Joe Milton III's laser of a pass locates A.J. Haulcy's mitts for DB's third INT of 2026",
+    "Philadelphia Eagles quarterback Joe Milton III's 23-yard laser finds wide receiver Makai Lemon",
+    "Eagles Prepare for Colts as Joe Milton Makes Fifth Start"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Jaylen Wright or Joe Milton III: Who Should I Start in Week 14? Fantasy Football"
   }
  },
  "qbhurt": [
