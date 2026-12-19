@@ -1970,7 +1970,7 @@
    "stat": "rec",
    "prop": "Receptions",
    "line": 2,
-   "ask": 80,
+   "ask": 81,
    "bid": 75,
    "vals": [
     3.0,
@@ -2064,20 +2064,20 @@
    "per": 280.2,
    "dstat": "pass yds",
    "p": 76,
-   "roi": -5,
+   "roi": -6,
    "pp": 75,
    "hs": 81,
    "dhs": 93,
    "rks": 100,
-   "vs": 45,
+   "vs": 44,
    "agree": 2,
-   "score": 59.1,
+   "score": 59.0,
    "flags": [],
-   "pc": 0.7592,
+   "pc": 0.764,
    "praw": 0.8193,
    "rg": "RB1",
    "est": false,
-   "mid": 77.5,
+   "mid": 78.0,
    "tk": "KXNFLREC-26DEC20INDTEN-INDJTAYLOR28-2",
    "ev": "KXNFLREC-26DEC20INDTEN",
    "ctx": 0,
@@ -2553,6 +2553,208 @@
    "news": ""
   },
   {
+   "game": "CLENYG",
+   "glabel": "CLE @ NYG",
+   "day": "Sun",
+   "player": "KC Concepcion Jr.",
+   "team": "CLE",
+   "opp": "NYG",
+   "pos": "WR",
+   "role": "WR1",
+   "stat": "recyds",
+   "prop": "Receiving Yards",
+   "line": 20,
+   "ask": 85,
+   "bid": 79,
+   "vals": [
+    43.0,
+    28.0,
+    9.0,
+    64.0,
+    5.0,
+    37.0,
+    129.0,
+    37.0,
+    85.0,
+    21.0,
+    null,
+    62.0,
+    84.0,
+    79.0
+   ],
+   "over": 11,
+   "n": 13,
+   "proj": 50.6,
+   "al": [
+    [
+     1,
+     "DAL",
+     44.0
+    ],
+    [
+     2,
+     "LAR",
+     195.0
+    ],
+    [
+     3,
+     "TEN",
+     58.0
+    ],
+    [
+     4,
+     "ARI",
+     95.0
+    ],
+    [
+     5,
+     "WAS",
+     62.0
+    ],
+    [
+     6,
+     "NO",
+     43.0
+    ],
+    [
+     7,
+     "HOU",
+     43.0
+    ],
+    [
+     9,
+     "PHI",
+     61.0
+    ],
+    [
+     10,
+     "WAS",
+     83.0
+    ],
+    [
+     11,
+     "JAX",
+     103.0
+    ],
+    [
+     12,
+     "IND",
+     61.0
+    ],
+    [
+     13,
+     "SF",
+     99.0
+    ],
+    [
+     14,
+     "SEA",
+     171.0
+    ]
+   ],
+   "dhit": 13,
+   "dn": 13,
+   "most": 26,
+   "per": 215.7,
+   "dstat": "pass yds",
+   "p": 78,
+   "roi": -9,
+   "pp": 87,
+   "hs": 81,
+   "dhs": 93,
+   "rks": 19,
+   "vs": 41,
+   "agree": 2,
+   "score": 57.2,
+   "flags": [],
+   "pc": 0.7754,
+   "praw": 0.902,
+   "rg": "WR1",
+   "est": false,
+   "mid": 82.0,
+   "tk": "KXNFLRECYDS-26DEC20CLENYG-CLEKCONCEPCION1-20",
+   "ev": "KXNFLRECYDS-26DEC20CLENYG",
+   "ctx": 0.0,
+   "cxs": 50,
+   "reasons": [
+    [
+     0.0,
+     "In the news: \"How Denzel Boston's potential absence affects KC Concepcion\""
+    ],
+    [
+     -0.23,
+     "CLE projected for only 19 pts (O/U 41.5)"
+    ]
+   ],
+   "status": null,
+   "ppj": 87,
+   "pu": 88,
+   "uinfo": {
+    "qbsplit": {
+     "qb": "Shedeur Sanders",
+     "usual": "Deshaun Watson",
+     "new": 22,
+     "old": 20,
+     "n": 3
+    },
+    "share": [
+     23,
+     20,
+     30,
+     24,
+     3,
+     24,
+     29,
+     10,
+     21,
+     20,
+     22,
+     15,
+     31
+    ],
+    "kind": "targets",
+    "snap": 77,
+    "snaps": [
+     79,
+     84,
+     88,
+     67
+    ],
+    "snap_last": 67,
+    "mu": 54.5,
+    "opp": 6.7,
+    "note": "With Sanders: 22% of targets, about the same as with Watson (20%)."
+   },
+   "po": 0,
+   "pn": 0,
+   "pid": "13298",
+   "sx": -0.23,
+   "sxs": 38,
+   "mx": -0.2,
+   "mxs": 40,
+   "env": -0.28,
+   "dfac": 0.3,
+   "dfs": 65,
+   "off": 0.12,
+   "ofs": 56,
+   "cu": 81,
+   "avgm": 32.5,
+   "qf": 0.57,
+   "qfs": 78,
+   "qnote": "QB change: Shedeur Sanders starts (Deshaun Watson isn't projected to start). With him: cleared 20+ in 3 of 3 (85, 84, 79).",
+   "qinfo": {
+    "qb": "Shedeur Sanders",
+    "same": false,
+    "with": 3,
+    "usual": "Deshaun Watson"
+   },
+   "risk": 1,
+   "tpts": 19.2,
+   "rank": 14,
+   "why": "Cleared 20+ in 11 of 13 games, by +32 on average, Sleeper projects 50.6, NYG let 13 of 13 WR1s reach it. QB change: Shedeur Sanders starts (Deshaun Watson isn't projected to start). With him: cleared 20+ in 3 of 3 (85, 84, 79). With Sanders: 22% of targets, about the same as with Watson (20%). Watch: CLE projected for only 19 pts (O/U 41.5).",
+   "news": "In the news: \"How Denzel Boston's potential absence affects KC Concepcion\""
+  },
+  {
    "game": "INDTEN",
    "glabel": "IND @ TEN",
    "day": "Sun",
@@ -2762,211 +2964,9 @@
    },
    "risk": 1,
    "tpts": 25.0,
-   "rank": 14,
+   "rank": 15,
    "why": "Cleared 10+ in 10 of 13 games, by +14 on average (0 of 6 last season), Sleeper projects 40.1, TEN let 13 of 13 WR1s reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 10+ in 2 of 2 (12, 56). With Sr.: 18% of targets, up from 10% with Jones. TEN gives up 21% more receiving yds to WR1s than average.. Drew Ogletree out, more targets to go around. Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 80\u00a2..",
    "news": ""
-  },
-  {
-   "game": "CLENYG",
-   "glabel": "CLE @ NYG",
-   "day": "Sun",
-   "player": "KC Concepcion Jr.",
-   "team": "CLE",
-   "opp": "NYG",
-   "pos": "WR",
-   "role": "WR1",
-   "stat": "recyds",
-   "prop": "Receiving Yards",
-   "line": 20,
-   "ask": 87,
-   "bid": 79,
-   "vals": [
-    43.0,
-    28.0,
-    9.0,
-    64.0,
-    5.0,
-    37.0,
-    129.0,
-    37.0,
-    85.0,
-    21.0,
-    null,
-    62.0,
-    84.0,
-    79.0
-   ],
-   "over": 11,
-   "n": 13,
-   "proj": 50.6,
-   "al": [
-    [
-     1,
-     "DAL",
-     44.0
-    ],
-    [
-     2,
-     "LAR",
-     195.0
-    ],
-    [
-     3,
-     "TEN",
-     58.0
-    ],
-    [
-     4,
-     "ARI",
-     95.0
-    ],
-    [
-     5,
-     "WAS",
-     62.0
-    ],
-    [
-     6,
-     "NO",
-     43.0
-    ],
-    [
-     7,
-     "HOU",
-     43.0
-    ],
-    [
-     9,
-     "PHI",
-     61.0
-    ],
-    [
-     10,
-     "WAS",
-     83.0
-    ],
-    [
-     11,
-     "JAX",
-     103.0
-    ],
-    [
-     12,
-     "IND",
-     61.0
-    ],
-    [
-     13,
-     "SF",
-     99.0
-    ],
-    [
-     14,
-     "SEA",
-     171.0
-    ]
-   ],
-   "dhit": 13,
-   "dn": 13,
-   "most": 26,
-   "per": 215.7,
-   "dstat": "pass yds",
-   "p": 78,
-   "roi": -10,
-   "pp": 87,
-   "hs": 81,
-   "dhs": 93,
-   "rks": 19,
-   "vs": 40,
-   "agree": 2,
-   "score": 57.1,
-   "flags": [],
-   "pc": 0.7843,
-   "praw": 0.902,
-   "rg": "WR1",
-   "est": false,
-   "mid": 83.0,
-   "tk": "KXNFLRECYDS-26DEC20CLENYG-CLEKCONCEPCION1-20",
-   "ev": "KXNFLRECYDS-26DEC20CLENYG",
-   "ctx": 0.0,
-   "cxs": 50,
-   "reasons": [
-    [
-     0.0,
-     "In the news: \"How Denzel Boston's potential absence affects KC Concepcion\""
-    ],
-    [
-     -0.23,
-     "CLE projected for only 19 pts (O/U 41.5)"
-    ]
-   ],
-   "status": null,
-   "ppj": 87,
-   "pu": 88,
-   "uinfo": {
-    "qbsplit": {
-     "qb": "Shedeur Sanders",
-     "usual": "Deshaun Watson",
-     "new": 22,
-     "old": 20,
-     "n": 3
-    },
-    "share": [
-     23,
-     20,
-     30,
-     24,
-     3,
-     24,
-     29,
-     10,
-     21,
-     20,
-     22,
-     15,
-     31
-    ],
-    "kind": "targets",
-    "snap": 77,
-    "snaps": [
-     79,
-     84,
-     88,
-     67
-    ],
-    "snap_last": 67,
-    "mu": 54.5,
-    "opp": 6.7,
-    "note": "With Sanders: 22% of targets, about the same as with Watson (20%)."
-   },
-   "po": 0,
-   "pn": 0,
-   "pid": "13298",
-   "sx": -0.23,
-   "sxs": 38,
-   "mx": -0.2,
-   "mxs": 40,
-   "env": -0.28,
-   "dfac": 0.3,
-   "dfs": 65,
-   "off": 0.12,
-   "ofs": 56,
-   "cu": 81,
-   "avgm": 32.5,
-   "qf": 0.57,
-   "qfs": 78,
-   "qnote": "QB change: Shedeur Sanders starts (Deshaun Watson isn't projected to start). With him: cleared 20+ in 3 of 3 (85, 84, 79).",
-   "qinfo": {
-    "qb": "Shedeur Sanders",
-    "same": false,
-    "with": 3,
-    "usual": "Deshaun Watson"
-   },
-   "risk": 1,
-   "tpts": 19.2,
-   "rank": 15,
-   "why": "Cleared 20+ in 11 of 13 games, by +32 on average, Sleeper projects 50.6, NYG let 13 of 13 WR1s reach it. QB change: Shedeur Sanders starts (Deshaun Watson isn't projected to start). With him: cleared 20+ in 3 of 3 (85, 84, 79). With Sanders: 22% of targets, about the same as with Watson (20%). Watch: CLE projected for only 19 pts (O/U 41.5).",
-   "news": "In the news: \"How Denzel Boston's potential absence affects KC Concepcion\""
   },
   {
    "game": "DENLV",
@@ -6396,7 +6396,7 @@
    "stat": "rec",
    "prop": "Receptions",
    "line": 4,
-   "ask": 77,
+   "ask": 79,
    "bid": 73,
    "vals": [
     6.0,
@@ -6489,21 +6489,21 @@
    "most": 24,
    "per": 226.6,
    "dstat": "pass yds",
-   "p": 74,
-   "roi": -4,
+   "p": 75,
+   "roi": -5,
    "pp": 76,
    "hs": 75,
    "dhs": 80,
    "rks": 26,
-   "vs": 46,
+   "vs": 45,
    "agree": 1,
-   "score": 53.2,
+   "score": 53.0,
    "flags": [],
-   "pc": 0.7381,
+   "pc": 0.7474,
    "praw": 0.7739,
    "rg": "WR1",
    "est": false,
-   "mid": 75.0,
+   "mid": 76.0,
    "tk": "KXNFLREC-26DEC20CLENYG-NYGMNABERS1-4",
    "ev": "KXNFLREC-26DEC20CLENYG",
    "ctx": 0.2,
@@ -7184,7 +7184,7 @@
    "stat": "recyds",
    "prop": "Receiving Yards",
    "line": 10,
-   "ask": 80,
+   "ask": 79,
    "bid": 72,
    "vals": [
     23.0,
@@ -7277,7 +7277,7 @@
    "most": 1,
    "per": 280.2,
    "dstat": "pass yds",
-   "p": 75,
+   "p": 74,
    "roi": -6,
    "pp": 86,
    "hs": 76,
@@ -7287,11 +7287,11 @@
    "agree": 2,
    "score": 52.3,
    "flags": [],
-   "pc": 0.749,
+   "pc": 0.7442,
    "praw": 0.8578,
    "rg": "RB1",
    "est": false,
-   "mid": 76.0,
+   "mid": 75.5,
    "tk": "KXNFLRECYDS-26DEC20INDTEN-INDJTAYLOR28-10",
    "ev": "KXNFLRECYDS-26DEC20INDTEN",
    "ctx": 0,
@@ -7580,6 +7580,207 @@
    "news": ""
   },
   {
+   "game": "DETMIN",
+   "glabel": "DET @ MIN",
+   "day": "Sun",
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "opp": "MIN",
+   "pos": "RB",
+   "role": "RB1",
+   "stat": "rec",
+   "prop": "Receptions",
+   "line": 2,
+   "ask": 85,
+   "bid": 82,
+   "vals": [
+    5.0,
+    6.0,
+    7.0,
+    4.0,
+    5.0,
+    null,
+    5.0,
+    2.0,
+    0.0,
+    7.0,
+    4.0,
+    5.0,
+    5.0,
+    -1
+   ],
+   "over": 11,
+   "n": 13,
+   "proj": 4.2,
+   "al": [
+    [
+     1,
+     "GB",
+     0.0
+    ],
+    [
+     2,
+     "CHI",
+     5.0
+    ],
+    [
+     3,
+     "TB",
+     2.0
+    ],
+    [
+     4,
+     "MIA",
+     2.0
+    ],
+    [
+     5,
+     "NO",
+     2.0
+    ],
+    [
+     7,
+     "IND",
+     2.0
+    ],
+    [
+     8,
+     "DET",
+     2.0
+    ],
+    [
+     9,
+     "BUF",
+     2.0
+    ],
+    [
+     10,
+     "GB",
+     3.0
+    ],
+    [
+     11,
+     "SF",
+     2.0
+    ],
+    [
+     12,
+     "ATL",
+     2.0
+    ],
+    [
+     13,
+     "CAR",
+     4.0
+    ],
+    [
+     14,
+     "NE",
+     4.0
+    ]
+   ],
+   "dhit": 12,
+   "dn": 13,
+   "most": 31,
+   "per": 197.8,
+   "dstat": "pass yds",
+   "p": 81,
+   "roi": -4,
+   "pp": 91,
+   "hs": 81,
+   "dhs": 87,
+   "rks": 3,
+   "vs": 46,
+   "agree": 1,
+   "score": 52.0,
+   "flags": [],
+   "pc": 0.8133,
+   "praw": 0.8737,
+   "rg": "RB1",
+   "est": false,
+   "mid": 83.5,
+   "tk": "KXNFLREC-26DEC20DETMIN-DETJGIBBS0-2",
+   "ev": "KXNFLREC-26DEC20DETMIN",
+   "ctx": 0,
+   "cxs": 50,
+   "reasons": [
+    [
+     0.13,
+     "DET a 4.5-pt underdog, backs catch more when trailing"
+    ],
+    [
+     -0.18,
+     "DET projected for only 20 pts (O/U 44.5)"
+    ],
+    [
+     -0.28,
+     "MIN gives up 22% fewer catches to lead RBs than average."
+    ],
+    [
+     0.54,
+     "DET has a top passing offense (5th, 275 yds a game)."
+    ]
+   ],
+   "status": null,
+   "ppj": 90,
+   "pu": 92,
+   "uinfo": {
+    "share": [
+     13,
+     21,
+     26,
+     14,
+     21,
+     19,
+     16,
+     4,
+     25,
+     18,
+     14,
+     19
+    ],
+    "kind": "targets",
+    "snap": 74,
+    "snaps": [
+     69,
+     74,
+     75,
+     59
+    ],
+    "snap_last": 59,
+    "mu": 4.6,
+    "opp": 5.6,
+    "note": "Snaps dropped to 59% last game."
+   },
+   "po": 16,
+   "pn": 17,
+   "pid": "9221",
+   "sx": -0.05,
+   "sxs": 48,
+   "mx": -0.57,
+   "mxs": 22,
+   "env": -0.38,
+   "dfac": 0.3,
+   "dfs": 65,
+   "off": 0.54,
+   "ofs": 77,
+   "cu": 79,
+   "avgm": 2.2,
+   "qf": 0.0,
+   "qfs": 50,
+   "qnote": "",
+   "qinfo": {
+    "qb": "Jared Goff",
+    "same": true,
+    "n": 13
+   },
+   "risk": 1,
+   "tpts": 20.0,
+   "rank": 39,
+   "why": "Cleared 2+ in 11 of 13 games, by +2 on average (16 of 17 last season), Sleeper projects 4.2, MIN let 12 of 13 lead RBs reach it. Snaps dropped to 59% last game. DET has a top passing offense (5th, 275 yds a game).. DET a 4.5-pt underdog, backs catch more when trailing. Watch: MIN gives up 22% fewer catches to lead RBs than average.; DET projected for only 20 pts (O/U 44.5).",
+   "news": ""
+  },
+  {
    "game": "ATLWAS",
    "glabel": "ATL @ WAS",
    "day": "Sun",
@@ -7756,209 +7957,8 @@
    "qinfo": null,
    "risk": 1,
    "tpts": 18.0,
-   "rank": 39,
-   "why": "Cleared 150+ in 2 of 3 games, by +18 on average (1 of 4 last season), Sleeper projects 212.1, WAS let 11 of 13 QBs reach it, WAS allows the 3rd most pass yds. ATL a 5.5-pt underdog, trailing teams throw more. Watch: ATL's offense ranks 24th in passing (210 yds a game). First season with ATL, so last year's numbers carry less.; ATL projected for only 18 pts (O/U 41.5).",
-   "news": ""
-  },
-  {
-   "game": "DETMIN",
-   "glabel": "DET @ MIN",
-   "day": "Sun",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "opp": "MIN",
-   "pos": "RB",
-   "role": "RB1",
-   "stat": "rec",
-   "prop": "Receptions",
-   "line": 2,
-   "ask": 88,
-   "bid": 82,
-   "vals": [
-    5.0,
-    6.0,
-    7.0,
-    4.0,
-    5.0,
-    null,
-    5.0,
-    2.0,
-    0.0,
-    7.0,
-    4.0,
-    5.0,
-    5.0,
-    -1
-   ],
-   "over": 11,
-   "n": 13,
-   "proj": 4.2,
-   "al": [
-    [
-     1,
-     "GB",
-     0.0
-    ],
-    [
-     2,
-     "CHI",
-     5.0
-    ],
-    [
-     3,
-     "TB",
-     2.0
-    ],
-    [
-     4,
-     "MIA",
-     2.0
-    ],
-    [
-     5,
-     "NO",
-     2.0
-    ],
-    [
-     7,
-     "IND",
-     2.0
-    ],
-    [
-     8,
-     "DET",
-     2.0
-    ],
-    [
-     9,
-     "BUF",
-     2.0
-    ],
-    [
-     10,
-     "GB",
-     3.0
-    ],
-    [
-     11,
-     "SF",
-     2.0
-    ],
-    [
-     12,
-     "ATL",
-     2.0
-    ],
-    [
-     13,
-     "CAR",
-     4.0
-    ],
-    [
-     14,
-     "NE",
-     4.0
-    ]
-   ],
-   "dhit": 12,
-   "dn": 13,
-   "most": 31,
-   "per": 197.8,
-   "dstat": "pass yds",
-   "p": 83,
-   "roi": -6,
-   "pp": 91,
-   "hs": 81,
-   "dhs": 87,
-   "rks": 3,
-   "vs": 44,
-   "agree": 1,
-   "score": 51.8,
-   "flags": [],
-   "pc": 0.8272,
-   "praw": 0.8737,
-   "rg": "RB1",
-   "est": false,
-   "mid": 85.0,
-   "tk": "KXNFLREC-26DEC20DETMIN-DETJGIBBS0-2",
-   "ev": "KXNFLREC-26DEC20DETMIN",
-   "ctx": 0,
-   "cxs": 50,
-   "reasons": [
-    [
-     0.13,
-     "DET a 4.5-pt underdog, backs catch more when trailing"
-    ],
-    [
-     -0.18,
-     "DET projected for only 20 pts (O/U 44.5)"
-    ],
-    [
-     -0.28,
-     "MIN gives up 22% fewer catches to lead RBs than average."
-    ],
-    [
-     0.54,
-     "DET has a top passing offense (5th, 275 yds a game)."
-    ]
-   ],
-   "status": null,
-   "ppj": 90,
-   "pu": 92,
-   "uinfo": {
-    "share": [
-     13,
-     21,
-     26,
-     14,
-     21,
-     19,
-     16,
-     4,
-     25,
-     18,
-     14,
-     19
-    ],
-    "kind": "targets",
-    "snap": 74,
-    "snaps": [
-     69,
-     74,
-     75,
-     59
-    ],
-    "snap_last": 59,
-    "mu": 4.6,
-    "opp": 5.6,
-    "note": "Snaps dropped to 59% last game."
-   },
-   "po": 16,
-   "pn": 17,
-   "pid": "9221",
-   "sx": -0.05,
-   "sxs": 48,
-   "mx": -0.57,
-   "mxs": 22,
-   "env": -0.38,
-   "dfac": 0.3,
-   "dfs": 65,
-   "off": 0.54,
-   "ofs": 77,
-   "cu": 79,
-   "avgm": 2.2,
-   "qf": 0.0,
-   "qfs": 50,
-   "qnote": "",
-   "qinfo": {
-    "qb": "Jared Goff",
-    "same": true,
-    "n": 13
-   },
-   "risk": 1,
-   "tpts": 20.0,
    "rank": 40,
-   "why": "Cleared 2+ in 11 of 13 games, by +2 on average (16 of 17 last season), Sleeper projects 4.2, MIN let 12 of 13 lead RBs reach it. Snaps dropped to 59% last game. DET has a top passing offense (5th, 275 yds a game).. DET a 4.5-pt underdog, backs catch more when trailing. Watch: MIN gives up 22% fewer catches to lead RBs than average.; DET projected for only 20 pts (O/U 44.5).",
+   "why": "Cleared 150+ in 2 of 3 games, by +18 on average (1 of 4 last season), Sleeper projects 212.1, WAS let 11 of 13 QBs reach it, WAS allows the 3rd most pass yds. ATL a 5.5-pt underdog, trailing teams throw more. Watch: ATL's offense ranks 24th in passing (210 yds a game). First season with ATL, so last year's numbers carry less.; ATL projected for only 18 pts (O/U 41.5).",
    "news": ""
   },
   {
@@ -9946,9 +9946,9 @@
    "pr": "Passing Yards",
    "ln": 225,
    "ask": 42,
-   "q": 40.5,
-   "p": 0.3893,
-   "sc": 33.3,
+   "q": 41.0,
+   "p": 0.394,
+   "sc": 33.4,
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC20ATLWAS-ATLADALTON14-225",
    "ev": "KXNFLPASSYDS-26DEC20ATLWAS",
@@ -9971,9 +9971,9 @@
    "pr": "Passing Yards",
    "ln": 200,
    "ask": 57,
-   "q": 55.0,
-   "p": 0.5336,
-   "sc": 45.7,
+   "q": 55.5,
+   "p": 0.5382,
+   "sc": 45.8,
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC20ATLWAS-ATLADALTON14-200",
    "ev": "KXNFLPASSYDS-26DEC20ATLWAS",
@@ -10145,10 +10145,10 @@
    "st": "pass",
    "pr": "Passing Yards",
    "ln": 200,
-   "ask": 62,
+   "ask": 61,
    "q": 59.0,
-   "p": 0.5703,
-   "sc": 18.8,
+   "p": 0.5701,
+   "sc": 18.9,
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC20CLENYG-NYGJMCCARTHY9-200",
    "ev": "KXNFLPASSYDS-26DEC20CLENYG",
@@ -10170,10 +10170,10 @@
    "st": "pass",
    "pr": "Passing Yards",
    "ln": 175,
-   "ask": 75,
+   "ask": 76,
    "q": 72.0,
-   "p": 0.7009,
-   "sc": 32.2,
+   "p": 0.7012,
+   "sc": 32.1,
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC20CLENYG-NYGJMCCARTHY9-175",
    "ev": "KXNFLPASSYDS-26DEC20CLENYG",
@@ -10271,13 +10271,13 @@
    "pr": "Passing Yards",
    "ln": 275,
    "ask": 37,
-   "q": 33.5,
-   "p": 0.3159,
-   "sc": -8.3,
+   "q": 33.0,
+   "p": 0.3112,
+   "sc": -8.2,
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC20DETMIN-MINKCOUSINS8-275",
    "ev": "KXNFLPASSYDS-26DEC20DETMIN",
-   "wy": "Cleared 275+ in 3 of 13 games, by -21 on average (1 of 10 last season), DET let 4 of 13 QBs reach it, DET allows the 2nd most pass yds. MIN has a top passing offense (2nd, 363 yds a game).. MIN projected for 24 pts (O/U 44.5). Watch: MIN favored by 4.5, may not need to throw late; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 34\u00a2..",
+   "wy": "Cleared 275+ in 3 of 13 games, by -21 on average (1 of 10 last season), DET let 4 of 13 QBs reach it, DET allows the 2nd most pass yds. MIN has a top passing offense (2nd, 363 yds a game).. MIN projected for 24 pts (O/U 44.5). Watch: MIN favored by 4.5, may not need to throw late; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 33\u00a2..",
    "id": "1166",
    "cx": 0,
    "nw": "",
@@ -10321,13 +10321,13 @@
    "pr": "Passing Yards",
    "ln": 225,
    "ask": 66,
-   "q": 63.0,
-   "p": 0.6123,
-   "sc": 28.7,
+   "q": 63.5,
+   "p": 0.617,
+   "sc": 28.8,
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC20DETMIN-MINKCOUSINS8-225",
    "ev": "KXNFLPASSYDS-26DEC20DETMIN",
-   "wy": "Cleared 225+ in 9 of 13 games, by +29 on average (2 of 10 last season), Sleeper projects 244.2, DET let 9 of 13 QBs reach it, DET allows the 2nd most pass yds. MIN has a top passing offense (2nd, 363 yds a game).. MIN projected for 24 pts (O/U 44.5). Watch: MIN favored by 4.5, may not need to throw late; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 63\u00a2..",
+   "wy": "Cleared 225+ in 9 of 13 games, by +29 on average (2 of 10 last season), Sleeper projects 244.2, DET let 9 of 13 QBs reach it, DET allows the 2nd most pass yds. MIN has a top passing offense (2nd, 363 yds a game).. MIN projected for 24 pts (O/U 44.5). Watch: MIN favored by 4.5, may not need to throw late; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 64\u00a2..",
    "id": "1166",
    "cx": 0,
    "nw": "",
@@ -10695,14 +10695,14 @@
    "st": "rush",
    "pr": "Rushing Yards",
    "ln": 50,
-   "ask": 64,
-   "q": 61.0,
-   "p": 0.592,
-   "sc": 25.4,
+   "ask": 65,
+   "q": 61.5,
+   "p": 0.5969,
+   "sc": 25.3,
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC20NYJARI-NYJBALLEN0-50",
    "ev": "KXNFLRSHYDS-26DEC20NYJARI",
-   "wy": "Cleared 50+ in 8 of 13 games, by +14 on average (0 of 4 last season), Sleeper projects 60.4, ARI let 11 of 13 lead RBs reach it, ARI allows the 9th most rush yds. His share of carries is up from 26% to 53%. NYJ favored by 5.5, should run a lot with a lead. NYJ projected for 24 pts (O/U 43.5). Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 61\u00a2..",
+   "wy": "Cleared 50+ in 8 of 13 games, by +14 on average (0 of 4 last season), Sleeper projects 60.4, ARI let 11 of 13 lead RBs reach it, ARI allows the 9th most rush yds. His share of carries is up from 26% to 53%. NYJ favored by 5.5, should run a lot with a lead. NYJ projected for 24 pts (O/U 43.5). Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 62\u00a2..",
    "id": "11576",
    "cx": 0,
    "nw": "",
@@ -11646,13 +11646,13 @@
    "pr": "Receiving Yards",
    "ln": 20,
    "ask": 67,
-   "q": 65.5,
-   "p": 0.6462,
+   "q": 65.0,
+   "p": 0.642,
    "sc": 37.1,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20CLENYG-NYGMFIELDS88-20",
    "ev": "KXNFLRECYDS-26DEC20CLENYG",
-   "wy": "Cleared 20+ in 10 of 13 games, by +22 on average, Sleeper projects 40.1, CLE let 10 of 13 WR2s reach it. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 66\u00a2..",
+   "wy": "Cleared 20+ in 10 of 13 games, by +22 on average, Sleeper projects 40.1, CLE let 10 of 13 WR2s reach it. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 65\u00a2..",
    "id": "13285",
    "cx": 0.2,
    "nw": "",
@@ -11920,9 +11920,9 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 10,
-   "ask": 80,
-   "q": 76.0,
-   "p": 0.749,
+   "ask": 79,
+   "q": 75.5,
+   "p": 0.7442,
    "sc": 52.3,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20INDTEN-INDJTAYLOR28-10",
@@ -12170,14 +12170,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 20,
-   "ask": 70,
-   "q": 66.0,
-   "p": 0.6496,
-   "sc": 34.9,
+   "ask": 68,
+   "q": 65.0,
+   "p": 0.64,
+   "sc": 35.1,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20INDTEN-INDLTREADWELL13-20",
    "ev": "KXNFLRECYDS-26DEC20INDTEN",
-   "wy": "Cleared 20+ in 7 of 13 games, by +4 on average (0 of 6 last season), Sleeper projects 40.1, TEN let 13 of 13 WR1s reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 20+ in 1 of 2 (12, 56). With Sr.: 18% of targets, up from 10% with Jones. TEN gives up 21% more receiving yds to WR1s than average.. Drew Ogletree out, more targets to go around. Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 66\u00a2..",
+   "wy": "Cleared 20+ in 7 of 13 games, by +4 on average (0 of 6 last season), Sleeper projects 40.1, TEN let 13 of 13 WR1s reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 20+ in 1 of 2 (12, 56). With Sr.: 18% of targets, up from 10% with Jones. TEN gives up 21% more receiving yds to WR1s than average.. Drew Ogletree out, more targets to go around. Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 65\u00a2..",
    "id": "3155",
    "cx": 0.2,
    "nw": "",
@@ -12545,14 +12545,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 80,
-   "ask": 41,
-   "q": 39.0,
-   "p": 0.3873,
-   "sc": 22.5,
+   "ask": 42,
+   "q": 39.5,
+   "p": 0.3922,
+   "sc": 22.4,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20NOTB-NOCOLAVE12-80",
    "ev": "KXNFLRECYDS-26DEC20NOTB",
-   "wy": "Cleared 80+ in 8 of 13 games, by +8 on average (6 of 16 last season), TB let 10 of 13 WR1s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 80+ in 3 of 9 (20, 59, 98, 98). With Rattler: 33% of targets, up from 28% with Shough. NO a 6.5-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 39\u00a2..",
+   "wy": "Cleared 80+ in 8 of 13 games, by +8 on average (6 of 16 last season), TB let 10 of 13 WR1s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 80+ in 3 of 9 (20, 59, 98, 98). With Rattler: 33% of targets, up from 28% with Shough. NO a 6.5-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 40\u00a2..",
    "id": "8144",
    "cx": 0.35,
    "nw": "",
@@ -12571,13 +12571,13 @@
    "pr": "Receiving Yards",
    "ln": 70,
    "ask": 51,
-   "q": 49.0,
-   "p": 0.4824,
-   "sc": 24.3,
+   "q": 50.0,
+   "p": 0.4908,
+   "sc": 24.5,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20NOTB-NOCOLAVE12-70",
    "ev": "KXNFLRECYDS-26DEC20NOTB",
-   "wy": "Cleared 70+ in 8 of 13 games, by +18 on average (7 of 16 last season), Sleeper projects 71.7, TB let 10 of 13 WR1s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 70+ in 3 of 9 (20, 59, 98, 98). With Rattler: 33% of targets, up from 28% with Shough. NO a 6.5-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 49\u00a2..",
+   "wy": "Cleared 70+ in 8 of 13 games, by +18 on average (7 of 16 last season), Sleeper projects 71.7, TB let 10 of 13 WR1s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 70+ in 3 of 9 (20, 59, 98, 98). With Rattler: 33% of targets, up from 28% with Shough. NO a 6.5-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 50\u00a2..",
    "id": "8144",
    "cx": 0.35,
    "nw": "",
@@ -13370,9 +13370,9 @@
    "st": "rec",
    "pr": "Receptions",
    "ln": 6,
-   "ask": 45,
-   "q": 44.0,
-   "p": 0.4303,
+   "ask": 46,
+   "q": 45.0,
+   "p": 0.4379,
    "sc": 7.9,
    "est": 0,
    "tk": "KXNFLREC-26DEC20CLENYG-NYGMNABERS1-6",
@@ -13420,10 +13420,10 @@
    "st": "rec",
    "pr": "Receptions",
    "ln": 4,
-   "ask": 77,
-   "q": 75.0,
-   "p": 0.7381,
-   "sc": 53.2,
+   "ask": 79,
+   "q": 76.0,
+   "p": 0.7474,
+   "sc": 53.0,
    "est": 0,
    "tk": "KXNFLREC-26DEC20CLENYG-NYGMNABERS1-4",
    "ev": "KXNFLREC-26DEC20CLENYG",
@@ -13470,10 +13470,10 @@
    "st": "rec",
    "pr": "Receptions",
    "ln": 2,
-   "ask": 80,
-   "q": 77.5,
-   "p": 0.7592,
-   "sc": 59.1,
+   "ask": 81,
+   "q": 78.0,
+   "p": 0.764,
+   "sc": 59.0,
    "est": 0,
    "tk": "KXNFLREC-26DEC20INDTEN-INDJTAYLOR28-2",
    "ev": "KXNFLREC-26DEC20INDTEN",
@@ -13496,13 +13496,13 @@
    "pr": "Receptions",
    "ln": 4,
    "ask": 42,
-   "q": 40.5,
-   "p": 0.3894,
+   "q": 41.0,
+   "p": 0.3936,
    "sc": 1.5,
    "est": 0,
    "tk": "KXNFLREC-26DEC20NOTB-NODVELE14-4",
    "ev": "KXNFLREC-26DEC20NOTB",
-   "wy": "Cleared 4+ in 6 of 13 games, by +0.1 on average (2 of 13 last season), TB let 5 of 13 WR2s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 4+ in 0 of 8 (0, 2, 0, 0). With Rattler: 17% of targets, about the same as with Shough (17%). NO a 6.5-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 40\u00a2..",
+   "wy": "Cleared 4+ in 6 of 13 games, by +0.1 on average (2 of 13 last season), TB let 5 of 13 WR2s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 4+ in 0 of 8 (0, 2, 0, 0). With Rattler: 17% of targets, about the same as with Shough (17%). NO a 6.5-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 41\u00a2..",
    "id": "11834",
    "cx": 0.35,
    "nw": "",
@@ -13642,9 +13642,9 @@
     "prop": {
      "pr": "Receptions",
      "ln": 2,
-     "p": 0.759,
-     "ask": 80,
-     "sc": 59.1
+     "p": 0.764,
+     "ask": 81,
+     "sc": 59.0
     },
     "tags": [
      "Elite red zone role",
@@ -13714,9 +13714,9 @@
     "prop": {
      "pr": "Rushing Yards",
      "ln": 50,
-     "p": 0.816,
+     "p": 0.819,
      "ask": 86,
-     "sc": 48.9
+     "sc": 49.0
     },
     "tags": [
      "Elite red zone role",
@@ -14510,9 +14510,9 @@
     "prop": {
      "pr": "Receptions",
      "ln": 2,
-     "p": 0.827,
-     "ask": 88,
-     "sc": 51.8
+     "p": 0.813,
+     "ask": 85,
+     "sc": 52.0
     },
     "tags": [
      "Elite red zone role",
@@ -15160,8 +15160,8 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
-     "p": 0.723,
-     "ask": 78,
+     "p": 0.733,
+     "ask": 80,
      "sc": 17.5
     },
     "tags": [
@@ -15720,7 +15720,7 @@
     "prop": {
      "pr": "Rushing Yards",
      "ln": 20,
-     "p": 0.732,
+     "p": 0.729,
      "ask": 80,
      "sc": 1.8
     },
@@ -15790,9 +15790,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 20,
-     "p": 0.815,
-     "ask": 87,
-     "sc": 43.8
+     "p": 0.805,
+     "ask": 85,
+     "sc": 43.9
     },
     "tags": [
      "RZ share top-10",
@@ -16223,9 +16223,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 40,
-     "p": 0.72,
-     "ask": 78,
-     "sc": 23.0
+     "p": 0.73,
+     "ask": 80,
+     "sc": 22.9
     },
     "tags": [
      "RZ share top-10",
@@ -18739,9 +18739,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 20,
-     "p": 0.784,
-     "ask": 87,
-     "sc": 57.1
+     "p": 0.775,
+     "ask": 85,
+     "sc": 57.2
     },
     "tags": [
      "Soft TD defense",
@@ -18810,9 +18810,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 20,
-     "p": 0.829,
-     "ask": 88,
-     "sc": 31.0
+     "p": 0.849,
+     "ask": 91,
+     "sc": 30.9
     },
     "tags": [
      "Active leak",
@@ -19225,9 +19225,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 40,
-     "p": 0.797,
-     "ask": 86,
-     "sc": 34.6
+     "p": 0.802,
+     "ask": 87,
+     "sc": 34.5
     },
     "tags": [
      "High volume",
@@ -20768,7 +20768,7 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 20,
-     "p": 0.758,
+     "p": 0.761,
      "ask": 86,
      "sc": 33.0
     },
@@ -22691,9 +22691,9 @@
     "prop": {
      "pr": "Passing Yards",
      "ln": 175,
-     "p": 0.822,
-     "ask": 86,
-     "sc": 51.5
+     "p": 0.827,
+     "ask": 87,
+     "sc": 51.4
     },
     "tags": [
      "Shootout script"
@@ -23873,9 +23873,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
-     "p": 0.721,
-     "ask": 78,
-     "sc": 36.7
+     "p": 0.726,
+     "ask": 79,
+     "sc": 36.6
     },
     "tags": [
      "Active leak",
@@ -25089,9 +25089,9 @@
     "prop": {
      "pr": "Passing Yards",
      "ln": 150,
-     "p": 0.831,
+     "p": 0.834,
      "ask": 92,
-     "sc": 44.1
+     "sc": 44.2
     },
     "tags": [
      "Favored"
@@ -27307,11 +27307,11 @@
     "inj": "News",
     "news": "Fantasy Football Start 'Em, Sit 'Em Picks: Javonte Williams, Jaylen Warren, Devonta Smith, Harrison Wallace III, Chig Okonkwo",
     "prop": {
-     "pr": "Receiving Yards",
-     "ln": 15,
-     "p": 0.781,
-     "ask": 89,
-     "sc": 23.9
+     "pr": "Receptions",
+     "ln": 2,
+     "p": 0.825,
+     "ask": 92,
+     "sc": 40.0
     },
     "tags": [
      "Favored",
@@ -29590,7 +29590,7 @@
    13,
    14
   ],
-  "generated": "2026-12-18T15:38:16-08:00",
+  "generated": "2026-12-18T16:00:47-08:00",
   "league_source": "Sleeper box-score totals (PFR was unavailable)",
   "notes": [
    "Some markets weren't open when this was pulled. NE @ KC (Mon): no priced receptions markets yet."
@@ -29616,10 +29616,10 @@
   "ctx_sources": {
    "lines": "15 games",
    "weather": "10 outdoor games",
-   "injuries": "137 players listed",
+   "injuries": "138 players listed",
    "news": "13 players in headlines",
    "google_news": "1 role-cut, 192 injury headlines; QB hurt: LAR, MIA, NE, WAS",
-   "sleeper_trending": "35 board players trending",
+   "sleeper_trending": "34 board players trending",
    "reddit": "unavailable"
   },
   "ovr_note": ""
