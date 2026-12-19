@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T20:31:13+00:00",
+ "generated": "2026-12-19T21:01:15+00:00",
  "games": {
   "SEAPHI": {
    "home": "PHI",
@@ -11,14 +11,14 @@
     "SEA": -11.5,
     "PHI": 11.5
    },
-   "total": 39.5,
+   "total": 40.5,
    "espn_wx": {
     "desc": "Mostly cloudy",
     "temp": 37
    },
    "wx": {
-    "wind": 5,
-    "gust": 16,
+    "wind": 4,
+    "gust": 10,
     "pop": 0,
     "rain": 0.0,
     "temp": 36
@@ -40,9 +40,9 @@
     "temp": 31
    },
    "wx": {
-    "wind": 8,
-    "gust": 24,
-    "pop": 10,
+    "wind": 9,
+    "gust": 23,
+    "pop": 9,
     "rain": 0.0,
     "temp": 31
    }
@@ -65,7 +65,7 @@
    "wx": {
     "wind": 11,
     "gust": 26,
-    "pop": 16,
+    "pop": 31,
     "rain": 0.0,
     "temp": 42
    }
@@ -88,7 +88,7 @@
    "wx": {
     "wind": 11,
     "gust": 18,
-    "pop": 1,
+    "pop": 0,
     "rain": 0.0,
     "temp": 56
    }
@@ -111,7 +111,7 @@
    "wx": {
     "wind": 10,
     "gust": 22,
-    "pop": 2,
+    "pop": 1,
     "rain": 0.0,
     "temp": 43
    }
@@ -126,7 +126,7 @@
     "PIT": -2.5,
     "BAL": 2.5
    },
-   "total": 39.5,
+   "total": 40.5,
    "espn_wx": {
     "desc": "Cloudy",
     "temp": 45
@@ -134,7 +134,7 @@
    "wx": {
     "wind": 10,
     "gust": 25,
-    "pop": 4,
+    "pop": 3,
     "rain": 0.0,
     "temp": 43
    }
@@ -645,11 +645,6 @@
     "status": "Questionable"
    },
    {
-    "name": "Jaydn Ott",
-    "pos": "RB",
-    "status": "Questionable"
-   },
-   {
     "name": "Jeffrey Bassa",
     "pos": "LB",
     "status": "Questionable"
@@ -767,6 +762,11 @@
   ],
   "NE": [
    {
+    "name": "DeMario Douglas",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
     "name": "Tommy DeVito",
     "pos": "QB",
     "status": "Questionable"
@@ -775,11 +775,6 @@
     "name": "Caleb Lomu",
     "pos": "OT",
     "status": "Out"
-   },
-   {
-    "name": "DeMario Douglas",
-    "pos": "WR",
-    "status": "Questionable"
    },
    {
     "name": "Harold Landry III",
@@ -850,8 +845,8 @@
   ],
   "PHI": [
    {
-    "name": "Kelee Ringo",
-    "pos": "CB",
+    "name": "Cole Payton",
+    "pos": "QB",
     "status": "Out"
    },
    {
@@ -860,14 +855,9 @@
     "status": "Out"
    },
    {
-    "name": "Darius Cooper",
-    "pos": "WR",
-    "status": "Out"
-   },
-   {
-    "name": "Mac McWilliams",
+    "name": "Kelee Ringo",
     "pos": "CB",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "name": "Dallas Goedert",
@@ -875,14 +865,14 @@
     "status": "Out"
    },
    {
-    "name": "Jonathan Jones",
-    "pos": "CB",
-    "status": "Questionable"
+    "name": "Darius Cooper",
+    "pos": "WR",
+    "status": "Out"
    },
    {
-    "name": "Drew Kendall",
-    "pos": "C",
-    "status": "Questionable"
+    "name": "Ajani Cornelius",
+    "pos": "OT",
+    "status": "Out"
    }
   ],
   "PIT": [
@@ -946,18 +936,23 @@
   ],
   "SEA": [
    {
+    "name": "Nick Mullens",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
     "name": "Nehemiah Pritchett",
     "pos": "CB",
     "status": "Out"
    },
    {
-    "name": "Jarran Reed",
-    "pos": "DT",
-    "status": "Questionable"
-   },
-   {
     "name": "DeMarcus Lawrence",
     "pos": "LB",
+    "status": "Out"
+   },
+   {
+    "name": "Chase Lundt",
+    "pos": "OT",
     "status": "Out"
    },
    {
@@ -966,9 +961,14 @@
     "status": "Out"
    },
    {
-    "name": "Zach Charbonnet",
-    "pos": "RB",
-    "status": "Questionable"
+    "name": "Bobby Hart",
+    "pos": "OT",
+    "status": "Out"
+   },
+   {
+    "name": "Deven Eastern",
+    "pos": "DT",
+    "status": "Out"
    }
   ],
   "TB": [
@@ -1033,11 +1033,11 @@
    "h": "Dolphins QB Malik Willis returning to face Packers after IR activation",
    "t": "2026-12-19T20:02:13Z"
   },
-  "patrick mahomes": {
+  "josh allen": {
    "h": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
    "t": "2026-12-19T16:10:46Z"
   },
-  "josh allen": {
+  "patrick mahomes": {
    "h": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
    "t": "2026-12-19T16:10:46Z"
   },
@@ -1085,143 +1085,143 @@
  "trend": {
   "tommy tremble": {
    "rank": 1,
-   "adds": 664760
+   "adds": 669896
   },
   "josh williams": {
    "rank": 2,
-   "adds": 619614
+   "adds": 621369
   },
   "raheim sanders": {
    "rank": 3,
-   "adds": 563872
+   "adds": 570528
   },
   "sean tucker": {
    "rank": 4,
-   "adds": 283023
+   "adds": 284229
   },
   "emanuel wilson": {
    "rank": 6,
-   "adds": 196497
+   "adds": 198297
   },
   "quinn ewers": {
    "rank": 7,
-   "adds": 193086
+   "adds": 194481
   },
   "cade otton": {
    "rank": 9,
-   "adds": 177270
+   "adds": 178266
   },
   "ted hurst": {
    "rank": 10,
-   "adds": 141222
+   "adds": 142284
   },
   "shedeur sanders": {
    "rank": 11,
-   "adds": 115720
+   "adds": 116656
   },
   "konata mumpfield": {
    "rank": 12,
-   "adds": 111069
+   "adds": 111726
   },
   "matthew stafford": {
    "rank": 13,
-   "adds": 83610
-  },
-  "geno smith": {
-   "rank": 14,
-   "adds": 69628
+   "adds": 84078
   },
   "pat bryant": {
+   "rank": 14,
+   "adds": 70168
+  },
+  "geno smith": {
    "rank": 15,
-   "adds": 69592
+   "adds": 69952
   },
   "tyler higbee": {
    "rank": 16,
-   "adds": 67761
+   "adds": 68265
   },
   "seth mcgowan": {
    "rank": 18,
-   "adds": 64096
+   "adds": 64672
   },
   "quentin johnston": {
    "rank": 19,
-   "adds": 61621
+   "adds": 61831
   },
   "dylan sampson": {
    "rank": 22,
-   "adds": 48495
+   "adds": 48800
   },
   "jacory croskey merritt": {
    "rank": 24,
-   "adds": 45423
-  },
-  "jonnu smith": {
-   "rank": 25,
-   "adds": 44989
+   "adds": 45900
   },
   "spencer rattler": {
+   "rank": 25,
+   "adds": 45384
+  },
+  "jonnu smith": {
    "rank": 26,
-   "adds": 44984
+   "adds": 45164
   },
   "omar cooper": {
    "rank": 27,
-   "adds": 44544
+   "adds": 44800
   },
   "justice hill": {
    "rank": 28,
-   "adds": 43713
+   "adds": 44028
   },
   "bryce young": {
    "rank": 29,
-   "adds": 40276
+   "adds": 40612
   },
   "khalil shakir": {
    "rank": 30,
-   "adds": 39987
+   "adds": 40311
   },
   "kedon slovis": {
    "rank": 31,
-   "adds": 39488
+   "adds": 39738
   },
   "caleb douglas": {
    "rank": 32,
-   "adds": 37504
+   "adds": 38208
   },
   "kaelon black": {
    "rank": 34,
-   "adds": 35119
+   "adds": 35252
   },
   "anthony gould": {
    "rank": 35,
-   "adds": 34671
+   "adds": 35014
   },
   "sam darnold": {
    "rank": 37,
-   "adds": 27450
+   "adds": 27630
   },
   "braelon allen": {
    "rank": 38,
-   "adds": 26628
+   "adds": 26956
   },
   "blake corum": {
    "rank": 40,
-   "adds": 25464
+   "adds": 25584
   },
   "jordan addison": {
    "rank": 41,
-   "adds": 24768
+   "adds": 24948
   },
   "bo nix": {
    "rank": 45,
-   "adds": 22770
+   "adds": 22968
   },
   "jayden daniels": {
    "rank": 48,
-   "adds": 20576
+   "adds": 20680
   },
   "fernando mendoza": {
    "rank": 50,
-   "adds": 19720
+   "adds": 19896
   }
  },
  "buzz": {},
