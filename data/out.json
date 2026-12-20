@@ -215,7 +215,7 @@
    "prop": "Receiving Yards",
    "line": 30,
    "ask": 85,
-   "bid": 83,
+   "bid": 84,
    "vals": [
     182.0,
     86.0,
@@ -307,7 +307,7 @@
    "most": 15,
    "per": 239.6,
    "dstat": "pass yds",
-   "p": 82,
+   "p": 83,
    "roi": -3,
    "pp": 87,
    "hs": 86,
@@ -315,13 +315,13 @@
    "rks": 55,
    "vs": 47,
    "agree": 2,
-   "score": 70.5,
+   "score": 70.6,
    "flags": [],
-   "pc": 0.8243,
+   "pc": 0.8285,
    "praw": 0.8924,
    "rg": "WR1",
    "est": false,
-   "mid": 84.0,
+   "mid": 84.5,
    "tk": "KXNFLRECYDS-26DEC20NOTB-NOCOLAVE12-30",
    "ev": "KXNFLRECYDS-26DEC20NOTB",
    "ctx": 0.35,
@@ -639,7 +639,7 @@
    "prop": "Passing Yards",
    "line": 175,
    "ask": 87,
-   "bid": 85,
+   "bid": 83,
    "vals": [
     160.0,
     253.0,
@@ -731,21 +731,21 @@
    "most": 2,
    "per": 260.7,
    "dstat": "pass yds",
-   "p": 84,
-   "roi": -3,
+   "p": 83,
+   "roi": -4,
    "pp": 91,
    "hs": 84,
    "dhs": 73,
    "rks": 97,
-   "vs": 47,
+   "vs": 46,
    "agree": 1,
-   "score": 65.7,
+   "score": 65.5,
    "flags": [],
-   "pc": 0.8406,
+   "pc": 0.8322,
    "praw": 0.8591,
    "rg": "QB",
    "est": false,
-   "mid": 86.0,
+   "mid": 85.0,
    "tk": "KXNFLPASSYDS-26DEC20DETMIN-MINKCOUSINS8-175",
    "ev": "KXNFLPASSYDS-26DEC20DETMIN",
    "ctx": 0,
@@ -1640,6 +1640,208 @@
    "news": ""
   },
   {
+   "game": "MIAGB",
+   "glabel": "MIA @ GB",
+   "day": "Sun",
+   "player": "Matthew Golden",
+   "team": "GB",
+   "opp": "MIA",
+   "pos": "WR",
+   "role": "WR1",
+   "stat": "rec",
+   "prop": "Receptions",
+   "line": 3,
+   "ask": 88,
+   "bid": 87,
+   "vals": [
+    6.0,
+    4.0,
+    5.0,
+    3.0,
+    6.0,
+    6.0,
+    6.0,
+    7.0,
+    10.0,
+    5.0,
+    null,
+    1.0,
+    6.0,
+    4.0
+   ],
+   "over": 12,
+   "n": 13,
+   "proj": 4.9,
+   "al": [
+    [
+     1,
+     "LV",
+     3.0
+    ],
+    [
+     2,
+     "SF",
+     3.0
+    ],
+    [
+     3,
+     "KC",
+     7.0
+    ],
+    [
+     4,
+     "MIN",
+     4.0
+    ],
+    [
+     5,
+     "CIN",
+     6.0
+    ],
+    [
+     7,
+     "NYJ",
+     5.0
+    ],
+    [
+     8,
+     "NE",
+     5.0
+    ],
+    [
+     9,
+     "DET",
+     8.0
+    ],
+    [
+     10,
+     "IND",
+     3.0
+    ],
+    [
+     11,
+     "BUF",
+     8.0
+    ],
+    [
+     12,
+     "NYJ",
+     4.0
+    ],
+    [
+     13,
+     "DEN",
+     8.0
+    ],
+    [
+     14,
+     "CHI",
+     4.0
+    ]
+   ],
+   "dhit": 13,
+   "dn": 13,
+   "most": 25,
+   "per": 225.8,
+   "dstat": "pass yds",
+   "p": 82,
+   "roi": -7,
+   "pp": 86,
+   "hs": 81,
+   "dhs": 93,
+   "rks": 23,
+   "vs": 43,
+   "agree": 2,
+   "score": 64.3,
+   "flags": [],
+   "pc": 0.8224,
+   "praw": 0.8816,
+   "rg": "WR1",
+   "est": false,
+   "mid": 87.5,
+   "tk": "KXNFLREC-26DEC20MIAGB-GBMGOLDEN0-3",
+   "ev": "KXNFLREC-26DEC20MIAGB",
+   "ctx": 0.15,
+   "cxs": 58,
+   "reasons": [
+    [
+     0.15,
+     "MIA secondary missing S Dante Trader Jr."
+    ],
+    [
+     -0.6,
+     "GB favored by 13.5, may not need to throw late"
+    ],
+    [
+     0.43,
+     "GB projected for 28 pts (O/U 43.5)"
+    ],
+    [
+     0.6,
+     "GB has a top passing offense (4th, 282 yds a game)."
+    ]
+   ],
+   "status": null,
+   "ppj": 84,
+   "pu": 88,
+   "uinfo": {
+    "share": [
+     30,
+     21,
+     24,
+     23,
+     23,
+     32,
+     29,
+     33,
+     37,
+     31,
+     17,
+     31,
+     17
+    ],
+    "kind": "targets",
+    "snap": 82,
+    "snaps": [
+     84,
+     83,
+     73,
+     84
+    ],
+    "snap_last": 84,
+    "mu": 5.5,
+    "opp": 9.3,
+    "note": "His share of targets fell from 30% to 17%."
+   },
+   "po": 6,
+   "pn": 14,
+   "pid": "12501",
+   "sx": -0.17,
+   "sxs": 42,
+   "mx": -0.29,
+   "mxs": 36,
+   "env": -0.3,
+   "dfac": 0.3,
+   "dfs": 65,
+   "off": 0.6,
+   "ofs": 80,
+   "cu": 83,
+   "avgm": 2.3,
+   "qf": 0.0,
+   "qfs": 50,
+   "qnote": "",
+   "qinfo": {
+    "qb": "Jordan Love",
+    "same": true,
+    "n": 13
+   },
+   "risk": 1,
+   "tpts": 28.5,
+   "rank": 9,
+   "why": "Cleared 3+ in 12 of 13 games, by +2 on average (6 of 14 last season), Sleeper projects 4.9, MIA let 13 of 13 WR1s reach it. His share of targets fell from 30% to 17%. GB has a top passing offense (4th, 282 yds a game).. GB projected for 28 pts (O/U 43.5). Watch: GB favored by 13.5, may not need to throw late.",
+   "news": ""
+  },
+  {
    "game": "DENLV",
    "glabel": "DEN @ LV",
    "day": "Sun",
@@ -1837,7 +2039,7 @@
    },
    "risk": 1,
    "tpts": 26.2,
-   "rank": 9,
+   "rank": 10,
    "why": "Cleared 15+ in 11 of 13 games, by +28 on average (15 of 16 last season), Sleeper projects 55.6, LV let 13 of 13 WR1s reach it, LV allows the 5th most pass yds. DEN projected for 26 pts (O/U 45.5). LV gives up 18% more receiving yds to WR1s than average.. Watch: DEN favored by 7, may not need to throw late; DEN's offense ranks 25th in passing (208 yds a game)..",
    "news": ""
   },
@@ -1853,7 +2055,7 @@
    "stat": "recyds",
    "prop": "Receiving Yards",
    "line": 40,
-   "ask": 86,
+   "ask": 87,
    "bid": 85,
    "vals": [
     29.0,
@@ -1956,11 +2158,11 @@
    "agree": 2,
    "score": 62.6,
    "flags": [],
-   "pc": 0.8283,
+   "pc": 0.833,
    "praw": 0.8743,
    "rg": "WR1",
    "est": false,
-   "mid": 85.5,
+   "mid": 86.0,
    "tk": "KXNFLRECYDS-26DEC20ATLWAS-ATLDLONDON5-40",
    "ev": "KXNFLRECYDS-26DEC20ATLWAS",
    "ctx": 0,
@@ -2047,7 +2249,7 @@
    },
    "risk": 1,
    "tpts": 18.0,
-   "rank": 10,
+   "rank": 11,
    "why": "Cleared 40+ in 11 of 13 games, by +46 on average (10 of 12 last season), Sleeper projects 96.9, WAS let 13 of 13 WR1s reach it, WAS allows the 3rd most pass yds. QB change: Andy Dalton starts (Michael Penix Jr. isn't projected to start). With him: cleared 40+ in 2 of 2 (88, 126). With Dalton: 29% of targets, about the same as with Jr. (30%). ATL a 5.5-pt underdog, trailing teams throw more. WAS gives up 17% more receiving yds to WR1s than average.. Watch: ATL projected for only 18 pts (O/U 41.5); ATL's offense ranks 24th in passing (210 yds a game)..",
    "news": ""
   },
@@ -2265,7 +2467,7 @@
    },
    "risk": 1,
    "tpts": 17.8,
-   "rank": 11,
+   "rank": 12,
    "why": "Cleared 2+ in 13 of 13 games, by +2 on average (5 of 13 last season), Sleeper projects 3.2, TB let 12 of 13 WR2s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 2+ in 3 of 8 (0, 2, 0, 0). With Rattler: 17% of targets, about the same as with Shough (17%). NO a 7-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 79\u00a2..",
    "news": ""
   },
@@ -2455,7 +2657,7 @@
    },
    "risk": 1,
    "tpts": 22.0,
-   "rank": 12,
+   "rank": 13,
    "why": "Cleared 25+ in 12 of 13 games, by +46 on average (2 of 4 last season), Sleeper projects 70.2, CLE let 12 of 13 WR1s reach it. Darnell Mooney out, more targets to go around.",
    "news": ""
   },
@@ -2648,8 +2850,8 @@
     "n": 13
    },
    "risk": 1,
-   "tpts": 23.0,
-   "rank": 13,
+   "tpts": 23.5,
+   "rank": 14,
    "why": "Cleared 10+ in 12 of 13 games, by +21 on average (15 of 16 last season), Sleeper projects 42, IND let 13 of 13 WR2s reach it. Watch: TEN's offense ranks 23rd in passing (212 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 82\u00a2..",
    "news": ""
   },
@@ -2766,10 +2968,10 @@
    "rks": 100,
    "vs": 46,
    "agree": 2,
-   "score": 58.9,
+   "score": 59.2,
    "flags": [],
-   "pc": 0.7584,
-   "praw": 0.8176,
+   "pc": 0.7585,
+   "praw": 0.8185,
    "rg": "RB1",
    "est": false,
    "mid": 77.5,
@@ -2779,8 +2981,8 @@
    "cxs": 50,
    "reasons": [
     [
-     0.14,
-     "IND projected for 24 pts (O/U 47.5)"
+     0.18,
+     "IND projected for 25 pts (O/U 48.5)"
     ],
     [
      -0.56,
@@ -2833,11 +3035,11 @@
    "po": 16,
    "pn": 17,
    "pid": "6813",
-   "sx": 0.14,
-   "sxs": 57,
+   "sx": 0.18,
+   "sxs": 59,
    "mx": 0.33,
    "mxs": 66,
-   "env": 0.3,
+   "env": 0.33,
    "dfac": -0.03,
    "dfs": 48,
    "off": -0.56,
@@ -2854,9 +3056,9 @@
     "usual": "Daniel Jones"
    },
    "risk": 1,
-   "tpts": 24.5,
-   "rank": 14,
-   "why": "Cleared 2+ in 12 of 13 games, by +1 on average (16 of 17 last season), Sleeper projects 2.5, TEN let 13 of 13 lead RBs reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 2+ in 2 of 2 (3, 4). With Sr.: 15% of targets, about the same as with Jones (14%). IND projected for 24 pts (O/U 47.5). Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 78\u00a2..",
+   "tpts": 25.0,
+   "rank": 15,
+   "why": "Cleared 2+ in 12 of 13 games, by +1 on average (16 of 17 last season), Sleeper projects 2.5, TEN let 13 of 13 lead RBs reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 2+ in 2 of 2 (3, 4). With Sr.: 15% of targets, about the same as with Jones (14%). IND projected for 25 pts (O/U 48.5). Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 78\u00a2..",
    "news": ""
   },
   {
@@ -3073,7 +3275,7 @@
     "mid": 86.5,
     "tk": "KXNFLRECYDS-26DEC20BALPIT-PITDMETCALF4-15"
    },
-   "rank": 15,
+   "rank": 16,
    "why": "Cleared 25+ in 10 of 13 games, by +23 on average (12 of 15 last season), Sleeper projects 51.1, BAL let 13 of 13 WR1s reach it, BAL allows the 9th most pass yds. QB change: Mason Rudolph starts (Aaron Rodgers isn't projected to start). With him: cleared 25+ in 4 of 5 (59, 91, 49, 22). With Rudolph: 26% of targets, about the same as with Rodgers (22%). BAL secondary missing CB Keyon Martin, CB Nate Wiggins. BAL gives up 15% more receiving yds to WR1s than average.. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 78\u00a2..",
    "news": ""
   },
@@ -3271,7 +3473,7 @@
    },
    "risk": 1,
    "tpts": 19.5,
-   "rank": 16,
+   "rank": 17,
    "why": "Cleared 20+ in 11 of 13 games, by +32 on average, Sleeper projects 50.3, NYG let 13 of 13 WR1s reach it. QB change: Shedeur Sanders starts (Deshaun Watson isn't projected to start). With him: cleared 20+ in 3 of 3 (85, 84, 79). With Sanders: 22% of targets, about the same as with Watson (20%). Watch: CLE projected for only 20 pts (O/U 41.5).",
    "news": ""
   },
@@ -3464,7 +3666,7 @@
    },
    "risk": 1,
    "tpts": 24.0,
-   "rank": 17,
+   "rank": 18,
    "why": "Cleared 3+ in 11 of 13 games, by +2 on average (6 of 7 last season), Sleeper projects 4.7, ARI let 13 of 13 WR1s reach it. His share of targets fell from 30% to 21%. NYJ projected for 24 pts (O/U 43.5). Watch: NYJ favored by 4.5, may not need to throw late.",
    "news": ""
   },
@@ -3657,7 +3859,7 @@
    },
    "risk": 1,
    "tpts": 23.5,
-   "rank": 18,
+   "rank": 19,
    "why": "Cleared 20+ in 12 of 13 games, by +24 on average (16 of 17 last season), Sleeper projects 46.6, ATL let 12 of 13 WR1s reach it, ATL allows the 10th most pass yds. ATL secondary missing CB Billy Bowman Jr.. Watch: WAS favored by 5.5, may not need to throw late.",
    "news": ""
   },
@@ -3774,10 +3976,10 @@
    "rks": 100,
    "vs": 47,
    "agree": 2,
-   "score": 57.0,
+   "score": 57.3,
    "flags": [],
-   "pc": 0.7852,
-   "praw": 0.8641,
+   "pc": 0.7853,
+   "praw": 0.8651,
    "rg": "WR1",
    "est": false,
    "mid": 80.0,
@@ -3791,8 +3993,8 @@
      "Drew Ogletree out, more targets to go around"
     ],
     [
-     0.14,
-     "IND projected for 24 pts (O/U 47.5)"
+     0.18,
+     "IND projected for 25 pts (O/U 48.5)"
     ],
     [
      0.29,
@@ -3849,11 +4051,11 @@
    "po": 0,
    "pn": 6,
    "pid": "3155",
-   "sx": 0.14,
-   "sxs": 57,
+   "sx": 0.18,
+   "sxs": 59,
    "mx": 0.59,
    "mxs": 80,
-   "env": 0.47,
+   "env": 0.5,
    "dfac": -0.17,
    "dfs": 42,
    "off": -0.56,
@@ -3870,8 +4072,8 @@
     "usual": "Daniel Jones"
    },
    "risk": 1,
-   "tpts": 24.5,
-   "rank": 19,
+   "tpts": 25.0,
+   "rank": 20,
    "why": "Cleared 10+ in 10 of 13 games, by +14 on average (0 of 6 last season), Sleeper projects 39.7, TEN let 13 of 13 WR1s reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 10+ in 2 of 2 (12, 56). With Sr.: 18% of targets, up from 10% with Jones. TEN gives up 21% more receiving yds to WR1s than average.. Drew Ogletree out, more targets to go around. Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 80\u00a2..",
    "news": ""
   },
@@ -4081,7 +4283,7 @@
    },
    "risk": 1,
    "tpts": 19.2,
-   "rank": 20,
+   "rank": 21,
    "why": "Cleared 10+ in 11 of 13 games, by +44 on average (16 of 17 last season), Sleeper projects 46.7, DEN let 13 of 13 WR1s reach it. QB change: Fernando Mendoza starts (Kirk Cousins isn't projected to start). With him: cleared 10+ in 3 of 4 (9, 50, 24, 87). With Mendoza: 16% of targets, about the same as with Cousins (17%). LV a 7-pt underdog, trailing teams throw more. Watch: LV's offense ranks 32nd in passing (72 yds a game).; LV projected for only 19 pts (O/U 45.5).",
    "news": ""
   },
@@ -4098,7 +4300,7 @@
    "prop": "Receiving Yards",
    "line": 10,
    "ask": 85,
-   "bid": 83,
+   "bid": 82,
    "vals": [
     32.0,
     37.0,
@@ -4117,7 +4319,7 @@
    ],
    "over": 13,
    "n": 13,
-   "proj": 28.2,
+   "proj": 28.1,
    "al": [
     [
      1,
@@ -4190,21 +4392,21 @@
    "most": 20,
    "per": 233.0,
    "dstat": "pass yds",
-   "p": 80,
-   "roi": -6,
+   "p": 79,
+   "roi": -7,
    "pp": 90,
    "hs": 88,
    "dhs": 73,
    "rks": 39,
-   "vs": 44,
+   "vs": 43,
    "agree": 2,
    "score": 56.3,
    "flags": [],
-   "pc": 0.7964,
-   "praw": 0.8532,
+   "pc": 0.7934,
+   "praw": 0.8531,
    "rg": "WR3",
    "est": false,
-   "mid": 84.0,
+   "mid": 83.5,
    "tk": "KXNFLRECYDS-26DEC20JACHOU-HOUXHUTCHINSON19-10",
    "ev": "KXNFLRECYDS-26DEC20JACHOU",
    "ctx": 0.2,
@@ -4279,8 +4481,8 @@
    },
    "risk": 1,
    "tpts": 22.5,
-   "rank": 21,
-   "why": "Cleared 10+ in 13 of 13 games, by +28 on average (13 of 17 last season), Sleeper projects 28.2, JAX let 10 of 13 WR3s reach it. Marlin Klein out, more targets to go around. JAX gives up 33% more receiving yds to WR3s than average.. Watch: HOU favored by 4.5, may not need to throw late.",
+   "rank": 22,
+   "why": "Cleared 10+ in 13 of 13 games, by +28 on average (13 of 17 last season), Sleeper projects 28.1, JAX let 10 of 13 WR3s reach it. Marlin Klein out, more targets to go around. JAX gives up 33% more receiving yds to WR3s than average.. Watch: HOU favored by 4.5, may not need to throw late.",
    "news": ""
   },
   {
@@ -4477,7 +4679,7 @@
    },
    "risk": 1,
    "tpts": 29.2,
-   "rank": 22,
+   "rank": 23,
    "why": "Cleared 10+ in 10 of 13 games, by +17 on average (14 of 17 last season), Sleeper projects 21.2, CAR let 12 of 13 lead RBs reach it, CAR allows the 4th most pass yds. CIN has a top passing offense (3rd, 291 yds a game).. CIN projected for 29 pts (O/U 55.5). Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 84\u00a2..",
    "news": ""
   },
@@ -4675,7 +4877,7 @@
    "qinfo": null,
    "risk": 1,
    "tpts": 27.5,
-   "rank": 23,
+   "rank": 24,
    "why": "Cleared 150+ in 11 of 13 games, by +90 on average (16 of 17 last season), Sleeper projects 254.4, DAL let 11 of 13 QBs reach it, DAL allows the 6th most pass yds. LAR projected for 28 pts (O/U 51.5). Trending on Sleeper (#14 most added). Watch: LAR favored by 3.5, may not need to throw late; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 87\u00a2..",
    "news": ""
   },
@@ -4885,7 +5087,7 @@
    },
    "risk": 1,
    "tpts": 18.0,
-   "rank": 24,
+   "rank": 25,
    "why": "Cleared 4+ in 11 of 13 games, by +2 on average (9 of 12 last season), Sleeper projects 6, WAS let 12 of 13 WR1s reach it, WAS allows the 3rd most pass yds. QB change: Andy Dalton starts (Michael Penix Jr. isn't projected to start). With him: cleared 4+ in 2 of 2 (8, 8). With Dalton: 29% of targets, about the same as with Jr. (30%). ATL a 5.5-pt underdog, trailing teams throw more. WAS gives up 25% more catches to WR1s than average.. Watch: ATL projected for only 18 pts (O/U 41.5); ATL's offense ranks 24th in passing (210 yds a game)..",
    "news": ""
   },
@@ -5067,7 +5269,7 @@
    "qinfo": null,
    "risk": 1,
    "tpts": 22.0,
-   "rank": 25,
+   "rank": 26,
    "why": "Cleared 150+ in 7 of 9 games, by +46 on average (6 of 10 last season), Sleeper projects 224.8, CLE let 13 of 13 QBs reach it. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 82\u00a2..",
    "news": ""
   },
@@ -5257,7 +5459,7 @@
    },
    "risk": 1,
    "tpts": 22.0,
-   "rank": 26,
+   "rank": 27,
    "why": "Cleared 3+ in 11 of 13 games, by +3 on average (2 of 4 last season), Sleeper projects 5.2, CLE let 12 of 13 WR1s reach it. Darnell Mooney out, more targets to go around.",
    "news": ""
   },
@@ -5450,7 +5652,7 @@
    },
    "risk": 1,
    "tpts": 23.5,
-   "rank": 27,
+   "rank": 28,
    "why": "Cleared 3+ in 12 of 13 games, by +1 on average (16 of 17 last season), Sleeper projects 4.2, ATL let 12 of 13 WR1s reach it, ATL allows the 10th most pass yds. ATL secondary missing CB Billy Bowman Jr.. Watch: WAS favored by 5.5, may not need to throw late.",
    "news": ""
   },
@@ -5652,7 +5854,7 @@
    },
    "risk": 1,
    "tpts": 20.0,
-   "rank": 28,
+   "rank": 29,
    "why": "Cleared 40+ in 11 of 13 games, by +44 on average (16 of 17 last season), Sleeper projects 85.2, MIN let 12 of 13 WR1s reach it. DET has a top passing offense (5th, 275 yds a game).. DeAndre Carter out, more targets to go around. Watch: DET projected for only 20 pts (O/U 44.5).",
    "news": ""
   },
@@ -5783,7 +5985,7 @@
    "reasons": [
     [
      0.08,
-     "Trending on Sleeper (#15 most added)"
+     "Trending on Sleeper (#16 most added)"
     ],
     [
      -0.13,
@@ -5850,9 +6052,203 @@
    "qinfo": null,
    "risk": 1,
    "tpts": 24.0,
-   "rank": 29,
-   "why": "Cleared 150+ in 11 of 13 games, by +67 on average (11 of 15 last season), Sleeper projects 241.3, ARI let 13 of 13 QBs reach it. NYJ projected for 24 pts (O/U 43.5). Trending on Sleeper (#15 most added). Watch: First season with NYJ, so last year's numbers carry less.; NYJ favored by 4.5, may not need to throw late.",
+   "rank": 30,
+   "why": "Cleared 150+ in 11 of 13 games, by +67 on average (11 of 15 last season), Sleeper projects 241.3, ARI let 13 of 13 QBs reach it. NYJ projected for 24 pts (O/U 43.5). Trending on Sleeper (#16 most added). Watch: First season with NYJ, so last year's numbers carry less.; NYJ favored by 4.5, may not need to throw late.",
    "news": ""
+  },
+  {
+   "game": "CINCAR",
+   "glabel": "CIN @ CAR",
+   "day": "Sun",
+   "player": "Chuba Hubbard",
+   "team": "CAR",
+   "opp": "CIN",
+   "pos": "RB",
+   "role": "RB1",
+   "stat": "rush",
+   "prop": "Rushing Yards",
+   "line": 40,
+   "ask": 87,
+   "bid": 86,
+   "vals": [
+    49.0,
+    53.0,
+    82.0,
+    122.0,
+    null,
+    120.0,
+    33.0,
+    81.0,
+    79.0,
+    92.0,
+    120.0,
+    198.0,
+    51.0,
+    174.0
+   ],
+   "over": 12,
+   "n": 13,
+   "proj": 86.6,
+   "al": [
+    [
+     1,
+     "TB",
+     45.0
+    ],
+    [
+     2,
+     "HOU",
+     10.0
+    ],
+    [
+     3,
+     "PIT",
+     127.0
+    ],
+    [
+     4,
+     "JAX",
+     73.0
+    ],
+    [
+     5,
+     "MIA",
+     88.0
+    ],
+    [
+     7,
+     "BAL",
+     45.0
+    ],
+    [
+     8,
+     "TEN",
+     117.0
+    ],
+    [
+     9,
+     "ATL",
+     100.0
+    ],
+    [
+     10,
+     "PIT",
+     43.0
+    ],
+    [
+     11,
+     "WAS",
+     54.0
+    ],
+    [
+     12,
+     "NO",
+     47.0
+    ],
+    [
+     13,
+     "CLE",
+     57.0
+    ],
+    [
+     14,
+     "KC",
+     59.0
+    ]
+   ],
+   "dhit": 12,
+   "dn": 13,
+   "most": 11,
+   "per": 123.6,
+   "dstat": "rush yds",
+   "p": 84,
+   "roi": -4,
+   "pp": 84,
+   "hs": 82,
+   "dhs": 87,
+   "rks": 68,
+   "vs": 46,
+   "agree": 1,
+   "score": 54.2,
+   "flags": [],
+   "pc": 0.8373,
+   "praw": 0.8613,
+   "rg": "RB1",
+   "est": false,
+   "mid": 86.5,
+   "tk": "KXNFLRSHYDS-26DEC20CINCAR-CARCHUBBARD30-40",
+   "ev": "KXNFLRSHYDS-26DEC20CINCAR",
+   "ctx": 0.0,
+   "cxs": 50,
+   "reasons": [
+    [
+     0.0,
+     "In the news: \"Chuba Hubbard credits Panthers' 'superstar character' for team's success\""
+    ],
+    [
+     0.27,
+     "CAR projected for 26 pts (O/U 55.5)"
+    ],
+    [
+     -0.02,
+     "Snaps falling: 90% \u2192 84% \u2192 76%."
+    ]
+   ],
+   "status": null,
+   "ppj": 84,
+   "pu": 85,
+   "uinfo": {
+    "share": [
+     45,
+     55,
+     83,
+     71,
+     85,
+     39,
+     96,
+     80,
+     84,
+     77,
+     93,
+     85,
+     74
+    ],
+    "kind": "carries",
+    "snap": 82,
+    "snaps": [
+     82,
+     90,
+     84,
+     76
+    ],
+    "snap_last": 76,
+    "mu": 92.1,
+    "opp": 19.8,
+    "note": "His share of carries is up from 45% to 74%."
+   },
+   "po": 4,
+   "pn": 15,
+   "pid": "7594",
+   "sx": 0.27,
+   "sxs": 64,
+   "mx": 0.12,
+   "mxs": 56,
+   "env": 0.25,
+   "dfac": 0.3,
+   "dfs": 65,
+   "off": 0.02,
+   "ofs": 51,
+   "cu": 88,
+   "avgm": 56.5,
+   "qf": 0.0,
+   "qfs": 50,
+   "qnote": "",
+   "qinfo": null,
+   "risk": 1,
+   "tpts": 26.2,
+   "rank": 31,
+   "why": "Cleared 40+ in 12 of 13 games, by +56 on average (4 of 15 last season), Sleeper projects 86.6, CIN let 12 of 13 lead RBs reach it. His share of carries is up from 45% to 74%. CAR projected for 26 pts (O/U 55.5). Watch: Snaps falling: 90% \u2192 84% \u2192 76%..",
+   "news": "In the news: \"Chuba Hubbard credits Panthers' 'superstar character' for team's success\""
   },
   {
    "game": "DENLV",
@@ -6040,7 +6436,7 @@
    "qinfo": null,
    "risk": 0,
    "tpts": 19.2,
-   "rank": 30,
+   "rank": 32,
    "why": "Cleared 125+ in 4 of 5 games, by +44 on average, Sleeper projects 218.4, DEN let 11 of 13 QBs reach it. LV a 7-pt underdog, trailing teams throw more. Watch: LV's offense ranks 32nd in passing (72 yds a game). First season as a regular starter.; LV projected for only 19 pts (O/U 45.5).",
    "news": "In the news: \"Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process\""
   },
@@ -6158,7 +6554,7 @@
    "qinfo": null,
    "risk": 1,
    "tpts": 23.5,
-   "rank": 31,
+   "rank": 33,
    "why": "Cleared 10+ in 10 of 11 games, by +30 on average (7 of 7 last season), Sleeper projects 41.6. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 85\u00a2..",
    "news": ""
   },
@@ -6360,7 +6756,7 @@
    "qinfo": null,
    "risk": 1,
    "tpts": 27.5,
-   "rank": 32,
+   "rank": 34,
    "why": "Cleared 15+ in 12 of 13 games, by +40 on average (17 of 17 last season), Sleeper projects 53.8, DAL let 10 of 13 No. 2 RBs reach it, DAL allows the most rush yds. LAR has a top rushing offense (3rd, 141 yds a game).. DAL gives up 45% more rushing yds to No. 2 RBs than average.. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 84\u00a2..",
    "news": ""
   },
@@ -6566,7 +6962,7 @@
     "mid": 78.5,
     "tk": "KXNFLRECYDS-26DEC20CLENYG-NYGMFIELDS88-10"
    },
-   "rank": 33,
+   "rank": 35,
    "why": "Cleared 15+ in 12 of 13 games, by +26 on average, Sleeper projects 39.9, CLE let 11 of 13 WR2s reach it. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 73\u00a2..",
    "news": ""
   },
@@ -6772,7 +7168,7 @@
     "mid": 87.0,
     "tk": "KXNFLPASSYDS-26DEC20CINCAR-CARBYOUNG9-175"
    },
-   "rank": 34,
+   "rank": 36,
    "why": "Cleared 200+ in 12 of 13 games, by +71 on average (4 of 16 last season), Sleeper projects 275.8, CIN let 10 of 13 QBs reach it. CAR has a top passing offense (6th, 275 yds a game).. CAR projected for 26 pts (O/U 55.5). Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 81\u00a2..",
    "news": ""
   },
@@ -6994,7 +7390,7 @@
     "mid": 82.0,
     "tk": "KXNFLRECYDS-26DEC20DETMIN-DETJWILLIAMS1-20"
    },
-   "rank": 35,
+   "rank": 37,
    "why": "Cleared 25+ in 13 of 13 games, by +40 on average (13 of 17 last season), Sleeper projects 62.4, MIN let 9 of 13 WR2s reach it. DET has a top passing offense (5th, 275 yds a game).. DeAndre Carter out, more targets to go around. Watch: MIN gives up 21% fewer receiving yds to WR2s than average.; DET projected for only 20 pts (O/U 44.5).",
    "news": ""
   },
@@ -7204,8 +7600,214 @@
    },
    "risk": 1,
    "tpts": 19.2,
-   "rank": 36,
+   "rank": 38,
    "why": "Cleared 2+ in 13 of 13 games, by +2 on average (14 of 17 last season), Sleeper projects 3.7, DEN let 11 of 13 lead RBs reach it. QB change: Fernando Mendoza starts (Kirk Cousins isn't projected to start). With him: cleared 2+ in 4 of 4 (4, 5, 3, 4). With Mendoza: 20% of targets, about the same as with Cousins (18%). LV a 7-pt underdog, backs catch more when trailing. Watch: LV's offense ranks 32nd in passing (72 yds a game).; LV projected for only 19 pts (O/U 45.5).",
+   "news": ""
+  },
+  {
+   "game": "INDTEN",
+   "glabel": "IND @ TEN",
+   "day": "Sun",
+   "player": "Jonathan Taylor",
+   "team": "IND",
+   "opp": "TEN",
+   "pos": "RB",
+   "role": "RB1",
+   "stat": "recyds",
+   "prop": "Receiving Yards",
+   "line": 10,
+   "ask": 78,
+   "bid": 76,
+   "vals": [
+    23.0,
+    40.0,
+    4.0,
+    2.0,
+    37.0,
+    57.0,
+    15.0,
+    24.0,
+    18.0,
+    20.0,
+    6.0,
+    46.0,
+    null,
+    28.0
+   ],
+   "over": 10,
+   "n": 13,
+   "proj": 21.0,
+   "al": [
+    [
+     1,
+     "NYJ",
+     16.0
+    ],
+    [
+     2,
+     "PHI",
+     11.0
+    ],
+    [
+     3,
+     "NYG",
+     40.0
+    ],
+    [
+     4,
+     "BAL",
+     22.0
+    ],
+    [
+     5,
+     "HOU",
+     23.0
+    ],
+    [
+     6,
+     "IND",
+     57.0
+    ],
+    [
+     7,
+     "CLE",
+     32.0
+    ],
+    [
+     8,
+     "CIN",
+     46.0
+    ],
+    [
+     10,
+     "JAX",
+     25.0
+    ],
+    [
+     11,
+     "DAL",
+     24.0
+    ],
+    [
+     12,
+     "JAX",
+     22.0
+    ],
+    [
+     13,
+     "WAS",
+     27.0
+    ],
+    [
+     14,
+     "DET",
+     20.0
+    ]
+   ],
+   "dhit": 13,
+   "dn": 13,
+   "most": 1,
+   "per": 280.2,
+   "dstat": "pass yds",
+   "p": 76,
+   "roi": -3,
+   "pp": 86,
+   "hs": 76,
+   "dhs": 93,
+   "rks": 100,
+   "vs": 47,
+   "agree": 2,
+   "score": 52.6,
+   "flags": [],
+   "pc": 0.7561,
+   "praw": 0.8569,
+   "rg": "RB1",
+   "est": false,
+   "mid": 77.0,
+   "tk": "KXNFLRECYDS-26DEC20INDTEN-INDJTAYLOR28-10",
+   "ev": "KXNFLRECYDS-26DEC20INDTEN",
+   "ctx": 0,
+   "cxs": 50,
+   "reasons": [
+    [
+     0.18,
+     "IND projected for 25 pts (O/U 48.5)"
+    ],
+    [
+     -0.56,
+     "IND's offense ranks 30th in passing (184 yds a game)."
+    ],
+    [
+     -0.04,
+     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 77\u00a2."
+    ]
+   ],
+   "status": null,
+   "ppj": 83,
+   "pu": 88,
+   "uinfo": {
+    "qbsplit": {
+     "qb": "Anthony Richardson Sr.",
+     "usual": "Daniel Jones",
+     "new": 15,
+     "old": 14,
+     "n": 2
+    },
+    "share": [
+     14,
+     13,
+     9,
+     14,
+     9,
+     11,
+     14,
+     17,
+     16,
+     19,
+     19,
+     16,
+     14
+    ],
+    "kind": "targets",
+    "snap": 77,
+    "snaps": [
+     68,
+     68,
+     89,
+     88
+    ],
+    "snap_last": 88,
+    "mu": 27.2,
+    "opp": 4.4,
+    "note": "With Sr.: 15% of targets, about the same as with Jones (14%)."
+   },
+   "po": 15,
+   "pn": 17,
+   "pid": "6813",
+   "sx": 0.18,
+   "sxs": 59,
+   "mx": 0.47,
+   "mxs": 74,
+   "env": 0.42,
+   "dfac": -0.03,
+   "dfs": 48,
+   "off": -0.56,
+   "ofs": 22,
+   "cu": 76,
+   "avgm": 14.6,
+   "qf": 0.16,
+   "qfs": 58,
+   "qnote": "QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 10+ in 2 of 2 (46, 28).",
+   "qinfo": {
+    "qb": "Anthony Richardson Sr.",
+    "same": false,
+    "with": 2,
+    "usual": "Daniel Jones"
+   },
+   "risk": 1,
+   "tpts": 25.0,
+   "rank": 39,
+   "why": "Cleared 10+ in 10 of 13 games, by +15 on average (15 of 17 last season), Sleeper projects 21, TEN let 13 of 13 lead RBs reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 10+ in 2 of 2 (46, 28). With Sr.: 15% of targets, about the same as with Jones (14%). IND projected for 25 pts (O/U 48.5). Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 77\u00a2..",
    "news": ""
   },
   {
@@ -7402,214 +8004,8 @@
    },
    "risk": 0,
    "tpts": 21.5,
-   "rank": 37,
+   "rank": 40,
    "why": "Cleared 2+ in 11 of 13 games, by +1 on average (14 of 16 last season), Sleeper projects 2.4, BAL let 12 of 13 lead RBs reach it, BAL allows the 9th most pass yds. QB change: Mason Rudolph starts (Aaron Rodgers isn't projected to start). With him: cleared 2+ in 3 of 5 (3, 3, 2, 0). With Rudolph: 15% of targets, about the same as with Rodgers (14%). BAL secondary missing CB Keyon Martin, CB Nate Wiggins.",
-   "news": ""
-  },
-  {
-   "game": "INDTEN",
-   "glabel": "IND @ TEN",
-   "day": "Sun",
-   "player": "Jonathan Taylor",
-   "team": "IND",
-   "opp": "TEN",
-   "pos": "RB",
-   "role": "RB1",
-   "stat": "recyds",
-   "prop": "Receiving Yards",
-   "line": 10,
-   "ask": 78,
-   "bid": 76,
-   "vals": [
-    23.0,
-    40.0,
-    4.0,
-    2.0,
-    37.0,
-    57.0,
-    15.0,
-    24.0,
-    18.0,
-    20.0,
-    6.0,
-    46.0,
-    null,
-    28.0
-   ],
-   "over": 10,
-   "n": 13,
-   "proj": 21.0,
-   "al": [
-    [
-     1,
-     "NYJ",
-     16.0
-    ],
-    [
-     2,
-     "PHI",
-     11.0
-    ],
-    [
-     3,
-     "NYG",
-     40.0
-    ],
-    [
-     4,
-     "BAL",
-     22.0
-    ],
-    [
-     5,
-     "HOU",
-     23.0
-    ],
-    [
-     6,
-     "IND",
-     57.0
-    ],
-    [
-     7,
-     "CLE",
-     32.0
-    ],
-    [
-     8,
-     "CIN",
-     46.0
-    ],
-    [
-     10,
-     "JAX",
-     25.0
-    ],
-    [
-     11,
-     "DAL",
-     24.0
-    ],
-    [
-     12,
-     "JAX",
-     22.0
-    ],
-    [
-     13,
-     "WAS",
-     27.0
-    ],
-    [
-     14,
-     "DET",
-     20.0
-    ]
-   ],
-   "dhit": 13,
-   "dn": 13,
-   "most": 1,
-   "per": 280.2,
-   "dstat": "pass yds",
-   "p": 76,
-   "roi": -3,
-   "pp": 86,
-   "hs": 76,
-   "dhs": 93,
-   "rks": 100,
-   "vs": 47,
-   "agree": 2,
-   "score": 52.4,
-   "flags": [],
-   "pc": 0.756,
-   "praw": 0.8559,
-   "rg": "RB1",
-   "est": false,
-   "mid": 77.0,
-   "tk": "KXNFLRECYDS-26DEC20INDTEN-INDJTAYLOR28-10",
-   "ev": "KXNFLRECYDS-26DEC20INDTEN",
-   "ctx": 0,
-   "cxs": 50,
-   "reasons": [
-    [
-     0.14,
-     "IND projected for 24 pts (O/U 47.5)"
-    ],
-    [
-     -0.56,
-     "IND's offense ranks 30th in passing (184 yds a game)."
-    ],
-    [
-     -0.04,
-     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 77\u00a2."
-    ]
-   ],
-   "status": null,
-   "ppj": 83,
-   "pu": 88,
-   "uinfo": {
-    "qbsplit": {
-     "qb": "Anthony Richardson Sr.",
-     "usual": "Daniel Jones",
-     "new": 15,
-     "old": 14,
-     "n": 2
-    },
-    "share": [
-     14,
-     13,
-     9,
-     14,
-     9,
-     11,
-     14,
-     17,
-     16,
-     19,
-     19,
-     16,
-     14
-    ],
-    "kind": "targets",
-    "snap": 77,
-    "snaps": [
-     68,
-     68,
-     89,
-     88
-    ],
-    "snap_last": 88,
-    "mu": 27.2,
-    "opp": 4.4,
-    "note": "With Sr.: 15% of targets, about the same as with Jones (14%)."
-   },
-   "po": 15,
-   "pn": 17,
-   "pid": "6813",
-   "sx": 0.14,
-   "sxs": 57,
-   "mx": 0.47,
-   "mxs": 74,
-   "env": 0.39,
-   "dfac": -0.03,
-   "dfs": 48,
-   "off": -0.56,
-   "ofs": 22,
-   "cu": 76,
-   "avgm": 14.6,
-   "qf": 0.16,
-   "qfs": 58,
-   "qnote": "QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 10+ in 2 of 2 (46, 28).",
-   "qinfo": {
-    "qb": "Anthony Richardson Sr.",
-    "same": false,
-    "with": 2,
-    "usual": "Daniel Jones"
-   },
-   "risk": 1,
-   "tpts": 24.5,
-   "rank": 38,
-   "why": "Cleared 10+ in 10 of 13 games, by +15 on average (15 of 17 last season), Sleeper projects 21, TEN let 13 of 13 lead RBs reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 10+ in 2 of 2 (46, 28). With Sr.: 15% of targets, about the same as with Jones (14%). IND projected for 24 pts (O/U 47.5). Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 77\u00a2..",
    "news": ""
   },
   {
@@ -7789,7 +8185,7 @@
    "qinfo": null,
    "risk": 1,
    "tpts": 18.0,
-   "rank": 39,
+   "rank": 41,
    "why": "Cleared 150+ in 2 of 3 games, by +18 on average (1 of 4 last season), Sleeper projects 212, WAS let 11 of 13 QBs reach it, WAS allows the 3rd most pass yds. ATL a 5.5-pt underdog, trailing teams throw more. Watch: ATL's offense ranks 24th in passing (210 yds a game). First season with ATL, so last year's numbers carry less.; ATL projected for only 18 pts (O/U 41.5).",
    "news": ""
   },
@@ -7983,7 +8379,7 @@
    "qinfo": null,
    "risk": 1,
    "tpts": 24.0,
-   "rank": 40,
+   "rank": 42,
    "why": "Cleared 30+ in 11 of 13 games, by +34 on average (1 of 4 last season), Sleeper projects 60.1, ARI let 13 of 13 lead RBs reach it, ARI allows the 9th most rush yds. His share of carries is up from 26% to 53%. NYJ favored by 4.5, should run a lot with a lead. NYJ projected for 24 pts (O/U 43.5). Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 82\u00a2..",
    "news": ""
   },
@@ -8019,7 +8415,7 @@
    ],
    "over": 13,
    "n": 13,
-   "proj": 42.2,
+   "proj": 42.1,
    "al": [
     [
      1,
@@ -8102,8 +8498,8 @@
    "agree": 2,
    "score": 52.0,
    "flags": [],
-   "pc": 0.7301,
-   "praw": 0.8612,
+   "pc": 0.73,
+   "praw": 0.8611,
    "rg": "WR2",
    "est": false,
    "mid": 75.5,
@@ -8190,8 +8586,8 @@
     "mid": 82.5,
     "tk": "KXNFLRECYDS-26DEC20JACHOU-JACJMEYERS3-10"
    },
-   "rank": 41,
-   "why": "Cleared 15+ in 13 of 13 games, by +41 on average (16 of 16 last season), Sleeper projects 42.2, HOU let 11 of 13 WR2s reach it. QB change: Quinn Ewers starts (Trevor Lawrence is out), and they have no games together yet. His share of targets is up from 10% to 46%. JAX a 4.5-pt underdog, trailing teams throw more. Watch: JAX projected for only 18 pts (O/U 40.5).",
+   "rank": 43,
+   "why": "Cleared 15+ in 13 of 13 games, by +41 on average (16 of 16 last season), Sleeper projects 42.1, HOU let 11 of 13 WR2s reach it. QB change: Quinn Ewers starts (Trevor Lawrence is out), and they have no games together yet. His share of targets is up from 10% to 46%. JAX a 4.5-pt underdog, trailing teams throw more. Watch: JAX projected for only 18 pts (O/U 40.5).",
    "news": ""
   },
   {
@@ -8391,7 +8787,7 @@
    },
    "risk": 1,
    "tpts": 20.0,
-   "rank": 42,
+   "rank": 44,
    "why": "Cleared 2+ in 11 of 13 games, by +2 on average (16 of 17 last season), Sleeper projects 4.2, MIN let 12 of 13 lead RBs reach it. Snaps dropped to 59% last game. DET has a top passing offense (5th, 275 yds a game).. DET a 4.5-pt underdog, backs catch more when trailing. Watch: MIN gives up 22% fewer catches to lead RBs than average.; DET projected for only 20 pts (O/U 44.5).",
    "news": ""
   },
@@ -8570,7 +8966,7 @@
    "qinfo": null,
    "risk": 0,
    "tpts": 21.5,
-   "rank": 43,
+   "rank": 45,
    "why": "Cleared 125+ in 3 of 6 games, by -15 on average (2 of 5 last season), Sleeper projects 201.1, BAL let 13 of 13 QBs reach it, BAL allows the 9th most pass yds. BAL secondary missing CB Keyon Martin, CB Nate Wiggins.",
    "news": ""
   },
@@ -8780,9 +9176,207 @@
    },
    "risk": 1,
    "tpts": 20.0,
-   "rank": 44,
+   "rank": 46,
    "why": "Cleared 15+ in 13 of 13 games, by +29 on average (9 of 9 last season), Sleeper projects 43.9, MIN let 11 of 13 TE1s reach it. His share of targets fell from 21% to 12%. DET has a top passing offense (5th, 275 yds a game).. DeAndre Carter out, more targets to go around. Watch: MIN gives up 24% fewer receiving yds to TE1s than average.; DET projected for only 20 pts (O/U 44.5).",
    "news": ""
+  },
+  {
+   "game": "NEKC",
+   "glabel": "NE @ KC (Mon)",
+   "day": "Mon",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "opp": "NE",
+   "pos": "QB",
+   "role": "QB",
+   "stat": "pass",
+   "prop": "Passing Yards",
+   "line": 175,
+   "ask": 80,
+   "bid": 77,
+   "vals": [
+    184.0,
+    382.0,
+    246.0,
+    225.0,
+    null,
+    272.0,
+    165.0,
+    321.0,
+    242.0,
+    348.0,
+    324.0,
+    174.0,
+    315.0,
+    243.0
+   ],
+   "over": 11,
+   "n": 13,
+   "proj": 246.3,
+   "al": [
+    [
+     1,
+     "SEA",
+     187.0
+    ],
+    [
+     2,
+     "PIT",
+     187.0
+    ],
+    [
+     3,
+     "JAX",
+     182.0
+    ],
+    [
+     4,
+     "BUF",
+     253.0
+    ],
+    [
+     5,
+     "LV",
+     48.0
+    ],
+    [
+     6,
+     "NYJ",
+     252.0
+    ],
+    [
+     7,
+     "CHI",
+     308.0
+    ],
+    [
+     8,
+     "MIA",
+     211.0
+    ],
+    [
+     9,
+     "GB",
+     372.0
+    ],
+    [
+     10,
+     "DET",
+     303.0
+    ],
+    [
+     12,
+     "LAC",
+     180.0
+    ],
+    [
+     13,
+     "BUF",
+     217.0
+    ],
+    [
+     14,
+     "MIN",
+     266.0
+    ]
+   ],
+   "dhit": 12,
+   "dn": 13,
+   "most": 7,
+   "per": 248.4,
+   "dstat": "pass yds",
+   "p": 68,
+   "roi": -15,
+   "pp": 92,
+   "hs": 84,
+   "dhs": 87,
+   "rks": 81,
+   "vs": 35,
+   "agree": 1,
+   "score": 51.0,
+   "flags": [],
+   "pc": 0.6776,
+   "praw": 0.8796,
+   "rg": "QB",
+   "est": false,
+   "mid": 78.5,
+   "tk": "KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-175",
+   "ev": "KXNFLPASSYDS-26DEC21NEKC",
+   "ctx": -0.3,
+   "cxs": 35,
+   "reasons": [
+    [
+     -0.3,
+     "Windy: about 21 mph at kickoff"
+    ],
+    [
+     0.0,
+     "In the news: \"Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title\""
+    ],
+    [
+     -0.6,
+     "KC favored by 10.5, may not need to throw late"
+    ],
+    [
+     0.11,
+     "KC projected for 24 pts (O/U 37.5)"
+    ]
+   ],
+   "status": null,
+   "ppj": 91,
+   "pu": 93,
+   "uinfo": {
+    "share": [
+     27.0,
+     47.0,
+     24.0,
+     30.0,
+     30.0,
+     33.0,
+     41.0,
+     31.0,
+     35.0,
+     39.0,
+     29.0,
+     43.0,
+     34.0
+    ],
+    "kind": "attempts",
+    "snap": 98,
+    "snaps": [
+     85,
+     100,
+     100,
+     100
+    ],
+    "snap_last": 100,
+    "mu": 257.5,
+    "opp": 34.4,
+    "note": ""
+   },
+   "po": 13,
+   "pn": 14,
+   "pid": "4046",
+   "sx": -0.49,
+   "sxs": 26,
+   "mx": 0.27,
+   "mxs": 64,
+   "env": -0.13,
+   "dfac": 0.0,
+   "dfs": 50,
+   "off": 0.18,
+   "ofs": 59,
+   "cu": 86,
+   "avgm": 89.7,
+   "qf": 0.0,
+   "qfs": 50,
+   "qnote": "",
+   "qinfo": null,
+   "risk": 0,
+   "tpts": 24.0,
+   "rank": 47,
+   "why": "Cleared 175+ in 11 of 13 games, by +90 on average (13 of 14 last season), Sleeper projects 246.3, NE let 12 of 13 QBs reach it, NE allows the 7th most pass yds. KC projected for 24 pts (O/U 37.5). Watch: KC favored by 10.5, may not need to throw late; Windy: about 21 mph at kickoff.",
+   "news": "In the news: \"Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title\""
   },
   {
    "game": "CINCAR",
@@ -8796,7 +9390,7 @@
    "stat": "rec",
    "prop": "Receptions",
    "line": 3,
-   "ask": 78,
+   "ask": 79,
    "bid": 77,
    "vals": [
     5.0,
@@ -8890,20 +9484,20 @@
    "per": 251.5,
    "dstat": "pass yds",
    "p": 76,
-   "roi": -3,
+   "roi": -4,
    "pp": 78,
    "hs": 74,
    "dhs": 73,
    "rks": 90,
-   "vs": 47,
+   "vs": 46,
    "agree": 1,
-   "score": 50.7,
+   "score": 50.6,
    "flags": [],
-   "pc": 0.7553,
+   "pc": 0.7602,
    "praw": 0.7934,
    "rg": "RB1",
    "est": false,
-   "mid": 77.5,
+   "mid": 78.0,
    "tk": "KXNFLREC-26DEC20CINCAR-CINCBROWN30-3",
    "ev": "KXNFLREC-26DEC20CINCAR",
    "ctx": 0,
@@ -8978,7 +9572,7 @@
    },
    "risk": 1,
    "tpts": 29.2,
-   "rank": 45,
+   "rank": 48,
    "why": "Cleared 3+ in 11 of 13 games, by +2 on average (12 of 17 last season), Sleeper projects 4.3, CAR let 10 of 13 lead RBs reach it, CAR allows the 4th most pass yds. CIN has a top passing offense (3rd, 291 yds a game).. CIN projected for 29 pts (O/U 55.5). Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 78\u00a2..",
    "news": ""
   },
@@ -8994,8 +9588,8 @@
    "stat": "recyds",
    "prop": "Receiving Yards",
    "line": 10,
-   "ask": 88,
-   "bid": 86,
+   "ask": 87,
+   "bid": 85,
    "vals": [
     0.0,
     15.0,
@@ -9097,11 +9691,11 @@
    "agree": 2,
    "score": 50.4,
    "flags": [],
-   "pc": 0.8445,
+   "pc": 0.8369,
    "praw": 0.8942,
    "rg": "TE",
    "est": false,
-   "mid": 87.0,
+   "mid": 86.0,
    "tk": "KXNFLRECYDS-26DEC20ATLWAS-ATLKPITTS8-10",
    "ev": "KXNFLRECYDS-26DEC20ATLWAS",
    "ctx": 0,
@@ -9188,7 +9782,7 @@
    },
    "risk": 1,
    "tpts": 18.0,
-   "rank": 46,
+   "rank": 49,
    "why": "Cleared 10+ in 10 of 13 games, by +18 on average (17 of 17 last season), Sleeper projects 32.8, WAS let 13 of 13 TE1s reach it, WAS allows the 3rd most pass yds. QB change: Andy Dalton starts (Michael Penix Jr. isn't projected to start). With him: cleared 10+ in 2 of 2 (44, 28). With Dalton: 16% of targets, about the same as with Jr. (15%). WAS gives up 49% more receiving yds to TE1s than average.. ATL a 5.5-pt underdog, trailing teams throw more. Watch: ATL projected for only 18 pts (O/U 41.5); ATL's offense ranks 24th in passing (210 yds a game)..",
    "news": ""
   },
@@ -9398,577 +9992,8 @@
    },
    "risk": 1,
    "tpts": 13.5,
-   "rank": 47,
-   "why": "Cleared 10+ in 12 of 13 games, by +28 on average (14 of 17 last season), Sleeper projects 27.4, KC let 13 of 13 TE1s reach it. QB change: Tommy DeVito starts (Drake Maye is out). With him: cleared 10+ in 4 of 4 (22, 38, 33, 43). With DeVito: 16% of targets, about the same as with Maye (15%). NE a 10.5-pt underdog, trailing teams throw more. Watch: NE projected for only 14 pts (O/U 37.5); Windy: about 21 mph at kickoff.",
-   "news": ""
-  },
-  {
-   "game": "BALPIT",
-   "glabel": "BAL @ PIT",
-   "day": "Sun",
-   "player": "Mark Andrews",
-   "team": "BAL",
-   "opp": "PIT",
-   "pos": "TE",
-   "role": "TE1",
-   "stat": "recyds",
-   "prop": "Receiving Yards",
-   "line": 10,
-   "ask": 71,
-   "bid": 70,
-   "vals": [
-    49.0,
-    49.0,
-    24.0,
-    27.0,
-    28.0,
-    4.0,
-    23.0,
-    14.0,
-    19.0,
-    82.0,
-    14.0,
-    20.0,
-    null,
-    19.0
-   ],
-   "over": 12,
-   "n": 13,
-   "proj": 25.5,
-   "al": [
-    [
-     1,
-     "ATL",
-     0.0
-    ],
-    [
-     2,
-     "NE",
-     40.0
-    ],
-    [
-     3,
-     "CIN",
-     37.0
-    ],
-    [
-     4,
-     "CLE",
-     27.0
-    ],
-    [
-     5,
-     "IND",
-     83.0
-    ],
-    [
-     6,
-     "TB",
-     21.0
-    ],
-    [
-     7,
-     "NO",
-     11.0
-    ],
-    [
-     8,
-     "CLE",
-     154.0
-    ],
-    [
-     10,
-     "CIN",
-     15.0
-    ],
-    [
-     11,
-     "PHI",
-     38.0
-    ],
-    [
-     12,
-     "DEN",
-     17.0
-    ],
-    [
-     13,
-     "HOU",
-     12.0
-    ],
-    [
-     14,
-     "JAX",
-     17.0
-    ]
-   ],
-   "dhit": 12,
-   "dn": 13,
-   "most": 19,
-   "per": 236.0,
-   "dstat": "pass yds",
-   "p": 67,
-   "roi": -6,
-   "pp": 88,
-   "hs": 82,
-   "dhs": 87,
-   "rks": 42,
-   "vs": 44,
-   "agree": 1,
-   "score": 49.1,
-   "flags": [],
-   "pc": 0.6703,
-   "praw": 0.8634,
-   "rg": "TE",
-   "est": false,
-   "mid": 70.5,
-   "tk": "KXNFLRECYDS-26DEC20BALPIT-BALMANDREWS89-10",
-   "ev": "KXNFLRECYDS-26DEC20BALPIT",
-   "ctx": 0.3,
-   "cxs": 65,
-   "reasons": [
-    [
-     0.3,
-     "PIT secondary missing CB Donte Kent, CB Sean Murphy-Bunting"
-    ],
-    [
-     -0.25,
-     "BAL projected for only 19 pts (O/U 40.5)"
-    ],
-    [
-     0.6,
-     "BAL has a top passing offense (1st, 364 yds a game)."
-    ]
-   ],
-   "status": null,
-   "ppj": 87,
-   "pu": 88,
-   "uinfo": {
-    "share": [
-     25,
-     24,
-     25,
-     21,
-     19,
-     10,
-     12,
-     15,
-     12,
-     17,
-     8,
-     14,
-     7
-    ],
-    "kind": "targets",
-    "snap": 60,
-    "snaps": [
-     58,
-     62,
-     52,
-     58
-    ],
-    "snap_last": 58,
-    "mu": 27.7,
-    "opp": 4.3,
-    "note": "His share of targets fell from 25% to 7%."
-   },
-   "po": 13,
-   "pn": 17,
-   "pid": "5012",
-   "sx": -0.25,
-   "sxs": 38,
-   "mx": -0.15,
-   "mxs": 42,
-   "env": -0.26,
-   "dfac": -0.07,
-   "dfs": 46,
-   "off": 0.6,
-   "ofs": 80,
-   "cu": 80,
-   "avgm": 18.6,
-   "qf": 0.0,
-   "qfs": 50,
-   "qnote": "",
-   "qinfo": {
-    "qb": "Jacoby Brissett",
-    "same": true,
-    "n": 4
-   },
-   "risk": 1,
-   "tpts": 19.0,
-   "rank": 48,
-   "why": "Cleared 10+ in 12 of 13 games, by +19 on average (13 of 17 last season), Sleeper projects 25.5, PIT let 12 of 13 TE1s reach it. His share of targets fell from 25% to 7%. BAL has a top passing offense (1st, 364 yds a game).. PIT secondary missing CB Donte Kent, CB Sean Murphy-Bunting. Watch: BAL projected for only 19 pts (O/U 40.5).",
-   "news": ""
-  },
-  {
-   "game": "JAXHOU",
-   "glabel": "JAX @ HOU",
-   "day": "Sun",
-   "player": "C.J. Stroud",
-   "team": "HOU",
-   "opp": "JAX",
-   "pos": "QB",
-   "role": "QB",
-   "stat": "pass",
-   "prop": "Passing Yards",
-   "line": 175,
-   "ask": 87,
-   "bid": 85,
-   "vals": [
-    274.0,
-    353.0,
-    167.0,
-    347.0,
-    261.0,
-    312.0,
-    153.0,
-    null,
-    384.0,
-    211.0,
-    194.0,
-    346.0,
-    238.0,
-    254.0
-   ],
-   "over": 11,
-   "n": 13,
-   "proj": 233.6,
-   "al": [
-    [
-     1,
-     "CLE",
-     205.0
-    ],
-    [
-     2,
-     "DEN",
-     288.0
-    ],
-    [
-     3,
-     "NE",
-     199.0
-    ],
-    [
-     4,
-     "CIN",
-     428.0
-    ],
-    [
-     5,
-     "PHI",
-     220.0
-    ],
-    [
-     6,
-     "HOU",
-     312.0
-    ],
-    [
-     8,
-     "IND",
-     144.0
-    ],
-    [
-     9,
-     "BAL",
-     60.0
-    ],
-    [
-     10,
-     "TEN",
-     231.0
-    ],
-    [
-     11,
-     "NYG",
-     173.0
-    ],
-    [
-     12,
-     "TEN",
-     253.0
-    ],
-    [
-     13,
-     "CHI",
-     234.0
-    ],
-    [
-     14,
-     "PIT",
-     231.0
-    ]
-   ],
-   "dhit": 10,
-   "dn": 13,
-   "most": 20,
-   "per": 233.0,
-   "dstat": "pass yds",
-   "p": 81,
-   "roi": -7,
-   "pp": 91,
-   "hs": 83,
-   "dhs": 73,
-   "rks": 39,
-   "vs": 43,
-   "agree": 1,
-   "score": 48.8,
-   "flags": [],
-   "pc": 0.81,
-   "praw": 0.8342,
-   "rg": "QB",
-   "est": false,
-   "mid": 86.0,
-   "tk": "KXNFLPASSYDS-26DEC20JACHOU-HOUCSTROUD7-175",
-   "ev": "KXNFLPASSYDS-26DEC20JACHOU",
-   "ctx": 0,
-   "cxs": 50,
-   "reasons": [
-    [
-     -0.13,
-     "HOU favored by 4.5, may not need to throw late"
-    ]
-   ],
-   "status": null,
-   "ppj": 88,
-   "pu": 94,
-   "uinfo": {
-    "share": [
-     38.0,
-     55.0,
-     27.0,
-     31.0,
-     34.0,
-     34.0,
-     28.0,
-     35.0,
-     38.0,
-     27.0,
-     42.0,
-     39.0,
-     50.0
-    ],
-    "kind": "attempts",
-    "snap": 99,
-    "snaps": [
-     100,
-     100,
-     100,
-     100
-    ],
-    "snap_last": 100,
-    "mu": 267.5,
-    "opp": 37.0,
-    "note": ""
-   },
-   "po": 12,
-   "pn": 14,
-   "pid": "9758",
-   "sx": -0.13,
-   "sxs": 44,
-   "mx": -0.07,
-   "mxs": 46,
-   "env": -0.12,
-   "dfac": 0.0,
-   "dfs": 50,
-   "off": 0.23,
-   "ofs": 62,
-   "cu": 85,
-   "avgm": 93.8,
-   "qf": 0.0,
-   "qfs": 50,
-   "qnote": "",
-   "qinfo": null,
-   "risk": 0,
-   "tpts": 22.5,
-   "rank": 49,
-   "why": "Cleared 175+ in 11 of 13 games, by +94 on average (12 of 14 last season), Sleeper projects 233.6, JAX let 10 of 13 QBs reach it. Watch: HOU favored by 4.5, may not need to throw late.",
-   "news": ""
-  },
-  {
-   "game": "BALPIT",
-   "glabel": "BAL @ PIT",
-   "day": "Sun",
-   "player": "Jacoby Brissett",
-   "team": "BAL",
-   "opp": "PIT",
-   "pos": "QB",
-   "role": "QB",
-   "stat": "pass",
-   "prop": "Passing Yards",
-   "line": 150,
-   "ask": 88,
-   "bid": 87,
-   "vals": [
-    277.0,
-    95.0,
-    280.0,
-    166.0,
-    292.0,
-    218.0,
-    272.0,
-    119.0,
-    null,
-    340.0,
-    276.0,
-    251.0,
-    null,
-    303.0
-   ],
-   "over": 10,
-   "n": 12,
-   "proj": 219.0,
-   "al": [
-    [
-     1,
-     "ATL",
-     143.0
-    ],
-    [
-     2,
-     "NE",
-     208.0
-    ],
-    [
-     3,
-     "CIN",
-     282.0
-    ],
-    [
-     4,
-     "CLE",
-     268.0
-    ],
-    [
-     5,
-     "IND",
-     267.0
-    ],
-    [
-     6,
-     "TB",
-     164.0
-    ],
-    [
-     7,
-     "NO",
-     278.0
-    ],
-    [
-     8,
-     "CLE",
-     324.0
-    ],
-    [
-     10,
-     "CIN",
-     409.0
-    ],
-    [
-     11,
-     "PHI",
-     141.0
-    ],
-    [
-     12,
-     "DEN",
-     169.0
-    ],
-    [
-     13,
-     "HOU",
-     238.0
-    ],
-    [
-     14,
-     "JAX",
-     175.0
-    ]
-   ],
-   "dhit": 11,
-   "dn": 13,
-   "most": 19,
-   "per": 236.0,
-   "dstat": "pass yds",
-   "p": 81,
-   "roi": -9,
-   "pp": 94,
-   "hs": 82,
-   "dhs": 80,
-   "rks": 42,
-   "vs": 41,
-   "agree": 1,
-   "score": 47.9,
-   "flags": [],
-   "pc": 0.8051,
-   "praw": 0.8725,
-   "rg": "QB",
-   "est": false,
-   "mid": 87.5,
-   "tk": "KXNFLPASSYDS-26DEC20BALPIT-BALJBRISSETT7-150",
-   "ev": "KXNFLPASSYDS-26DEC20BALPIT",
-   "ctx": 0.3,
-   "cxs": 65,
-   "reasons": [
-    [
-     0.3,
-     "PIT secondary missing CB Donte Kent, CB Sean Murphy-Bunting"
-    ],
-    [
-     -0.25,
-     "BAL projected for only 19 pts (O/U 40.5)"
-    ],
-    [
-     0.6,
-     "BAL has a top passing offense (1st, 364 yds a game)."
-    ]
-   ],
-   "status": null,
-   "ppj": 93,
-   "pu": 96,
-   "uinfo": {
-    "share": [
-     49.0,
-     37.0,
-     27.0,
-     28.0
-    ],
-    "kind": "attempts",
-    "snap": 100,
-    "snaps": [
-     100,
-     100,
-     100,
-     100
-    ],
-    "snap_last": 100,
-    "mu": 244.3,
-    "opp": 33.2,
-    "note": ""
-   },
-   "po": 12,
-   "pn": 14,
-   "pid": "3257",
-   "sx": -0.25,
-   "sxs": 38,
-   "mx": -0.01,
-   "mxs": 50,
-   "env": -0.16,
-   "dfac": 0.0,
-   "dfs": 50,
-   "off": 0.6,
-   "ofs": 80,
-   "cu": 84,
-   "avgm": 90.8,
-   "qf": 0.0,
-   "qfs": 50,
-   "qnote": "",
-   "qinfo": null,
-   "risk": 1,
-   "tpts": 19.0,
    "rank": 50,
-   "why": "Cleared 150+ in 10 of 12 games, by +91 on average (12 of 14 last season), Sleeper projects 219, PIT let 11 of 13 QBs reach it. BAL has a top passing offense (1st, 364 yds a game).. PIT secondary missing CB Donte Kent, CB Sean Murphy-Bunting. Watch: BAL projected for only 19 pts (O/U 40.5).",
+   "why": "Cleared 10+ in 12 of 13 games, by +28 on average (14 of 17 last season), Sleeper projects 27.4, KC let 13 of 13 TE1s reach it. QB change: Tommy DeVito starts (Drake Maye is out). With him: cleared 10+ in 4 of 4 (22, 38, 33, 43). With DeVito: 16% of targets, about the same as with Maye (15%). NE a 10.5-pt underdog, trailing teams throw more. Watch: NE projected for only 14 pts (O/U 37.5); Windy: about 21 mph at kickoff.",
    "news": ""
   }
  ],
@@ -10030,31 +10055,6 @@
    "tk": "KXNFLPASSYDS-26DEC20ATLWAS-ATLADALTON14-200",
    "ev": "KXNFLPASSYDS-26DEC20ATLWAS",
    "wy": "Cleared 200+ in 2 of 3 games, by -32 on average (0 of 4 last season), Sleeper projects 212, WAS let 11 of 13 QBs reach it, WAS allows the 3rd most pass yds. ATL a 5.5-pt underdog, trailing teams throw more. Watch: ATL's offense ranks 24th in passing (210 yds a game). First season with ATL, so last year's numbers carry less.; ATL projected for only 18 pts (O/U 41.5).",
-   "id": "829",
-   "cx": 0,
-   "nw": "",
-   "dy": "Sun",
-   "df": 0.0,
-   "xb": 0,
-   "rk": 1,
-   "pt": 18.0
-  },
-  {
-   "pl": "Andy Dalton",
-   "tm": "ATL",
-   "g": "ATLWAS",
-   "gl": "ATL @ WAS",
-   "st": "pass",
-   "pr": "Passing Yards",
-   "ln": 175,
-   "ask": 70,
-   "q": 69.0,
-   "p": 0.6703,
-   "sc": 49.9,
-   "est": 0,
-   "tk": "KXNFLPASSYDS-26DEC20ATLWAS-ATLADALTON14-175",
-   "ev": "KXNFLPASSYDS-26DEC20ATLWAS",
-   "wy": "Cleared 175+ in 2 of 3 games, by -7 on average (1 of 4 last season), Sleeper projects 212, WAS let 11 of 13 QBs reach it, WAS allows the 3rd most pass yds. ATL a 5.5-pt underdog, trailing teams throw more. Watch: ATL's offense ranks 24th in passing (210 yds a game). First season with ATL, so last year's numbers carry less.; ATL projected for only 18 pts (O/U 41.5).",
    "id": "829",
    "cx": 0,
    "nw": "",
@@ -10347,9 +10347,9 @@
    "st": "pass",
    "pr": "Passing Yards",
    "ln": 200,
-   "ask": 70,
-   "q": 68.5,
-   "p": 0.6664,
+   "ask": 69,
+   "q": 68.0,
+   "p": 0.6615,
    "sc": 22.1,
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC20DALLAR-LARMSTAFFORD9-200",
@@ -10523,9 +10523,9 @@
    "pr": "Passing Yards",
    "ln": 175,
    "ask": 87,
-   "q": 86.0,
-   "p": 0.8406,
-   "sc": 65.7,
+   "q": 85.0,
+   "p": 0.8322,
+   "sc": 65.5,
    "est": 0,
    "tk": "KXNFLPASSYDS-26DEC20DETMIN-MINKCOUSINS8-175",
    "ev": "KXNFLPASSYDS-26DEC20DETMIN",
@@ -10723,8 +10723,8 @@
    "pr": "Rushing Yards",
    "ln": 50,
    "ask": 61,
-   "q": 60.0,
-   "p": 0.5817,
+   "q": 59.5,
+   "p": 0.577,
    "sc": 25.1,
    "est": 0,
    "tk": "KXNFLRSHYDS-26DEC20NYJARI-NYJBALLEN0-50",
@@ -11197,14 +11197,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 70,
-   "ask": 47,
-   "q": 46.5,
-   "p": 0.4487,
+   "ask": 48,
+   "q": 47.5,
+   "p": 0.4577,
    "sc": 10.1,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20CINCAR-CARTMCMILLAN4-70",
    "ev": "KXNFLRECYDS-26DEC20CINCAR",
-   "wy": "Cleared 70+ in 8 of 13 games, by +5 on average (6 of 17 last season), Sleeper projects 86, CIN let 5 of 13 WR1s reach it. CAR has a top passing offense (6th, 275 yds a game).. CAR projected for 26 pts (O/U 55.5). Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 46\u00a2..",
+   "wy": "Cleared 70+ in 8 of 13 games, by +5 on average (6 of 17 last season), Sleeper projects 86, CIN let 5 of 13 WR1s reach it. CAR has a top passing offense (6th, 275 yds a game).. CAR projected for 26 pts (O/U 55.5). Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 48\u00a2..",
    "id": "12526",
    "cx": 0.2,
    "nw": "",
@@ -11222,14 +11222,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 60,
-   "ask": 56,
-   "q": 55.0,
-   "p": 0.5369,
-   "sc": 21.2,
+   "ask": 57,
+   "q": 56.0,
+   "p": 0.5459,
+   "sc": 21.1,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20CINCAR-CARTMCMILLAN4-60",
    "ev": "KXNFLRECYDS-26DEC20CINCAR",
-   "wy": "Cleared 60+ in 8 of 13 games, by +15 on average (9 of 17 last season), Sleeper projects 86, CIN let 8 of 13 WR1s reach it. CAR has a top passing offense (6th, 275 yds a game).. CAR projected for 26 pts (O/U 55.5). Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 55\u00a2..",
+   "wy": "Cleared 60+ in 8 of 13 games, by +15 on average (9 of 17 last season), Sleeper projects 86, CIN let 8 of 13 WR1s reach it. CAR has a top passing offense (6th, 275 yds a game).. CAR projected for 26 pts (O/U 55.5). Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 56\u00a2..",
    "id": "12526",
    "cx": 0.2,
    "nw": "",
@@ -11397,14 +11397,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 20,
-   "ask": 65,
-   "q": 64.5,
-   "p": 0.6366,
+   "ask": 66,
+   "q": 65.0,
+   "p": 0.6414,
    "sc": 37.2,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20CLENYG-NYGMFIELDS88-20",
    "ev": "KXNFLRECYDS-26DEC20CLENYG",
-   "wy": "Cleared 20+ in 10 of 13 games, by +22 on average, Sleeper projects 39.9, CLE let 10 of 13 WR2s reach it. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 64\u00a2..",
+   "wy": "Cleared 20+ in 10 of 13 games, by +22 on average, Sleeper projects 39.9, CLE let 10 of 13 WR2s reach it. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 65\u00a2..",
    "id": "13285",
    "cx": 0.2,
    "nw": "",
@@ -11472,10 +11472,10 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 70,
-   "ask": 44,
-   "q": 43.5,
-   "p": 0.4207,
-   "sc": 4.9,
+   "ask": 45,
+   "q": 44.0,
+   "p": 0.4255,
+   "sc": 4.8,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20CLENYG-NYGMNABERS1-70",
    "ev": "KXNFLRECYDS-26DEC20CLENYG",
@@ -11600,11 +11600,11 @@
    "ask": 58,
    "q": 57.0,
    "p": 0.5555,
-   "sc": 27.4,
+   "sc": 27.5,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20INDTEN-INDJTAYLOR28-20",
    "ev": "KXNFLRECYDS-26DEC20INDTEN",
-   "wy": "Cleared 20+ in 8 of 13 games, by +5 on average (9 of 17 last season), Sleeper projects 21, TEN let 11 of 13 lead RBs reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 20+ in 2 of 2 (46, 28). With Sr.: 15% of targets, about the same as with Jones (14%). IND projected for 24 pts (O/U 47.5). Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 57\u00a2..",
+   "wy": "Cleared 20+ in 8 of 13 games, by +5 on average (9 of 17 last season), Sleeper projects 21, TEN let 11 of 13 lead RBs reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 20+ in 2 of 2 (46, 28). With Sr.: 15% of targets, about the same as with Jones (14%). IND projected for 25 pts (O/U 48.5). Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 57\u00a2..",
    "id": "6813",
    "cx": 0,
    "nw": "",
@@ -11612,7 +11612,7 @@
    "df": -0.03,
    "xb": 0,
    "rk": 1,
-   "pt": 24.5
+   "pt": 25.0
   },
   {
    "pl": "Jonathan Taylor",
@@ -11622,14 +11622,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 15,
-   "ask": 68,
-   "q": 67.0,
-   "p": 0.6567,
-   "sc": 43.9,
+   "ask": 69,
+   "q": 67.5,
+   "p": 0.6616,
+   "sc": 44.0,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20INDTEN-INDJTAYLOR28-15",
    "ev": "KXNFLRECYDS-26DEC20INDTEN",
-   "wy": "Cleared 15+ in 10 of 13 games, by +10 on average (10 of 17 last season), Sleeper projects 21, TEN let 12 of 13 lead RBs reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 15+ in 2 of 2 (46, 28). With Sr.: 15% of targets, about the same as with Jones (14%). IND projected for 24 pts (O/U 47.5). Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 67\u00a2..",
+   "wy": "Cleared 15+ in 10 of 13 games, by +10 on average (10 of 17 last season), Sleeper projects 21, TEN let 12 of 13 lead RBs reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 15+ in 2 of 2 (46, 28). With Sr.: 15% of targets, about the same as with Jones (14%). IND projected for 25 pts (O/U 48.5). Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 68\u00a2..",
    "id": "6813",
    "cx": 0,
    "nw": "",
@@ -11637,7 +11637,7 @@
    "df": -0.03,
    "xb": 0,
    "rk": 1,
-   "pt": 24.5
+   "pt": 25.0
   },
   {
    "pl": "Jonathan Taylor",
@@ -11649,12 +11649,12 @@
    "ln": 10,
    "ask": 78,
    "q": 77.0,
-   "p": 0.756,
-   "sc": 52.4,
+   "p": 0.7561,
+   "sc": 52.6,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20INDTEN-INDJTAYLOR28-10",
    "ev": "KXNFLRECYDS-26DEC20INDTEN",
-   "wy": "Cleared 10+ in 10 of 13 games, by +15 on average (15 of 17 last season), Sleeper projects 21, TEN let 13 of 13 lead RBs reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 10+ in 2 of 2 (46, 28). With Sr.: 15% of targets, about the same as with Jones (14%). IND projected for 24 pts (O/U 47.5). Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 77\u00a2..",
+   "wy": "Cleared 10+ in 10 of 13 games, by +15 on average (15 of 17 last season), Sleeper projects 21, TEN let 13 of 13 lead RBs reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 10+ in 2 of 2 (46, 28). With Sr.: 15% of targets, about the same as with Jones (14%). IND projected for 25 pts (O/U 48.5). Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 77\u00a2..",
    "id": "6813",
    "cx": 0,
    "nw": "",
@@ -11662,7 +11662,7 @@
    "df": -0.03,
    "xb": 0,
    "rk": 1,
-   "pt": 24.5
+   "pt": 25.0
   },
   {
    "pl": "Elic Ayomanor",
@@ -11687,7 +11687,7 @@
    "df": -0.23,
    "xb": 0,
    "rk": 1,
-   "pt": 23.0
+   "pt": 23.5
   },
   {
    "pl": "Elic Ayomanor",
@@ -11712,7 +11712,7 @@
    "df": -0.23,
    "xb": 0,
    "rk": 1,
-   "pt": 23.0
+   "pt": 23.5
   },
   {
    "pl": "Elic Ayomanor",
@@ -11737,7 +11737,7 @@
    "df": -0.23,
    "xb": 0,
    "rk": 1,
-   "pt": 23.0
+   "pt": 23.5
   },
   {
    "pl": "Elic Ayomanor",
@@ -11747,14 +11747,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 20,
-   "ask": 66,
-   "q": 64.5,
-   "p": 0.6312,
-   "sc": 28.3,
+   "ask": 67,
+   "q": 65.0,
+   "p": 0.636,
+   "sc": 28.2,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20INDTEN-TENEAYOMANOR5-20",
    "ev": "KXNFLRECYDS-26DEC20INDTEN",
-   "wy": "Cleared 20+ in 9 of 13 games, by +11 on average (10 of 16 last season), Sleeper projects 42, IND let 10 of 13 WR2s reach it. Watch: TEN's offense ranks 23rd in passing (212 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 64\u00a2..",
+   "wy": "Cleared 20+ in 9 of 13 games, by +11 on average (10 of 16 last season), Sleeper projects 42, IND let 10 of 13 WR2s reach it. Watch: TEN's offense ranks 23rd in passing (212 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 65\u00a2..",
    "id": "12499",
    "cx": 0,
    "nw": "",
@@ -11762,7 +11762,7 @@
    "df": -0.23,
    "xb": 0,
    "rk": 1,
-   "pt": 23.0
+   "pt": 23.5
   },
   {
    "pl": "Elic Ayomanor",
@@ -11787,7 +11787,7 @@
    "df": -0.23,
    "xb": 0,
    "rk": 1,
-   "pt": 23.0
+   "pt": 23.5
   },
   {
    "pl": "Elic Ayomanor",
@@ -11812,7 +11812,7 @@
    "df": -0.23,
    "xb": 0,
    "rk": 1,
-   "pt": 23.0
+   "pt": 23.5
   },
   {
    "pl": "Laquon Treadwell",
@@ -11825,7 +11825,7 @@
    "ask": 38,
    "q": 37.5,
    "p": 0.365,
-   "sc": 6.7,
+   "sc": 6.8,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20INDTEN-INDLTREADWELL13-40",
    "ev": "KXNFLRECYDS-26DEC20INDTEN",
@@ -11837,7 +11837,7 @@
    "df": -0.17,
    "xb": 0,
    "rk": 1,
-   "pt": 24.5
+   "pt": 25.0
   },
   {
    "pl": "Laquon Treadwell",
@@ -11849,7 +11849,7 @@
    "ln": 30,
    "ask": 52,
    "q": 51.5,
-   "p": 0.5018,
+   "p": 0.5019,
    "sc": 12.4,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20INDTEN-INDLTREADWELL13-30",
@@ -11862,7 +11862,7 @@
    "df": -0.17,
    "xb": 0,
    "rk": 1,
-   "pt": 24.5
+   "pt": 25.0
   },
   {
    "pl": "Laquon Treadwell",
@@ -11875,7 +11875,7 @@
    "ask": 59,
    "q": 58.0,
    "p": 0.5678,
-   "sc": 17.4,
+   "sc": 17.5,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20INDTEN-INDLTREADWELL13-25",
    "ev": "KXNFLRECYDS-26DEC20INDTEN",
@@ -11887,7 +11887,7 @@
    "df": -0.17,
    "xb": 0,
    "rk": 1,
-   "pt": 24.5
+   "pt": 25.0
   },
   {
    "pl": "Laquon Treadwell",
@@ -11899,8 +11899,8 @@
    "ln": 20,
    "ask": 67,
    "q": 65.5,
-   "p": 0.6434,
-   "sc": 35.1,
+   "p": 0.6435,
+   "sc": 35.2,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20INDTEN-INDLTREADWELL13-20",
    "ev": "KXNFLRECYDS-26DEC20INDTEN",
@@ -11912,7 +11912,7 @@
    "df": -0.17,
    "xb": 0,
    "rk": 1,
-   "pt": 24.5
+   "pt": 25.0
   },
   {
    "pl": "Laquon Treadwell",
@@ -11924,8 +11924,8 @@
    "ln": 15,
    "ask": 73,
    "q": 72.0,
-   "p": 0.7083,
-   "sc": 48.9,
+   "p": 0.7084,
+   "sc": 49.1,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20INDTEN-INDLTREADWELL13-15",
    "ev": "KXNFLRECYDS-26DEC20INDTEN",
@@ -11937,7 +11937,7 @@
    "df": -0.17,
    "xb": 0,
    "rk": 1,
-   "pt": 24.5
+   "pt": 25.0
   },
   {
    "pl": "Laquon Treadwell",
@@ -11949,8 +11949,8 @@
    "ln": 10,
    "ask": 81,
    "q": 80.0,
-   "p": 0.7852,
-   "sc": 57.0,
+   "p": 0.7853,
+   "sc": 57.3,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20INDTEN-INDLTREADWELL13-10",
    "ev": "KXNFLRECYDS-26DEC20INDTEN",
@@ -11962,7 +11962,7 @@
    "df": -0.17,
    "xb": 0,
    "rk": 1,
-   "pt": 24.5
+   "pt": 25.0
   },
   {
    "pl": "Jakobi Meyers",
@@ -11974,12 +11974,12 @@
    "ln": 40,
    "ask": 38,
    "q": 37.5,
-   "p": 0.3588,
+   "p": 0.3587,
    "sc": 14.9,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20JACHOU-JACJMEYERS3-40",
    "ev": "KXNFLRECYDS-26DEC20JACHOU",
-   "wy": "Cleared 40+ in 8 of 13 games, by +16 on average (10 of 16 last season), Sleeper projects 42.2, HOU let 8 of 13 WR2s reach it. QB change: Quinn Ewers starts (Trevor Lawrence is out), and they have no games together yet. His share of targets is up from 10% to 46%. JAX a 4.5-pt underdog, trailing teams throw more. Watch: JAX projected for only 18 pts (O/U 40.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 38\u00a2..",
+   "wy": "Cleared 40+ in 8 of 13 games, by +16 on average (10 of 16 last season), Sleeper projects 42.1, HOU let 8 of 13 WR2s reach it. QB change: Quinn Ewers starts (Trevor Lawrence is out), and they have no games together yet. His share of targets is up from 10% to 46%. JAX a 4.5-pt underdog, trailing teams throw more. Watch: JAX projected for only 18 pts (O/U 40.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 38\u00a2..",
    "id": "5947",
    "cx": 0,
    "nw": "",
@@ -11997,14 +11997,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 30,
-   "ask": 53,
-   "q": 52.0,
-   "p": 0.5049,
-   "sc": 37.6,
+   "ask": 52,
+   "q": 51.5,
+   "p": 0.5,
+   "sc": 37.7,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20JACHOU-JACJMEYERS3-30",
    "ev": "KXNFLRECYDS-26DEC20JACHOU",
-   "wy": "Cleared 30+ in 11 of 13 games, by +26 on average (15 of 16 last season), Sleeper projects 42.2, HOU let 11 of 13 WR2s reach it. QB change: Quinn Ewers starts (Trevor Lawrence is out), and they have no games together yet. His share of targets is up from 10% to 46%. JAX a 4.5-pt underdog, trailing teams throw more. Watch: JAX projected for only 18 pts (O/U 40.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 52\u00a2..",
+   "wy": "Cleared 30+ in 11 of 13 games, by +26 on average (15 of 16 last season), Sleeper projects 42.1, HOU let 11 of 13 WR2s reach it. QB change: Quinn Ewers starts (Trevor Lawrence is out), and they have no games together yet. His share of targets is up from 10% to 46%. JAX a 4.5-pt underdog, trailing teams throw more. Watch: JAX projected for only 18 pts (O/U 40.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 52\u00a2..",
    "id": "5947",
    "cx": 0,
    "nw": "",
@@ -12022,14 +12022,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 25,
-   "ask": 60,
-   "q": 59.0,
-   "p": 0.5738,
+   "ask": 61,
+   "q": 60.0,
+   "p": 0.5833,
    "sc": 43.6,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20JACHOU-JACJMEYERS3-25",
    "ev": "KXNFLRECYDS-26DEC20JACHOU",
-   "wy": "Cleared 25+ in 12 of 13 games, by +31 on average (15 of 16 last season), Sleeper projects 42.2, HOU let 11 of 13 WR2s reach it. QB change: Quinn Ewers starts (Trevor Lawrence is out), and they have no games together yet. His share of targets is up from 10% to 46%. JAX a 4.5-pt underdog, trailing teams throw more. Watch: JAX projected for only 18 pts (O/U 40.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 59\u00a2..",
+   "wy": "Cleared 25+ in 12 of 13 games, by +31 on average (15 of 16 last season), Sleeper projects 42.1, HOU let 11 of 13 WR2s reach it. QB change: Quinn Ewers starts (Trevor Lawrence is out), and they have no games together yet. His share of targets is up from 10% to 46%. JAX a 4.5-pt underdog, trailing teams throw more. Watch: JAX projected for only 18 pts (O/U 40.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 60\u00a2..",
    "id": "5947",
    "cx": 0,
    "nw": "",
@@ -12047,14 +12047,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 20,
-   "ask": 67,
-   "q": 66.5,
-   "p": 0.6472,
-   "sc": 50.9,
+   "ask": 68,
+   "q": 67.0,
+   "p": 0.6521,
+   "sc": 50.8,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20JACHOU-JACJMEYERS3-20",
    "ev": "KXNFLRECYDS-26DEC20JACHOU",
-   "wy": "Cleared 20+ in 13 of 13 games, by +36 on average (16 of 16 last season), Sleeper projects 42.2, HOU let 11 of 13 WR2s reach it. QB change: Quinn Ewers starts (Trevor Lawrence is out), and they have no games together yet. His share of targets is up from 10% to 46%. JAX a 4.5-pt underdog, trailing teams throw more. Watch: JAX projected for only 18 pts (O/U 40.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 66\u00a2..",
+   "wy": "Cleared 20+ in 13 of 13 games, by +36 on average (16 of 16 last season), Sleeper projects 42.1, HOU let 11 of 13 WR2s reach it. QB change: Quinn Ewers starts (Trevor Lawrence is out), and they have no games together yet. His share of targets is up from 10% to 46%. JAX a 4.5-pt underdog, trailing teams throw more. Watch: JAX projected for only 18 pts (O/U 40.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 67\u00a2..",
    "id": "5947",
    "cx": 0,
    "nw": "",
@@ -12197,14 +12197,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 80,
-   "ask": 39,
-   "q": 38.0,
-   "p": 0.3776,
-   "sc": 22.8,
+   "ask": 40,
+   "q": 39.0,
+   "p": 0.3867,
+   "sc": 22.7,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20NOTB-NOCOLAVE12-80",
    "ev": "KXNFLRECYDS-26DEC20NOTB",
-   "wy": "Cleared 80+ in 8 of 13 games, by +8 on average (6 of 16 last season), TB let 10 of 13 WR1s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 80+ in 3 of 9 (20, 59, 98, 98). With Rattler: 33% of targets, up from 28% with Shough. NO a 7-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 38\u00a2..",
+   "wy": "Cleared 80+ in 8 of 13 games, by +8 on average (6 of 16 last season), TB let 10 of 13 WR1s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 80+ in 3 of 9 (20, 59, 98, 98). With Rattler: 33% of targets, up from 28% with Shough. NO a 7-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 39\u00a2..",
    "id": "8144",
    "cx": 0.35,
    "nw": "",
@@ -12248,13 +12248,13 @@
    "pr": "Receiving Yards",
    "ln": 60,
    "ask": 58,
-   "q": 56.5,
-   "p": 0.5544,
-   "sc": 27.0,
+   "q": 57.5,
+   "p": 0.5628,
+   "sc": 27.1,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20NOTB-NOCOLAVE12-60",
    "ev": "KXNFLRECYDS-26DEC20NOTB",
-   "wy": "Cleared 60+ in 8 of 13 games, by +28 on average (8 of 16 last season), Sleeper projects 71.7, TB let 10 of 13 WR1s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 60+ in 3 of 9 (20, 59, 98, 98). With Rattler: 33% of targets, up from 28% with Shough. NO a 7-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 56\u00a2..",
+   "wy": "Cleared 60+ in 8 of 13 games, by +28 on average (8 of 16 last season), Sleeper projects 71.7, TB let 10 of 13 WR1s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 60+ in 3 of 9 (20, 59, 98, 98). With Rattler: 33% of targets, up from 28% with Shough. NO a 7-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 57\u00a2..",
    "id": "8144",
    "cx": 0.35,
    "nw": "",
@@ -12273,13 +12273,13 @@
    "pr": "Receiving Yards",
    "ln": 50,
    "ask": 68,
-   "q": 67.0,
-   "p": 0.6566,
-   "sc": 38.0,
+   "q": 67.5,
+   "p": 0.6608,
+   "sc": 38.1,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20NOTB-NOCOLAVE12-50",
    "ev": "KXNFLRECYDS-26DEC20NOTB",
-   "wy": "Cleared 50+ in 9 of 13 games, by +38 on average (13 of 16 last season), Sleeper projects 71.7, TB let 11 of 13 WR1s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 50+ in 7 of 9 (20, 59, 98, 98). With Rattler: 33% of targets, up from 28% with Shough. NO a 7-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 67\u00a2..",
+   "wy": "Cleared 50+ in 9 of 13 games, by +38 on average (13 of 16 last season), Sleeper projects 71.7, TB let 11 of 13 WR1s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 50+ in 7 of 9 (20, 59, 98, 98). With Rattler: 33% of targets, up from 28% with Shough. NO a 7-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 68\u00a2..",
    "id": "8144",
    "cx": 0.35,
    "nw": "",
@@ -12297,14 +12297,14 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 40,
-   "ask": 77,
-   "q": 75.5,
-   "p": 0.7435,
+   "ask": 78,
+   "q": 77.0,
+   "p": 0.7567,
    "sc": 61.7,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20NOTB-NOCOLAVE12-40",
    "ev": "KXNFLRECYDS-26DEC20NOTB",
-   "wy": "Cleared 40+ in 11 of 13 games, by +48 on average (14 of 16 last season), Sleeper projects 71.7, TB let 13 of 13 WR1s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 40+ in 7 of 9 (20, 59, 98, 98). With Rattler: 33% of targets, up from 28% with Shough. NO a 7-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 76\u00a2..",
+   "wy": "Cleared 40+ in 11 of 13 games, by +48 on average (14 of 16 last season), Sleeper projects 71.7, TB let 13 of 13 WR1s reach it. QB change: Spencer Rattler starts (Tyler Shough is out). With him: cleared 40+ in 7 of 9 (20, 59, 98, 98). With Rattler: 33% of targets, up from 28% with Shough. NO a 7-pt underdog, trailing teams throw more. Barion Brown out, more targets to go around. Watch: NO projected for only 18 pts (O/U 42.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 77\u00a2..",
    "id": "8144",
    "cx": 0.35,
    "nw": "",
@@ -12323,9 +12323,9 @@
    "pr": "Receiving Yards",
    "ln": 30,
    "ask": 85,
-   "q": 84.0,
-   "p": 0.8243,
-   "sc": 70.5,
+   "q": 84.5,
+   "p": 0.8285,
+   "sc": 70.6,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20NOTB-NOCOLAVE12-30",
    "ev": "KXNFLRECYDS-26DEC20NOTB",
@@ -12347,10 +12347,10 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 25,
-   "ask": 91,
+   "ask": 90,
    "q": 88.0,
-   "p": 0.8632,
-   "sc": 71.2,
+   "p": 0.8625,
+   "sc": 71.4,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC20NOTB-NOCOLAVE12-25",
    "ev": "KXNFLRECYDS-26DEC20NOTB",
@@ -13222,10 +13222,10 @@
    "st": "rec",
    "pr": "Receptions",
    "ln": 3,
-   "ask": 78,
-   "q": 77.5,
-   "p": 0.7553,
-   "sc": 50.7,
+   "ask": 79,
+   "q": 78.0,
+   "p": 0.7602,
+   "sc": 50.6,
    "est": 0,
    "tk": "KXNFLREC-26DEC20CINCAR-CINCBROWN30-3",
    "ev": "KXNFLREC-26DEC20CINCAR",
@@ -13424,12 +13424,12 @@
    "ln": 2,
    "ask": 79,
    "q": 77.5,
-   "p": 0.7584,
-   "sc": 58.9,
+   "p": 0.7585,
+   "sc": 59.2,
    "est": 0,
    "tk": "KXNFLREC-26DEC20INDTEN-INDJTAYLOR28-2",
    "ev": "KXNFLREC-26DEC20INDTEN",
-   "wy": "Cleared 2+ in 12 of 13 games, by +1 on average (16 of 17 last season), Sleeper projects 2.5, TEN let 13 of 13 lead RBs reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 2+ in 2 of 2 (3, 4). With Sr.: 15% of targets, about the same as with Jones (14%). IND projected for 24 pts (O/U 47.5). Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 78\u00a2..",
+   "wy": "Cleared 2+ in 12 of 13 games, by +1 on average (16 of 17 last season), Sleeper projects 2.5, TEN let 13 of 13 lead RBs reach it, TEN allows the most pass yds. QB change: Anthony Richardson Sr. starts (Daniel Jones isn't projected to start). With him: cleared 2+ in 2 of 2 (3, 4). With Sr.: 15% of targets, about the same as with Jones (14%). IND projected for 25 pts (O/U 48.5). Watch: IND's offense ranks 30th in passing (184 yds a game).; Injury in the news: rust/health risk, so the chance leans toward Kalshi's 78\u00a2..",
    "id": "6813",
    "cx": 0,
    "nw": "",
@@ -13437,7 +13437,7 @@
    "df": -0.03,
    "xb": 0,
    "rk": 1,
-   "pt": 24.5
+   "pt": 25.0
   },
   {
    "pl": "Devaughn Vele",
@@ -13697,9 +13697,9 @@
    "st": "rec",
    "pr": "Receptions",
    "ln": 5,
-   "ask": 35,
-   "q": 34.0,
-   "p": 0.3205,
+   "ask": 36,
+   "q": 34.5,
+   "p": 0.3254,
    "sc": -3.8,
    "est": 0,
    "tk": "KXNFLREC-26DEC20DENLV-LVAJEANTY2-5",
@@ -13753,9 +13753,9 @@
     "gl": "IND @ TEN",
     "dy": "Sun",
     "id": "6813",
-    "lam": 1.43,
-    "pm": 0.762,
-    "p": 0.762,
+    "lam": 1.46,
+    "pm": 0.769,
+    "p": 0.769,
     "q": null,
     "ask": null,
     "tk": null,
@@ -13770,9 +13770,9 @@
     "ts": 14,
     "tdr": 3.8,
     "tpg": 22.5,
-    "pts": 24.5,
+    "pts": 25.0,
     "sp": -1.5,
-    "tot": 47.5,
+    "tot": 48.5,
     "d": {
      "td": 13.0,
      "n": 13,
@@ -13796,7 +13796,7 @@
      "ln": 2,
      "p": 0.758,
      "ask": 79,
-     "sc": 58.9
+     "sc": 59.2
     },
     "tags": [
      "Elite red zone role",
@@ -13805,12 +13805,12 @@
      "Shootout script"
     ],
     "low": false,
-    "score": 86.7,
+    "score": 87.0,
     "why": [
      "TEN has allowed 13.0 RB TDs in 13 games (11th most); 19.0 all last season (8th most).",
      "46% red-zone role, 14% target share, 3.8% TD rate, 22.5 touches a game.",
      "11.0 TDs in 13 games, scored in 7 (20.0 in 17 last season).",
-     "IND projected for 24 pts (O/U 47.5, favored by 1.5).",
+     "IND projected for 25 pts (O/U 48.5, favored by 1.5).",
      "Injury news: Ja'Tavion Sanders or Jonathan Taylor: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
@@ -13861,14 +13861,14 @@
     "dfac": 0.95,
     "debt": -5.0,
     "hist": true,
-    "inj": "News",
-    "news": "Chuba Hubbard or Drake London or Jonathan Taylor: Who Should I Start in Week 15? Fantasy Football",
+    "inj": null,
+    "news": null,
     "prop": {
      "pr": "Rushing Yards",
      "ln": 40,
      "p": 0.837,
      "ask": 87,
-     "sc": 47.7
+     "sc": 54.2
     },
     "tags": [
      "Elite red zone role",
@@ -13882,8 +13882,7 @@
      "CIN has allowed 8.0 RB TDs in 13 games (26th most); 20.0 all last season (6th most).",
      "45% red-zone role, 11% target share, 5.6% TD rate, 23.4 touches a game.",
      "17.0 TDs in 13 games, scored in 9 (4.0 in 15 last season).",
-     "CAR projected for 26 pts (O/U 55.5, 3-pt underdog).",
-     "Injury news: Chuba Hubbard or Drake London or Jonathan Taylor: Who Should I Start in Week 15? Fantasy Football"
+     "CAR projected for 26 pts (O/U 55.5, 3-pt underdog)."
     ]
    },
    {
@@ -13970,9 +13969,9 @@
     "gl": "IND @ TEN",
     "dy": "Sun",
     "id": "5967",
-    "lam": 0.96,
-    "pm": 0.618,
-    "p": 0.618,
+    "lam": 0.98,
+    "pm": 0.626,
+    "p": 0.626,
     "q": null,
     "ask": null,
     "tk": null,
@@ -13987,9 +13986,9 @@
     "ts": 11,
     "tdr": 3.2,
     "tpg": 21.6,
-    "pts": 23.0,
+    "pts": 23.5,
     "sp": 1.5,
-    "tot": 47.5,
+    "tot": 48.5,
     "d": {
      "td": 10.0,
      "n": 13,
@@ -14022,13 +14021,84 @@
      "Shootout script"
     ],
     "low": false,
-    "score": 81.4,
+    "score": 82.0,
     "why": [
      "IND has allowed 10.0 RB TDs in 13 games (20th most); 15.0 all last season.",
      "39% red-zone role, 11% target share, 3.2% TD rate, 21.6 touches a game.",
      "9.0 TDs in 13 games, scored in 5 (5.0 in 17 last season).",
-     "TEN projected for 23 pts (O/U 47.5, 1.5-pt underdog).",
+     "TEN projected for 24 pts (O/U 48.5, 1.5-pt underdog).",
      "Injury news: Kedon Slovis or Tony Pollard: Who Should I Start in Week 15? Fantasy Football"
+    ]
+   },
+   {
+    "key": "joe burrow",
+    "pl": "Joe Burrow",
+    "tm": "CIN",
+    "opp": "CAR",
+    "pos": "QB",
+    "role": "QB",
+    "g": "CINCAR",
+    "gl": "CIN @ CAR",
+    "dy": "Sun",
+    "id": "6770",
+    "lam": 0.35,
+    "pm": 0.292,
+    "p": 0.616,
+    "q": 94.0,
+    "ask": 96,
+    "tk": "KXNFLPASSTDS-26DEC20CINCAR-CINJBURROW9-1",
+    "ev": "KXNFLPASSTDS-26DEC20CINCAR",
+    "tds": 5.0,
+    "n": 13,
+    "games_td": 5,
+    "ptd": 0,
+    "pn": 8,
+    "rz": 13,
+    "tdsh": 8,
+    "ts": null,
+    "tdr": 12.2,
+    "tpg": 3.2,
+    "pts": 29.2,
+    "sp": -3.0,
+    "tot": 55.5,
+    "d": {
+     "td": 4.0,
+     "n": 13,
+     "rank": 3,
+     "nteams": 32,
+     "ltd": 3.0,
+     "lrank": 15,
+     "leak": false,
+     "recent": [
+      0,
+      2.0
+     ]
+    },
+    "dfac": 1.2,
+    "debt": -2.5,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 225,
+     "p": 0.814,
+     "ask": 86,
+     "sc": 34.2
+    },
+    "tags": [
+     "Soft TD defense",
+     "Shootout script",
+     "Favored"
+    ],
+    "low": false,
+    "score": 63.4,
+    "why": [
+     "CAR has allowed 4.0 QB TDs in 13 games (3rd most); 3.0 all last season.",
+     "13% red-zone role, 12.2% TD rate, 3.2 touches a game.",
+     "5.0 TDs in 13 games, scored in 5 (0 in 8 last season).",
+     "CIN projected for 29 pts (O/U 55.5, favored by 3).",
+     "Kalshi 94\u00a2 vs model 29%."
     ]
    },
    {
@@ -14105,6 +14175,78 @@
      "CIN projected for 29 pts (O/U 55.5, favored by 3).",
      "Due: 2.3 TD debt (his role says he should have scored more).",
      "Injury news: Should You Start Chase Brown Against the Panthers in Week 15 With Samaje Perine Banged Up?"
+    ]
+   },
+   {
+    "key": "bo nix",
+    "pl": "Bo Nix",
+    "tm": "DEN",
+    "opp": "LV",
+    "pos": "QB",
+    "role": "QB",
+    "g": "DENLV",
+    "gl": "DEN @ LV",
+    "dy": "Sun",
+    "id": "11563",
+    "lam": 0.39,
+    "pm": 0.324,
+    "p": 0.592,
+    "q": 86.0,
+    "ask": 87,
+    "tk": "KXNFLPASSTDS-26DEC20DENLV-DENBNIX10-1",
+    "ev": "KXNFLPASSTDS-26DEC20DENLV",
+    "tds": 2.0,
+    "n": 13,
+    "games_td": 2,
+    "ptd": 5.0,
+    "pn": 17,
+    "rz": 11,
+    "tdsh": 8,
+    "ts": null,
+    "tdr": 3.9,
+    "tpg": 3.9,
+    "pts": 26.2,
+    "sp": -7.0,
+    "tot": 45.5,
+    "d": {
+     "td": 4.0,
+     "n": 13,
+     "rank": 6,
+     "nteams": 32,
+     "ltd": 6.0,
+     "lrank": 5,
+     "leak": false,
+     "recent": [
+      0,
+      1.0
+     ]
+    },
+    "dfac": 1.4,
+    "debt": -0.1,
+    "hist": true,
+    "inj": "News",
+    "news": "Bo Nix Week 15 Outlook for Fantasy Football (2026)",
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 150,
+     "p": 0.852,
+     "ask": 90,
+     "sc": 52.5
+    },
+    "tags": [
+     "Soft TD defense",
+     "Shootout script",
+     "Favored"
+    ],
+    "low": false,
+    "score": 66.1,
+    "why": [
+     "LV has allowed 4.0 QB TDs in 13 games (6th most); 6.0 all last season (5th most).",
+     "11% red-zone role, 3.9% TD rate, 3.9 touches a game.",
+     "2.0 TDs in 13 games, scored in 2 (5.0 in 17 last season).",
+     "DEN projected for 26 pts (O/U 45.5, favored by 7).",
+     "Injury news: Bo Nix Week 15 Outlook for Fantasy Football (2026)",
+     "Kalshi 86\u00a2 vs model 32%."
     ]
    },
    {
@@ -14232,9 +14374,9 @@
     "prop": {
      "pr": "Receptions",
      "ln": 2,
-     "p": 0.721,
+     "p": 0.723,
      "ask": 76,
-     "sc": 39.7
+     "sc": 44.1
     },
     "tags": [
      "Elite red zone role",
@@ -14300,14 +14442,14 @@
     "dfac": 1.26,
     "debt": -1.0,
     "hist": true,
-    "inj": "News",
-    "news": "Andy Dalton or Blake Corum: Who Should I Start in Week 15? Fantasy Football",
+    "inj": null,
+    "news": null,
     "prop": {
      "pr": "Rushing Yards",
      "ln": 60,
-     "p": 0.752,
-     "ask": 83,
-     "sc": 14.6
+     "p": 0.746,
+     "ask": 82,
+     "sc": 16.6
     },
     "tags": [
      "Soft TD defense",
@@ -14320,8 +14462,7 @@
      "DAL has allowed 18.0 RB TDs in 13 games (4th most); 20.0 all last season (4th most).",
      "20% red-zone role, 6% target share, 3.6% TD rate, 14.8 touches a game.",
      "7.0 TDs in 13 games, scored in 7 (6.0 in 17 last season).",
-     "LAR projected for 28 pts (O/U 51.5, favored by 3.5).",
-     "Injury news: Andy Dalton or Blake Corum: Who Should I Start in Week 15? Fantasy Football"
+     "LAR projected for 28 pts (O/U 51.5, favored by 3.5)."
     ]
    },
    {
@@ -14513,8 +14654,8 @@
     "dfac": 0.8,
     "debt": -2.4,
     "hist": true,
-    "inj": "News",
-    "news": "Cyrus Allen or Derrick Henry: Who Should I Start in Week 15? Fantasy Football",
+    "inj": null,
+    "news": null,
     "tags": [
      "Elite red zone role",
      "RZ share top-10",
@@ -14526,8 +14667,7 @@
      "PIT has allowed 10.0 RB TDs in 13 games (21st most); 7.0 all last season.",
      "50% red-zone role, 8% target share, 5% TD rate, 20.1 touches a game.",
      "13.0 TDs in 13 games, scored in 9 (16.0 in 17 last season).",
-     "Low total: BAL projected for 19 pts (O/U 40.5, 2.5-pt underdog).",
-     "Injury news: Cyrus Allen or Derrick Henry: Who Should I Start in Week 15? Fantasy Football"
+     "Low total: BAL projected for 19 pts (O/U 40.5, 2.5-pt underdog)."
     ]
    },
    {
@@ -14656,8 +14796,8 @@
     "prop": {
      "pr": "Rushing Yards",
      "ln": 15,
-     "p": 0.772,
-     "ask": 83,
+     "p": 0.767,
+     "ask": 82,
      "sc": 26.1
     },
     "tags": [
@@ -14667,7 +14807,7 @@
      "Favored"
     ],
     "low": false,
-    "score": 81.7,
+    "score": 81.4,
     "why": [
      "DET has allowed 12.0 RB TDs in 13 games (15th most); 13.0 all last season.",
      "33% red-zone role, 9% target share, 3% TD rate, 15.2 touches a game.",
@@ -15030,6 +15170,144 @@
     ]
    },
    {
+    "key": "patrick mahomes",
+    "pl": "Patrick Mahomes",
+    "tm": "KC",
+    "opp": "NE",
+    "pos": "QB",
+    "role": "QB",
+    "g": "NEKC",
+    "gl": "NE @ KC (Mon)",
+    "dy": "Mon",
+    "id": "4046",
+    "lam": 0.14,
+    "pm": 0.132,
+    "p": 0.476,
+    "q": 82.0,
+    "ask": 85,
+    "tk": "KXNFLPASSTDS-26DEC21NEKC-KCPMAHOMES15-1",
+    "ev": "KXNFLPASSTDS-26DEC21NEKC",
+    "tds": 1.0,
+    "n": 13,
+    "games_td": 1,
+    "ptd": 5.0,
+    "pn": 14,
+    "rz": 8,
+    "tdsh": 6,
+    "ts": null,
+    "tdr": 2.7,
+    "tpg": 2.8,
+    "pts": 24.0,
+    "sp": -10.5,
+    "tot": 37.5,
+    "d": {
+     "td": 2.0,
+     "n": 13,
+     "rank": 21,
+     "nteams": 32,
+     "ltd": 1.0,
+     "lrank": 29,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 0.74,
+    "debt": 0.6,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 150,
+     "p": 0.764,
+     "ask": 90,
+     "sc": 65.5
+    },
+    "tags": [
+     "Favored"
+    ],
+    "low": false,
+    "score": 40.2,
+    "why": [
+     "NE has allowed 2.0 QB TDs in 13 games (21st most); 1.0 all last season.",
+     "8% red-zone role, 2.7% TD rate, 2.8 touches a game.",
+     "1.0 TD in 13 games, scored in 1 (5.0 in 14 last season).",
+     "KC projected for 24 pts (O/U 37.5, favored by 10.5).",
+     "Kalshi 82\u00a2 vs model 13%."
+    ]
+   },
+   {
+    "key": "baker mayfield",
+    "pl": "Baker Mayfield",
+    "tm": "TB",
+    "opp": "NO",
+    "pos": "QB",
+    "role": "QB",
+    "g": "NOTB",
+    "gl": "NO @ TB",
+    "dy": "Sun",
+    "id": "4892",
+    "lam": 0.12,
+    "pm": 0.109,
+    "p": 0.47,
+    "q": 83.0,
+    "ask": 84,
+    "tk": "KXNFLPASSTDS-26DEC20NOTB-TBBMAYFIELD6-1",
+    "ev": "KXNFLPASSTDS-26DEC20NOTB",
+    "tds": 2.0,
+    "n": 10,
+    "games_td": 2,
+    "ptd": 1.0,
+    "pn": 17,
+    "rz": 6,
+    "tdsh": 5,
+    "ts": null,
+    "tdr": 6.2,
+    "tpg": 3.2,
+    "pts": 24.8,
+    "sp": -7.0,
+    "tot": 42.5,
+    "d": {
+     "td": 1.0,
+     "n": 13,
+     "rank": 28,
+     "nteams": 32,
+     "ltd": 1.0,
+     "lrank": 25,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 0.7,
+    "debt": -0.7,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 150,
+     "p": 0.814,
+     "ask": 89,
+     "sc": 49.9
+    },
+    "tags": [
+     "Favored"
+    ],
+    "low": false,
+    "score": 37.8,
+    "why": [
+     "NO has allowed 1.0 QB TD in 13 games (28th most); 1.0 all last season.",
+     "6% red-zone role, 6.2% TD rate, 3.2 touches a game.",
+     "2.0 TDs in 10 games, scored in 2 (1.0 in 17 last season).",
+     "TB projected for 25 pts (O/U 42.5, favored by 7).",
+     "Kalshi 83\u00a2 vs model 11%."
+    ]
+   },
+   {
     "key": "ashton jeanty",
     "pl": "Ashton Jeanty",
     "tm": "LV",
@@ -15100,6 +15378,76 @@
      "Low total: LV projected for 19 pts (O/U 45.5, 7-pt underdog).",
      "Due: 4.1 TD debt (his role says he should have scored more).",
      "Injury news: Ashton Jeanty or Evan Hull: Who Should I Start in Week 15? Fantasy Football"
+    ]
+   },
+   {
+    "key": "jayden daniels",
+    "pl": "Jayden Daniels",
+    "tm": "WAS",
+    "opp": "ATL",
+    "pos": "QB",
+    "role": "QB",
+    "g": "ATLWAS",
+    "gl": "ATL @ WAS",
+    "dy": "Sun",
+    "id": "11566",
+    "lam": 0.17,
+    "pm": 0.16,
+    "p": 0.467,
+    "q": 77.5,
+    "ask": 79,
+    "tk": "KXNFLPASSTDS-26DEC20ATLWAS-WASJDANIELS5-1",
+    "ev": "KXNFLPASSTDS-26DEC20ATLWAS",
+    "tds": 2.0,
+    "n": 11,
+    "games_td": 1,
+    "ptd": 2.0,
+    "pn": 7,
+    "rz": 12,
+    "tdsh": 6,
+    "ts": null,
+    "tdr": 3.2,
+    "tpg": 5.7,
+    "pts": 23.5,
+    "sp": -5.5,
+    "tot": 41.5,
+    "d": {
+     "td": 2.0,
+     "n": 13,
+     "rank": 16,
+     "nteams": 32,
+     "ltd": 3.0,
+     "lrank": 14,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 0.91,
+    "debt": 0.1,
+    "hist": true,
+    "inj": "News",
+    "news": "Fantasy Football Week 15 Start \u2018Em, Sit \u2018Em: Cam Ward vs Jayden Daniels",
+    "prop": {
+     "pr": "Rushing Yards",
+     "ln": 10,
+     "p": 0.831,
+     "ask": 86,
+     "sc": 53.6
+    },
+    "tags": [
+     "Favored"
+    ],
+    "low": false,
+    "score": 49.9,
+    "why": [
+     "ATL has allowed 2.0 QB TDs in 13 games (16th most); 3.0 all last season.",
+     "12% red-zone role, 3.2% TD rate, 5.7 touches a game.",
+     "2.0 TDs in 11 games, scored in 1 (2.0 in 7 last season).",
+     "WAS projected for 24 pts (O/U 41.5, favored by 5.5).",
+     "Injury news: Fantasy Football Week 15 Start \u2018Em, Sit \u2018Em: Cam Ward vs Jayden Daniels",
+     "Kalshi 78\u00a2 vs model 16%."
     ]
    },
    {
@@ -15232,7 +15580,7 @@
      "Favored"
     ],
     "low": false,
-    "score": 67.0,
+    "score": 66.7,
     "why": [
      "DET has allowed 12.0 RB TDs in 13 games (15th most); 13.0 all last season.",
      "20% red-zone role, 3% target share, 3.3% TD rate, 13.3 touches a game.",
@@ -15355,7 +15703,7 @@
     "debt": -1.7,
     "hist": true,
     "inj": "News",
-    "news": "Calvin Ridley or D'Andre Swift or Ja'Marr Chase or Zamir White: Who Should I Start in Week 15? Fantasy Football",
+    "news": "Ja'Marr Chase or Nate Boerkircher: Who Should I Start in Week 15? Fantasy Football",
     "prop": {
      "pr": "Receptions",
      "ln": 4,
@@ -15379,7 +15727,7 @@
      "15% red-zone role, 29% target share, 5.3% TD rate, 10.2 touches a game.",
      "7.0 TDs in 13 games, scored in 6 (8.0 in 16 last season).",
      "CIN projected for 29 pts (O/U 55.5, favored by 3).",
-     "Injury news: Calvin Ridley or D'Andre Swift or Ja'Marr Chase or Zamir White: Who Should I Start in Week 15? Fantasy Football"
+     "Injury news: Ja'Marr Chase or Nate Boerkircher: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -15507,7 +15855,7 @@
      "Favored"
     ],
     "low": false,
-    "score": 77.6,
+    "score": 77.3,
     "why": [
      "DET has allowed 11.0 TE TDs in 13 games (2nd most); 8.0 all last season.",
      "14% red-zone role, 18% target share, 5.8% TD rate, 5.8 touches a game.",
@@ -15568,9 +15916,9 @@
     "prop": {
      "pr": "Receptions",
      "ln": 3,
-     "p": 0.832,
-     "ask": 90,
-     "sc": 64.1
+     "p": 0.822,
+     "ask": 88,
+     "sc": 64.3
     },
     "tags": [
      "RZ share top-10",
@@ -15716,9 +16064,9 @@
     "prop": {
      "pr": "Receptions",
      "ln": 4,
-     "p": 0.831,
-     "ask": 91,
-     "sc": 28.1
+     "p": 0.819,
+     "ask": 89,
+     "sc": 28.2
     },
     "tags": [
      "RZ share top-10",
@@ -15808,6 +16156,74 @@
     ]
    },
    {
+    "key": "jj mccarthy",
+    "pl": "J.J. McCarthy",
+    "tm": "NYG",
+    "opp": "CLE",
+    "pos": "QB",
+    "role": "QB",
+    "g": "CLENYG",
+    "gl": "CLE @ NYG",
+    "dy": "Sun",
+    "id": "11565",
+    "lam": 0.09,
+    "pm": 0.083,
+    "p": 0.404,
+    "q": 72.5,
+    "ask": 74,
+    "tk": "KXNFLPASSTDS-26DEC20CLENYG-NYGJMCCARTHY9-1",
+    "ev": "KXNFLPASSTDS-26DEC20CLENYG",
+    "tds": 0,
+    "n": 9,
+    "games_td": 0,
+    "ptd": 4.0,
+    "pn": 10,
+    "rz": 2,
+    "tdsh": 4,
+    "ts": null,
+    "tdr": 0.0,
+    "tpg": 3.2,
+    "pts": 22.0,
+    "sp": -2.5,
+    "tot": 41.5,
+    "d": {
+     "td": 0,
+     "n": 13,
+     "rank": 30,
+     "nteams": 32,
+     "ltd": 1.0,
+     "lrank": 30,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 0.7,
+    "debt": 0.7,
+    "hist": true,
+    "inj": "News",
+    "news": "J.J. McCarthy and Shedeur Sanders out to silence critics, DK Metcalf hates losing and the Jacksonville Jaguars chase division title - NFL Gameday Guide",
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 150,
+     "p": 0.801,
+     "ask": 83,
+     "sc": 55.2
+    },
+    "tags": [],
+    "low": false,
+    "score": 26.3,
+    "why": [
+     "CLE has allowed 0 QB TDs in 13 games (30th most); 1.0 all last season.",
+     "2% red-zone role, 3.2 touches a game.",
+     "No TDs yet in 9 games (4.0 in 10 last season).",
+     "NYG projected for 22 pts (O/U 41.5, favored by 2.5).",
+     "Injury news: J.J. McCarthy and Shedeur Sanders out to silence critics, DK Metcalf hates losing and the Jacksonville Jaguars chase division title - NFL Gameday Guide",
+     "Kalshi 72\u00a2 vs model 8%."
+    ]
+   },
+   {
     "key": "justin jefferson",
     "pl": "Justin Jefferson",
     "tm": "MIN",
@@ -15871,7 +16287,7 @@
      "Favored"
     ],
     "low": false,
-    "score": 74.7,
+    "score": 74.3,
     "why": [
      "DET has allowed 12.0 WR TDs in 13 games (16th most); 22.0 all last season (2nd most).",
      "Active leak: gave up a WR TD in each of its last 2 games.",
@@ -15879,6 +16295,144 @@
      "5.0 TDs in 12 games, scored in 4 (2.0 in 17 last season).",
      "MIN projected for 24 pts (O/U 44.5, favored by 4.5).",
      "Injury news: Deebo Samuel Sr. or Justin Jefferson or Malik Nabers or Tyreek Hill: Who Should I Start in Week 15? Fantasy Football"
+    ]
+   },
+   {
+    "key": "spencer rattler",
+    "pl": "Spencer Rattler",
+    "tm": "NO",
+    "opp": "TB",
+    "pos": "QB",
+    "role": "QB",
+    "g": "NOTB",
+    "gl": "NO @ TB",
+    "dy": "Sun",
+    "id": "11562",
+    "lam": 0.08,
+    "pm": 0.08,
+    "p": 0.387,
+    "q": 69.5,
+    "ask": 70,
+    "tk": "KXNFLPASSTDS-26DEC20NOTB-NOSRATTLER2-1",
+    "ev": "KXNFLPASSTDS-26DEC20NOTB",
+    "tds": 2.0,
+    "n": 3,
+    "games_td": 1,
+    "ptd": 0,
+    "pn": 9,
+    "rz": 3,
+    "tdsh": 5,
+    "ts": null,
+    "tdr": 25.0,
+    "tpg": 2.7,
+    "pts": 17.8,
+    "sp": 7.0,
+    "tot": 42.5,
+    "d": {
+     "td": 0,
+     "n": 13,
+     "rank": 32,
+     "nteams": 32,
+     "ltd": 6.0,
+     "lrank": 4,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 0.83,
+    "debt": -1.5,
+    "hist": true,
+    "inj": "News",
+    "news": "Fernando Mendoza or Spencer Rattler: Who Should I Start in Week 15? Fantasy Football",
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 125,
+     "p": 0.852,
+     "ask": 90,
+     "sc": 55.7
+    },
+    "tags": [],
+    "low": true,
+    "score": 24.4,
+    "why": [
+     "TB has allowed 0 QB TDs in 13 games (32nd most); 6.0 all last season (4th most).",
+     "3% red-zone role, 25% TD rate, 2.7 touches a game.",
+     "2.0 TDs in 3 games, scored in 1 (0 in 9 last season).",
+     "Low total: NO projected for 18 pts (O/U 42.5, 7-pt underdog).",
+     "Injury news: Fernando Mendoza or Spencer Rattler: Who Should I Start in Week 15? Fantasy Football",
+     "Kalshi 70\u00a2 vs model 8%."
+    ]
+   },
+   {
+    "key": "shedeur sanders",
+    "pl": "Shedeur Sanders",
+    "tm": "CLE",
+    "opp": "NYG",
+    "pos": "QB",
+    "role": "QB",
+    "g": "CLENYG",
+    "gl": "CLE @ NYG",
+    "dy": "Sun",
+    "id": "12524",
+    "lam": 0.06,
+    "pm": 0.055,
+    "p": 0.383,
+    "q": 71.0,
+    "ask": 72,
+    "tk": "KXNFLPASSTDS-26DEC20CLENYG-CLESSANDERS2-1",
+    "ev": "KXNFLPASSTDS-26DEC20CLENYG",
+    "tds": 0,
+    "n": 6,
+    "games_td": 0,
+    "ptd": 1.0,
+    "pn": 8,
+    "rz": 6,
+    "tdsh": 2,
+    "ts": null,
+    "tdr": 0.0,
+    "tpg": 4.2,
+    "pts": 19.5,
+    "sp": 2.5,
+    "tot": 41.5,
+    "d": {
+     "td": 4.0,
+     "n": 13,
+     "rank": 7,
+     "nteams": 32,
+     "ltd": 5.0,
+     "lrank": 6,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 1.33,
+    "debt": 0.9,
+    "hist": true,
+    "inj": "News",
+    "news": "Fantasy Football: Should you start Shedeur Sanders in Week 15?",
+    "prop": {
+     "pr": "Rushing Yards",
+     "ln": 10,
+     "p": 0.77,
+     "ask": 88,
+     "sc": 36.5
+    },
+    "tags": [
+     "Soft TD defense"
+    ],
+    "low": true,
+    "score": 38.8,
+    "why": [
+     "NYG has allowed 4.0 QB TDs in 13 games (7th most); 5.0 all last season (6th most).",
+     "6% red-zone role, 4.2 touches a game.",
+     "No TDs yet in 6 games (1.0 in 8 last season).",
+     "Low total: CLE projected for 20 pts (O/U 41.5, 2.5-pt underdog).",
+     "Injury news: Fantasy Football: Should you start Shedeur Sanders in Week 15?",
+     "Kalshi 71\u00a2 vs model 6%."
     ]
    },
    {
@@ -16036,9 +16590,9 @@
     "gl": "IND @ TEN",
     "dy": "Sun",
     "id": "12522",
-    "lam": 0.46,
-    "pm": 0.367,
-    "p": 0.367,
+    "lam": 0.47,
+    "pm": 0.373,
+    "p": 0.373,
     "q": null,
     "ask": null,
     "tk": null,
@@ -16053,9 +16607,9 @@
     "ts": null,
     "tdr": 10.2,
     "tpg": 3.8,
-    "pts": 23.0,
+    "pts": 23.5,
     "sp": 1.5,
-    "tot": 47.5,
+    "tot": 48.5,
     "d": {
      "td": 3.0,
      "n": 13,
@@ -16077,20 +16631,20 @@
     "prop": {
      "pr": "Passing Yards",
      "ln": 175,
-     "p": 0.779,
-     "ask": 82,
+     "p": 0.787,
+     "ask": 83,
      "sc": 34.6
     },
     "tags": [
      "Shootout script"
     ],
     "low": false,
-    "score": 62.4,
+    "score": 63.9,
     "why": [
      "IND has allowed 3.0 QB TDs in 13 games (12th most); 3.0 all last season.",
      "14% red-zone role, 10.2% TD rate, 3.8 touches a game.",
      "5.0 TDs in 13 games, scored in 4 (2.0 in 17 last season).",
-     "TEN projected for 23 pts (O/U 47.5, 1.5-pt underdog).",
+     "TEN projected for 24 pts (O/U 48.5, 1.5-pt underdog).",
      "Injury news: Fantasy Football Week 15 Start \u2018Em, Sit \u2018Em: Cam Ward vs Jayden Daniels"
     ]
    },
@@ -16291,8 +16845,8 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 30,
-     "p": 0.84,
-     "ask": 89,
+     "p": 0.832,
+     "ask": 88,
      "sc": 42.1
     },
     "tags": [
@@ -16360,12 +16914,12 @@
     "debt": 4.3,
     "hist": true,
     "inj": "News",
-    "news": "Stephen Carlson or Woody Marks: Who Should I Start in Week 15? Fantasy Football",
+    "news": "Jabari Small or Woody Marks: Who Should I Start in Week 15? Fantasy Football",
     "prop": {
      "pr": "Rushing Yards",
      "ln": 20,
-     "p": 0.758,
-     "ask": 80,
+     "p": 0.763,
+     "ask": 81,
      "sc": 27.7
     },
     "tags": [
@@ -16381,7 +16935,75 @@
      "2.0 TDs in 12 games, scored in 2 (5.0 in 16 last season).",
      "HOU projected for 22 pts (O/U 40.5, favored by 4.5).",
      "Due: 4.3 TD debt (his role says he should have scored more).",
-     "Injury news: Stephen Carlson or Woody Marks: Who Should I Start in Week 15? Fantasy Football"
+     "Injury news: Jabari Small or Woody Marks: Who Should I Start in Week 15? Fantasy Football"
+    ]
+   },
+   {
+    "key": "malik willis",
+    "pl": "Malik Willis",
+    "tm": "MIA",
+    "opp": "GB",
+    "pos": "QB",
+    "role": "QB",
+    "g": "MIAGB",
+    "gl": "MIA @ GB",
+    "dy": "Sun",
+    "id": "8161",
+    "lam": 0.13,
+    "pm": 0.119,
+    "p": 0.344,
+    "q": 57.0,
+    "ask": 58,
+    "tk": "KXNFLPASSTDS-26DEC20MIAGB-MIAMWILLIS2-1",
+    "ev": "KXNFLPASSTDS-26DEC20MIAGB",
+    "tds": 3.0,
+    "n": 8,
+    "games_td": 3,
+    "ptd": 2.0,
+    "pn": 4,
+    "rz": 6,
+    "tdsh": 10,
+    "ts": null,
+    "tdr": 7.9,
+    "tpg": 4.8,
+    "pts": 15.0,
+    "sp": 13.5,
+    "tot": 43.5,
+    "d": {
+     "td": 1.0,
+     "n": 13,
+     "rank": 25,
+     "nteams": 32,
+     "ltd": 2.0,
+     "lrank": 21,
+     "leak": false,
+     "recent": [
+      0,
+      1.0
+     ]
+    },
+    "dfac": 0.7,
+    "debt": -1.9,
+    "hist": true,
+    "inj": "Questionable",
+    "news": null,
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 100,
+     "p": 0.861,
+     "ask": 89,
+     "sc": 57.2
+    },
+    "tags": [],
+    "low": true,
+    "score": 32.2,
+    "why": [
+     "GB has allowed 1.0 QB TD in 13 games (25th most); 2.0 all last season.",
+     "6% red-zone role, 7.9% TD rate, 4.8 touches a game.",
+     "3.0 TDs in 8 games, scored in 3 (2.0 in 4 last season).",
+     "Low total: MIA projected for 15 pts (O/U 43.5, 13.5-pt underdog).",
+     "Injury: listed questionable.",
+     "Kalshi 57\u00a2 vs model 12%."
     ]
    },
    {
@@ -16432,7 +17054,7 @@
     "debt": 0.0,
     "hist": true,
     "inj": "News",
-    "news": "Nick Singleton or Rachaad White: Who Should I Start in Week 15? Fantasy Football",
+    "news": "Jakobi Meyers or Rachaad White or Rhamondre Stevenson: Who Should I Start in Week 15? Fantasy Football",
     "tags": [
      "Soft TD defense",
      "Active leak",
@@ -16446,7 +17068,7 @@
      "13% red-zone role, 7% target share, 3% TD rate, 8.3 touches a game.",
      "3.0 TDs in 12 games, scored in 3 (4.0 in 17 last season).",
      "WAS projected for 24 pts (O/U 41.5, favored by 5.5).",
-     "Injury news: Nick Singleton or Rachaad White: Who Should I Start in Week 15? Fantasy Football"
+     "Injury news: Jakobi Meyers or Rachaad White or Rhamondre Stevenson: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -16519,77 +17141,6 @@
      "3.0 TDs in 12 games, scored in 3 (4.0 in 7 last season).",
      "NYJ projected for 24 pts (O/U 43.5, favored by 4.5).",
      "Injury news: Garrett Wilson Week 15 Outlook for Fantasy Football (2026)"
-    ]
-   },
-   {
-    "key": "bo nix",
-    "pl": "Bo Nix",
-    "tm": "DEN",
-    "opp": "LV",
-    "pos": "QB",
-    "role": "QB",
-    "g": "DENLV",
-    "gl": "DEN @ LV",
-    "dy": "Sun",
-    "id": "11563",
-    "lam": 0.39,
-    "pm": 0.324,
-    "p": 0.324,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 2.0,
-    "n": 13,
-    "games_td": 2,
-    "ptd": 5.0,
-    "pn": 17,
-    "rz": 11,
-    "tdsh": 8,
-    "ts": null,
-    "tdr": 3.9,
-    "tpg": 3.9,
-    "pts": 26.2,
-    "sp": -7.0,
-    "tot": 45.5,
-    "d": {
-     "td": 4.0,
-     "n": 13,
-     "rank": 6,
-     "nteams": 32,
-     "ltd": 6.0,
-     "lrank": 5,
-     "leak": false,
-     "recent": [
-      0,
-      1.0
-     ]
-    },
-    "dfac": 1.4,
-    "debt": -0.1,
-    "hist": true,
-    "inj": "News",
-    "news": "Bo Nix Week 15 Outlook for Fantasy Football (2026)",
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 150,
-     "p": 0.852,
-     "ask": 90,
-     "sc": 52.5
-    },
-    "tags": [
-     "Soft TD defense",
-     "Shootout script",
-     "Favored"
-    ],
-    "low": false,
-    "score": 66.1,
-    "why": [
-     "LV has allowed 4.0 QB TDs in 13 games (6th most); 6.0 all last season (5th most).",
-     "11% red-zone role, 3.9% TD rate, 3.9 touches a game.",
-     "2.0 TDs in 13 games, scored in 2 (5.0 in 17 last season).",
-     "DEN projected for 26 pts (O/U 45.5, favored by 7).",
-     "Injury news: Bo Nix Week 15 Outlook for Fantasy Football (2026)"
     ]
    },
    {
@@ -16918,9 +17469,9 @@
     "prop": {
      "pr": "Receptions",
      "ln": 2,
-     "p": 0.776,
-     "ask": 83,
-     "sc": 33.9
+     "p": 0.766,
+     "ask": 81,
+     "sc": 34.0
     },
     "tags": [
      "Elite red zone role",
@@ -16988,7 +17539,7 @@
     "prop": {
      "pr": "Receptions",
      "ln": 3,
-     "p": 0.815,
+     "p": 0.818,
      "ask": 89,
      "sc": 18.0
     },
@@ -17135,7 +17686,7 @@
      "Favored"
     ],
     "low": false,
-    "score": 63.1,
+    "score": 62.6,
     "why": [
      "NO has allowed 12.0 WR TDs in 13 games (19th most); 16.0 all last season.",
      "Active leak: gave up a WR TD in each of its last 2 games.",
@@ -17193,13 +17744,13 @@
     "debt": -2.7,
     "hist": true,
     "inj": "News",
-    "news": "DJ Moore or Mike Evans or Nico Collins: Who Should I Start in Week 15? Fantasy Football",
+    "news": "Kaytron Allen or Nico Collins: Who Should I Start in Week 15? Fantasy Football",
     "prop": {
      "pr": "Receptions",
      "ln": 3,
      "p": 0.799,
      "ask": 86,
-     "sc": 45.8
+     "sc": 45.7
     },
     "tags": [
      "High volume",
@@ -17212,7 +17763,7 @@
      "11% red-zone role, 19% target share, 7% TD rate, 7.8 touches a game.",
      "6.0 TDs in 11 games, scored in 5 (7.0 in 15 last season).",
      "HOU projected for 22 pts (O/U 40.5, favored by 4.5).",
-     "Injury news: DJ Moore or Mike Evans or Nico Collins: Who Should I Start in Week 15? Fantasy Football"
+     "Injury news: Kaytron Allen or Nico Collins: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -17263,12 +17814,12 @@
     "debt": -1.2,
     "hist": true,
     "inj": "News",
-    "news": "Kyle Pitts Sr. or Sam Roush: Who Should I Start in Week 15? Fantasy Football",
+    "news": "Kyle Pitts Sr. or Zavier Scott: Who Should I Start in Week 15? Fantasy Football",
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
-     "p": 0.845,
-     "ask": 88,
+     "p": 0.837,
+     "ask": 87,
      "sc": 50.4
     },
     "tags": [
@@ -17282,77 +17833,7 @@
      "9% red-zone role, 16% target share, 6.7% TD rate, 4.6 touches a game.",
      "4.0 TDs in 13 games, scored in 3 (5.0 in 17 last season).",
      "Low total: ATL projected for 18 pts (O/U 41.5, 5.5-pt underdog).",
-     "Injury news: Kyle Pitts Sr. or Sam Roush: Who Should I Start in Week 15? Fantasy Football"
-    ]
-   },
-   {
-    "key": "joe burrow",
-    "pl": "Joe Burrow",
-    "tm": "CIN",
-    "opp": "CAR",
-    "pos": "QB",
-    "role": "QB",
-    "g": "CINCAR",
-    "gl": "CIN @ CAR",
-    "dy": "Sun",
-    "id": "6770",
-    "lam": 0.35,
-    "pm": 0.292,
-    "p": 0.292,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 5.0,
-    "n": 13,
-    "games_td": 5,
-    "ptd": 0,
-    "pn": 8,
-    "rz": 13,
-    "tdsh": 8,
-    "ts": null,
-    "tdr": 12.2,
-    "tpg": 3.2,
-    "pts": 29.2,
-    "sp": -3.0,
-    "tot": 55.5,
-    "d": {
-     "td": 4.0,
-     "n": 13,
-     "rank": 3,
-     "nteams": 32,
-     "ltd": 3.0,
-     "lrank": 15,
-     "leak": false,
-     "recent": [
-      0,
-      2.0
-     ]
-    },
-    "dfac": 1.2,
-    "debt": -2.5,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 225,
-     "p": 0.814,
-     "ask": 86,
-     "sc": 34.2
-    },
-    "tags": [
-     "Soft TD defense",
-     "Shootout script",
-     "Favored"
-    ],
-    "low": false,
-    "score": 63.4,
-    "why": [
-     "CAR has allowed 4.0 QB TDs in 13 games (3rd most); 3.0 all last season.",
-     "13% red-zone role, 12.2% TD rate, 3.2 touches a game.",
-     "5.0 TDs in 13 games, scored in 5 (0 in 8 last season).",
-     "CIN projected for 29 pts (O/U 55.5, favored by 3)."
+     "Injury news: Kyle Pitts Sr. or Zavier Scott: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -17407,8 +17888,8 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 40,
-     "p": 0.828,
-     "ask": 86,
+     "p": 0.833,
+     "ask": 87,
      "sc": 62.6
     },
     "tags": [
@@ -17629,7 +18110,7 @@
      "Favored"
     ],
     "low": false,
-    "score": 57.3,
+    "score": 56.8,
     "why": [
      "NO has allowed 12.0 WR TDs in 13 games (19th most); 16.0 all last season.",
      "Active leak: gave up a WR TD in each of its last 2 games.",
@@ -17637,6 +18118,75 @@
      "5.0 TDs in 13 games, scored in 3.",
      "TB projected for 25 pts (O/U 42.5, favored by 7).",
      "Injury news: Ted Hurst III - Fantasy Football Waiver Wire Pickups for Week 15 (2026) - NFL News"
+    ]
+   },
+   {
+    "key": "elic ayomanor",
+    "pl": "Elic Ayomanor",
+    "tm": "TEN",
+    "opp": "IND",
+    "pos": "WR",
+    "role": "WR2",
+    "g": "INDTEN",
+    "gl": "IND @ TEN",
+    "dy": "Sun",
+    "id": "12499",
+    "lam": 0.32,
+    "pm": 0.276,
+    "p": 0.276,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 3.0,
+    "n": 13,
+    "games_td": 3,
+    "ptd": 4.0,
+    "pn": 16,
+    "rz": 11,
+    "tdsh": 13,
+    "ts": 12,
+    "tdr": 6.0,
+    "tpg": 3.8,
+    "pts": 23.5,
+    "sp": 1.5,
+    "tot": 48.5,
+    "d": {
+     "td": 12.0,
+     "n": 13,
+     "rank": 17,
+     "nteams": 32,
+     "ltd": 16.0,
+     "lrank": 17,
+     "leak": false,
+     "recent": [
+      2.0,
+      0
+     ]
+    },
+    "dfac": 1.02,
+    "debt": -0.0,
+    "hist": true,
+    "inj": "News",
+    "news": "Elic Ayomanor or Jadarian Price: Who Should I Start in Week 15? Fantasy Football",
+    "prop": {
+     "pr": "Receiving Yards",
+     "ln": 10,
+     "p": 0.801,
+     "ask": 82,
+     "sc": 59.6
+    },
+    "tags": [
+     "Shootout script"
+    ],
+    "low": false,
+    "score": 58.6,
+    "why": [
+     "IND has allowed 12.0 WR TDs in 13 games (17th most); 16.0 all last season.",
+     "11% red-zone role, 12% target share, 6% TD rate, 3.8 touches a game.",
+     "3.0 TDs in 13 games, scored in 3 (4.0 in 16 last season).",
+     "TEN projected for 24 pts (O/U 48.5, 1.5-pt underdog).",
+     "Injury news: Elic Ayomanor or Jadarian Price: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -17711,75 +18261,6 @@
     ]
    },
    {
-    "key": "elic ayomanor",
-    "pl": "Elic Ayomanor",
-    "tm": "TEN",
-    "opp": "IND",
-    "pos": "WR",
-    "role": "WR2",
-    "g": "INDTEN",
-    "gl": "IND @ TEN",
-    "dy": "Sun",
-    "id": "12499",
-    "lam": 0.32,
-    "pm": 0.271,
-    "p": 0.271,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 3.0,
-    "n": 13,
-    "games_td": 3,
-    "ptd": 4.0,
-    "pn": 16,
-    "rz": 11,
-    "tdsh": 13,
-    "ts": 12,
-    "tdr": 6.0,
-    "tpg": 3.8,
-    "pts": 23.0,
-    "sp": 1.5,
-    "tot": 47.5,
-    "d": {
-     "td": 12.0,
-     "n": 13,
-     "rank": 17,
-     "nteams": 32,
-     "ltd": 16.0,
-     "lrank": 17,
-     "leak": false,
-     "recent": [
-      2.0,
-      0
-     ]
-    },
-    "dfac": 1.02,
-    "debt": -0.0,
-    "hist": true,
-    "inj": "News",
-    "news": "Elic Ayomanor or Jadarian Price: Who Should I Start in Week 15? Fantasy Football",
-    "prop": {
-     "pr": "Receiving Yards",
-     "ln": 10,
-     "p": 0.801,
-     "ask": 82,
-     "sc": 59.6
-    },
-    "tags": [
-     "Shootout script"
-    ],
-    "low": false,
-    "score": 57.8,
-    "why": [
-     "IND has allowed 12.0 WR TDs in 13 games (17th most); 16.0 all last season.",
-     "11% red-zone role, 12% target share, 6% TD rate, 3.8 touches a game.",
-     "3.0 TDs in 13 games, scored in 3 (4.0 in 16 last season).",
-     "TEN projected for 23 pts (O/U 47.5, 1.5-pt underdog).",
-     "Injury news: Elic Ayomanor or Jadarian Price: Who Should I Start in Week 15? Fantasy Football"
-    ]
-   },
-   {
     "key": "kc concepcion",
     "pl": "KC Concepcion Jr.",
     "tm": "CLE",
@@ -17827,7 +18308,7 @@
     "debt": -0.5,
     "hist": true,
     "inj": "News",
-    "news": "Jalen Tolbert or KC Concepcion Jr.: Who Should I Start in Week 15? Fantasy Football",
+    "news": "KC Concepcion Jr. or Mitchell Evans: Who Should I Start in Week 15? Fantasy Football",
     "prop": {
      "pr": "Receiving Yards",
      "ln": 20,
@@ -17847,7 +18328,7 @@
      "9% red-zone role, 21% target share, 3.1% TD rate, 7.4 touches a game.",
      "3.0 TDs in 13 games, scored in 3.",
      "Low total: CLE projected for 20 pts (O/U 41.5, 2.5-pt underdog).",
-     "Injury news: Jalen Tolbert or KC Concepcion Jr.: Who Should I Start in Week 15? Fantasy Football"
+     "Injury news: KC Concepcion Jr. or Mitchell Evans: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -18139,9 +18620,9 @@
     "gl": "IND @ TEN",
     "dy": "Sun",
     "id": "13424",
-    "lam": 0.29,
-    "pm": 0.253,
-    "p": 0.253,
+    "lam": 0.3,
+    "pm": 0.257,
+    "p": 0.257,
     "q": null,
     "ask": null,
     "tk": null,
@@ -18156,9 +18637,9 @@
     "ts": 2,
     "tdr": 3.1,
     "tpg": 5.9,
-    "pts": 24.5,
+    "pts": 25.0,
     "sp": -1.5,
-    "tot": 47.5,
+    "tot": 48.5,
     "d": {
      "td": 13.0,
      "n": 13,
@@ -18182,19 +18663,89 @@
      "ln": 10,
      "p": 0.705,
      "ask": 73,
-     "sc": 20.9
+     "sc": 21.0
     },
     "tags": [
      "Shootout script"
     ],
     "low": false,
-    "score": 53.7,
+    "score": 54.3,
     "why": [
      "TEN has allowed 13.0 RB TDs in 13 games (11th most); 19.0 all last season (8th most).",
      "9% red-zone role, 2% target share, 3.1% TD rate, 5.9 touches a game.",
      "2.0 TDs in 11 games, scored in 2.",
-     "IND projected for 24 pts (O/U 47.5, favored by 1.5).",
+     "IND projected for 25 pts (O/U 48.5, favored by 1.5).",
      "Injury news: Hassan Haskins or Seth McGowan: Who Should I Start in Week 15? Fantasy Football"
+    ]
+   },
+   {
+    "key": "rashee rice",
+    "pl": "Rashee Rice",
+    "tm": "KC",
+    "opp": "NE",
+    "pos": "WR",
+    "role": "WR1",
+    "g": "NEKC",
+    "gl": "NE @ KC (Mon)",
+    "dy": "Mon",
+    "id": "10229",
+    "lam": 0.29,
+    "pm": 0.254,
+    "p": 0.254,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 2.0,
+    "n": 11,
+    "games_td": 2,
+    "ptd": 6.0,
+    "pn": 8,
+    "rz": 8,
+    "tdsh": 9,
+    "ts": 14,
+    "tdr": 3.3,
+    "tpg": 5.5,
+    "pts": 24.0,
+    "sp": -10.5,
+    "tot": 37.5,
+    "d": {
+     "td": 16.0,
+     "n": 13,
+     "rank": 6,
+     "nteams": 32,
+     "ltd": 18.0,
+     "lrank": 7,
+     "leak": false,
+     "recent": [
+      1.0,
+      0
+     ]
+    },
+    "dfac": 1.17,
+    "debt": 0.6,
+    "hist": true,
+    "inj": "News",
+    "news": "Rashee Rice Week 15 Outlook for Fantasy Football (2026)",
+    "prop": {
+     "pr": "Receiving Yards",
+     "ln": 10,
+     "p": 0.754,
+     "ask": 89,
+     "sc": 48.2
+    },
+    "tags": [
+     "Soft TD defense",
+     "Favored"
+    ],
+    "low": false,
+    "score": 63.7,
+    "why": [
+     "NE has allowed 16.0 WR TDs in 13 games (6th most); 18.0 all last season (7th most).",
+     "8% red-zone role, 14% target share, 3.3% TD rate, 5.5 touches a game.",
+     "2.0 TDs in 11 games, scored in 2 (6.0 in 8 last season).",
+     "KC projected for 24 pts (O/U 37.5, favored by 10.5).",
+     "Injury news: Rashee Rice Week 15 Outlook for Fantasy Football (2026)"
     ]
    },
    {
@@ -18249,8 +18800,8 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 15,
-     "p": 0.821,
-     "ask": 88,
+     "p": 0.826,
+     "ask": 89,
      "sc": 40.0
     },
     "tags": [
@@ -18268,6 +18819,76 @@
      "5.0 TDs in 9 games, scored in 4 (1.0 in 15 last season).",
      "DEN projected for 26 pts (O/U 45.5, favored by 7).",
      "Injury news: Pat Bryant Week 15 Outlook for Fantasy Football (2026)"
+    ]
+   },
+   {
+    "key": "carnell tate",
+    "pl": "Carnell Tate",
+    "tm": "TEN",
+    "opp": "IND",
+    "pos": "WR",
+    "role": "WR1",
+    "g": "INDTEN",
+    "gl": "IND @ TEN",
+    "dy": "Sun",
+    "id": "13279",
+    "lam": 0.29,
+    "pm": 0.25,
+    "p": 0.25,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 4.0,
+    "n": 11,
+    "games_td": 4,
+    "ptd": null,
+    "pn": null,
+    "rz": 5,
+    "tdsh": 15,
+    "ts": 21,
+    "tdr": 4.7,
+    "tpg": 7.7,
+    "pts": 23.5,
+    "sp": 1.5,
+    "tot": 48.5,
+    "d": {
+     "td": 12.0,
+     "n": 13,
+     "rank": 17,
+     "nteams": 32,
+     "ltd": 16.0,
+     "lrank": 17,
+     "leak": false,
+     "recent": [
+      2.0,
+      0
+     ]
+    },
+    "dfac": 1.02,
+    "debt": -1.8,
+    "hist": true,
+    "inj": "News",
+    "news": "Carnell Tate or Jerome Ford: Who Should I Start in Week 15? Fantasy Football",
+    "prop": {
+     "pr": "Receptions",
+     "ln": 3,
+     "p": 0.856,
+     "ask": 90,
+     "sc": 40.3
+    },
+    "tags": [
+     "High volume",
+     "Shootout script"
+    ],
+    "low": false,
+    "score": 52.5,
+    "why": [
+     "IND has allowed 12.0 WR TDs in 13 games (17th most); 16.0 all last season.",
+     "5% red-zone role, 21% target share, 4.7% TD rate, 7.7 touches a game.",
+     "4.0 TDs in 11 games, scored in 4.",
+     "TEN projected for 24 pts (O/U 48.5, 1.5-pt underdog).",
+     "Injury news: Carnell Tate or Jerome Ford: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -18338,76 +18959,6 @@
      "6.0 TDs in 13 games, scored in 6 (2.0 in 13 last season).",
      "CIN projected for 29 pts (O/U 55.5, favored by 3).",
      "Injury news: Jackson Hawes or Mike Gesicki: Who Should I Start in Week 15? Fantasy Football"
-    ]
-   },
-   {
-    "key": "carnell tate",
-    "pl": "Carnell Tate",
-    "tm": "TEN",
-    "opp": "IND",
-    "pos": "WR",
-    "role": "WR1",
-    "g": "INDTEN",
-    "gl": "IND @ TEN",
-    "dy": "Sun",
-    "id": "13279",
-    "lam": 0.28,
-    "pm": 0.245,
-    "p": 0.245,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 4.0,
-    "n": 11,
-    "games_td": 4,
-    "ptd": null,
-    "pn": null,
-    "rz": 5,
-    "tdsh": 15,
-    "ts": 21,
-    "tdr": 4.7,
-    "tpg": 7.7,
-    "pts": 23.0,
-    "sp": 1.5,
-    "tot": 47.5,
-    "d": {
-     "td": 12.0,
-     "n": 13,
-     "rank": 17,
-     "nteams": 32,
-     "ltd": 16.0,
-     "lrank": 17,
-     "leak": false,
-     "recent": [
-      2.0,
-      0
-     ]
-    },
-    "dfac": 1.02,
-    "debt": -1.8,
-    "hist": true,
-    "inj": "News",
-    "news": "Carnell Tate or Jerome Ford: Who Should I Start in Week 15? Fantasy Football",
-    "prop": {
-     "pr": "Receptions",
-     "ln": 3,
-     "p": 0.856,
-     "ask": 90,
-     "sc": 40.3
-    },
-    "tags": [
-     "High volume",
-     "Shootout script"
-    ],
-    "low": false,
-    "score": 51.7,
-    "why": [
-     "IND has allowed 12.0 WR TDs in 13 games (17th most); 16.0 all last season.",
-     "5% red-zone role, 21% target share, 4.7% TD rate, 7.7 touches a game.",
-     "4.0 TDs in 11 games, scored in 4.",
-     "TEN projected for 23 pts (O/U 47.5, 1.5-pt underdog).",
-     "Injury news: Carnell Tate or Jerome Ford: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -18746,6 +19297,75 @@
     ]
    },
    {
+    "key": "travis kelce",
+    "pl": "Travis Kelce",
+    "tm": "KC",
+    "opp": "NE",
+    "pos": "TE",
+    "role": "TE1",
+    "g": "NEKC",
+    "gl": "NE @ KC (Mon)",
+    "dy": "Mon",
+    "id": "1466",
+    "lam": 0.26,
+    "pm": 0.229,
+    "p": 0.229,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 6.0,
+    "n": 13,
+    "games_td": 5,
+    "ptd": 5.0,
+    "pn": 17,
+    "rz": 8,
+    "tdsh": 15,
+    "ts": 19,
+    "tdr": 7.3,
+    "tpg": 6.3,
+    "pts": 24.0,
+    "sp": -10.5,
+    "tot": 37.5,
+    "d": {
+     "td": 3.0,
+     "n": 13,
+     "rank": 30,
+     "nteams": 32,
+     "ltd": 7.0,
+     "lrank": 15,
+     "leak": false,
+     "recent": [
+      1.0,
+      0
+     ]
+    },
+    "dfac": 0.79,
+    "debt": -3.2,
+    "hist": true,
+    "inj": "News",
+    "news": "Travis Kelce Suffers Ankle Injury In First Quarter vs. Chargers",
+    "prop": {
+     "pr": "Receptions",
+     "ln": 2,
+     "p": 0.77,
+     "ask": 91,
+     "sc": 47.5
+    },
+    "tags": [
+     "Favored"
+    ],
+    "low": false,
+    "score": 52.3,
+    "why": [
+     "NE has allowed 3.0 TE TDs in 13 games (30th most); 7.0 all last season.",
+     "8% red-zone role, 19% target share, 7.3% TD rate, 6.3 touches a game.",
+     "6.0 TDs in 13 games, scored in 5 (5.0 in 17 last season).",
+     "KC projected for 24 pts (O/U 37.5, favored by 10.5).",
+     "Injury news: Travis Kelce Suffers Ankle Injury In First Quarter vs. Chargers"
+    ]
+   },
+   {
     "key": "chris olave",
     "pl": "Chris Olave",
     "tm": "NO",
@@ -18798,8 +19418,8 @@
      "pr": "Receiving Yards",
      "ln": 25,
      "p": 0.863,
-     "ask": 91,
-     "sc": 71.2
+     "ask": 90,
+     "sc": 71.4
     },
     "tags": [
      "High volume",
@@ -19064,7 +19684,7 @@
      "Favored"
     ],
     "low": false,
-    "score": 49.3,
+    "score": 49.0,
     "why": [
      "NO has allowed 19.0 RB TDs in 13 games (2nd most); 14.0 all last season.",
      "4% red-zone role, 0% target share, 10% TD rate, 1.8 touches a game.",
@@ -19192,7 +19812,7 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
-     "p": 0.796,
+     "p": 0.793,
      "ask": 85,
      "sc": 56.3
     },
@@ -19207,76 +19827,6 @@
      "4.0 TDs in 13 games, scored in 4 (3.0 in 17 last season).",
      "HOU projected for 22 pts (O/U 40.5, favored by 4.5).",
      "Injury news: Xavier Hutchinson - Fantasy Football Waiver Wire Pickups for Week 15 (2026) - NFL News"
-    ]
-   },
-   {
-    "key": "rashee rice",
-    "pl": "Rashee Rice",
-    "tm": "KC",
-    "opp": "NE",
-    "pos": "WR",
-    "role": "WR1",
-    "g": "NEKC",
-    "gl": "NE @ KC (Mon)",
-    "dy": "Mon",
-    "id": "10229",
-    "lam": 0.25,
-    "pm": 0.221,
-    "p": 0.221,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 2.0,
-    "n": 11,
-    "games_td": 2,
-    "ptd": 6.0,
-    "pn": 8,
-    "rz": 8,
-    "tdsh": 9,
-    "ts": 14,
-    "tdr": 3.3,
-    "tpg": 5.5,
-    "pts": 24.0,
-    "sp": -10.5,
-    "tot": 37.5,
-    "d": {
-     "td": 16.0,
-     "n": 13,
-     "rank": 6,
-     "nteams": 32,
-     "ltd": 18.0,
-     "lrank": 7,
-     "leak": false,
-     "recent": [
-      1.0,
-      0
-     ]
-    },
-    "dfac": 1.17,
-    "debt": 0.6,
-    "hist": true,
-    "inj": "News",
-    "news": "Rashee Rice Week 15 Outlook for Fantasy Football (2026)",
-    "prop": {
-     "pr": "Receiving Yards",
-     "ln": 10,
-     "p": 0.754,
-     "ask": 89,
-     "sc": 43.4
-    },
-    "tags": [
-     "Soft TD defense",
-     "Favored"
-    ],
-    "low": false,
-    "score": 61.5,
-    "why": [
-     "NE has allowed 16.0 WR TDs in 13 games (6th most); 18.0 all last season (7th most).",
-     "8% red-zone role, 14% target share, 3.3% TD rate, 5.5 touches a game.",
-     "2.0 TDs in 11 games, scored in 2 (6.0 in 8 last season).",
-     "KC projected for 24 pts (O/U 37.5, favored by 10.5).",
-     "Injury news: Rashee Rice Week 15 Outlook for Fantasy Football (2026)"
     ]
    },
    {
@@ -19327,7 +19877,7 @@
     "debt": -0.6,
     "hist": true,
     "inj": "News",
-    "news": "Caleb Douglas or Samaje Perine: Who Should I Start in Week 15? Fantasy Football",
+    "news": "Caleb Douglas or Omar Cooper Jr.: Who Should I Start in Week 15? Fantasy Football",
     "prop": {
      "pr": "Receptions",
      "ln": 2,
@@ -19346,7 +19896,7 @@
      "10% red-zone role, 17% target share, 4.7% TD rate, 6.4 touches a game.",
      "3.0 TDs in 10 games, scored in 2.",
      "Low total: MIA projected for 15 pts (O/U 43.5, 13.5-pt underdog).",
-     "Injury news: Caleb Douglas or Samaje Perine: Who Should I Start in Week 15? Fantasy Football"
+     "Injury news: Caleb Douglas or Omar Cooper Jr.: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -19550,6 +20100,69 @@
     ]
    },
    {
+    "key": "xavier worthy",
+    "pl": "Xavier Worthy",
+    "tm": "KC",
+    "opp": "NE",
+    "pos": "WR",
+    "role": "WR3",
+    "g": "NEKC",
+    "gl": "NE @ KC (Mon)",
+    "dy": "Mon",
+    "id": "11624",
+    "lam": 0.24,
+    "pm": 0.211,
+    "p": 0.211,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 2.0,
+    "n": 13,
+    "games_td": 2,
+    "ptd": 1.0,
+    "pn": 14,
+    "rz": 8,
+    "tdsh": 4,
+    "ts": 15,
+    "tdr": 3.2,
+    "tpg": 4.8,
+    "pts": 24.0,
+    "sp": -10.5,
+    "tot": 37.5,
+    "d": {
+     "td": 16.0,
+     "n": 13,
+     "rank": 6,
+     "nteams": 32,
+     "ltd": 18.0,
+     "lrank": 7,
+     "leak": false,
+     "recent": [
+      1.0,
+      0
+     ]
+    },
+    "dfac": 1.17,
+    "debt": 0.6,
+    "hist": true,
+    "inj": "News",
+    "news": "DeAndre Hopkins or Jameson Williams or Tank Dell or Xavier Worthy: Who Should I Start in Week 15? Fantasy Football",
+    "tags": [
+     "Soft TD defense",
+     "Favored"
+    ],
+    "low": false,
+    "score": 60.6,
+    "why": [
+     "NE has allowed 16.0 WR TDs in 13 games (6th most); 18.0 all last season (7th most).",
+     "8% red-zone role, 15% target share, 3.2% TD rate, 4.8 touches a game.",
+     "2.0 TDs in 13 games, scored in 2 (1.0 in 14 last season).",
+     "KC projected for 24 pts (O/U 37.5, favored by 10.5).",
+     "Injury news: DeAndre Hopkins or Jameson Williams or Tank Dell or Xavier Worthy: Who Should I Start in Week 15? Fantasy Football"
+    ]
+   },
+   {
     "key": "jakobi meyers",
     "pl": "Jakobi Meyers",
     "tm": "JAX",
@@ -19683,75 +20296,6 @@
      "3.0 TDs in 13 games, scored in 3 (1.0 in 16 last season).",
      "PIT projected for 22 pts (O/U 40.5, favored by 2.5).",
      "Injury news: Darnell Washington or Keleki Latu: Who Should I Start in Week 15? Fantasy Football"
-    ]
-   },
-   {
-    "key": "travis kelce",
-    "pl": "Travis Kelce",
-    "tm": "KC",
-    "opp": "NE",
-    "pos": "TE",
-    "role": "TE1",
-    "g": "NEKC",
-    "gl": "NE @ KC (Mon)",
-    "dy": "Mon",
-    "id": "1466",
-    "lam": 0.22,
-    "pm": 0.199,
-    "p": 0.199,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 6.0,
-    "n": 13,
-    "games_td": 5,
-    "ptd": 5.0,
-    "pn": 17,
-    "rz": 8,
-    "tdsh": 15,
-    "ts": 19,
-    "tdr": 7.3,
-    "tpg": 6.3,
-    "pts": 24.0,
-    "sp": -10.5,
-    "tot": 37.5,
-    "d": {
-     "td": 3.0,
-     "n": 13,
-     "rank": 30,
-     "nteams": 32,
-     "ltd": 7.0,
-     "lrank": 15,
-     "leak": false,
-     "recent": [
-      1.0,
-      0
-     ]
-    },
-    "dfac": 0.79,
-    "debt": -3.2,
-    "hist": true,
-    "inj": "News",
-    "news": "Travis Kelce Suffers Ankle Injury In First Quarter vs. Chargers",
-    "prop": {
-     "pr": "Receptions",
-     "ln": 2,
-     "p": 0.77,
-     "ask": 91,
-     "sc": 42.8
-    },
-    "tags": [
-     "Favored"
-    ],
-    "low": false,
-    "score": 50.3,
-    "why": [
-     "NE has allowed 3.0 TE TDs in 13 games (30th most); 7.0 all last season.",
-     "8% red-zone role, 19% target share, 7.3% TD rate, 6.3 touches a game.",
-     "6.0 TDs in 13 games, scored in 5 (5.0 in 17 last season).",
-     "KC projected for 24 pts (O/U 37.5, favored by 10.5).",
-     "Injury news: Travis Kelce Suffers Ankle Injury In First Quarter vs. Chargers"
     ]
    },
    {
@@ -20213,69 +20757,6 @@
     ]
    },
    {
-    "key": "xavier worthy",
-    "pl": "Xavier Worthy",
-    "tm": "KC",
-    "opp": "NE",
-    "pos": "WR",
-    "role": "WR3",
-    "g": "NEKC",
-    "gl": "NE @ KC (Mon)",
-    "dy": "Mon",
-    "id": "11624",
-    "lam": 0.2,
-    "pm": 0.183,
-    "p": 0.183,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 2.0,
-    "n": 13,
-    "games_td": 2,
-    "ptd": 1.0,
-    "pn": 14,
-    "rz": 8,
-    "tdsh": 4,
-    "ts": 15,
-    "tdr": 3.2,
-    "tpg": 4.8,
-    "pts": 24.0,
-    "sp": -10.5,
-    "tot": 37.5,
-    "d": {
-     "td": 16.0,
-     "n": 13,
-     "rank": 6,
-     "nteams": 32,
-     "ltd": 18.0,
-     "lrank": 7,
-     "leak": false,
-     "recent": [
-      1.0,
-      0
-     ]
-    },
-    "dfac": 1.17,
-    "debt": 0.6,
-    "hist": true,
-    "inj": "News",
-    "news": "DeAndre Hopkins or Jameson Williams or Tank Dell or Xavier Worthy: Who Should I Start in Week 15? Fantasy Football",
-    "tags": [
-     "Soft TD defense",
-     "Favored"
-    ],
-    "low": false,
-    "score": 58.7,
-    "why": [
-     "NE has allowed 16.0 WR TDs in 13 games (6th most); 18.0 all last season (7th most).",
-     "8% red-zone role, 15% target share, 3.2% TD rate, 4.8 touches a game.",
-     "2.0 TDs in 13 games, scored in 2 (1.0 in 14 last season).",
-     "KC projected for 24 pts (O/U 37.5, favored by 10.5).",
-     "Injury news: DeAndre Hopkins or Jameson Williams or Tank Dell or Xavier Worthy: Who Should I Start in Week 15? Fantasy Football"
-    ]
-   },
-   {
     "key": "mark andrews",
     "pl": "Mark Andrews",
     "tm": "BAL",
@@ -20532,7 +21013,7 @@
      "Due"
     ],
     "low": false,
-    "score": 60.7,
+    "score": 60.5,
     "why": [
      "NO has allowed 8.0 TE TDs in 13 games (9th most); 6.0 all last season.",
      "6% red-zone role, 17% target share, 1.6% TD rate, 4.8 touches a game.",
@@ -20778,7 +21259,7 @@
     "debt": -0.1,
     "hist": true,
     "inj": "News",
-    "news": "Sam LaPorta or Savion Williams: Who Should I Start in Week 15? Fantasy Football",
+    "news": "Malachi Fields or Sam LaPorta: Who Should I Start in Week 15? Fantasy Football",
     "prop": {
      "pr": "Receiving Yards",
      "ln": 15,
@@ -20796,7 +21277,7 @@
      "10% red-zone role, 18% target share, 5.3% TD rate, 5.8 touches a game.",
      "4.0 TDs in 13 games, scored in 4 (3.0 in 9 last season).",
      "Low total: DET projected for 20 pts (O/U 44.5, 4.5-pt underdog).",
-     "Injury news: Sam LaPorta or Savion Williams: Who Should I Start in Week 15? Fantasy Football"
+     "Injury news: Malachi Fields or Sam LaPorta: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -20980,7 +21461,7 @@
     "debt": 0.1,
     "hist": true,
     "inj": "News",
-    "news": "Jam Miller or Jordan Addison: Who Should I Start in Week 15? Fantasy Football",
+    "news": "Jeshaun Jones or Jordan Addison: Who Should I Start in Week 15? Fantasy Football",
     "prop": {
      "pr": "Receiving Yards",
      "ln": 15,
@@ -20993,83 +21474,14 @@
      "Favored"
     ],
     "low": false,
-    "score": 49.4,
+    "score": 49.0,
     "why": [
      "DET has allowed 12.0 WR TDs in 13 games (16th most); 22.0 all last season (2nd most).",
      "Active leak: gave up a WR TD in each of its last 2 games.",
      "2% red-zone role, 12% target share, 2% TD rate, 5.4 touches a game.",
      "1.0 TD in 9 games, scored in 1 (4.0 in 14 last season).",
      "MIN projected for 24 pts (O/U 44.5, favored by 4.5).",
-     "Injury news: Jam Miller or Jordan Addison: Who Should I Start in Week 15? Fantasy Football"
-    ]
-   },
-   {
-    "key": "jayden daniels",
-    "pl": "Jayden Daniels",
-    "tm": "WAS",
-    "opp": "ATL",
-    "pos": "QB",
-    "role": "QB",
-    "g": "ATLWAS",
-    "gl": "ATL @ WAS",
-    "dy": "Sun",
-    "id": "11566",
-    "lam": 0.17,
-    "pm": 0.16,
-    "p": 0.16,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 2.0,
-    "n": 11,
-    "games_td": 1,
-    "ptd": 2.0,
-    "pn": 7,
-    "rz": 12,
-    "tdsh": 6,
-    "ts": null,
-    "tdr": 3.2,
-    "tpg": 5.7,
-    "pts": 23.5,
-    "sp": -5.5,
-    "tot": 41.5,
-    "d": {
-     "td": 2.0,
-     "n": 13,
-     "rank": 16,
-     "nteams": 32,
-     "ltd": 3.0,
-     "lrank": 14,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.91,
-    "debt": 0.1,
-    "hist": true,
-    "inj": "News",
-    "news": "Fantasy Football Week 15 Start \u2018Em, Sit \u2018Em: Cam Ward vs Jayden Daniels",
-    "prop": {
-     "pr": "Rushing Yards",
-     "ln": 10,
-     "p": 0.831,
-     "ask": 86,
-     "sc": 53.6
-    },
-    "tags": [
-     "Favored"
-    ],
-    "low": false,
-    "score": 49.9,
-    "why": [
-     "ATL has allowed 2.0 QB TDs in 13 games (16th most); 3.0 all last season.",
-     "12% red-zone role, 3.2% TD rate, 5.7 touches a game.",
-     "2.0 TDs in 11 games, scored in 1 (2.0 in 7 last season).",
-     "WAS projected for 24 pts (O/U 41.5, favored by 5.5).",
-     "Injury news: Fantasy Football Week 15 Start \u2018Em, Sit \u2018Em: Cam Ward vs Jayden Daniels"
+     "Injury news: Jeshaun Jones or Jordan Addison: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -21327,6 +21739,76 @@
     ]
    },
    {
+    "key": "laquon treadwell",
+    "pl": "Laquon Treadwell",
+    "tm": "IND",
+    "opp": "TEN",
+    "pos": "WR",
+    "role": "WR1",
+    "g": "INDTEN",
+    "gl": "IND @ TEN",
+    "dy": "Sun",
+    "id": "3155",
+    "lam": 0.16,
+    "pm": 0.147,
+    "p": 0.147,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 1.0,
+    "n": 13,
+    "games_td": 1,
+    "ptd": 0,
+    "pn": 10,
+    "rz": 5,
+    "tdsh": 3,
+    "ts": 11,
+    "tdr": 2.3,
+    "tpg": 3.3,
+    "pts": 25.0,
+    "sp": -1.5,
+    "tot": 48.5,
+    "d": {
+     "td": 15.0,
+     "n": 13,
+     "rank": 8,
+     "nteams": 32,
+     "ltd": 19.0,
+     "lrank": 5,
+     "leak": false,
+     "recent": [
+      0,
+      3.0
+     ]
+    },
+    "dfac": 1.15,
+    "debt": 0.6,
+    "hist": true,
+    "inj": "News",
+    "news": "Jawhar Jordan or Laquon Treadwell: Who Should I Start in Week 15? Fantasy Football",
+    "prop": {
+     "pr": "Receiving Yards",
+     "ln": 10,
+     "p": 0.785,
+     "ask": 81,
+     "sc": 57.3
+    },
+    "tags": [
+     "Soft TD defense",
+     "Shootout script"
+    ],
+    "low": false,
+    "score": 53.6,
+    "why": [
+     "TEN has allowed 15.0 WR TDs in 13 games (8th most); 19.0 all last season (5th most).",
+     "5% red-zone role, 11% target share, 2.3% TD rate, 3.3 touches a game.",
+     "1.0 TD in 13 games, scored in 1 (0 in 10 last season).",
+     "IND projected for 25 pts (O/U 48.5, favored by 1.5).",
+     "Injury news: Jawhar Jordan or Laquon Treadwell: Who Should I Start in Week 15? Fantasy Football"
+    ]
+   },
+   {
     "key": "omar cooper",
     "pl": "Omar Cooper Jr.",
     "tm": "NYJ",
@@ -21530,73 +22012,73 @@
     ]
    },
    {
-    "key": "laquon treadwell",
-    "pl": "Laquon Treadwell",
-    "tm": "IND",
-    "opp": "TEN",
+    "key": "josh downs",
+    "pl": "Josh Downs",
+    "tm": "KC",
+    "opp": "NE",
     "pos": "WR",
-    "role": "WR1",
-    "g": "INDTEN",
-    "gl": "IND @ TEN",
-    "dy": "Sun",
-    "id": "3155",
+    "role": "WR2",
+    "g": "NEKC",
+    "gl": "NE @ KC (Mon)",
+    "dy": "Mon",
+    "id": "9500",
     "lam": 0.16,
-    "pm": 0.144,
-    "p": 0.144,
+    "pm": 0.145,
+    "p": 0.145,
     "q": null,
     "ask": null,
     "tk": null,
     "ev": null,
     "tds": 1.0,
-    "n": 13,
+    "n": 5,
     "games_td": 1,
-    "ptd": 0,
-    "pn": 10,
-    "rz": 5,
-    "tdsh": 3,
-    "ts": 11,
-    "tdr": 2.3,
-    "tpg": 3.3,
-    "pts": 24.5,
-    "sp": -1.5,
-    "tot": 47.5,
+    "ptd": 4.0,
+    "pn": 16,
+    "rz": 4,
+    "tdsh": 5,
+    "ts": 7,
+    "tdr": 3.4,
+    "tpg": 5.8,
+    "pts": 24.0,
+    "sp": -10.5,
+    "tot": 37.5,
     "d": {
-     "td": 15.0,
+     "td": 16.0,
      "n": 13,
-     "rank": 8,
+     "rank": 6,
      "nteams": 32,
-     "ltd": 19.0,
-     "lrank": 5,
+     "ltd": 18.0,
+     "lrank": 7,
      "leak": false,
      "recent": [
-      0,
-      3.0
+      1.0,
+      0
      ]
     },
-    "dfac": 1.15,
-    "debt": 0.6,
+    "dfac": 1.17,
+    "debt": 0.4,
     "hist": true,
     "inj": "News",
-    "news": "Jawhar Jordan or Laquon Treadwell: Who Should I Start in Week 15? Fantasy Football",
+    "news": "Jauan Jennings or Jordan Addison or Josh Downs or Tyrone Tracy Jr.: Who Should I Start in Week 15? Fantasy Football",
     "prop": {
      "pr": "Receiving Yards",
-     "ln": 10,
-     "p": 0.785,
-     "ask": 81,
-     "sc": 57.0
+     "ln": 15,
+     "p": 0.748,
+     "ask": 89,
+     "sc": 50.9
     },
     "tags": [
      "Soft TD defense",
-     "Shootout script"
+     "Favored"
     ],
     "low": false,
-    "score": 52.8,
+    "score": 51.9,
     "why": [
-     "TEN has allowed 15.0 WR TDs in 13 games (8th most); 19.0 all last season (5th most).",
-     "5% red-zone role, 11% target share, 2.3% TD rate, 3.3 touches a game.",
-     "1.0 TD in 13 games, scored in 1 (0 in 10 last season).",
-     "IND projected for 24 pts (O/U 47.5, favored by 1.5).",
-     "Injury news: Jawhar Jordan or Laquon Treadwell: Who Should I Start in Week 15? Fantasy Football"
+     "NE has allowed 16.0 WR TDs in 13 games (6th most); 18.0 all last season (7th most).",
+     "4% red-zone role, 7% target share, 3.4% TD rate, 5.8 touches a game.",
+     "1.0 TD in 5 games, scored in 1 (4.0 in 16 last season).",
+     "KC projected for 24 pts (O/U 37.5, favored by 10.5).",
+     "Injury news: Jauan Jennings or Jordan Addison or Josh Downs or Tyrone Tracy Jr.: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -21909,7 +22391,7 @@
      "Favored"
     ],
     "low": false,
-    "score": 45.1,
+    "score": 44.6,
     "why": [
      "NO has allowed 12.0 WR TDs in 13 games (19th most); 16.0 all last season.",
      "Active leak: gave up a WR TD in each of its last 2 games.",
@@ -21966,7 +22448,7 @@
     "debt": -0.7,
     "hist": true,
     "inj": "News",
-    "news": "Mitchell Evans or Rome Odunze: Who Should I Start in Week 15? Fantasy Football",
+    "news": "KC Concepcion Jr. or Mitchell Evans: Who Should I Start in Week 15? Fantasy Football",
     "tags": [
      "Shootout script"
     ],
@@ -21977,7 +22459,70 @@
      "4% red-zone role, 6% target share, 7.1% TD rate, 2.2 touches a game.",
      "2.0 TDs in 13 games, scored in 2 (2.0 in 17 last season).",
      "CAR projected for 26 pts (O/U 55.5, 3-pt underdog).",
-     "Injury news: Mitchell Evans or Rome Odunze: Who Should I Start in Week 15? Fantasy Football"
+     "Injury news: KC Concepcion Jr. or Mitchell Evans: Who Should I Start in Week 15? Fantasy Football"
+    ]
+   },
+   {
+    "key": "cyrus allen",
+    "pl": "Cyrus Allen",
+    "tm": "KC",
+    "opp": "NE",
+    "pos": "WR",
+    "role": "WR2",
+    "g": "NEKC",
+    "gl": "NE @ KC (Mon)",
+    "dy": "Mon",
+    "id": "13413",
+    "lam": 0.15,
+    "pm": 0.139,
+    "p": 0.139,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 2.0,
+    "n": 13,
+    "games_td": 2,
+    "ptd": null,
+    "pn": null,
+    "rz": 3,
+    "tdsh": 6,
+    "ts": 6,
+    "tdr": 7.7,
+    "tpg": 2.0,
+    "pts": 24.0,
+    "sp": -10.5,
+    "tot": 37.5,
+    "d": {
+     "td": 16.0,
+     "n": 13,
+     "rank": 6,
+     "nteams": 32,
+     "ltd": 18.0,
+     "lrank": 7,
+     "leak": false,
+     "recent": [
+      1.0,
+      0
+     ]
+    },
+    "dfac": 1.17,
+    "debt": -0.9,
+    "hist": true,
+    "inj": "News",
+    "news": "Cyrus Allen or Denzel Boston: Who Should I Start in Week 15? Fantasy Football",
+    "tags": [
+     "Soft TD defense",
+     "Favored"
+    ],
+    "low": false,
+    "score": 45.4,
+    "why": [
+     "NE has allowed 16.0 WR TDs in 13 games (6th most); 18.0 all last season (7th most).",
+     "3% red-zone role, 6% target share, 7.7% TD rate, 2 touches a game.",
+     "2.0 TDs in 13 games, scored in 2.",
+     "KC projected for 24 pts (O/U 37.5, favored by 10.5).",
+     "Injury news: Cyrus Allen or Denzel Boston: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -22040,6 +22585,78 @@
      "4.0 TDs in 9 games, scored in 3 (8.0 in 17 last season).",
      "DAL projected for 24 pts (O/U 51.5, 3.5-pt underdog).",
      "Injury: listed questionable."
+    ]
+   },
+   {
+    "key": "gunnar helm",
+    "pl": "Gunnar Helm",
+    "tm": "TEN",
+    "opp": "IND",
+    "pos": "TE",
+    "role": "TE1",
+    "g": "INDTEN",
+    "gl": "IND @ TEN",
+    "dy": "Sun",
+    "id": "12502",
+    "lam": 0.14,
+    "pm": 0.134,
+    "p": 0.134,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 0,
+    "n": 13,
+    "games_td": 0,
+    "ptd": 2.0,
+    "pn": 16,
+    "rz": 5,
+    "tdsh": 3,
+    "ts": 12,
+    "tdr": 0.0,
+    "tpg": 3.7,
+    "pts": 23.5,
+    "sp": 1.5,
+    "tot": 48.5,
+    "d": {
+     "td": 8.0,
+     "n": 13,
+     "rank": 8,
+     "nteams": 32,
+     "ltd": 6.0,
+     "lrank": 22,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 1.09,
+    "debt": 1.6,
+    "hist": true,
+    "inj": "News",
+    "news": "Gunnar Helm or Sam Roush: Who Should I Start in Week 15? Fantasy Football",
+    "prop": {
+     "pr": "Receiving Yards",
+     "ln": 10,
+     "p": 0.747,
+     "ask": 79,
+     "sc": 26.4
+    },
+    "tags": [
+     "Soft TD defense",
+     "Shootout script",
+     "Due"
+    ],
+    "low": false,
+    "score": 53.6,
+    "why": [
+     "IND has allowed 8.0 TE TDs in 13 games (8th most); 6.0 all last season.",
+     "5% red-zone role, 12% target share, 3.7 touches a game.",
+     "No TDs yet in 13 games (2.0 in 16 last season).",
+     "TEN projected for 24 pts (O/U 48.5, 1.5-pt underdog).",
+     "Due: 1.6 TD debt (his role says he should have scored more).",
+     "Injury news: Gunnar Helm or Sam Roush: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -22177,74 +22794,6 @@
     ]
    },
    {
-    "key": "patrick mahomes",
-    "pl": "Patrick Mahomes",
-    "tm": "KC",
-    "opp": "NE",
-    "pos": "QB",
-    "role": "QB",
-    "g": "NEKC",
-    "gl": "NE @ KC (Mon)",
-    "dy": "Mon",
-    "id": "4046",
-    "lam": 0.14,
-    "pm": 0.132,
-    "p": 0.132,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 1.0,
-    "n": 13,
-    "games_td": 1,
-    "ptd": 5.0,
-    "pn": 14,
-    "rz": 8,
-    "tdsh": 6,
-    "ts": null,
-    "tdr": 2.7,
-    "tpg": 2.8,
-    "pts": 24.0,
-    "sp": -10.5,
-    "tot": 37.5,
-    "d": {
-     "td": 2.0,
-     "n": 13,
-     "rank": 21,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 29,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.74,
-    "debt": 0.6,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 150,
-     "p": 0.764,
-     "ask": 90,
-     "sc": 59.0
-    },
-    "tags": [
-     "Favored"
-    ],
-    "low": false,
-    "score": 40.2,
-    "why": [
-     "NE has allowed 2.0 QB TDs in 13 games (21st most); 1.0 all last season.",
-     "8% red-zone role, 2.7% TD rate, 2.8 touches a game.",
-     "1.0 TD in 13 games, scored in 1 (5.0 in 14 last season).",
-     "KC projected for 24 pts (O/U 37.5, favored by 10.5)."
-    ]
-   },
-   {
     "key": "chris godwin",
     "pl": "Chris Godwin Jr.",
     "tm": "TB",
@@ -22306,7 +22855,7 @@
      "Due"
     ],
     "low": false,
-    "score": 50.0,
+    "score": 49.5,
     "why": [
      "NO has allowed 12.0 WR TDs in 13 games (19th most); 16.0 all last season.",
      "Active leak: gave up a WR TD in each of its last 2 games.",
@@ -22315,78 +22864,6 @@
      "TB projected for 25 pts (O/U 42.5, favored by 7).",
      "Due: 2 TD debt (his role says he should have scored more).",
      "Injury news: Cade Otton\u2019s Fantasy Football Run Faces a Test With Godwin Returning"
-    ]
-   },
-   {
-    "key": "gunnar helm",
-    "pl": "Gunnar Helm",
-    "tm": "TEN",
-    "opp": "IND",
-    "pos": "TE",
-    "role": "TE1",
-    "g": "INDTEN",
-    "gl": "IND @ TEN",
-    "dy": "Sun",
-    "id": "12502",
-    "lam": 0.14,
-    "pm": 0.131,
-    "p": 0.131,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 0,
-    "n": 13,
-    "games_td": 0,
-    "ptd": 2.0,
-    "pn": 16,
-    "rz": 5,
-    "tdsh": 3,
-    "ts": 12,
-    "tdr": 0.0,
-    "tpg": 3.7,
-    "pts": 23.0,
-    "sp": 1.5,
-    "tot": 47.5,
-    "d": {
-     "td": 8.0,
-     "n": 13,
-     "rank": 8,
-     "nteams": 32,
-     "ltd": 6.0,
-     "lrank": 22,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 1.09,
-    "debt": 1.6,
-    "hist": true,
-    "inj": "News",
-    "news": "Gunnar Helm or Sam Roush: Who Should I Start in Week 15? Fantasy Football",
-    "prop": {
-     "pr": "Receiving Yards",
-     "ln": 10,
-     "p": 0.755,
-     "ask": 80,
-     "sc": 26.4
-    },
-    "tags": [
-     "Soft TD defense",
-     "Shootout script",
-     "Due"
-    ],
-    "low": false,
-    "score": 52.9,
-    "why": [
-     "IND has allowed 8.0 TE TDs in 13 games (8th most); 6.0 all last season.",
-     "5% red-zone role, 12% target share, 3.7 touches a game.",
-     "No TDs yet in 13 games (2.0 in 16 last season).",
-     "TEN projected for 23 pts (O/U 47.5, 1.5-pt underdog).",
-     "Due: 1.6 TD debt (his role says he should have scored more).",
-     "Injury news: Gunnar Helm or Sam Roush: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -22712,206 +23189,6 @@
     ]
    },
    {
-    "key": "josh downs",
-    "pl": "Josh Downs",
-    "tm": "KC",
-    "opp": "NE",
-    "pos": "WR",
-    "role": "WR2",
-    "g": "NEKC",
-    "gl": "NE @ KC (Mon)",
-    "dy": "Mon",
-    "id": "9500",
-    "lam": 0.13,
-    "pm": 0.125,
-    "p": 0.125,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 1.0,
-    "n": 5,
-    "games_td": 1,
-    "ptd": 4.0,
-    "pn": 16,
-    "rz": 4,
-    "tdsh": 5,
-    "ts": 7,
-    "tdr": 3.4,
-    "tpg": 5.8,
-    "pts": 24.0,
-    "sp": -10.5,
-    "tot": 37.5,
-    "d": {
-     "td": 16.0,
-     "n": 13,
-     "rank": 6,
-     "nteams": 32,
-     "ltd": 18.0,
-     "lrank": 7,
-     "leak": false,
-     "recent": [
-      1.0,
-      0
-     ]
-    },
-    "dfac": 1.17,
-    "debt": 0.4,
-    "hist": true,
-    "inj": "News",
-    "news": "Jauan Jennings or Jordan Addison or Josh Downs or Tyrone Tracy Jr.: Who Should I Start in Week 15? Fantasy Football",
-    "prop": {
-     "pr": "Receiving Yards",
-     "ln": 15,
-     "p": 0.748,
-     "ask": 89,
-     "sc": 45.8
-    },
-    "tags": [
-     "Soft TD defense",
-     "Favored"
-    ],
-    "low": false,
-    "score": 50.5,
-    "why": [
-     "NE has allowed 16.0 WR TDs in 13 games (6th most); 18.0 all last season (7th most).",
-     "4% red-zone role, 7% target share, 3.4% TD rate, 5.8 touches a game.",
-     "1.0 TD in 5 games, scored in 1 (4.0 in 16 last season).",
-     "KC projected for 24 pts (O/U 37.5, favored by 10.5).",
-     "Injury news: Jauan Jennings or Jordan Addison or Josh Downs or Tyrone Tracy Jr.: Who Should I Start in Week 15? Fantasy Football"
-    ]
-   },
-   {
-    "key": "cyrus allen",
-    "pl": "Cyrus Allen",
-    "tm": "KC",
-    "opp": "NE",
-    "pos": "WR",
-    "role": "WR2",
-    "g": "NEKC",
-    "gl": "NE @ KC (Mon)",
-    "dy": "Mon",
-    "id": "13413",
-    "lam": 0.13,
-    "pm": 0.12,
-    "p": 0.12,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 2.0,
-    "n": 13,
-    "games_td": 2,
-    "ptd": null,
-    "pn": null,
-    "rz": 3,
-    "tdsh": 6,
-    "ts": 6,
-    "tdr": 7.7,
-    "tpg": 2.0,
-    "pts": 24.0,
-    "sp": -10.5,
-    "tot": 37.5,
-    "d": {
-     "td": 16.0,
-     "n": 13,
-     "rank": 6,
-     "nteams": 32,
-     "ltd": 18.0,
-     "lrank": 7,
-     "leak": false,
-     "recent": [
-      1.0,
-      0
-     ]
-    },
-    "dfac": 1.17,
-    "debt": -0.9,
-    "hist": true,
-    "inj": "News",
-    "news": "Cyrus Allen or Denzel Boston: Who Should I Start in Week 15? Fantasy Football",
-    "tags": [
-     "Soft TD defense",
-     "Favored"
-    ],
-    "low": false,
-    "score": 44.1,
-    "why": [
-     "NE has allowed 16.0 WR TDs in 13 games (6th most); 18.0 all last season (7th most).",
-     "3% red-zone role, 6% target share, 7.7% TD rate, 2 touches a game.",
-     "2.0 TDs in 13 games, scored in 2.",
-     "KC projected for 24 pts (O/U 37.5, favored by 10.5).",
-     "Injury news: Cyrus Allen or Denzel Boston: Who Should I Start in Week 15? Fantasy Football"
-    ]
-   },
-   {
-    "key": "malik willis",
-    "pl": "Malik Willis",
-    "tm": "MIA",
-    "opp": "GB",
-    "pos": "QB",
-    "role": "QB",
-    "g": "MIAGB",
-    "gl": "MIA @ GB",
-    "dy": "Sun",
-    "id": "8161",
-    "lam": 0.13,
-    "pm": 0.119,
-    "p": 0.119,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 3.0,
-    "n": 8,
-    "games_td": 3,
-    "ptd": 2.0,
-    "pn": 4,
-    "rz": 6,
-    "tdsh": 10,
-    "ts": null,
-    "tdr": 7.9,
-    "tpg": 4.8,
-    "pts": 15.0,
-    "sp": 13.5,
-    "tot": 43.5,
-    "d": {
-     "td": 1.0,
-     "n": 13,
-     "rank": 25,
-     "nteams": 32,
-     "ltd": 2.0,
-     "lrank": 21,
-     "leak": false,
-     "recent": [
-      0,
-      1.0
-     ]
-    },
-    "dfac": 0.7,
-    "debt": -1.9,
-    "hist": true,
-    "inj": "Questionable",
-    "news": null,
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 100,
-     "p": 0.856,
-     "ask": 89,
-     "sc": 57.1
-    },
-    "tags": [],
-    "low": true,
-    "score": 32.2,
-    "why": [
-     "GB has allowed 1.0 QB TD in 13 games (25th most); 2.0 all last season.",
-     "6% red-zone role, 7.9% TD rate, 4.8 touches a game.",
-     "3.0 TDs in 8 games, scored in 3 (2.0 in 4 last season).",
-     "Low total: MIA projected for 15 pts (O/U 43.5, 13.5-pt underdog).",
-     "Injury: listed questionable."
-    ]
-   },
-   {
     "key": "isaiah davis",
     "pl": "Isaiah Davis",
     "tm": "NYJ",
@@ -22977,6 +23254,69 @@
     ]
    },
    {
+    "key": "daniel bellinger",
+    "pl": "Daniel Bellinger",
+    "tm": "TEN",
+    "opp": "IND",
+    "pos": "TE",
+    "role": "TE2",
+    "g": "INDTEN",
+    "gl": "IND @ TEN",
+    "dy": "Sun",
+    "id": "8225",
+    "lam": 0.12,
+    "pm": 0.116,
+    "p": 0.116,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 1.0,
+    "n": 13,
+    "games_td": 1,
+    "ptd": 2.0,
+    "pn": 16,
+    "rz": 4,
+    "tdsh": 4,
+    "ts": 7,
+    "tdr": 3.7,
+    "tpg": 2.1,
+    "pts": 23.5,
+    "sp": 1.5,
+    "tot": 48.5,
+    "d": {
+     "td": 8.0,
+     "n": 13,
+     "rank": 8,
+     "nteams": 32,
+     "ltd": 6.0,
+     "lrank": 22,
+     "leak": false,
+     "recent": [
+      0,
+      0
+     ]
+    },
+    "dfac": 1.09,
+    "debt": 0.1,
+    "hist": true,
+    "inj": "News",
+    "news": "Brittain Brown or Daniel Bellinger: Who Should I Start in Week 15? Fantasy Football",
+    "tags": [
+     "Soft TD defense",
+     "Shootout script"
+    ],
+    "low": false,
+    "score": 49.4,
+    "why": [
+     "IND has allowed 8.0 TE TDs in 13 games (8th most); 6.0 all last season.",
+     "4% red-zone role, 7% target share, 3.7% TD rate, 2.1 touches a game.",
+     "1.0 TD in 13 games, scored in 1 (2.0 in 16 last season).",
+     "TEN projected for 24 pts (O/U 48.5, 1.5-pt underdog).",
+     "Injury news: Brittain Brown or Daniel Bellinger: Who Should I Start in Week 15? Fantasy Football"
+    ]
+   },
+   {
     "key": "foster moreau",
     "pl": "Foster Moreau",
     "tm": "HOU",
@@ -23035,69 +23375,6 @@
      "4% red-zone role, 3% target share, 20% TD rate, 1.2 touches a game.",
      "3.0 TDs in 13 games, scored in 2 (0 in 11 last season).",
      "HOU projected for 22 pts (O/U 40.5, favored by 4.5)."
-    ]
-   },
-   {
-    "key": "daniel bellinger",
-    "pl": "Daniel Bellinger",
-    "tm": "TEN",
-    "opp": "IND",
-    "pos": "TE",
-    "role": "TE2",
-    "g": "INDTEN",
-    "gl": "IND @ TEN",
-    "dy": "Sun",
-    "id": "8225",
-    "lam": 0.12,
-    "pm": 0.114,
-    "p": 0.114,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 1.0,
-    "n": 13,
-    "games_td": 1,
-    "ptd": 2.0,
-    "pn": 16,
-    "rz": 4,
-    "tdsh": 4,
-    "ts": 7,
-    "tdr": 3.7,
-    "tpg": 2.1,
-    "pts": 23.0,
-    "sp": 1.5,
-    "tot": 47.5,
-    "d": {
-     "td": 8.0,
-     "n": 13,
-     "rank": 8,
-     "nteams": 32,
-     "ltd": 6.0,
-     "lrank": 22,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 1.09,
-    "debt": 0.1,
-    "hist": true,
-    "inj": "News",
-    "news": "Brittain Brown or Daniel Bellinger: Who Should I Start in Week 15? Fantasy Football",
-    "tags": [
-     "Soft TD defense",
-     "Shootout script"
-    ],
-    "low": false,
-    "score": 48.7,
-    "why": [
-     "IND has allowed 8.0 TE TDs in 13 games (8th most); 6.0 all last season.",
-     "4% red-zone role, 7% target share, 3.7% TD rate, 2.1 touches a game.",
-     "1.0 TD in 13 games, scored in 1 (2.0 in 16 last season).",
-     "TEN projected for 23 pts (O/U 47.5, 1.5-pt underdog).",
-     "Injury news: Brittain Brown or Daniel Bellinger: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -23354,74 +23631,6 @@
     ]
    },
    {
-    "key": "baker mayfield",
-    "pl": "Baker Mayfield",
-    "tm": "TB",
-    "opp": "NO",
-    "pos": "QB",
-    "role": "QB",
-    "g": "NOTB",
-    "gl": "NO @ TB",
-    "dy": "Sun",
-    "id": "4892",
-    "lam": 0.12,
-    "pm": 0.109,
-    "p": 0.109,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 2.0,
-    "n": 10,
-    "games_td": 2,
-    "ptd": 1.0,
-    "pn": 17,
-    "rz": 6,
-    "tdsh": 5,
-    "ts": null,
-    "tdr": 6.2,
-    "tpg": 3.2,
-    "pts": 24.8,
-    "sp": -7.0,
-    "tot": 42.5,
-    "d": {
-     "td": 1.0,
-     "n": 13,
-     "rank": 28,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 25,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.7,
-    "debt": -0.7,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 150,
-     "p": 0.814,
-     "ask": 89,
-     "sc": 49.9
-    },
-    "tags": [
-     "Favored"
-    ],
-    "low": false,
-    "score": 38.9,
-    "why": [
-     "NO has allowed 1.0 QB TD in 13 games (28th most); 1.0 all last season.",
-     "6% red-zone role, 6.2% TD rate, 3.2 touches a game.",
-     "2.0 TDs in 10 games, scored in 2 (1.0 in 17 last season).",
-     "TB projected for 25 pts (O/U 42.5, favored by 7)."
-    ]
-   },
-   {
     "key": "reggie virgil",
     "pl": "Reggie Virgil",
     "tm": "ARI",
@@ -23469,7 +23678,7 @@
     "debt": -1.2,
     "hist": true,
     "inj": "News",
-    "news": "Pittsburgh Steelers or Reggie Virgil: Who Should I Start in Week 15? Fantasy Football",
+    "news": "Quentin Johnston or Reggie Virgil: Who Should I Start in Week 15? Fantasy Football",
     "tags": [],
     "low": true,
     "score": 33.0,
@@ -23478,7 +23687,7 @@
      "2% red-zone role, 4% target share, 12.5% TD rate, 1.8 touches a game.",
      "2.0 TDs in 9 games, scored in 1.",
      "Low total: ARI projected for 20 pts (O/U 43.5, 4.5-pt underdog).",
-     "Injury news: Pittsburgh Steelers or Reggie Virgil: Who Should I Start in Week 15? Fantasy Football"
+     "Injury news: Quentin Johnston or Reggie Virgil: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -23529,7 +23738,7 @@
     "debt": 1.1,
     "hist": true,
     "inj": "News",
-    "news": "Anthony Gould or Greg Dulcich: Who Should I Start in Week 15? Fantasy Football",
+    "news": "Greg Dulcich or Josh Williams: Who Should I Start in Week 15? Fantasy Football",
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
@@ -23549,7 +23758,7 @@
      "1.0 TD in 13 games, scored in 1 (1.0 in 10 last season).",
      "Low total: MIA projected for 15 pts (O/U 43.5, 13.5-pt underdog).",
      "Due: 1.1 TD debt (his role says he should have scored more).",
-     "Injury news: Anthony Gould or Greg Dulcich: Who Should I Start in Week 15? Fantasy Football"
+     "Injury news: Greg Dulcich or Josh Williams: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -23980,7 +24189,7 @@
      "Favored"
     ],
     "low": false,
-    "score": 43.8,
+    "score": 43.4,
     "why": [
      "DET has allowed 12.0 WR TDs in 13 games (16th most); 22.0 all last season (2nd most).",
      "Active leak: gave up a WR TD in each of its last 2 games.",
@@ -24114,6 +24323,78 @@
      "2% red-zone role, 7% target share, 2.7% TD rate, 2.8 touches a game.",
      "1.0 TD in 13 games, scored in 1.",
      "CIN projected for 29 pts (O/U 55.5, favored by 3)."
+    ]
+   },
+   {
+    "key": "anthony richardson",
+    "pl": "Anthony Richardson Sr.",
+    "tm": "IND",
+    "opp": "TEN",
+    "pos": "QB",
+    "role": "QB",
+    "g": "INDTEN",
+    "gl": "IND @ TEN",
+    "dy": "Sun",
+    "id": "9229",
+    "lam": 0.1,
+    "pm": 0.097,
+    "p": 0.097,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 1.0,
+    "n": 4,
+    "games_td": 1,
+    "ptd": 0,
+    "pn": 2,
+    "rz": 5,
+    "tdsh": 2,
+    "ts": null,
+    "tdr": 3.8,
+    "tpg": 6.5,
+    "pts": 25.0,
+    "sp": -1.5,
+    "tot": 48.5,
+    "d": {
+     "td": 7.0,
+     "n": 13,
+     "rank": 1,
+     "nteams": 32,
+     "ltd": 3.0,
+     "lrank": 19,
+     "leak": true,
+     "recent": [
+      1.0,
+      1.0
+     ]
+    },
+    "dfac": 1.45,
+    "debt": -0.0,
+    "hist": true,
+    "inj": "News",
+    "news": "Anthony Richardson Sr. or Joe Milton III: Who Should I Start in Week 15? Fantasy Football",
+    "prop": {
+     "pr": "Passing Yards",
+     "ln": 125,
+     "p": 0.81,
+     "ask": 87,
+     "sc": 44.3
+    },
+    "tags": [
+     "Soft TD defense",
+     "Active leak",
+     "Shootout script"
+    ],
+    "low": false,
+    "score": 46.6,
+    "why": [
+     "TEN has allowed 7.0 QB TDs in 13 games, the most in the league; 3.0 all last season.",
+     "Active leak: gave up a QB TD in each of its last 2 games.",
+     "5% red-zone role, 3.8% TD rate, 6.5 touches a game.",
+     "1.0 TD in 4 games, scored in 1 (0 in 2 last season).",
+     "IND projected for 25 pts (O/U 48.5, favored by 1.5).",
+     "Injury news: Anthony Richardson Sr. or Joe Milton III: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -24305,78 +24586,6 @@
     ]
    },
    {
-    "key": "anthony richardson",
-    "pl": "Anthony Richardson Sr.",
-    "tm": "IND",
-    "opp": "TEN",
-    "pos": "QB",
-    "role": "QB",
-    "g": "INDTEN",
-    "gl": "IND @ TEN",
-    "dy": "Sun",
-    "id": "9229",
-    "lam": 0.1,
-    "pm": 0.095,
-    "p": 0.095,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 1.0,
-    "n": 4,
-    "games_td": 1,
-    "ptd": 0,
-    "pn": 2,
-    "rz": 5,
-    "tdsh": 2,
-    "ts": null,
-    "tdr": 3.8,
-    "tpg": 6.5,
-    "pts": 24.5,
-    "sp": -1.5,
-    "tot": 47.5,
-    "d": {
-     "td": 7.0,
-     "n": 13,
-     "rank": 1,
-     "nteams": 32,
-     "ltd": 3.0,
-     "lrank": 19,
-     "leak": true,
-     "recent": [
-      1.0,
-      1.0
-     ]
-    },
-    "dfac": 1.45,
-    "debt": -0.0,
-    "hist": true,
-    "inj": "News",
-    "news": "Anthony Richardson Sr. or Joe Milton III: Who Should I Start in Week 15? Fantasy Football",
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 125,
-     "p": 0.809,
-     "ask": 87,
-     "sc": 44.1
-    },
-    "tags": [
-     "Soft TD defense",
-     "Active leak",
-     "Shootout script"
-    ],
-    "low": false,
-    "score": 45.3,
-    "why": [
-     "TEN has allowed 7.0 QB TDs in 13 games, the most in the league; 3.0 all last season.",
-     "Active leak: gave up a QB TD in each of its last 2 games.",
-     "5% red-zone role, 3.8% TD rate, 6.5 touches a game.",
-     "1.0 TD in 4 games, scored in 1 (0 in 2 last season).",
-     "IND projected for 24 pts (O/U 47.5, favored by 1.5).",
-     "Injury news: Anthony Richardson Sr. or Joe Milton III: Who Should I Start in Week 15? Fantasy Football"
-    ]
-   },
-   {
     "key": "brenton strange",
     "pl": "Brenton Strange",
     "tm": "JAX",
@@ -24428,9 +24637,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
-     "p": 0.708,
-     "ask": 76,
-     "sc": 30.4
+     "p": 0.717,
+     "ask": 78,
+     "sc": 30.3
     },
     "tags": [
      "Active leak"
@@ -24556,7 +24765,7 @@
     "debt": 0.1,
     "hist": true,
     "inj": "News",
-    "news": "Chris Bell Week 15 Outlook for Fantasy Football (2026)",
+    "news": "Chris Bell or Josh Williams: Who Should I Start in Week 15? Fantasy Football",
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
@@ -24575,7 +24784,7 @@
      "3% red-zone role, 13% target share, 1.9% TD rate, 4.3 touches a game.",
      "1.0 TD in 12 games, scored in 1.",
      "Low total: MIA projected for 15 pts (O/U 43.5, 13.5-pt underdog).",
-     "Injury news: Chris Bell Week 15 Outlook for Fantasy Football (2026)"
+     "Injury news: Chris Bell or Josh Williams: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -24647,6 +24856,69 @@
      "WAS projected for 24 pts (O/U 41.5, favored by 5.5).",
      "Due: 1.3 TD debt (his role says he should have scored more).",
      "Injury news: Chig Okonkwo Week 15 Outlook for Fantasy Football (2026)"
+    ]
+   },
+   {
+    "key": "ashton dulin",
+    "pl": "Ashton Dulin",
+    "tm": "IND",
+    "opp": "TEN",
+    "pos": "WR",
+    "role": "WR3",
+    "g": "INDTEN",
+    "gl": "IND @ TEN",
+    "dy": "Sun",
+    "id": "6427",
+    "lam": 0.1,
+    "pm": 0.093,
+    "p": 0.093,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 1.0,
+    "n": 9,
+    "games_td": 1,
+    "ptd": 0,
+    "pn": 12,
+    "rz": 3,
+    "tdsh": 2,
+    "ts": 5,
+    "tdr": 4.8,
+    "tpg": 2.3,
+    "pts": 25.0,
+    "sp": -1.5,
+    "tot": 48.5,
+    "d": {
+     "td": 15.0,
+     "n": 13,
+     "rank": 8,
+     "nteams": 32,
+     "ltd": 19.0,
+     "lrank": 5,
+     "leak": false,
+     "recent": [
+      0,
+      3.0
+     ]
+    },
+    "dfac": 1.15,
+    "debt": -0.2,
+    "hist": true,
+    "inj": "News",
+    "news": "Ashton Dulin or Charlie Jones: Who Should I Start in Week 15? Fantasy Football",
+    "tags": [
+     "Soft TD defense",
+     "Shootout script"
+    ],
+    "low": false,
+    "score": 43.9,
+    "why": [
+     "TEN has allowed 15.0 WR TDs in 13 games (8th most); 19.0 all last season (5th most).",
+     "3% red-zone role, 5% target share, 4.8% TD rate, 2.3 touches a game.",
+     "1.0 TD in 9 games, scored in 1 (0 in 12 last season).",
+     "IND projected for 25 pts (O/U 48.5, favored by 1.5).",
+     "Injury news: Ashton Dulin or Charlie Jones: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -24830,69 +25102,6 @@
      "3.0 TDs in 9 games, scored in 3 (2.0 in 15 last season).",
      "DAL projected for 24 pts (O/U 51.5, 3.5-pt underdog).",
      "Injury: listed questionable."
-    ]
-   },
-   {
-    "key": "ashton dulin",
-    "pl": "Ashton Dulin",
-    "tm": "IND",
-    "opp": "TEN",
-    "pos": "WR",
-    "role": "WR3",
-    "g": "INDTEN",
-    "gl": "IND @ TEN",
-    "dy": "Sun",
-    "id": "6427",
-    "lam": 0.1,
-    "pm": 0.091,
-    "p": 0.091,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 1.0,
-    "n": 9,
-    "games_td": 1,
-    "ptd": 0,
-    "pn": 12,
-    "rz": 3,
-    "tdsh": 2,
-    "ts": 5,
-    "tdr": 4.8,
-    "tpg": 2.3,
-    "pts": 24.5,
-    "sp": -1.5,
-    "tot": 47.5,
-    "d": {
-     "td": 15.0,
-     "n": 13,
-     "rank": 8,
-     "nteams": 32,
-     "ltd": 19.0,
-     "lrank": 5,
-     "leak": false,
-     "recent": [
-      0,
-      3.0
-     ]
-    },
-    "dfac": 1.15,
-    "debt": -0.2,
-    "hist": true,
-    "inj": "News",
-    "news": "Ashton Dulin or Charlie Jones: Who Should I Start in Week 15? Fantasy Football",
-    "tags": [
-     "Soft TD defense",
-     "Shootout script"
-    ],
-    "low": false,
-    "score": 43.2,
-    "why": [
-     "TEN has allowed 15.0 WR TDs in 13 games (8th most); 19.0 all last season (5th most).",
-     "3% red-zone role, 5% target share, 4.8% TD rate, 2.3 touches a game.",
-     "1.0 TD in 9 games, scored in 1 (0 in 12 last season).",
-     "IND projected for 24 pts (O/U 47.5, favored by 1.5).",
-     "Injury news: Ashton Dulin or Charlie Jones: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -25336,6 +25545,68 @@
     ]
    },
    {
+    "key": "calvin ridley",
+    "pl": "Calvin Ridley",
+    "tm": "TEN",
+    "opp": "IND",
+    "pos": "WR",
+    "role": "WR2",
+    "g": "INDTEN",
+    "gl": "IND @ TEN",
+    "dy": "Sun",
+    "id": "4981",
+    "lam": 0.09,
+    "pm": 0.083,
+    "p": 0.083,
+    "q": null,
+    "ask": null,
+    "tk": null,
+    "ev": null,
+    "tds": 1.0,
+    "n": 12,
+    "games_td": 1,
+    "ptd": 0,
+    "pn": 7,
+    "rz": 3,
+    "tdsh": 3,
+    "ts": 5,
+    "tdr": 4.8,
+    "tpg": 1.8,
+    "pts": 23.5,
+    "sp": 1.5,
+    "tot": 48.5,
+    "d": {
+     "td": 12.0,
+     "n": 13,
+     "rank": 17,
+     "nteams": 32,
+     "ltd": 16.0,
+     "lrank": 17,
+     "leak": false,
+     "recent": [
+      2.0,
+      0
+     ]
+    },
+    "dfac": 1.02,
+    "debt": -0.1,
+    "hist": true,
+    "inj": "News",
+    "news": "Calvin Ridley or DeAndre Hopkins or Jakobi Meyers or Rome Odunze: Who Should I Start in Week 15? Fantasy Football",
+    "tags": [
+     "Shootout script"
+    ],
+    "low": false,
+    "score": 35.4,
+    "why": [
+     "IND has allowed 12.0 WR TDs in 13 games (17th most); 16.0 all last season.",
+     "3% red-zone role, 5% target share, 4.8% TD rate, 1.8 touches a game.",
+     "1.0 TD in 12 games, scored in 1 (0 in 7 last season).",
+     "TEN projected for 24 pts (O/U 48.5, 1.5-pt underdog).",
+     "Injury news: Calvin Ridley or DeAndre Hopkins or Jakobi Meyers or Rome Odunze: Who Should I Start in Week 15? Fantasy Football"
+    ]
+   },
+   {
     "key": "tai felton",
     "pl": "Tai Felton",
     "tm": "MIN",
@@ -25390,7 +25661,7 @@
      "Due"
     ],
     "low": false,
-    "score": 45.4,
+    "score": 44.9,
     "why": [
      "DET has allowed 12.0 WR TDs in 13 games (16th most); 22.0 all last season (2nd most).",
      "Active leak: gave up a WR TD in each of its last 2 games.",
@@ -25398,135 +25669,6 @@
      "No TDs yet in 13 games (0 in 17 last season).",
      "MIN projected for 24 pts (O/U 44.5, favored by 4.5).",
      "Due: 1 TD debt (his role says he should have scored more)."
-    ]
-   },
-   {
-    "key": "jj mccarthy",
-    "pl": "J.J. McCarthy",
-    "tm": "NYG",
-    "opp": "CLE",
-    "pos": "QB",
-    "role": "QB",
-    "g": "CLENYG",
-    "gl": "CLE @ NYG",
-    "dy": "Sun",
-    "id": "11565",
-    "lam": 0.09,
-    "pm": 0.083,
-    "p": 0.083,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 0,
-    "n": 9,
-    "games_td": 0,
-    "ptd": 4.0,
-    "pn": 10,
-    "rz": 2,
-    "tdsh": 4,
-    "ts": null,
-    "tdr": 0.0,
-    "tpg": 3.2,
-    "pts": 22.0,
-    "sp": -2.5,
-    "tot": 41.5,
-    "d": {
-     "td": 0,
-     "n": 13,
-     "rank": 30,
-     "nteams": 32,
-     "ltd": 1.0,
-     "lrank": 30,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.7,
-    "debt": 0.7,
-    "hist": true,
-    "inj": "News",
-    "news": "J.J. McCarthy and Shedeur Sanders out to silence critics, DK Metcalf hates losing and the Jacksonville Jaguars chase division title - NFL Gameday Guide",
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 150,
-     "p": 0.801,
-     "ask": 83,
-     "sc": 55.2
-    },
-    "tags": [],
-    "low": false,
-    "score": 26.3,
-    "why": [
-     "CLE has allowed 0 QB TDs in 13 games (30th most); 1.0 all last season.",
-     "2% red-zone role, 3.2 touches a game.",
-     "No TDs yet in 9 games (4.0 in 10 last season).",
-     "NYG projected for 22 pts (O/U 41.5, favored by 2.5).",
-     "Injury news: J.J. McCarthy and Shedeur Sanders out to silence critics, DK Metcalf hates losing and the Jacksonville Jaguars chase division title - NFL Gameday Guide"
-    ]
-   },
-   {
-    "key": "calvin ridley",
-    "pl": "Calvin Ridley",
-    "tm": "TEN",
-    "opp": "IND",
-    "pos": "WR",
-    "role": "WR2",
-    "g": "INDTEN",
-    "gl": "IND @ TEN",
-    "dy": "Sun",
-    "id": "4981",
-    "lam": 0.09,
-    "pm": 0.082,
-    "p": 0.082,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 1.0,
-    "n": 12,
-    "games_td": 1,
-    "ptd": 0,
-    "pn": 7,
-    "rz": 3,
-    "tdsh": 3,
-    "ts": 5,
-    "tdr": 4.8,
-    "tpg": 1.8,
-    "pts": 23.0,
-    "sp": 1.5,
-    "tot": 47.5,
-    "d": {
-     "td": 12.0,
-     "n": 13,
-     "rank": 17,
-     "nteams": 32,
-     "ltd": 16.0,
-     "lrank": 17,
-     "leak": false,
-     "recent": [
-      2.0,
-      0
-     ]
-    },
-    "dfac": 1.02,
-    "debt": -0.1,
-    "hist": true,
-    "inj": "News",
-    "news": "Calvin Ridley or DeAndre Hopkins or Jakobi Meyers or Rome Odunze: Who Should I Start in Week 15? Fantasy Football",
-    "tags": [
-     "Shootout script"
-    ],
-    "low": false,
-    "score": 34.9,
-    "why": [
-     "IND has allowed 12.0 WR TDs in 13 games (17th most); 16.0 all last season.",
-     "3% red-zone role, 5% target share, 4.8% TD rate, 1.8 touches a game.",
-     "1.0 TD in 12 games, scored in 1 (0 in 7 last season).",
-     "TEN projected for 23 pts (O/U 47.5, 1.5-pt underdog).",
-     "Injury news: Calvin Ridley or DeAndre Hopkins or Jakobi Meyers or Rome Odunze: Who Should I Start in Week 15? Fantasy Football"
     ]
    },
    {
@@ -25592,83 +25734,17 @@
      "Low total: ATL projected for 18 pts (O/U 41.5, 5.5-pt underdog).",
      "Due: 1.2 TD debt (his role says he should have scored more)."
     ]
-   },
-   {
-    "key": "spencer rattler",
-    "pl": "Spencer Rattler",
-    "tm": "NO",
-    "opp": "TB",
-    "pos": "QB",
-    "role": "QB",
-    "g": "NOTB",
-    "gl": "NO @ TB",
-    "dy": "Sun",
-    "id": "11562",
-    "lam": 0.08,
-    "pm": 0.08,
-    "p": 0.08,
-    "q": null,
-    "ask": null,
-    "tk": null,
-    "ev": null,
-    "tds": 2.0,
-    "n": 3,
-    "games_td": 1,
-    "ptd": 0,
-    "pn": 9,
-    "rz": 3,
-    "tdsh": 5,
-    "ts": null,
-    "tdr": 25.0,
-    "tpg": 2.7,
-    "pts": 17.8,
-    "sp": 7.0,
-    "tot": 42.5,
-    "d": {
-     "td": 0,
-     "n": 13,
-     "rank": 32,
-     "nteams": 32,
-     "ltd": 6.0,
-     "lrank": 4,
-     "leak": false,
-     "recent": [
-      0,
-      0
-     ]
-    },
-    "dfac": 0.83,
-    "debt": -1.5,
-    "hist": true,
-    "inj": "News",
-    "news": "Fernando Mendoza or Spencer Rattler: Who Should I Start in Week 15? Fantasy Football",
-    "prop": {
-     "pr": "Passing Yards",
-     "ln": 125,
-     "p": 0.852,
-     "ask": 90,
-     "sc": 55.7
-    },
-    "tags": [],
-    "low": true,
-    "score": 24.4,
-    "why": [
-     "TB has allowed 0 QB TDs in 13 games (32nd most); 6.0 all last season (4th most).",
-     "3% red-zone role, 25% TD rate, 2.7 touches a game.",
-     "2.0 TDs in 3 games, scored in 1 (0 in 9 last season).",
-     "Low total: NO projected for 18 pts (O/U 42.5, 7-pt underdog).",
-     "Injury news: Fernando Mendoza or Spencer Rattler: Who Should I Start in Week 15? Fantasy Football"
-    ]
    }
   ],
   "parlays": {
    "safe": [
-    "kenneth walker",
-    "jaylen warren"
+    "chuba hubbard",
+    "kenneth walker"
    ],
    "code": [
-    "kenneth walker",
-    "jaylen warren"
+    "chuba hubbard",
+    "blake corum",
+    "kenneth walker"
    ]
   },
   "facts": {
@@ -27918,7 +27994,7 @@
    13,
    14
   ],
-  "generated": "2026-12-19T22:07:59-08:00",
+  "generated": "2026-12-19T22:30:55-08:00",
   "league_source": "Sleeper box-score totals (PFR was unavailable)",
   "notes": [],
   "eyebrow": "Prop cheat sheet \u00b7 Week 15 \u00b7 Sun Dec 20 \u2013 Mon Dec 21",
@@ -27942,7 +28018,7 @@
    "weather": "8 outdoor games",
    "injuries": "147 players listed",
    "news": "9 players in headlines",
-   "google_news": "7 role-cut, 180 injury headlines; QB hurt: KC, NE, PHI",
+   "google_news": "7 role-cut, 178 injury headlines; QB hurt: NE, PHI",
    "sleeper_trending": "38 board players trending",
    "reddit": "unavailable"
   },
