@@ -1,42 +1,6 @@
 {
- "generated": "2026-12-20T21:01:32+00:00",
+ "generated": "2026-12-20T21:31:13+00:00",
  "games": {
-  "INDTEN": {
-   "home": "TEN",
-   "away": "IND",
-   "kick": "2026-12-20T18:00Z",
-   "indoor": false,
-   "neutral": false,
-   "spread": {},
-   "total": null,
-   "espn_wx": {
-    "desc": "1",
-    "temp": 57
-   },
-   "wx": {
-    "wind": 8,
-    "gust": 14,
-    "pop": 0,
-    "rain": 0.0,
-    "temp": 58
-   }
-  },
-  "CLENYG": {
-   "home": "NYG",
-   "away": "CLE",
-   "kick": "2026-12-20T18:00Z",
-   "indoor": false,
-   "neutral": false,
-   "spread": {},
-   "total": null,
-   "wx": {
-    "wind": 10,
-    "gust": 20,
-    "pop": 0,
-    "rain": 0.0,
-    "temp": 44
-   }
-  },
   "BALPIT": {
    "home": "PIT",
    "away": "BAL",
@@ -46,7 +10,7 @@
    "spread": {},
    "total": null,
    "espn_wx": {
-    "desc": "1",
+    "desc": "6",
     "temp": 44
    },
    "wx": {
@@ -57,6 +21,35 @@
     "temp": 44
    }
   },
+  "NYJARI": {
+   "home": "ARI",
+   "away": "NYJ",
+   "kick": "2026-12-20T21:05Z",
+   "indoor": true,
+   "neutral": false,
+   "spread": {},
+   "total": null,
+   "espn_wx": {
+    "desc": "1",
+    "temp": 68
+   }
+  },
+  "INDTEN": {
+   "home": "TEN",
+   "away": "IND",
+   "kick": "2026-12-20T18:00Z",
+   "indoor": false,
+   "neutral": false,
+   "spread": {},
+   "total": null,
+   "wx": {
+    "wind": 8,
+    "gust": 14,
+    "pop": 0,
+    "rain": 0.0,
+    "temp": 58
+   }
+  },
   "NOTB": {
    "home": "TB",
    "away": "NO",
@@ -65,10 +58,6 @@
    "neutral": false,
    "spread": {},
    "total": null,
-   "espn_wx": {
-    "desc": "7",
-    "temp": 67
-   },
    "wx": {
     "wind": 6,
     "gust": 10,
@@ -77,89 +66,17 @@
     "temp": 68
    }
   },
-  "ATLWAS": {
-   "home": "WAS",
-   "away": "ATL",
-   "kick": "2026-12-20T18:00Z",
-   "indoor": false,
-   "neutral": false,
-   "spread": {},
-   "total": null,
-   "espn_wx": {
-    "desc": "1",
-    "temp": 46
-   },
-   "wx": {
-    "wind": 7,
-    "gust": 16,
-    "pop": 0,
-    "rain": 0.0,
-    "temp": 46
-   }
-  },
-  "CINCAR": {
-   "home": "CAR",
-   "away": "CIN",
-   "kick": "2026-12-20T18:00Z",
-   "indoor": false,
-   "neutral": false,
-   "spread": {},
-   "total": null,
-   "espn_wx": {
-    "desc": "1",
-    "temp": 51
-   },
-   "wx": {
-    "wind": 6,
-    "gust": 13,
-    "pop": 0,
-    "rain": 0.0,
-    "temp": 50
-   }
-  },
-  "JAXHOU": {
-   "home": "HOU",
-   "away": "JAX",
-   "kick": "2026-12-20T18:00Z",
-   "indoor": true,
-   "neutral": false,
-   "spread": {},
-   "total": null,
-   "espn_wx": {
-    "desc": "12",
-    "temp": 59
-   }
-  },
-  "NYJARI": {
-   "home": "ARI",
-   "away": "NYJ",
-   "kick": "2026-12-20T21:05Z",
-   "indoor": true,
-   "neutral": false,
-   "spread": {
-    "NYJ": -4.5,
-    "ARI": 4.5
-   },
-   "total": 42.5,
-   "espn_wx": {
-    "desc": "Sunny",
-    "temp": 70
-   }
-  },
   "DENLV": {
    "home": "LV",
    "away": "DEN",
    "kick": "2026-12-20T21:25Z",
    "indoor": true,
    "neutral": false,
-   "spread": {
-    "DEN": -6.5,
-    "LV": 6.5
-   },
-   "total": 44.5,
+   "spread": {},
+   "total": null,
    "espn_wx": {
-    "desc": "Partly sunny",
-    "temp": 60
+    "desc": "1",
+    "temp": 59
    }
   },
   "DALLAR": {
@@ -168,14 +85,11 @@
    "kick": "2026-12-20T21:25Z",
    "indoor": true,
    "neutral": false,
-   "spread": {
-    "LAR": -4.5,
-    "DAL": 4.5
-   },
-   "total": 51.5,
+   "spread": {},
+   "total": null,
    "espn_wx": {
-    "desc": "Mostly sunny",
-    "temp": 69
+    "desc": "3",
+    "temp": 71
    }
   },
   "DETMIN": {
@@ -221,6 +135,11 @@
  "inj": {
   "ARI": [
    {
+    "name": "Hjalte Froholdt",
+    "pos": "C",
+    "status": "Questionable"
+   },
+   {
     "name": "Wydett Williams Jr.",
     "pos": "S",
     "status": "Out"
@@ -265,7 +184,7 @@
    {
     "name": "Drake London",
     "pos": "WR",
-    "status": "Out"
+    "status": "Questionable"
    },
    {
     "name": "Olamide Zaccheaus",
@@ -299,6 +218,11 @@
    }
   ],
   "BAL": [
+   {
+    "name": "Justice Hill",
+    "pos": "RB",
+    "status": "Questionable"
+   },
    {
     "name": "Adam Randall",
     "pos": "RB",
@@ -411,6 +335,11 @@
   ],
   "CHI": [
    {
+    "name": "Kyler Gordon",
+    "pos": "CB",
+    "status": "Questionable"
+   },
+   {
     "name": "Elijah Hicks",
     "pos": "S",
     "status": "Questionable"
@@ -418,11 +347,6 @@
    {
     "name": "Dillon Thieneman",
     "pos": "S",
-    "status": "Questionable"
-   },
-   {
-    "name": "Kyler Gordon",
-    "pos": "CB",
     "status": "Questionable"
    },
    {
@@ -462,6 +386,16 @@
    }
   ],
   "CIN": [
+   {
+    "name": "Chase Brown",
+    "pos": "RB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Jordan Battle",
+    "pos": "S",
+    "status": "Questionable"
+   },
    {
     "name": "Swayze Bozeman",
     "pos": "LB",
@@ -680,6 +614,11 @@
   ],
   "HOU": [
    {
+    "name": "Henry To'oTo'o",
+    "pos": "LB",
+    "status": "Questionable"
+   },
+   {
     "name": "Dominique Robinson",
     "pos": "DE",
     "status": "Questionable"
@@ -693,11 +632,6 @@
     "name": "Jake Hansen",
     "pos": "LB",
     "status": "Out"
-   },
-   {
-    "name": "Henry To'oTo'o",
-    "pos": "LB",
-    "status": "Questionable"
    },
    {
     "name": "Kayshon Boutte",
@@ -1363,7 +1297,7 @@
    {
     "name": "Carnell Tate",
     "pos": "WR",
-    "status": "Out"
+    "status": "Questionable"
    },
    {
     "name": "Chandler Zavala",
@@ -1429,14 +1363,6 @@
    "h": "Titans star rookie WR Carnell Tate leaves game with ankle injury",
    "t": "2026-12-20T20:09:05Z"
   },
-  "drake london": {
-   "h": "Falcons WR Drake London suffers concussion against Commanders",
-   "t": "2026-12-20T20:22:42Z"
-  },
-  "kc concepcion": {
-   "h": "A must-listen: KC Concepcion's powerful message on stuttering",
-   "t": "2026-12-20T17:15:20Z"
-  },
   "bo nix": {
    "h": "Bo Nix surprises Broncos teammates with holiday reunions",
    "t": "2026-12-20T16:20:13Z"
@@ -1444,310 +1370,186 @@
   "patrick mahomes": {
    "h": "Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes",
    "t": "2026-12-20T15:07:11Z"
-  },
-  "denzel boston": {
-   "h": "Browns WR Denzel Boston clears concussion protocol but still questionable",
-   "t": "2026-12-19T21:12:41Z"
   }
  },
  "trend": {
   "raheim sanders": {
    "rank": 1,
-   "adds": 678768
+   "adds": 681232
   },
   "tommy tremble": {
    "rank": 2,
-   "adds": 460824
+   "adds": 465756
   },
   "emanuel wilson": {
    "rank": 3,
-   "adds": 237699
+   "adds": 243567
   },
   "josh williams": {
    "rank": 4,
-   "adds": 210816
+   "adds": 211113
   },
   "sean tucker": {
    "rank": 7,
-   "adds": 138753
+   "adds": 140886
   },
   "quinn ewers": {
    "rank": 8,
-   "adds": 133848
+   "adds": 134010
   },
   "ted hurst": {
    "rank": 10,
-   "adds": 104034
+   "adds": 104334
   },
   "shedeur sanders": {
    "rank": 11,
-   "adds": 99448
+   "adds": 99600
   },
   "cade otton": {
    "rank": 12,
-   "adds": 95658
+   "adds": 95814
   },
   "seth mcgowan": {
    "rank": 13,
-   "adds": 72944
+   "adds": 73856
   },
   "tyler higbee": {
    "rank": 14,
-   "adds": 68976
+   "adds": 71325
   },
   "konata mumpfield": {
    "rank": 15,
-   "adds": 65601
+   "adds": 67302
   },
   "pat bryant": {
    "rank": 17,
-   "adds": 51248
+   "adds": 52040
   },
   "caleb douglas": {
    "rank": 19,
-   "adds": 50224
+   "adds": 50424
   },
   "matthew stafford": {
    "rank": 20,
-   "adds": 45477
+   "adds": 46395
   },
   "spencer rattler": {
    "rank": 21,
-   "adds": 42512
+   "adds": 43240
   },
   "khalil shakir": {
    "rank": 24,
-   "adds": 37089
+   "adds": 38502
   },
   "jacory croskey merritt": {
    "rank": 26,
-   "adds": 35757
+   "adds": 35802
   },
   "geno smith": {
    "rank": 27,
-   "adds": 35244
-  },
-  "dylan sampson": {
-   "rank": 28,
-   "adds": 34570
+   "adds": 35444
   },
   "omar cooper": {
+   "rank": 28,
+   "adds": 34688
+  },
+  "dylan sampson": {
    "rank": 29,
-   "adds": 34240
+   "adds": 34635
   },
   "anthony gould": {
    "rank": 30,
-   "adds": 33943
+   "adds": 34083
   },
   "braelon allen": {
    "rank": 31,
-   "adds": 33052
-  },
-  "justice hill": {
-   "rank": 33,
-   "adds": 30672
-  },
-  "tyler allgeier": {
-   "rank": 35,
-   "adds": 30450
-  },
-  "jacob saylors": {
-   "rank": 37,
-   "adds": 28980
-  },
-  "bryce young": {
-   "rank": 38,
-   "adds": 28920
-  },
-  "kedon slovis": {
-   "rank": 39,
-   "adds": 26054
-  },
-  "jonnu smith": {
-   "rank": 41,
-   "adds": 24444
-  },
-  "malik willis": {
-   "rank": 43,
-   "adds": 23464
+   "adds": 33276
   },
   "brian robinson": {
+   "rank": 33,
+   "adds": 32316
+  },
+  "justice hill": {
+   "rank": 34,
+   "adds": 31284
+  },
+  "tyler allgeier": {
+   "rank": 36,
+   "adds": 30895
+  },
+  "jacob saylors": {
+   "rank": 38,
+   "adds": 29560
+  },
+  "bryce young": {
+   "rank": 39,
+   "adds": 29504
+  },
+  "kedon slovis": {
+   "rank": 40,
+   "adds": 26226
+  },
+  "jonnu smith": {
+   "rank": 43,
+   "adds": 24465
+  },
+  "malik willis": {
    "rank": 44,
-   "adds": 23196
+   "adds": 23604
   },
   "fernando mendoza": {
-   "rank": 46,
-   "adds": 22240
+   "rank": 45,
+   "adds": 23536
   },
   "jordan addison": {
-   "rank": 48,
-   "adds": 22140
+   "rank": 46,
+   "adds": 23085
   },
   "gunnar helm": {
-   "rank": 49,
-   "adds": 21259
+   "rank": 47,
+   "adds": 22953
   },
   "kirk cousins": {
    "rank": 50,
-   "adds": 20744
+   "adds": 21256
   }
  },
  "buzz": {},
  "sources": {
-  "lines": "5 games",
-  "weather": "7 outdoor games",
-  "injuries": "228 players listed",
-  "news": "6 players in headlines",
-  "google_news": "8 role-cut, 160 injury headlines; QB hurt: DET, LAR, MIN, NE, NYG, PHI",
+  "lines": "2 games",
+  "weather": "4 outdoor games",
+  "injuries": "232 players listed",
+  "news": "3 players in headlines",
+  "google_news": "3 role-cut, 107 injury headlines; QB hurt: DET, MIN, NE, PHI",
   "sleeper_trending": "35 board players trending",
   "reddit": "unavailable"
  },
  "gnews": {
-  "andy dalton": {
-   "h": [
-    "Dalton dials launch codes to Zacheriah Branch for 42-yard gain against Commanders",
-    "Falcons' Andy Dalton finds Kyle Pitts for seven-yard TD, tying game against Commanders | NFL Highlights",
-    "Falcons tie Commanders 7-7 on Andy Dalton TD pass"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Andy Dalton or Drew Stevens: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "jayden daniels": {
-   "h": [
-    "Jayden Daniels dials launch codes to DeMarcco Hellams for deep-ball INT",
-    "Jayden Daniels Had To Exit Game After Getting Absolutely Crunched By Falcons Defenders [VIDEO]",
-    "Jayden Daniels Back in Sunday's game"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jayden Daniels Returns Against Falcons After Brief Absence - NFL News | Fantasy Football"
-  },
   "jacoby brissett": {
    "h": [
+    "Jacoby Brissett throws DIME to Ja'Kobi Lane for clutch 23-yard fourth-down conversion",
     "Pittsburgh Steelers linebacker T.J. Watt grabs tenacious sack of Ravens quarterback Jacoby Brissett",
-    "Who Should I Start for Week 15? Kirk Cousins, Spencer Rattler, Baker Mayfield, Jayden Daniels, Bryce Young, J.J. McCarthy, Malik Willis, Fernando Mendoza, Jacoby Brissett, Quinn Ewers",
-    "Efton Chism III or Jacoby Brissett: Who Should I Start in Week 15? Fantasy Football"
+    "Who Should I Start for Week 15? Kirk Cousins, Spencer Rattler, Baker Mayfield, Jayden Daniels, Bryce Young, J.J. McCarthy, Malik Willis, Fernando Mendoza, Jacoby Brissett, Quinn Ewers"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Efton Chism III or Jacoby Brissett: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Jacoby Brissett or Xavier Hutchinson: Who Should I Start in Week 15? Fantasy Football"
   },
   "mason rudolph": {
    "h": [
+    "Steelers quarterback Mason Rudolph has nowhere to go on sack from Baltimore Ravens linebacker Ethan Burke",
     "Jaguars Eyed Steelers QB Mason Rudolph In Untold Offseason Trade Talks",
-    "Rudolph races to the pylon for Steelers' first TD of the day against Ravens",
     "Mason Rudolph 6-yard TD run gives Steelers 10-7 halftime lead over Ravens"
    ],
    "cut": true,
    "inj": false,
    "worst": "Former Steelers OL Says Team Must Bench Mason Rudolph if Terrible Start vs. Ravens Continues"
   },
-  "joe burrow": {
-   "h": [
-    "Carolina Panthers linebacker Princely Umanmielen wraps up Burrow for third-down sack",
-    "Bengals' Joe Burrow hits Tee Higgins for 42-yard TD, tying the game vs Panthers | NFL Highlights",
-    "\u201cMVP campaign relaunches today\u201d: NFL fans react as Joe Burrow brings \u201cbane energy\u201d in fur jacket for Panthers game"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Watch Joe Burrow injury update ahead of Bengals vs. Panthers matchup - FOX NFL Kickoff"
-  },
-  "bryce young": {
-   "h": [
-    "Panthers QB Bryce Young makes team history in first half vs Bengals",
-    "NFL Week 15 scores: Bryce Young on fire with three touchdown passes",
-    "Bryce Young connects with Tetairoa McMillan for 36-yard TD, giving Panthers lead over Bengals | NFL Highlights"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Panthers QB Bryce Young makes team history in first half vs Bengals"
-  },
-  "jj mccarthy": {
-   "h": [
-    "Defensive injuries piling up as boos rain down on J.J. McCarthy-led Giants offense",
-    "Wolverine meets wolverine as Mason Graham sacks McCarthy at 4-yard line",
-    "NFL announces ruling on J.J. McCarthy incident"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Defensive injuries piling up as boos rain down on J.J. McCarthy-led Giants offense"
-  },
-  "shedeur sanders": {
-   "h": [
-    "Deion Sanders banters about Shilo's NFL career while watching Shedeur set up a TD for Browns-watch | Hindustan Times",
-    "Abdul Carter induces a red-zone fumble from Shedeur Sanders for a Tyler Nubin recovery",
-    "Kurt Warner explains what he would \u2018love\u2019 to see Shedeur Sanders improve"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Deion Sanders banters about Shilo's NFL career while watching Shedeur set up a TD for Browns-watch | Hindustan Times"
-  },
-  "anthony richardson": {
-   "h": [
-    "Anthony Richardson Sr. or Carlos Washington Jr.: Who Should I Start in Week 15? Fantasy Football",
-    "Richardson and Hockenson Lead NFL Week 16 Scoring Outlook",
-    "Anthony Richardson Sr. or Deion Burks: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Anthony Richardson Sr. or Carlos Washington Jr.: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "cam ward": {
-   "h": [
-    "Cam Taylor-Britt's blitz sacks Ward for an 11-yard loss",
-    "Indianapolis Colts defensive end Micheal Clemons absolutely engulfs Cam Ward for a 9-yard sack",
-    "Indianapolis Colts defensive end Laiatu Latu drops Tennessee Titans quarterback Cam Ward on 7-yard sack"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Cam Taylor-Britt's blitz sacks Ward for an 11-yard loss"
-  },
-  "quinn ewers": {
-   "h": [
-    "Quinn Ewers Starts for Jaguars and Ties NFL Quarterback Record",
-    "Quinn Ewers gets off to a slow start in debut as Jaguars quarterback - The Florida Times-Union",
-    "Texans' Henry To'oTo'o Sacks Quinn Ewers"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Quinn Ewers Starts for Jaguars and Ties NFL Quarterback Record"
-  },
-  "cj stroud": {
-   "h": [
-    "Can't-Miss Play: That's mine! Hines-Allen steals football from C.J. Stroud and goes 32 yards the other way",
-    "Montaric Brown's INT against C.J. Stroud gives Jags a fresh possession inside Texans' 10-yard line",
-    "NFL Announces Punishment Decision After CJ Stroud Incident"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Can't-Miss Play: That's mine! Hines-Allen steals football from C.J. Stroud and goes 32 yards the other way"
-  },
-  "baker mayfield": {
-   "h": [
-    "Best Baker Mayfield Prop Bet for Buccaneers vs. Saints on Sunday 12/20/26",
-    "Baker Mayfield Fantasy Outlook & Stats",
-    "Baker Mayfield on Four-TD Day in Win vs. Ravens | Press Conference"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Best Baker Mayfield Prop Bet for Buccaneers vs. Saints on Sunday 12/20/26"
-  },
-  "spencer rattler": {
-   "h": [
-    "Vita Vea Sacks Spencer Rattler in Week 15 NFL Action",
-    "Vita Vea Sacks Spencer Rattler in Buccaneers Saints Clash",
-    "Spencer Rattler receives his own pass off of David Walker's deflection"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Vita Vea Sacks Spencer Rattler in Week 15 NFL Action"
-  },
   "kedon slovis": {
    "h": [
+    "Cardinals QB Kedon Slovis Has Rare Opportunity to Flip His NFL Future",
     "Carson Beck active for Cardinals-Jets, will back up Kedon Slovis",
-    "How to watch Arizona Cardinals vs New York Jets NFL game LIVE: Cardinals QB Kedon Slovis set to make second career start, online streams, TV channels, and kick-off time",
-    "Carson Beck (back) will back up Kedon Slovis"
+    "How to watch Arizona Cardinals vs New York Jets NFL game LIVE: Cardinals QB Kedon Slovis set to make second career start, online streams, TV channels, and kick-off time"
    ],
    "cut": false,
    "inj": true,
@@ -1755,33 +1557,33 @@
   },
   "geno smith": {
    "h": [
+    "Jets\u2019 Geno Smith immediately ends interception-less streak in ugly fashion vs. Cardinals",
     "Jets vs. Cardinals prediction, best bet: Geno Smith gets inviting matchup against weak Arizona pass rush",
-    "3 Bold Predictions for Cardinals-Jets: Geno Smith Pops Off",
-    "Cade Klubnik has \u2018grown so much\u2019 in Jets QB room with Geno Smith as mentor"
+    "3 Bold Predictions for Cardinals-Jets: Geno Smith Pops Off"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Aaron Rodgers or Bo Nix or Geno Smith or Justin Herbert: Who Should I Start in Week 15? Fantasy Football"
+   "inj": false,
+   "worst": "Jets\u2019 Geno Smith immediately ends interception-less streak in ugly fashion vs. Cardinals"
   },
   "matthew stafford": {
    "h": [
+    "Cowboys vs. Rams Same Game Parlay, Dec. 20: Tutu Atwell, Matthew Stafford, Over",
     "Matthew Stafford or Jameson Williams",
-    "Will Matthew Stafford play vs Cowboys today? Injury update for Rams QB",
     "Tom Brady, Aaron Rodgers, Matthew Stafford and Travis Kelce\u2019s potential NFL pension payouts revealed by L"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Will Matthew Stafford play vs Cowboys today? Injury update for Rams QB"
+   "worst": "Matthew Stafford Start or Sit: Rams QB vs. Cowboys in Week 15 Fantasy Football"
   },
   "dak prescott": {
    "h": [
+    "Russell Wilson points to Rams\u2019 blueprint as Dak Prescott faces uncertain future",
     "Russell Wilson thinks Cowboys Dak Prescott could need change of scenery",
-    "Russell Wilson suggests it\u2019s time for a Dak Prescott trade, and the Jets get brought up",
-    "Russell Wilson Weighs In on Dak Prescott Trade Buzz in New Video After Comments from Cowboys' Jones"
+    "Russell Wilson suggests it\u2019s time for a Dak Prescott trade, and the Jets get brought up"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Fantasy Football Start or Sit Week 15: Dak Prescott, George Pickens, Javonte Williams"
+   "inj": false,
+   "worst": "Russell Wilson points to Rams\u2019 blueprint as Dak Prescott faces uncertain future"
   },
   "fernando mendoza": {
    "h": [
@@ -1825,63 +1627,13 @@
   },
   "patrick mahomes": {
    "h": [
+    "Patrick Mahomes' throwing technique is already rubbing off on Bronze as Brittany captures his latest move",
     "What's Wright - Best Of - Nick Wright GOES OFF on Patrick Mahomes vs. Josh Allen, Nuggets TRADE reac",
-    "\u201cOur commitment to giving back\u201d: Patrick and Brittany Mahomes\u2019 foundation raises over $3M as 15 and the M",
-    "Brittany Mahomes captures Patrick Mahomes in a memorable moment with their three children"
+    "\u201cOur commitment to giving back\u201d: Patrick and Brittany Mahomes\u2019 foundation raises over $3M as 15 and the M"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "How to watch Kansas City Chiefs vs New England Patriots NFL game LIVE: Patrick Mahomes set to play despite hamstring scare, online streams, TV channels, and kick-off time"
-  },
-  "jacory croskey merritt": {
-   "h": [
-    "Jacory Croskey-Merritt Cleared to return Sunday",
-    "Commanders RB Jacory Croskey-Merritt being evaluated for concussion",
-    "Commanders' Jacory Croskey-Merritt: Cleared to return Sunday"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Commanders RB Jacory Croskey-Merritt being evaluated for concussion"
-  },
-  "brian robinson": {
-   "h": [
-    "Final Injury Report for Falcons-Commanders: Will Antonio Williams, Brian Robinson Jr. Play?",
-    "Bijan Robinson Week 15 Preview: What to Expect From Falcons RB at Commanders",
-    "Brian Robinson Jr. or Lan Larison: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Final Injury Report for Falcons-Commanders: Will Antonio Williams, Brian Robinson Jr. Play?"
-  },
-  "austin ekeler": {
-   "h": [
-    "Austin Ekeler Week 15 Outlook for Fantasy Football (2026)",
-    "Austin Ekeler or Bam Knight: Who Should I Start in Week 15? Fantasy Football",
-    "Austin Ekeler or Quentin Johnston or T.J. Hockenson: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Austin Ekeler Week 15 Outlook for Fantasy Football (2026)"
-  },
-  "rachaad white": {
-   "h": [
-    "Rachaad White gains 35 yards after catching Daniels' short pass against Falcons",
-    "NFL Rushing Yards Props for Dec. 20: Best Picks and Odds on White and Gibbs",
-    "Jakobi Meyers or Rachaad White or Rhamondre Stevenson: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jakobi Meyers or Rachaad White or Rhamondre Stevenson: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "bijan robinson": {
-   "h": [
-    "Dalton pinpoints Robinson up the seam for 17-yard gain and red-zone access",
-    "Bijan Robinson Week 15 Preview: What to Expect From Falcons RB at Commanders",
-    "Bijan Robinson or Brian Robinson Jr. or David Montgomery or Tony Pollard: Who Should I Start for Week 15?"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Bijan Robinson or Sean Tucker: Who Should I Start in Week 15? Fantasy Football"
+   "inj": false,
+   "worst": "Patrick Mahomes' throwing technique is already rubbing off on Bronze as Brittany captures his latest move"
   },
   "jaylen warren": {
    "h": [
@@ -1905,13 +1657,13 @@
   },
   "justice hill": {
    "h": [
-    "Baltimore Ravens running back Justice Hill zips down the sideline for 21-yard pick up",
-    "Should I Trade (Half PPR) Brandon Aiyuk for Justice Hill (2026)?",
-    "Jabari Small or Justice Hill: Who Should I Start in Week 15? Fantasy Football"
+    "Justice Hill Returns Against Steelers After Concussion Evaluation - NFL News | Fantasy Football",
+    "Justice Hill Under evaluation for concussion",
+    "Justice Hill Injury: Under evaluation for concussion"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Jabari Small or Justice Hill: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Justice Hill Returns Against Steelers After Concussion Evaluation - NFL News | Fantasy Football"
   },
   "rico dowdle": {
    "h": [
@@ -1922,206 +1674,6 @@
    "cut": false,
    "inj": true,
    "worst": "Carson Beck or Rico Dowdle: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "jonathon brooks": {
-   "h": [
-    "Jonathon Brooks or Brian Thomas Jr. | Who Should I Start? - Week 15 - PPR",
-    "Bam Knight or Jonathon Brooks | Who Should I Start? - Week 15",
-    "More work for Jonathon Brooks"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jonathon Brooks or Laquon Treadwell: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "samaje perine": {
-   "h": [
-    "Samaje Perine Active versus Carolina",
-    "Updated Bengals Injury Report: Oren Burks, Darren Waller Out vs Panthers with Samaje Perine Active",
-    "Samaje Perine News: Active versus Carolina"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Samaje Perine Not Spotted During Pregame Warmups - NFL News | Fantasy Football"
-  },
-  "chase brown": {
-   "h": [
-    "Chase Brown, Kyren Williams among best anytime touchdown scorer picks for NFL Week 15 Sunday schedule",
-    "Chase Brown Prop Bets: Rushing Over/Under Lines vs. Panthers",
-    "Trey McBride or Chase Brown | Who Should I Start? - Week 15"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Should You Start Chase Brown Against the Panthers in Week 15 With Samaje Perine Banged Up?"
-  },
-  "chuba hubbard": {
-   "h": [
-    "Cincinnati Bengals @ Carolina Panthers: Touchdown Carolina Panthers! Chuba Hubbard 14 yd 13-37 Q3 8:37",
-    "Panthers: Chuba Hubbard makes NFL history with never-before-seen scoring season",
-    "Carolina Panthers running back Chuba Hubbard floors the gas on 32-yard run"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Cincinnati Bengals @ Carolina Panthers: Touchdown Carolina Panthers! Chuba Hubbard 14 yd 13-37 Q3 8:37"
-  },
-  "cam skattebo": {
-   "h": [
-    "Cam Skattebo touchdown gets Giants back in it, Browns lead 10-7",
-    "Cleveland Browns @ New York Giants: Touchdown New York Giants! Cam Skattebo 4 yd 10-6 Q3 5:52",
-    "Giants Insider Reveals Cam Skattebo Plans Before Browns Game"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Cam Skattebo touchdown gets Giants back in it, Browns lead 10-7"
-  },
-  "tyrone tracy": {
-   "h": [
-    "Cleveland Browns @ New York Giants: Touchdown New York Giants! Tyrone Tracy Jr. 13 yd 10-14 Q4 12:48",
-    "New York Giants vs Cleveland Browns: Touchdown New York Giants! Tyrone Tracy Jr. 13 yd 10-14 Q4 12:48",
-    "Tyrone Tracy Jr. or Ronnie Rivers | Who Should I Start? - Week 15 - PPR"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Cleveland Browns @ New York Giants: Touchdown New York Giants! Tyrone Tracy Jr. 13 yd 10-14 Q4 12:48"
-  },
-  "dylan sampson": {
-   "h": [
-    "NFL Anytime Touchdown Scorer Picks for Dec. 20: Sampson, Hutchinson and Skattebo",
-    "Dylan Sampson Sit Start Fantasy Football Advice Week 15 (2026) - NFL News",
-    "George Pickens or Dylan Sampson: Who Should I Start in Week 15?"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Dylan Sampson Sit Start Fantasy Football Advice Week 15 (2026) - NFL News"
-  },
-  "raheim sanders": {
-   "h": [
-    "Raheim Sanders Extends Browns Lead Against Giants",
-    "Raheim Sanders Scores as Browns Take 10-0 Lead Over Giants",
-    "Raheim Sanders Scores as Browns Take 10-0 Lead Over Giants"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Raheim Sanders Extends Browns Lead Against Giants"
-  },
-  "jonathan taylor": {
-   "h": [
-    "Indianapolis Colts running back Jonathan Taylor breaks free on 23-yard screen pass",
-    "Chuba Hubbard, Jonathan Taylor, Ja'Marr Chase, Isaiah Likely Prop Bets Galore for December 20",
-    "Our Titans-Colts Score Prediction Has Cam Ward Outlasting Jonathan Taylor for a Season Sweep"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Ja'Tavion Sanders or Jonathan Taylor: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "tony pollard": {
-   "h": [
-    "Bijan Robinson or Brian Robinson Jr. or David Montgomery or Tony Pollard: Who Should I Start for Week 15?",
-    "Kedon Slovis or Tony Pollard: Who Should I Start in Week 15? Fantasy Football",
-    "DJ Moore or DK Metcalf or Rachaad White or Tony Pollard: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Kedon Slovis or Tony Pollard: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "seth mcgowan": {
-   "h": [
-    "Is Seth McGowan playing vs. Titans? Full injury update for Colts RB Week 15",
-    "Seth McGowan or Xavier Gipson: Who Should I Start in Week 15? Fantasy Football",
-    "Nick Westbrook-Ikhine or Seth McGowan: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Is Seth McGowan playing vs. Titans? Full injury update for Colts RB Week 15"
-  },
-  "nicholas singleton": {
-   "h": [
-    "RotoBaller Favors Shipley and Singleton in Week 15 Rankings",
-    "Nick Singleton or Xavier Restrepo: Who Should I Start in Week 15? Fantasy Football",
-    "Kyle Juszczyk or Nick Singleton: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Nick Singleton or Xavier Restrepo: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "jawhar jordan": {
-   "h": [
-    "Jam Miller or Jawhar Jordan: Who Should I Start in Week 15? Fantasy Football",
-    "Week 15 NFL player props: Five anytime TD bets to consider, including Jordan Mason",
-    "Jawhar Jordan or Josh Cameron: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jam Miller or Jawhar Jordan: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "woody marks": {
-   "h": [
-    "Texans Bolster Backfield Behind Woody Marks Before Jaguars Game",
-    "Barion Brown or Woody Marks: Who Should I Start in Week 15? Fantasy Football",
-    "Stephen Carlson or Woody Marks: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Barion Brown or Woody Marks: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "jk dobbins": {
-   "h": [
-    "Jabari Small or J.K. Dobbins: Who Should I Start in Week 15? Fantasy Football",
-    "Caleb Douglas or J.K. Dobbins: Who Should I Start in Week 15? Fantasy Football",
-    "J.K. Dobbins - Fantasy Football Waiver Wire Pickups for Week 15 (2026) - NFL News"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jabari Small or J.K. Dobbins: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "bhayshul tuten": {
-   "h": [
-    "Hines-Allen strip sack leads to Bhayshul Tuten TD vs Texans",
-    "Will Anderson Jr. incurs four-yard loss via forceful TFL on Tuten",
-    "Fantasy football Week 15 inactives and injuries: Trevor Lawrence out, Tuten back for Jags - The Athletic"
-   ],
-   "cut": true,
-   "inj": true,
-   "worst": "Fantasy football Week 15 inactives and injuries: Trevor Lawrence out, Tuten back for Jags - The Athletic"
-  },
-  "audric estime": {
-   "h": [
-    "Saints take lead after long TDs by Audric Estime, Chris Olave",
-    "Audric Estime rushes for a 46-yard TD, cutting Buccaneers' lead over Saints | NFL Highlights",
-    "Shedeur Sanders or Audric Estime"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Saints take lead after long TDs by Audric Estime, Chris Olave"
-  },
-  "josh williams": {
-   "h": [
-    "Josh Williams or Will Shipley: Who Should I Pick Up? Fantasy Football (2026)",
-    "Jawhar Jordan or Josh Williams: Who Should I Start in Week 15? Fantasy Football",
-    "Josh Williams Sit Start Fantasy Football Advice Week 15 (2026) - NFL News"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Josh Williams or Will Shipley: Who Should I Pick Up? Fantasy Football (2026)"
-  },
-  "sean tucker": {
-   "h": [
-    "Tampa Bay Buccaneers running back Sean Tucker follows nose tackle Vita Vea into the end zone for a Bucs' score",
-    "Sean Tucker scores Bucs TD, Kellen Moore sets NFL record by trailing in his first 31 games",
-    "Sean Tucker rushes for a TD, giving Buccaneers lead over Saints | NFL Highlights"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Fantasy Football Week 15 Start \u2018Em, Sit \u2018Em: Sean Tucker vs. Jaylen Warren"
-  },
-  "travis etienne": {
-   "h": [
-    "Devontez Walker or Travis Etienne Jr.: Who Should I Start in Week 15? Fantasy Football",
-    "Corey Kiner or Travis Etienne Jr.: Who Should I Start in Week 15? Fantasy Football",
-    "Jabari Small or Travis Etienne Jr.: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Devontez Walker or Travis Etienne Jr.: Who Should I Start in Week 15? Fantasy Football"
   },
   "bam knight": {
    "h": [
@@ -2135,9 +1687,9 @@
   },
   "tyler allgeier": {
    "h": [
+    "Cardinals RB Tyler Allgeier Just Got $500k Richer vs Jets",
     "Tyler Allgeier Outlasts the Jets in Our Cardinals Score Prediction for Week 15",
-    "Week 15 injury report: Can fantasy managers trust Tyler Allgeier in Week 15?",
-    "Tyler Allgeier Remains as Arizona's RB1 for Week 15"
+    "Week 15 injury report: Can fantasy managers trust Tyler Allgeier in Week 15?"
    ],
    "cut": false,
    "inj": true,
@@ -2157,17 +1709,17 @@
    "h": [
     "Braelon Allen top rusher for Jets in Week 14",
     "Who Should I Start for Week 15? Braelon Allen, Ashton Jeanty, Adonai Mitchell, Breece Hall, George Pickens, Konata Mumpfield, Jaylen Waddle, Tre Tucker, Courtland Sutton",
-    "Antonio Williams or Braelon Allen: Who Should I Start in Week 15? Fantasy Football"
+    "Braelon Allen or Jam Miller: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Antonio Williams or Braelon Allen: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Braelon Allen or Jam Miller: Who Should I Start in Week 15? Fantasy Football"
   },
   "jashaun corbin": {
    "h": [
     "Brian Robinson Jr. or Jashaun Corbin: Who Should I Start in Week 15? Fantasy Football",
-    "Jashaun Corbin News: Brought up from practice squad for Week 15",
-    "Dareke Young or Jashaun Corbin | Who Should I Start? - Week 15"
+    "Emmett Johnson or Jashaun Corbin: Who Should I Start in Week 15? Fantasy Football",
+    "Jashaun Corbin News: Brought up from practice squad for Week 15"
    ],
    "cut": false,
    "inj": true,
@@ -2245,13 +1797,13 @@
   },
   "jahmyr gibbs": {
    "h": [
+    "Final Injury Report for Lions-Vikings: Will Jahmyr Gibbs, T.J. Hockenson Play?",
     "Jahmyr Gibbs at Vikings Week 15: Four Expectations for Lions RB Back From an Ankle Sprain",
-    "Is Jahmyr Gibbs Playing Tonight? Latest News on Lions Superstar RB\u2019s Status in Week 15 vs. Vikings",
-    "NFL Week 15 Injury Report: Gibbs returns while Boswell is out with back injury"
+    "Is Jahmyr Gibbs Playing Tonight? Latest News on Lions Superstar RB\u2019s Status in Week 15 vs. Vikings"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Jahmyr Gibbs at Vikings Week 15: Four Expectations for Lions RB Back From an Ankle Sprain"
+   "worst": "Final Injury Report for Lions-Vikings: Will Jahmyr Gibbs, T.J. Hockenson Play?"
   },
   "jordan mason": {
    "h": [
@@ -2265,9 +1817,9 @@
   },
   "aaron jones": {
    "h": [
+    "Aaron Jones Sr. vs. Lions Week 15: Three Expectations for Vikings RB",
     "Who Should I Start for Week 15? Jordan Mason, Aaron Jones Sr., Jordan Addison, Jahmyr Gibbs, Myles Price, Amon-Ra St. Brown, Justin Jefferson, Isaac TeSlaa, Tai Felton, Jacob Saylors",
-    "Aaron Jones Sr. or Brenen Thompson: Who Should I Start in Week 15? Fantasy Football",
-    "Aaron Jones Sr. or Anthony Richardson Sr.: Who Should I Start in Week 15? Fantasy Football"
+    "Aaron Jones Sr. or Brenen Thompson: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -2300,86 +1852,6 @@
    "cut": false,
    "inj": true,
    "worst": "Fantasy Football Week 15 Running Back Handcuff Report: Kaelon Black, Emmett Johnson"
-  },
-  "chig okonkwo": {
-   "h": [
-    "Chig Okonkwo or Omarion Hampton: Who Should I Start in Week 15? Fantasy Football",
-    "Chig Okonkwo or Zavion Thomas: Who Should I Start in Week 15? Fantasy Football",
-    "Should I Trade (Half PPR) Chig Okonkwo for Kyle Monangai (2026)?"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Chig Okonkwo or Omarion Hampton: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "drake london": {
-   "h": [
-    "What happened to Drake London? Falcons WR ruled out with a concussion vs. Commanders",
-    "Drake London Exits The Game Against The Commanders With A Concussion",
-    "Drake London Injured, Latest on Falcons WR After Concussion vs. Commanders"
-   ],
-   "cut": true,
-   "inj": true,
-   "worst": "What happened to Drake London? Falcons WR ruled out with a concussion vs. Commanders"
-  },
-  "antonio williams": {
-   "h": [
-    "Antonio Williams gives Commanders another set of downs with key fourth down catch",
-    "Antonio Williams Active for Washington Commanders vs. Atlanta",
-    "Commanders Expect Antonio Williams to Return Against Falcons"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Rap: Antonio Williams (knee) is \u2018likely to play\u2019"
-  },
-  "treylon burks": {
-   "h": [
-    "Commanders Need Treylon Burks to Boost Playoff Push",
-    "Commanders Need Burks to Strengthen Playoff Push",
-    "Jayden Daniels' 12th TD pass of 2026 locates Treylon Burks against Falcons"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Commanders Need Treylon Burks to Boost Playoff Push"
-  },
-  "zachariah branch": {
-   "h": [
-    "Dalton dials launch codes to Zacheriah Branch for 42-yard gain against Commanders",
-    "Harold Fannin Jr. or Zachariah Branch: Who Should I Start in Week 15? Fantasy Football",
-    "Tennessee Titans or Zachariah Branch: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Harold Fannin Jr. or Zachariah Branch: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "stefon diggs": {
-   "h": [
-    "Stefon Diggs Joins NFL 1000 Reception Club Against Falcons",
-    "Stefon Diggs Reaches 1000 Career Receptions With Commanders",
-    "Commanders news: Stefon Diggs is lowest-drafted player to reach incredible NFL milestone"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Stefon Diggs Joins NFL 1000 Reception Club Against Falcons"
-  },
-  "kyle pitts": {
-   "h": [
-    "Touchdown Atlanta Falcons! Kyle Pitts Sr. 7 yd pass from Andy Dalton 7-7 Q3 6:00",
-    "Who Should I Start for Week 15? Brenton Strange, Isaiah Likely, Greg Dulcich, Kyle Pitts Sr., Colby Parkinson, Dalton Schultz, Pat Freiermuth, Hunter Henry, Harold Fannin Jr., Tommy Tremble",
-    "Is Kyle Pitts Playing Today? (Injury Update, Betting Impact for Falcons vs. Commanders in NFL Week 15)"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Is Kyle Pitts Playing Today? (Injury Update, Betting Impact for Falcons vs. Commanders in NFL Week 15)"
-  },
-  "jahan dotson": {
-   "h": [
-    "Jahan Dotson Returns to Washington With Falcons in Week 15",
-    "Jahan Dotson finds wide open space for a 15-yard TD snag",
-    "Can't-Miss Play: Jahan Dotson Mosses a Commander to snag Dalton's 38-yard launch"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jahan Dotson or Jawhar Jordan: Who Should I Start in Week 15? Fantasy Football"
   },
   "josh cuevas": {
    "h": [
@@ -2423,9 +1895,9 @@
   },
   "jakobi lane": {
    "h": [
+    "Jacoby Brissett throws DIME to Ja'Kobi Lane for clutch 23-yard fourth-down conversion",
     "Baltimore Ravens wide receiver Ja'Kobi Lane extends the play for 22 yards after a dart from quarterback Jacoby Brissett",
-    "Ja'Kobi Lane or Will Shipley: Who Should I Pick Up? Fantasy Football (2026)",
-    "Ja'Kobi Lane or Omar Cooper Jr.: Who Should I Start in Week 15? Fantasy Football"
+    "Ja'Kobi Lane or Will Shipley: Who Should I Pick Up? Fantasy Football (2026)"
    ],
    "cut": false,
    "inj": true,
@@ -2433,13 +1905,13 @@
   },
   "rashod bateman": {
    "h": [
-    "Rashod Bateman Fantasy Outlook & Stats",
-    "Rashod Bateman or Kevin Coleman Jr. | Who Should I Start? - Week 15",
-    "Jam Miller or Rashod Bateman: Who Should I Start in Week 15? Fantasy Football"
+    "Deion Burks or Rashod Bateman | Who Should I Start? - Week 15 - PPR",
+    "Kedon Slovis or Rashod Bateman: Who Should I Start in Week 15? Fantasy Football",
+    "Rashod Bateman Fantasy Outlook & Stats"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Jam Miller or Rashod Bateman: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Kedon Slovis or Rashod Bateman: Who Should I Start in Week 15? Fantasy Football"
   },
   "pat freiermuth": {
    "h": [
@@ -2488,194 +1960,6 @@
    "inj": true,
    "worst": "Mark Andrews or Sam Roush: Who Should I Start in Week 15? Fantasy Football"
   },
-  "john metchie": {
-   "h": [
-    "Carolina Panthers wide receiver John Metchie III evades defenders on 30-yard catch and run",
-    "Jacob Saylors or John Metchie III: Who Should I Start in Week 15? Fantasy Football",
-    "Jason Sanders or John Metchie III: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jacob Saylors or John Metchie III: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "jalen coker": {
-   "h": [
-    "Fantasy Start or Sit: Jalen Coker, Bryce Young, and Tommy Tremble",
-    "Jalen Coker vs. Bengals Week 15: Four Expectations for Panthers WR",
-    "Jalen Coker or Omar Cooper Jr.: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jalen Coker or Omar Cooper Jr.: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "tetairoa mcmillan": {
-   "h": [
-    "Tetairoa McMillan, Panthers lead Bengals 31-13 at halftime",
-    "Panthers WR Tetairoa McMillan Makes History After Big First Quarter vs Bengals",
-    "Tetairoa McMillan on pace for career day with 171-yard, 2-touchdown first half"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Tetairoa McMillan, Panthers lead Bengals 31-13 at halftime"
-  },
-  "mike gesicki": {
-   "h": [
-    "Who Should I Start for Week 15? Sam LaPorta, Travis Kelce, Juwan Johnson, Brock Bowers, Michael Mayer, Mike Gesicki, Mason Taylor, Gunnar Helm, Cade Otton, Trey McBride",
-    "Should I Trade (Half PPR) AJ Barner for Mike Gesicki (2026)?",
-    "Should I Trade (Half PPR) Mike Gesicki for Quentin Johnston (2026)?"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jackson Hawes or Mike Gesicki: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "andrei iosivas": {
-   "h": [
-    "Andrei Iosivas or Kevin Coleman Jr.: Who Should I Start in Week 15? Fantasy Football",
-    "Andrei Iosivas or KC Concepcion Jr.: Who Should I Start in Week 15? Fantasy Football",
-    "Andrei Iosivas or Jalen Nailor or Tee Higgins or Tyler Johnson: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Andrei Iosivas or Kevin Coleman Jr.: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "jack endries": {
-   "h": [
-    "Chris Olave or Jack Endries: Who Should I Start in Week 15? Fantasy Football",
-    "Jack Endries or Jonah Coleman: Who Should I Start in Week 15? Fantasy Football",
-    "Jack Endries or TreVeyon Henderson: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Chris Olave or Jack Endries: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "tommy tremble": {
-   "h": [
-    "Officials Uphold Tommy Tremble Touchdown Against Bengals",
-    "Bryce Young's 5-yard TD dart to Tremble boosts Panthers' lead to 30-13 against Cincy",
-    "Tommy Tremble TD catch upheld after ball hits ground in end zone"
-   ],
-   "cut": true,
-   "inj": false,
-   "worst": "Should You Start Tommy Tremble Against the Bengals in Week 15 With Darren Waller Doubtful?"
-  },
-  "mitchell evans": {
-   "h": [
-    "Should I Trade (PPR) Alec Pierce for Mitchell Evans (2026)?",
-    "Should I Trade Matt Hibner for Mitchell Evans (2026)?",
-    "KC Concepcion Jr. or Mitchell Evans: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "KC Concepcion Jr. or Mitchell Evans: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "tee higgins": {
-   "h": [
-    "Bengals WR Tee Higgins has 1,000-yard season",
-    "Everyone said the same thing about Tee Higgins\u2019 controversial TD catch",
-    "Bengals WR Tee Higgins\u2019 insane TD catch will only fire up catch debate even more"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "NFL Fans React to Refs\u2019 Questionable Call on Tee Higgins\u2019 Big Play vs. Panthers"
-  },
-  "jamarr chase": {
-   "h": [
-    "Panthers\u2019 Tetairoa McMillan joins exclusive club that stars Ja\u2019Marr Chase, Justin Jefferson",
-    "Chuba Hubbard, Jonathan Taylor, Ja'Marr Chase, Isaiah Likely Prop Bets Galore for December 20",
-    "NFL defences' not approaching Jaxon Smith-Njigba and Ja'Marr Chase the same way has Breiden Fehoko confused"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Hassan Haskins or Ja'Marr Chase: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "malachi fields": {
-   "h": [
-    "DeMario Douglas or Malachi Fields: Who Should I Start in Week 15? Fantasy Football",
-    "Laquon Treadwell or Malachi Fields: Who Should I Start in Week 15? Fantasy Football",
-    "Ja'Kobi Lane or Malachi Fields: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "DeMario Douglas or Malachi Fields: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "harold fannin": {
-   "h": [
-    "Harold Fannin Jr.'s Incredible Catch & Run vs. Giants",
-    "Browns Clear Harold Fannin Jr. to Face Giants in Week 15",
-    "Harold Fannin Jr. Cleared to Face Giants in Week 15"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Browns injury update: Is Harold Fannin Jr. playing in Week 15?"
-  },
-  "jerry jeudy": {
-   "h": [
-    "CeeDee Lamb or Drake London or Garrett Wilson or Jerry Jeudy: Who Should I Start in Week 15? Fantasy Football",
-    "Jayden Reed or Jerry Jeudy or Sam LaPorta or Tony Pollard: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "CeeDee Lamb or Drake London or Garrett Wilson or Jerry Jeudy: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "denzel boston": {
-   "h": [
-    "Denzel Boston (concussion/quad) expected to play",
-    "Browns Activate Denzel Boston for Week 15 Giants Matchup",
-    "Updated Browns Injury Report: Quinshon Judkins, Mike Hall Jr. Out vs Giants as Denzel Boston Active"
-   ],
-   "cut": true,
-   "inj": true,
-   "worst": "Browns Week 15 inactives: Denzel Boston good to go, Isaiah Bond remains down"
-  },
-  "theo johnson": {
-   "h": [
-    "Theo Johnson News: Suiting up in Week 15",
-    "Giants' Theo Johnson: Suiting up in Week 15"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Theo Johnson News: Suiting up in Week 15"
-  },
-  "xavier gipson": {
-   "h": [
-    "Antonio Williams or Xavier Gipson: Who Should I Start in Week 15? Fantasy Football",
-    "Mike Washington Jr. or Xavier Gipson: Who Should I Start in Week 15? Fantasy Football",
-    "TreVeyon Henderson or Xavier Gipson: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Antonio Williams or Xavier Gipson: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "kc concepcion": {
-   "h": [
-    "KC Concepcion Jr. Back in game after brief exit",
-    "Jalen Tolbert or KC Concepcion Jr.: Who Should I Start in Week 15? Fantasy Football",
-    "KC Concepcion Jr. or Sean Tucker: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jalen Tolbert or KC Concepcion Jr.: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "malik nabers": {
-   "h": [
-    "'What a grab!' Giants' Malik Nabers stuns Browns with leaping, contorting catch",
-    "Malik Nabers' first catch vs. Browns gains 21 yards just before halftime",
-    "Greg Olsen Challenges Media Over Malik Nabers Controversy"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "'What a grab!' Giants' Malik Nabers stuns Browns with leaping, contorting catch"
-  },
-  "isaiah likely": {
-   "h": [
-    "New York Giants tight end Isaiah Likely gains 12 as Giants convert second fourth-down of drive vs. Cleveland Browns",
-    "Browns vs. Giants Anytime Touchdown Scorer Prop Bet Payouts: Isaiah Likely",
-    "Chuba Hubbard, Jonathan Taylor, Ja'Marr Chase, Isaiah Likely Prop Bets Galore for December 20"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "New York Giants tight end Isaiah Likely gains 12 as Giants convert second fourth-down of drive vs. Cleveland Browns"
-  },
   "daniel bellinger": {
    "h": [
     "Brittain Brown or Daniel Bellinger: Who Should I Start in Week 15? Fantasy Football"
@@ -2686,13 +1970,13 @@
   },
   "carnell tate": {
    "h": [
-    "Carnell Tate Injured, Latest Updates After Titans WR Goes to Locker Room vs. Colts",
-    "Carnell Tate Won't return to Sunday's contest",
-    "Titans star rookie WR Carnell Tate leaves game with ankle injury"
+    "Titans Get Carnell Tate Injury Update That Makes Bad Season Worse",
+    "Titans' Carnell Tate out for remainder of the game vs. Colts",
+    "Titans' Carnell Tate misses out on chance at NFL rookie record after suffering ankle injury against Colts"
    ],
    "cut": true,
    "inj": true,
-   "worst": "Titans' Carnell Tate ruled out after suffering injury in first quarter vs. Colts"
+   "worst": "Titans' Carnell Tate out for remainder of the game vs. Colts"
   },
   "ashton dulin": {
    "h": [
@@ -2705,18 +1989,37 @@
   },
   "calvin ridley": {
    "h": [
-    "Amon-Ra St. Brown or Calvin Ridley or David Montgomery or Ja'Marr Chase: Who Should I Start for Week 15?",
-    "Blake Corum or Calvin Ridley or Jakobi Meyers or Rico Dowdle: Who Should I Start in Week 15? Fantasy Football"
+    "Amon-Ra St. Brown or Calvin Ridley or David Montgomery or Ja'Marr Chase: Who Should I Start for Week 15?"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Amon-Ra St. Brown or Calvin Ridley or David Montgomery or Ja'Marr Chase: Who Should I Start for Week 15?"
+  },
+  "jonathan taylor": {
+   "h": [
+    "Jonathan Taylor Supports Bucky Irving Amid Buccaneers Absence",
+    "Indianapolis Colts running back Jonathan Taylor breaks free on 23-yard screen pass",
+    "HIGHLIGHTS | Jonathan Taylor breaks free on 23-yard screen pass"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Blake Corum or Calvin Ridley or Jakobi Meyers or Rico Dowdle: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Ja'Tavion Sanders or Jonathan Taylor: Who Should I Start in Week 15? Fantasy Football"
+  },
+  "tony pollard": {
+   "h": [
+    "Tennessee Titans running back Tony Pollard bursts up the middle for a 21-yard rush",
+    "Bijan Robinson or Brian Robinson Jr. or David Montgomery or Tony Pollard: Who Should I Start for Week 15?",
+    "Kedon Slovis or Tony Pollard: Who Should I Start in Week 15? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Kedon Slovis or Tony Pollard: Who Should I Start in Week 15? Fantasy Football"
   },
   "deion burks": {
    "h": [
+    "Deion Burks or Rashod Bateman | Who Should I Start? - Week 15 - PPR",
     "Anthony Richardson Sr. or Deion Burks: Who Should I Start in Week 15? Fantasy Football",
-    "CJ Daniels or Deion Burks | Who Should I Start? - Week 15 - Half Point PPR",
-    "Deion Burks or Matthew Stafford: Who Should I Start in Week 15? Fantasy Football"
+    "CJ Daniels or Deion Burks | Who Should I Start? - Week 15 - Half Point PPR"
    ],
    "cut": false,
    "inj": true,
@@ -2744,9 +2047,9 @@
   },
   "elic ayomanor": {
    "h": [
+    "Elic Ayomanor posts 6-70-1 receiving line vs. IND",
     "Can't-Miss Play: Cam Ward goes across his body on off-platform TD strike to Elic Ayomanor",
-    "Chris Brazzell II or Elic Ayomanor: Who Should I Start in Week 15? Fantasy Football",
-    "Titans\u2019 Ward extends the play to hit Canadian Ayomanor for TD"
+    "Chris Brazzell II or Elic Ayomanor: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -2754,13 +2057,13 @@
   },
   "tyler warren": {
    "h": [
-    "Colts' Tyler Warren a 'notable start' in Week 15 fantasy football",
-    "Kansas City Chiefs or Tyler Warren: Who Should I Start in Week 15? Fantasy Football",
-    "Should I Trade (Half PPR) Saquon Barkley for Tyler Warren (2026)?"
+    "Tyler Warren Back in game after concussion check",
+    "Colts' Tyler Warren: Back in game after concussion check",
+    "Tyler Warren Clears Concussion Protocol, Returns vs. Titans - NFL News | Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Colts' Tyler Warren a 'notable start' in Week 15 fantasy football"
+   "worst": "Tyler Warren Back in game after concussion check"
   },
   "laquon treadwell": {
    "h": [
@@ -2774,129 +2077,19 @@
   },
   "anthony gould": {
    "h": [
+    "Anthony Richardson's fourth-down dot finds Gould for 24 yards",
     "Anthony Gould or Brevyn Spann-Ford: Who Should I Start in Week 15? Fantasy Football",
-    "Anthony Gould or Greg Dulcich: Who Should I Start in Week 15? Fantasy Football",
-    "Anthony Gould or Chris Rodriguez Jr.: Who Should I Start in Week 15? Fantasy Football"
+    "Anthony Gould or Greg Dulcich: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
    "worst": "Anthony Gould or Brevyn Spann-Ford: Who Should I Start in Week 15? Fantasy Football"
   },
-  "parker washington": {
-   "h": [
-    "Is Parker Washington Playing? Why Jaguars\u2019 WR Has Zero Yards",
-    "Is Parker Washington Playing? Why Jaguars\u2019 WR Has Zero Catches",
-    "Jaguars Activate Parker Washington as Trevor Lawrence Misses Week 15"
-   ],
-   "cut": true,
-   "inj": true,
-   "worst": "Jaguars vs. Texans Week 15 inactives: Parker Washington officially active"
-  },
-  "jakobi meyers": {
-   "h": [
-    "Is Jakobi Meyers Playing Today? Why Jaguars\u2019 WR Has 0 Catches",
-    "NFL Receiving Yards Props for Dec. 20: Best Picks on Tucker, Meyers and Bernard",
-    "Jakobi Meyers or Rachaad White or Rhamondre Stevenson: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jakobi Meyers or Rachaad White or Rhamondre Stevenson: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "brian thomas": {
-   "h": [
-    "Jonathon Brooks or Brian Thomas Jr. | Who Should I Start? - Week 15 - PPR",
-    "Should I Trade (Half PPR) Brian Thomas Jr. for Sione Vaki (2026)?",
-    "Should I Trade (PPR) Brian Thomas Jr. for Raheim Sanders (2026)?"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Brian Thomas Jr. or Quez Watkins: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "travis hunter": {
-   "h": [
-    "Jaguars\u2019 Travis Hunter Announces Presence in Week 15",
-    "NFL Takes No Action Against D.K. Metcalf and Travis Hunter Despite Heated Altercations During Steelers-Jaguars Game",
-    "NFL Takes No Action Against D.K. Metcalf and Travis Hunter Despite Heated Altercations During Steelers-Jaguars Game"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "NFL Takes No Action Against D.K. Metcalf and Travis Hunter Despite Heated Altercations During Steelers-Jaguars Game"
-  },
-  "brenton strange": {
-   "h": [
-    "Who Should I Start for Week 15? Brenton Strange, Isaiah Likely, Greg Dulcich, Kyle Pitts Sr., Colby Parkinson, Dalton Schultz, Pat Freiermuth, Hunter Henry, Harold Fannin Jr., Tommy Tremble",
-    "Bauer Sharp or Brenton Strange: Who Should I Start in Week 15? Fantasy Football",
-    "Brenton Strange or Cyrus Allen: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Bauer Sharp or Brenton Strange: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "josh cameron": {
-   "h": [
-    "Jawhar Jordan or Josh Cameron: Who Should I Start in Week 15? Fantasy Football",
-    "Josh Cameron or Josh Williams: Who Should I Start in Week 15? Fantasy Football",
-    "Denzel Boston or Josh Cameron: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Jawhar Jordan or Josh Cameron: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "xavier hutchinson": {
-   "h": [
-    "NFL Anytime Touchdown Scorer Picks for Dec. 20: Sampson, Hutchinson and Skattebo",
-    "Xavier Hutchinson - Fantasy Football Waiver Wire Pickups for Week 15 (2026) - NFL News",
-    "Derrick Henry or Xavier Hutchinson"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Xavier Hutchinson - Fantasy Football Waiver Wire Pickups for Week 15 (2026) - NFL News"
-  },
-  "tank dell": {
-   "h": [
-    "Oscar Delp or Tank Dell: Who Should I Start in Week 15? Fantasy Football",
-    "Texans Get Receiving Help Back as Tank Dell, Kayshon Boutte Clear Jaguars Injury Report",
-    "Caleb Douglas or Tank Dell: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Oscar Delp or Tank Dell: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "nico collins": {
-   "h": [
-    "Texans Seek More Ways to Feature Nico Collins Against Jaguars",
-    "What to Expect From Nico Collins Against the Jaguars in Week 15",
-    "Kaytron Allen or Nico Collins: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Kaytron Allen or Nico Collins: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "marvin harrison": {
-   "h": [
-    "Houston Texans wide receiver Marvin Harrison Jr.'s 21-yard catch to move Texans closer to midfield",
-    "Fantasy Football Week 15 Start \u2018Em, Sit \u2018Em: Harrison Wallace III vs. Ted Hurst III",
-    "Bucky Irving or Jaxon Smith-Njigba or Marvin Harrison Jr. or Tony Pollard: Who Should I Start for Week 15?"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Fantasy Football Week 15 Start \u2018Em, Sit \u2018Em: Harrison Wallace III vs. Ted Hurst III"
-  },
-  "dalton schultz": {
-   "h": [
-    "Who Should I Start for Week 15? Brenton Strange, Isaiah Likely, Greg Dulcich, Kyle Pitts Sr., Colby Parkinson, Dalton Schultz, Pat Freiermuth, Hunter Henry, Harold Fannin Jr., Tommy Tremble",
-    "Dalton Schultz Prop Bets: Receiving Over/Under Lines vs. Jaguars",
-    "Should I Trade (Half PPR) Dalton Schultz for Sean Tucker (2026)?"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Dalton Schultz Week 15 Outlook for Fantasy Football (2026)"
-  },
   "emeka egbuka": {
    "h": [
     "Buccaneers Rely on Emeka Egbuka Against Saints in Week 15",
     "Emeka Egbuka Fantasy Football Start or Sit Advice for Week 15",
-    "Emeka Egbuka Prop Bets: Receiving Over/Under Lines vs. Saints"
+    "Predicted Stat Line: Buccaneers WR Emeka Egbuka vs New Orleans"
    ],
    "cut": false,
    "inj": true,
@@ -2904,11 +2097,12 @@
   },
   "jalen mcmillan": {
    "h": [
+    "Should I Trade (Half PPR) Jalen McMillan for J.K. Dobbins (2026)?",
     "Christian Watson or Jalen McMillan or Michael Pittman Jr. or Noah Brown: Who Should I Start for Week 15?"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Christian Watson or Jalen McMillan or Michael Pittman Jr. or Noah Brown: Who Should I Start for Week 15?"
+   "worst": "Should I Trade (Half PPR) Jalen McMillan for J.K. Dobbins (2026)?"
   },
   "chris godwin": {
    "h": [
@@ -2920,21 +2114,61 @@
    "inj": true,
    "worst": "Cade Otton\u2019s Fantasy Football Run Faces a Test With Godwin Returning"
   },
-  "cade otton": {
+  "sean tucker": {
    "h": [
-    "Predicted Stat Line: Buccaneers TE Cade Otton vs New Orleans",
-    "Cade Otton - Fantasy Football Waiver Wire Pickups for Week 15 (2026) - NFL News",
-    "Buccaneers Week 15 Player Props vs. Saints: Baker Mayfield, Ted Hurst III and Cade Otton Picks"
+    "Sean Tucker runs for 93 yards, two TDs",
+    "Can't-Miss Play: Chase Young steals football from Sean Tucker for INT and EPIC 38-yard return",
+    "Sean Tucker Scores Second Rushing TD | Saints vs. Bucs Highlights"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Cade Otton - Fantasy Football Waiver Wire Pickups for Week 15 (2026) - NFL News"
+   "worst": "Can't-Miss Play: Chase Young steals football from Sean Tucker for INT and EPIC 38-yard return"
+  },
+  "josh williams": {
+   "h": [
+    "Jawhar Jordan or Josh Williams: Who Should I Start in Week 15? Fantasy Football",
+    "Josh Williams Sit Start Fantasy Football Advice Week 15 (2026) - NFL News",
+    "Josh Williams or Laquon Treadwell: Who Should I Start in Week 15? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Jawhar Jordan or Josh Williams: Who Should I Start in Week 15? Fantasy Football"
+  },
+  "travis etienne": {
+   "h": [
+    "Travis Etienne Jr. extends the Saints' lead to 24-17 vs. Bucs",
+    "Travie Etienne Jr. touchdown extends the Saints' lead | Saints-Buccaneers Highlights",
+    "Devontez Walker or Travis Etienne Jr.: Who Should I Start in Week 15? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Devontez Walker or Travis Etienne Jr.: Who Should I Start in Week 15? Fantasy Football"
+  },
+  "audric estime": {
+   "h": [
+    "WATCH: Audric Estime scores Saints' longest TD run by a RB since 2018",
+    "Saints take lead after long TDs by Audric Estime, Chris Olave",
+    "Audric Estime rushes for a 46-yard TD, cutting Buccaneers' lead over Saints | NFL Highlights"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "WATCH: Audric Estime scores Saints' longest TD run by a RB since 2018"
+  },
+  "cade otton": {
+   "h": [
+    "Predicted Stat Line: Buccaneers TE Cade Otton vs New Orleans",
+    "Cade Otton or Sam Roush: Who Should I Start in Week 15? Fantasy Football",
+    "Cade Otton - Fantasy Football Waiver Wire Pickups for Week 15 (2026) - NFL News"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Cade Otton or Sam Roush: Who Should I Start in Week 15? Fantasy Football"
   },
   "ted hurst": {
    "h": [
     "Ted Hurst Gains Fantasy Value After Breakout Performance",
-    "Danny Stutsman's sensational punch leads to Ted Hurst III's red-zone fumble",
-    "Fantasy Football Week 15 Start \u2018Em, Sit \u2018Em: Harrison Wallace III vs. Ted Hurst III"
+    "Ted Hurst Earns Start Over Harrison Wallace in Week 15",
+    "Ted Hurst Holds Week 15 Edge Over Harrison Wallace III"
    ],
    "cut": false,
    "inj": true,
@@ -2961,9 +2195,9 @@
   },
   "juwan johnson": {
    "h": [
+    "Juwan Johnson Cleared to Return vs. Buccaneers - NFL News | Fantasy Football",
     "Who Should I Start for Week 15? Sam LaPorta, Travis Kelce, Juwan Johnson, Brock Bowers, Michael Mayer, Mike Gesicki, Mason Taylor, Gunnar Helm, Cade Otton, Trey McBride",
-    "Hunter Henry or Juwan Johnson or Pat Freiermuth or Tucker Kraft: Who Should I Start in Week 15? Fantasy Football",
-    "Bauer Sharp or Juwan Johnson: Who Should I Start in Week 15? Fantasy Football"
+    "Hunter Henry or Juwan Johnson or Pat Freiermuth or Tucker Kraft: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -2971,13 +2205,13 @@
   },
   "chris olave": {
    "h": [
-    "Saints take lead after long TDs by Audric Estime, Chris Olave",
-    "New Orleans Saints quarterback Spencer Rattler rips a 21-yard completion to wide receiver Chris Olave",
-    "Best Chris Olave Prop Bet for Saints at Buccaneers on Sunday 12/20/26"
+    "WATCH: Chris Olave catches career-long 65-yard touchdown pass",
+    "Saints\u2019 Chris Olave Makes $400K Bonus in Contract Incentive",
+    "Chris Olave bursts free and takes it to the house"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Chris Olave or Jack Endries: Who Should I Start in Week 15? Fantasy Football"
+   "inj": false,
+   "worst": "WATCH: Chris Olave catches career-long 65-yard touchdown pass"
   },
   "elijah higgins": {
    "h": [
@@ -2989,9 +2223,9 @@
   },
   "harrison wallace": {
    "h": [
-    "Fantasy Football Week 15 Start \u2018Em, Sit \u2018Em: Harrison Wallace III vs. Ted Hurst III",
-    "Should I Trade Devin Singletary for Harrison Wallace III (2026)?",
-    "Harrison Wallace III or Travis Hunter: Who Should I Start in Week 15? Fantasy Football"
+    "Ted Hurst Earns Start Over Harrison Wallace in Week 15",
+    "Ted Hurst Holds Week 15 Edge Over Harrison Wallace III",
+    "Fantasy Football Week 15 Start \u2018Em, Sit \u2018Em: Harrison Wallace III vs. Ted Hurst III"
    ],
    "cut": false,
    "inj": true,
@@ -2999,23 +2233,22 @@
   },
   "reggie virgil": {
    "h": [
-    "Reggie Virgil or Tyler Higbee: Who Should I Start in Week 15? Fantasy Football",
     "Jacory Croskey-Merritt or Reggie Virgil: Who Should I Start in Week 15? Fantasy Football",
     "Marquez Valdes-Scantling or Reggie Virgil: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Reggie Virgil or Tyler Higbee: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Jacory Croskey-Merritt or Reggie Virgil: Who Should I Start in Week 15? Fantasy Football"
   },
   "trey mcbride": {
    "h": [
+    "Jets Target Cardinals Defense in Wilson and McBride Matchups",
     "Trey McBride vs. Jets Week 15: Four Expectations for Cardinals TE",
-    "Best NFL Anytime TD Scorer Predictions for Week 15 Afternoon Games \u2013 Trey McBride, More",
-    "Trey McBride or Chase Brown | Who Should I Start? - Week 15"
+    "Best NFL Anytime TD Scorer Predictions for Week 15 Afternoon Games \u2013 Trey McBride, More"
    ],
    "cut": false,
-   "inj": false,
-   "worst": "Trey McBride vs. Jets Week 15: Four Expectations for Cardinals TE"
+   "inj": true,
+   "worst": "Stephen Carlson or Trey McBride: Who Should I Start in Week 15? Fantasy Football"
   },
   "simi fehoko": {
    "h": [
@@ -3056,9 +2289,9 @@
   },
   "garrett wilson": {
    "h": [
+    "Jets Target Cardinals Defense in Wilson and McBride Matchups",
     "CeeDee Lamb or Drake London or Garrett Wilson or Jerry Jeudy: Who Should I Start in Week 15? Fantasy Football",
-    "Breece Hall 'Likes' A Post That Takes a Swipe Against Garrett Wilson",
-    "Garrett Wilson Prop Bets: Receiving Over/Under Lines vs. Cardinals"
+    "Breece Hall 'Likes' A Post That Takes a Swipe Against Garrett Wilson"
    ],
    "cut": false,
    "inj": true,
@@ -3086,13 +2319,13 @@
   },
   "cj daniels": {
    "h": [
-    "Bauer Sharp or CJ Daniels: Who Should I Start in Week 15? Fantasy Football",
-    "CJ Daniels or Pharaoh Brown: Who Should I Start in Week 15? Fantasy Football",
-    "CJ Daniels or Ian Thomas: Who Should I Start in Week 15? Fantasy Football"
+    "Cedric Tillman or CJ Daniels: Who Should I Start in Week 15? Fantasy Football",
+    "Carlos Washington Jr. or CJ Daniels: Who Should I Start in Week 15? Fantasy Football",
+    "Bauer Sharp or CJ Daniels: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Bauer Sharp or CJ Daniels: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Cedric Tillman or CJ Daniels: Who Should I Start in Week 15? Fantasy Football"
   },
   "ceedee lamb": {
    "h": [
@@ -3118,7 +2351,7 @@
    "h": [
     "Cowboys vs. Rams Same Game Parlay, Dec. 20: Tutu Atwell, Matthew Stafford, Over",
     "Germie Bernard or Tutu Atwell: Who Should I Start in Week 15? Fantasy Football",
-    "Tutu Atwell remains the key to unlocking Rams offense over final four games"
+    "Anthony Richardson Sr. or Tutu Atwell: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -3136,22 +2369,21 @@
   },
   "colby parkinson": {
    "h": [
-    "Who Should I Start for Week 15? Brenton Strange, Isaiah Likely, Greg Dulcich, Kyle Pitts Sr., Colby Parkinson, Dalton Schultz, Pat Freiermuth, Hunter Henry, Harold Fannin Jr., Tommy Tremble",
-    "Cade Otton or Colby Parkinson or Michael Pittman Jr. or Tre Tucker: Who Should I Start in Week 15? Fantasy Football"
+    "Who Should I Start for Week 15? Brenton Strange, Isaiah Likely, Greg Dulcich, Kyle Pitts Sr., Colby Parkinson, Dalton Schultz, Pat Freiermuth, Hunter Henry, Harold Fannin Jr., Tommy Tremble"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Cade Otton or Colby Parkinson or Michael Pittman Jr. or Tre Tucker: Who Should I Start in Week 15? Fantasy Football"
+   "inj": false,
+   "worst": "Who Should I Start for Week 15? Brenton Strange, Isaiah Likely, Greg Dulcich, Kyle Pitts Sr., Colby Parkinson, Dalton Schultz, Pat Freiermuth, Hunter Henry, Harold Fannin Jr., Tommy Tremble"
   },
   "ryan flournoy": {
    "h": [
-    "Derius Davis or Ryan Flournoy: Who Should I Start in Week 15? Fantasy Football",
     "Ryan Flournoy or Josh Williams: Who Should I Start in Week 15?",
-    "Ryan Flournoy Prop Bets: Receiving Over/Under Lines vs. Rams"
+    "Ryan Flournoy Prop Bets: Receiving Over/Under Lines vs. Rams",
+    "Josh Williams or Ryan Flournoy: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Derius Davis or Ryan Flournoy: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Josh Williams or Ryan Flournoy: Who Should I Start in Week 15? Fantasy Football"
   },
   "george pickens": {
    "h": [
@@ -3204,8 +2436,8 @@
   "pat bryant": {
    "h": [
     "Pat Bryant Outpaces Stefon Diggs in Week 15 Fantasy Outlook",
-    "Pat Bryant Outperforms Stefon Diggs in Week 15 Fantasy Football",
-    "Is Pat Bryant ready to make an impact in the fantasy playoffs?"
+    "Pat Bryant Outperforms Stefon Diggs Ahead of Week 15",
+    "Pat Bryant Outperforms Stefon Diggs in Week 15 Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -3213,13 +2445,13 @@
   },
   "jaylen waddle": {
    "h": [
+    "Isaac Guerendo or Jaylen Waddle or Keenan Allen: Who Should I Start in Week 15? Fantasy Football",
     "DK Metcalf or Drake London or Jaylen Waddle: Who Should I Start in Week 15? Fantasy Football",
-    "Antonio Williams or Jaylen Waddle: Who Should I Start in Week 15? Fantasy Football",
-    "Jaylen Waddle or Rashid Shaheed or Tank Dell: Who Should I Start in Week 15? Fantasy Football"
+    "Antonio Williams or Jaylen Waddle: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "DK Metcalf or Drake London or Jaylen Waddle: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Isaac Guerendo or Jaylen Waddle or Keenan Allen: Who Should I Start in Week 15? Fantasy Football"
   },
   "evan engram": {
    "h": [
@@ -3242,13 +2474,13 @@
   },
   "tj hockenson": {
    "h": [
+    "Final Injury Report for Lions-Vikings: Will Jahmyr Gibbs, T.J. Hockenson Play?",
     "Richardson and Hockenson Lead NFL Week 16 Scoring Outlook",
-    "T.J. Hockenson Receiving Yards Pick for Vikings vs. Lions",
-    "Vikings Expect T.J. Hockenson to Play Against Lions"
+    "T.J. Hockenson Receiving Yards Pick for Vikings vs. Lions"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Is T.J. Hockenson playing tonight? Vikings Week 15 injury report with TE questionable"
+   "worst": "Final Injury Report for Lions-Vikings: Will Jahmyr Gibbs, T.J. Hockenson Play?"
   },
   "justin jefferson": {
    "h": [
@@ -3263,12 +2495,12 @@
   "jordan addison": {
    "h": [
     "Who Should I Start for Week 15? Jordan Mason, Aaron Jones Sr., Jordan Addison, Jahmyr Gibbs, Myles Price, Amon-Ra St. Brown, Justin Jefferson, Isaac TeSlaa, Tai Felton, Jacob Saylors",
-    "Lions vs Vikings Player Props for Jahmyr Gibbs, Jordan Addison, T.J. Hockenson",
-    "Jauan Jennings or Jordan Addison or Josh Downs or Tyrone Tracy Jr.: Who Should I Start in Week 15? Fantasy Football"
+    "Jordan Addison or KC Concepcion Jr.: Who Should I Start in Week 15? Fantasy Football",
+    "Lions vs Vikings Player Props for Jahmyr Gibbs, Jordan Addison, T.J. Hockenson"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Jauan Jennings or Jordan Addison or Josh Downs or Tyrone Tracy Jr.: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Jordan Addison or KC Concepcion Jr.: Who Should I Start in Week 15? Fantasy Football"
   },
   "cody white": {
    "h": [
@@ -3321,9 +2553,9 @@
   },
   "amon ra st brown": {
    "h": [
+    "Lions\u2019 Amon-Ra St. Brown Sends Strong Message to Vikings Ahead of \u2018SNF\u2019 Matchup",
     "Lions\u2019 Amon-Ra St. Brown Breaks Silence on Chuck Clark\u2019s Uncharacteristic Outburst",
-    "Lions vs. Vikings Best NFL Prop Bets for Sunday Night Football in Week 15 (Bet on Amon-Ra St. Brown)",
-    "Who Should I Start for Week 15? Jordan Mason, Aaron Jones Sr., Jordan Addison, Jahmyr Gibbs, Myles Price, Amon-Ra St. Brown, Justin Jefferson, Isaac TeSlaa, Tai Felton, Jacob Saylors"
+    "Lions vs. Vikings Best NFL Prop Bets for Sunday Night Football in Week 15 (Bet on Amon-Ra St. Brown)"
    ],
    "cut": false,
    "inj": true,
@@ -3395,13 +2627,13 @@
   },
   "travis kelce": {
    "h": [
+    "'Trav and I never felt any competitiveness\u201d: Jason Kelce on how his parents ensured he and Travis Kelce n",
     "The date when Taylor Swift and Travis Kelce will confirm they're expecting is revealed: The most anticipated pregnancy",
-    "Travis Kelce gets called out by Chiefs coach",
-    "Travis Kelce Suffers Ankle Injury In First Quarter vs. Chargers"
+    "Travis Kelce gets called out by Chiefs coach"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Travis Kelce Suffers Ankle Injury In First Quarter vs. Chargers"
+   "inj": false,
+   "worst": "'Trav and I never felt any competitiveness\u201d: Jason Kelce on how his parents ensured he and Travis Kelce n"
   },
   "rashee rice": {
    "h": [
@@ -3425,23 +2657,23 @@
   },
   "cyrus allen": {
    "h": [
+    "Bauer Sharp or Cyrus Allen: Who Should I Start in Week 15? Fantasy Football",
     "Britain Covey or Cyrus Allen: Who Should I Start in Week 15? Fantasy Football",
-    "Should I Trade (Half PPR) Cyrus Allen for Kyle Pitts Sr. (2026)?",
-    "Cyrus Allen or Denzel Boston: Who Should I Start in Week 15? Fantasy Football"
+    "Should I Trade (Half PPR) Cyrus Allen for Kyle Pitts Sr. (2026)?"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Britain Covey or Cyrus Allen: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Bauer Sharp or Cyrus Allen: Who Should I Start in Week 15? Fantasy Football"
   },
   "brock purdy": {
    "h": [
+    "NFL Legend Drew Brees Makes Strong Statement on 49ers QB Brock Purdy",
     "49ers QB Brock Purdy has arrived: From Mr. Irrelevant to MVP front-runner",
-    "49ers' 2026 primetime dominance puts Brock Purdy on par with NFL legends",
-    "Can Jaxon Smith-Njigba beat out Brock Purdy for MVP award? Is Jeffery Simmons a lock for DPOY?"
+    "49ers' 2026 primetime dominance puts Brock Purdy on par with NFL legends"
    ],
    "cut": false,
    "inj": false,
-   "worst": "49ers QB Brock Purdy has arrived: From Mr. Irrelevant to MVP front-runner"
+   "worst": "NFL Legend Drew Brees Makes Strong Statement on 49ers QB Brock Purdy"
   },
   "justin herbert": {
    "h": [
@@ -3455,23 +2687,23 @@
   },
   "caleb williams": {
    "h": [
-    "Russell Wilson Paid Special Tribute To Caleb Williams\u2019 Nails On CBS Sunday",
-    "Caleb Williams Fuels C.J. Gardner-Johnson Return Buzz Before Bears Face Packers on Christmas",
-    "Gerald McCoy thinks Caleb Williams' ability to play under pressure makes him special"
+    "Russell Wilson paints nails in support of Caleb Williams before Bears-Bills game",
+    "After career-best game, Caleb Williams still has a ways to go to reach 4,000 yards - Chicago Sun-Times",
+    "Russell Wilson Paid Special Tribute To Caleb Williams\u2019 Nails On CBS Sunday"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Russell Wilson Paid Special Tribute To Caleb Williams\u2019 Nails On CBS Sunday"
+   "worst": "Russell Wilson paints nails in support of Caleb Williams before Bears-Bills game"
   },
   "josh allen": {
    "h": [
-    "Kurt Warner wishes things \u2018could be easier\u2019 for Josh Allen within Buffalo Bills offense",
-    "Josh Allen Shares Heartwarming Family Moment After Bills Clinch Playoffs",
-    "James Cook\u2019s sideline anger forces Joe Brady to address controversial Josh Allen decision during Bills\u2019 w"
+    "Josh Allen Has Cheeky Message for Jeffery Simmons After Bills\u2019 Comeback vs Bears",
+    "Longtime NFL Official Blasts League Over Controversial Josh Allen Call",
+    "Bills have a Josh Allen problem they can't afford to ignore"
    ],
    "cut": false,
-   "inj": false,
-   "worst": "Kurt Warner wishes things \u2018could be easier\u2019 for Josh Allen within Buffalo Bills offense"
+   "inj": true,
+   "worst": "Buffalo's franchise quarterback, Hollywood's favorite husband: How Josh Allen balances a small-city footb"
   },
   "sam darnold": {
    "h": [
@@ -3485,33 +2717,153 @@
   },
   "joe milton": {
    "h": [
-    "Eagles QB Joe Milton III, knocked off national stage by injury, hopes for another act - The Athletic",
     "Joe Milton III Appears unlikely to play in Week 16",
-    "Ex-Patriots QB Joe Milton Gets Discouraging Injury News After Seahawks Loss"
+    "Ex-Patriots QB Joe Milton Gets Discouraging Injury News After Seahawks Loss",
+    "Watch Jay Glazer shares updates on Davante Adams, Zach Charbonnet, and Joe Milton - FOX NFL Sunday"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Eagles QB Joe Milton III, knocked off national stage by injury, hopes for another act - The Athletic"
+   "worst": "Ex-Patriots QB Joe Milton Gets Discouraging Injury News After Seahawks Loss"
   },
-  "malik willis": {
+  "anthony richardson": {
    "h": [
-    "Miami Dolphins quarterback Malik Willis sacked by Green Bay Packers linebacker Lukas Van Ness for 15-yard loss",
-    "Dolphins\u2019 Malik Willis finds Kevin Coleman Jr. for 38-yard TD, tying game against Packers | NFL Highlights",
-    "Can't-Miss Play: Malik Willis burns his former team on 38-yard TD launch to Coleman Jr."
+    "Anthony Richardson Sr. or Carlos Washington Jr.: Who Should I Start in Week 15? Fantasy Football",
+    "Richardson and Hockenson Lead NFL Week 16 Scoring Outlook",
+    "Anthony Richardson Sr. or Deion Burks: Who Should I Start in Week 15? Fantasy Football"
    ],
-   "cut": true,
-   "inj": false,
-   "worst": "Dolphins running back Ollie Gordon out for 2nd straight game as QB Malik Willis returns"
+   "cut": false,
+   "inj": true,
+   "worst": "Anthony Richardson Sr. or Carlos Washington Jr.: Who Should I Start in Week 15? Fantasy Football"
   },
-  "jordan love": {
+  "cam ward": {
    "h": [
-    "Green Bay gets red zone access with Jordan Love-Christian Watson 14-yard gain",
-    "Green Bay Packers quarterback Jordan Love with another scramble for a 12-yard gain vs. Miami Dolphins",
-    "Jordan Love Returns to Sunday's game"
+    "Tennessee Titans defense helps Cam Ward in AFC South sweep of Indianapolis Colts",
+    "Cam Ward tosses 2 TDs in Week 15 win over Colts",
+    "Cam Taylor-Britt's blitz sacks Ward for an 11-yard loss"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Green Bay gets red zone access with Jordan Love-Christian Watson 14-yard gain"
+   "worst": "Tennessee Titans defense helps Cam Ward in AFC South sweep of Indianapolis Colts"
+  },
+  "baker mayfield": {
+   "h": [
+    "Baker Mayfield and Buccaneers throw their season away in humiliating fashion during awful Week 15 loss to Saints",
+    "Cameron Jordan's first sack of '26 comes vs. Baker Mayfield",
+    "Best Baker Mayfield Prop Bet for Buccaneers vs. Saints on Sunday 12/20/26"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Baker Mayfield and Buccaneers throw their season away in humiliating fashion during awful Week 15 loss to Saints"
+  },
+  "joe burrow": {
+   "h": [
+    "Joe Burrow loses his cool after Bengals make \u2018big error\u2019 in blowout defeat to Panthers",
+    "Furious Joe Burrow explodes on Bengals sideline during ugly Panthers blowout: 'We just talked about it!'",
+    "Bengals Clear Joe Burrow for Panthers Week 15 Matchup"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Joe Burrow loses his cool after Bengals make \u2018big error\u2019 in blowout defeat to Panthers"
+  },
+  "andy dalton": {
+   "h": [
+    "Dorance Armstrong dumps Dalton for huge sack",
+    "Andy Dalton finds Zachariah Branch for 29-yard TD, Falcons convert 2-PT to take late lead vs Commanders | NFL Highlights",
+    "Andy Dalton turns back clock in Week 15 road win"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Dorance Armstrong dumps Dalton for huge sack"
+  },
+  "shedeur sanders": {
+   "h": [
+    "Browns, Shedeur Sanders Squander Big Opportunity vs. Giants",
+    "Shedeur Sanders Faces Longer Wait for Answer on Browns Future",
+    "Browns blow first place shot after 3 Shedeur Sanders turnovers vs. Giants"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Browns, Shedeur Sanders Squander Big Opportunity vs. Giants"
+  },
+  "malik willis": {
+   "h": [
+    "Malik Willis completes nine passes in return",
+    "Why Packers Let Malik Willis Leave For Dolphins",
+    "Miami Dolphins quarterback Malik Willis connects with wide receiver Chris Bell on 16-yard dart"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Malik Willis completes nine passes in return"
+  },
+  "quinn ewers": {
+   "h": [
+    "Quinn Ewers Starts for Jaguars and Ties NFL Quarterback Record",
+    "Quinn Ewers gets off to a slow start in debut as Jaguars quarterback - The Florida Times-Union",
+    "Texans' Henry To'oTo'o Sacks Quinn Ewers"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Quinn Ewers Starts for Jaguars and Ties NFL Quarterback Record"
+  },
+  "jordan love": {
+   "h": [
+    "Jordan Love accounts for 3 TDs as the Packers beat the Dolphins 28-7",
+    "Jordan Love accounts for 3 TDs as the Packers beat the Dolphins 28-7",
+    "Jordan Love accounts for 3 TDs as the Packers beat the Dolphins 28-7"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Jordan Love accounts for 3 TDs as the Packers beat the Dolphins 28-7"
+  },
+  "jayden daniels": {
+   "h": [
+    "Jayden Daniels Struggles in Commanders' Loss to Falcons",
+    "Can't-Miss Play: Jayden Daniels' 21-yard TD dime to Antonio Williams gives D.C. the lead",
+    "Jayden Daniels dials launch codes to DeMarcco Hellams for deep-ball INT"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Jayden Daniels Struggles in Commanders' Loss to Falcons"
+  },
+  "cj stroud": {
+   "h": [
+    "9 Instant Observations on Jaguars' Domination of C.J. Stroud, Texans to Clinch AFC South",
+    "Jordan Davis infiltrates Texans' backfield to sack C.J. Stroud",
+    "Touchdown Houston Texans! Marvin Harrison Jr. 27 yd pass from C.J. Stroud 16-10 Q3 1:13"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Can't-Miss Play: That's mine! Hines-Allen steals football from C.J. Stroud and goes 32 yards the other way"
+  },
+  "spencer rattler": {
+   "h": [
+    "Bain and Diaby combine for a third-down sack of Rattler",
+    "Spencer Rattler finds Chris Olave for a 65-yard TD, giving Saints lead over Buccaneers | NFL Highlights",
+    "Vita Vea Sacks Spencer Rattler in Week 15 NFL Action"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Bain and Diaby combine for a third-down sack of Rattler"
+  },
+  "jj mccarthy": {
+   "h": [
+    "Malik Nabers taps down both toes for leaping 18-yard TD in back of end zone from McCarthy",
+    "\"JJ McCarthy is trash,\" \"Absolute disaster\": NFL fans call to bench Giants QB after \"horrible\" first half vs. Browns",
+    "Touchdown New York Giants! Malik Nabers 18 yd pass from J.J. McCarthy 10-21 Q4 3:34"
+   ],
+   "cut": true,
+   "inj": true,
+   "worst": "\"JJ McCarthy is trash,\" \"Absolute disaster\": NFL fans call to bench Giants QB after \"horrible\" first half vs. Browns"
+  },
+  "bryce young": {
+   "h": [
+    "NFL Week 15 Winners and Losers: Panthers and Bryce Young are coming alive right before the playoffs",
+    "Panthers Break Fantasy Football Playoffs With Bryce Young, Tetairoa McMillan",
+    "Drew Brees reveals the advice he gave Bryce Young"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Panthers Break Fantasy Football Playoffs With Bryce Young, Tetairoa McMillan"
   },
   "tommy devito": {
    "h": [
@@ -3526,10 +2878,8 @@
  },
  "qbhurt": [
   "DET",
-  "LAR",
   "MIN",
   "NE",
-  "NYG",
   "PHI"
  ]
 }
