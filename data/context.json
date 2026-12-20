@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T17:34:53+00:00",
+ "generated": "2026-12-20T18:01:05+00:00",
  "games": {
   "MIAGB": {
    "home": "GB",
@@ -11,10 +11,10 @@
     "GB": -13.5,
     "MIA": 13.5
    },
-   "total": 44.5,
+   "total": 45.5,
    "espn_wx": {
-    "desc": "Rain and snow",
-    "temp": 38
+    "desc": "18",
+    "temp": 37
    },
    "wx": {
     "wind": 9,
@@ -31,13 +31,13 @@
    "indoor": false,
    "neutral": false,
    "spread": {
-    "TEN": -1.5,
-    "IND": 1.5
+    "TEN": -2.5,
+    "IND": 2.5
    },
    "total": 47.5,
    "espn_wx": {
-    "desc": "Sunny",
-    "temp": 55
+    "desc": "1",
+    "temp": 53
    },
    "wx": {
     "wind": 9,
@@ -59,8 +59,8 @@
    },
    "total": 40.5,
    "espn_wx": {
-    "desc": "Mostly sunny",
-    "temp": 43
+    "desc": "1",
+    "temp": 41
    },
    "wx": {
     "wind": 10,
@@ -82,7 +82,7 @@
    },
    "total": 39.5,
    "espn_wx": {
-    "desc": "Mostly cloudy",
+    "desc": "6",
     "temp": 44
    },
    "wx": {
@@ -105,8 +105,8 @@
    },
    "total": 43.5,
    "espn_wx": {
-    "desc": "Partly sunny",
-    "temp": 62
+    "desc": "6",
+    "temp": 64
    },
    "wx": {
     "wind": 6,
@@ -128,8 +128,8 @@
    },
    "total": 43.5,
    "espn_wx": {
-    "desc": "Mostly sunny",
-    "temp": 44
+    "desc": "3",
+    "temp": 43
    },
    "wx": {
     "wind": 7,
@@ -146,13 +146,13 @@
    "indoor": false,
    "neutral": false,
    "spread": {
-    "CIN": -3.5,
-    "CAR": 3.5
+    "CIN": -4.5,
+    "CAR": 4.5
    },
    "total": 56.5,
    "espn_wx": {
-    "desc": "Sunny",
-    "temp": 49
+    "desc": "1",
+    "temp": 47
    },
    "wx": {
     "wind": 9,
@@ -174,8 +174,8 @@
    },
    "total": 40.5,
    "espn_wx": {
-    "desc": "Showers",
-    "temp": 62
+    "desc": "18",
+    "temp": 61
    }
   },
   "NYJARI": {
@@ -508,6 +508,11 @@
   ],
   "CLE": [
    {
+    "name": "Taylen Green",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
     "name": "Isaiah Bond",
     "pos": "WR",
     "status": "Out"
@@ -525,11 +530,6 @@
    {
     "name": "Quinshon Judkins",
     "pos": "RB",
-    "status": "Out"
-   },
-   {
-    "name": "Taylen Green",
-    "pos": "QB",
     "status": "Out"
    },
    {
@@ -606,13 +606,18 @@
   ],
   "GB": [
    {
-    "name": "Tanner Arkin",
-    "pos": "TE",
+    "name": "MarShawn Lloyd",
+    "pos": "RB",
     "status": "Out"
    },
    {
-    "name": "MarShawn Lloyd",
-    "pos": "RB",
+    "name": "Aaron Banks",
+    "pos": "G",
+    "status": "Out"
+   },
+   {
+    "name": "Tanner Arkin",
+    "pos": "TE",
     "status": "Out"
    },
    {
@@ -629,14 +634,19 @@
     "name": "Brandon Cisse",
     "pos": "CB",
     "status": "Out"
-   },
-   {
-    "name": "Aaron Banks",
-    "pos": "G",
-    "status": "Out"
    }
   ],
   "HOU": [
+   {
+    "name": "Logan Hall",
+    "pos": "DE",
+    "status": "Out"
+   },
+   {
+    "name": "Jake Hansen",
+    "pos": "LB",
+    "status": "Out"
+   },
    {
     "name": "Kayshon Boutte",
     "pos": "WR",
@@ -650,16 +660,6 @@
    {
     "name": "Marlin Klein",
     "pos": "TE",
-    "status": "Out"
-   },
-   {
-    "name": "Logan Hall",
-    "pos": "DE",
-    "status": "Out"
-   },
-   {
-    "name": "Jake Hansen",
-    "pos": "LB",
     "status": "Out"
    },
    {
@@ -707,13 +707,13 @@
   ],
   "JAX": [
    {
-    "name": "Kaevon Merriweather",
-    "pos": "S",
+    "name": "CJ Williams",
+    "pos": "WR",
     "status": "Out"
    },
    {
-    "name": "CJ Williams",
-    "pos": "WR",
+    "name": "Kaevon Merriweather",
+    "pos": "S",
     "status": "Out"
    },
    {
@@ -1130,13 +1130,13 @@
   ],
   "SEA": [
    {
-    "name": "Josh Jobe",
-    "pos": "CB",
+    "name": "Tyrice Knight",
+    "pos": "LB",
     "status": "Questionable"
    },
    {
-    "name": "Tyrice Knight",
-    "pos": "LB",
+    "name": "Josh Jobe",
+    "pos": "CB",
     "status": "Questionable"
    },
    {
@@ -1269,8 +1269,8 @@
  },
  "news": {
   "kc concepcion": {
-   "h": "KC Concepci\u00f3n: Beyond the words",
-   "t": "2026-12-20T17:05:59Z"
+   "h": "A must-listen: KC Concepcion's powerful message on stuttering",
+   "t": "2026-12-20T17:15:20Z"
   },
   "bo nix": {
    "h": "Bo Nix surprises Broncos teammates with holiday reunions",
@@ -1296,143 +1296,143 @@
  "trend": {
   "raheim sanders": {
    "rank": 1,
-   "adds": 752840
+   "adds": 767640
   },
   "tommy tremble": {
    "rank": 2,
-   "adds": 470516
+   "adds": 483228
   },
   "josh williams": {
    "rank": 3,
-   "adds": 256176
+   "adds": 261252
   },
   "emanuel wilson": {
    "rank": 4,
-   "adds": 226332
+   "adds": 229185
   },
   "quinn ewers": {
    "rank": 6,
-   "adds": 155583
+   "adds": 158328
   },
   "sean tucker": {
    "rank": 8,
-   "adds": 145134
+   "adds": 148131
   },
   "ted hurst": {
    "rank": 10,
-   "adds": 108546
+   "adds": 112290
   },
   "shedeur sanders": {
    "rank": 11,
-   "adds": 104448
+   "adds": 107416
   },
   "cade otton": {
    "rank": 12,
-   "adds": 100206
+   "adds": 103506
   },
   "seth mcgowan": {
    "rank": 13,
-   "adds": 72992
+   "adds": 75224
   },
   "konata mumpfield": {
    "rank": 14,
-   "adds": 67302
-  },
-  "dylan sampson": {
-   "rank": 15,
-   "adds": 54445
+   "adds": 68922
   },
   "tyler higbee": {
+   "rank": 15,
+   "adds": 55917
+  },
+  "dylan sampson": {
    "rank": 16,
-   "adds": 53712
+   "adds": 55315
   },
   "pat bryant": {
    "rank": 18,
-   "adds": 50520
+   "adds": 51816
   },
   "matthew stafford": {
-   "rank": 19,
-   "adds": 49698
+   "rank": 20,
+   "adds": 50850
   },
   "caleb douglas": {
-   "rank": 20,
-   "adds": 48152
+   "rank": 21,
+   "adds": 50288
   },
   "spencer rattler": {
    "rank": 22,
-   "adds": 43840
+   "adds": 45080
   },
   "geno smith": {
    "rank": 24,
-   "adds": 38400
+   "adds": 39376
   },
   "jacory croskey merritt": {
    "rank": 25,
-   "adds": 36855
+   "adds": 37692
   },
   "anthony gould": {
-   "rank": 27,
-   "adds": 34937
+   "rank": 28,
+   "adds": 35882
   },
   "khalil shakir": {
    "rank": 29,
-   "adds": 32958
+   "adds": 33390
   },
   "braelon allen": {
    "rank": 30,
-   "adds": 32372
+   "adds": 33248
   },
   "omar cooper": {
    "rank": 31,
-   "adds": 32272
+   "adds": 33120
   },
   "justice hill": {
    "rank": 32,
-   "adds": 31923
+   "adds": 32877
   },
   "bryce young": {
    "rank": 34,
-   "adds": 28468
+   "adds": 29296
   },
   "kedon slovis": {
-   "rank": 35,
-   "adds": 27186
-  },
-  "jacob saylors": {
-   "rank": 38,
-   "adds": 26395
+   "rank": 37,
+   "adds": 27736
   },
   "tyler allgeier": {
-   "rank": 39,
-   "adds": 26340
+   "rank": 38,
+   "adds": 27595
   },
   "jonnu smith": {
+   "rank": 39,
+   "adds": 27195
+  },
+  "jacob saylors": {
    "rank": 40,
-   "adds": 26208
+   "adds": 26820
   },
   "malik willis": {
    "rank": 44,
-   "adds": 21756
+   "adds": 22687
   },
   "jordan addison": {
    "rank": 46,
-   "adds": 20349
+   "adds": 21114
   },
   "fernando mendoza": {
    "rank": 47,
-   "adds": 19832
+   "adds": 20360
   },
   "laquon treadwell": {
    "rank": 48,
-   "adds": 19595
+   "adds": 20355
   },
   "kirk cousins": {
    "rank": 49,
-   "adds": 19472
+   "adds": 20072
   },
   "bo nix": {
    "rank": 50,
-   "adds": 18852
+   "adds": 19182
   }
  },
  "buzz": {},
@@ -1558,7 +1558,7 @@
   },
   "cj stroud": {
    "h": [
-    "NFL Makes Punishment Decision on Commanders DE K'Lavon Chaisson After CJ Stroud Hit",
+    "NFL Announces Punishment Decision After CJ Stroud Incident",
     "NFL fines Commanders' K'Lavon Chaisson for hit on Texans QB C.J. Stroud",
     "NFL Takes Action With Punishment Over Hit on Texans\u2019 C.J. Stroud"
    ],
@@ -1766,6 +1766,16 @@
    "inj": true,
    "worst": "Jabari Small or Rico Dowdle: Who Should I Start in Week 15? Fantasy Football"
   },
+  "jaylen warren": {
+   "h": [
+    "Fantasy Football Week 15 Start \u2018Em, Sit \u2018Em: Sean Tucker vs. Jaylen Warren",
+    "Jauan Jennings or Javonte Williams or Jaylen Warren or Ladd McConkey: Who Should I Start for Week 15?",
+    "Steelers Fans Question NFL Fining Jaylen Warren $11,941 for Taunting vs. Jaguars as NFLPA Reportedly Helps Appeal"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Fantasy Football Week 15 Start \u2018Em, Sit \u2018Em: Sean Tucker vs. Jaylen Warren"
+  },
   "derrick henry": {
    "h": [
     "Should fantasy managers sit Derrick Henry in Week 15?",
@@ -1878,6 +1888,7 @@
   },
   "tony pollard": {
    "h": [
+    "Bijan Robinson or Brian Robinson Jr. or David Montgomery or Tony Pollard: Who Should I Start for Week 15?",
     "Kedon Slovis or Tony Pollard: Who Should I Start in Week 15? Fantasy Football",
     "Should You Start Tony Pollard Against the Colts in Week 15 With 1,000 Yards in Reach?"
    ],
@@ -1924,6 +1935,16 @@
    "cut": false,
    "inj": true,
    "worst": "Jabari Small or J.K. Dobbins: Who Should I Start in Week 15? Fantasy Football"
+  },
+  "woody marks": {
+   "h": [
+    "Texans Bolster Backfield Behind Woody Marks Before Jaguars Game",
+    "Barion Brown or Woody Marks: Who Should I Start in Week 15? Fantasy Football",
+    "Woody Marks Prop Bets: Rushing Over/Under Lines vs. Jaguars"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Barion Brown or Woody Marks: Who Should I Start in Week 15? Fantasy Football"
   },
   "jaylen wright": {
    "h": [
@@ -2126,12 +2147,12 @@
   "jonah coleman": {
    "h": [
     "Terrell Davis chimes in on Broncos RB Jonah Coleman: \u2018He\u2019s really tough\u2019",
-    "Ja'Tavion Sanders or Jonah Coleman: Who Should I Start in Week 15? Fantasy Football",
+    "Jonah Coleman or Sione Vaki: Who Should I Start in Week 15? Fantasy Football",
     "Jonah Coleman or Tommy DeVito: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Ja'Tavion Sanders or Jonah Coleman: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Jonah Coleman or Sione Vaki: Who Should I Start in Week 15? Fantasy Football"
   },
   "jahmyr gibbs": {
    "h": [
@@ -2235,8 +2256,8 @@
   "chig okonkwo": {
    "h": [
     "Chig Okonkwo or Omarion Hampton: Who Should I Start in Week 15? Fantasy Football",
-    "Chig Okonkwo or Rhamondre Stevenson or Tyjae Spears or Tyrone Tracy Jr.: Who Should I Start for Week 15?",
-    "Chig Okonkwo Week 15 Outlook for Fantasy Football (2026)"
+    "Should I Trade (Half PPR) Chig Okonkwo for Kyle Monangai (2026)?",
+    "Chig Okonkwo or Rhamondre Stevenson or Tyjae Spears or Tyrone Tracy Jr.: Who Should I Start for Week 15?"
    ],
    "cut": false,
    "inj": true,
@@ -2256,7 +2277,7 @@
    "h": [
     "Jahan Dotson or Jawhar Jordan: Who Should I Start in Week 15? Fantasy Football",
     "Brevyn Spann-Ford or Jahan Dotson | Who Should I Start? - Week 15 - PPR",
-    "Jacob Saylors or Jahan Dotson: Who Should I Start in Week 15? Fantasy Football"
+    "Jahan Dotson Week 15 Outlook for Fantasy Football (2026)"
    ],
    "cut": false,
    "inj": true,
@@ -2290,7 +2311,7 @@
    ],
    "cut": false,
    "inj": true,
-   "worst": "Josh Cuevas Fantasy Football PPR Ros Rankings | Baltimore Ravens"
+   "worst": "Jawhar Jordan or Josh Cuevas: Who Should I Start in Week 15? Fantasy Football"
   },
   "michael pittman": {
    "h": [
@@ -2401,9 +2422,9 @@
   },
   "mitchell evans": {
    "h": [
+    "Should I Trade (PPR) Alec Pierce for Mitchell Evans (2026)?",
     "Should I Trade Matt Hibner for Mitchell Evans (2026)?",
-    "Should I Trade (Half PPR) Josh Cuevas for Mitchell Evans (2026)?",
-    "KC Concepcion Jr. or Mitchell Evans: Who Should I Start in Week 15? Fantasy Football"
+    "Should I Trade (Half PPR) Josh Cuevas for Mitchell Evans (2026)?"
    ],
    "cut": false,
    "inj": true,
@@ -2507,35 +2528,6 @@
    "inj": false,
    "worst": "Theo Johnson News: Suiting up in Week 15"
   },
-  "jerry jeudy": {
-   "h": [
-    "CeeDee Lamb or Drake London or Garrett Wilson or Jerry Jeudy: Who Should I Start in Week 15? Fantasy Football",
-    "Jayden Reed or Jerry Jeudy or Sam LaPorta or Tony Pollard: Who Should I Start in Week 15? Fantasy Football",
-    "Jacob Saylors or Jerry Jeudy: Who Should I Pick Up? Fantasy Football (2026)"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "CeeDee Lamb or Drake London or Garrett Wilson or Jerry Jeudy: Who Should I Start in Week 15? Fantasy Football"
-  },
-  "denzel boston": {
-   "h": [
-    "Browns injury update: Is Denzel Boston playing in Week 15?",
-    "Browns announce great Denzel Boston news for Week 15 matchup vs. Giants",
-    "Browns Week 15 inactives: Denzel Boston good to go, Isaiah Bond remains down"
-   ],
-   "cut": true,
-   "inj": true,
-   "worst": "Browns Week 15 inactives: Denzel Boston good to go, Isaiah Bond remains down"
-  },
-  "theo johnson": {
-   "h": [
-    "Theo Johnson News: Suiting up in Week 15",
-    "Giants' Theo Johnson: Suiting up in Week 15"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Theo Johnson News: Suiting up in Week 15"
-  },
   "xavier gipson": {
    "h": [
     "Antonio Williams or Xavier Gipson: Who Should I Start in Week 15? Fantasy Football",
@@ -2580,11 +2572,11 @@
    "h": [
     "Giants WR Malik Nabers Called Out: \u2018Off-Field Drama\u2019",
     "Malik Nabers Prop Bets: Receiving Over/Under Lines vs. Browns",
-    "Cody Schrader or Malik Nabers: Who Should I Start in Week 15? Fantasy Football"
+    "Ameer Abdullah or Malik Nabers: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Cody Schrader or Malik Nabers: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Ameer Abdullah or Malik Nabers: Who Should I Start in Week 15? Fantasy Football"
   },
   "isaiah likely": {
    "h": [
@@ -2808,7 +2800,7 @@
    "h": [
     "Who Should I Start for Week 15? Brenton Strange, Isaiah Likely, Greg Dulcich, Kyle Pitts Sr., Colby Parkinson, Dalton Schultz, Pat Freiermuth, Hunter Henry, Harold Fannin Jr., Tommy Tremble",
     "Dalton Schultz Prop Bets: Receiving Over/Under Lines vs. Jaguars",
-    "Dalton Schultz Week 15 Outlook for Fantasy Football (2026)"
+    "Should I Trade (Half PPR) Dalton Schultz for Sean Tucker (2026)?"
    ],
    "cut": false,
    "inj": true,
@@ -3432,9 +3424,9 @@
   },
   "cyrus allen": {
    "h": [
-    "Cyrus Allen Fantasy Outlook & Stats",
     "Should I Trade (Half PPR) Cyrus Allen for Kyle Pitts Sr. (2026)?",
-    "Cyrus Allen or Denzel Boston: Who Should I Start in Week 15? Fantasy Football"
+    "Cyrus Allen or Denzel Boston: Who Should I Start in Week 15? Fantasy Football",
+    "Cyrus Allen or Jalen McMillan: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
