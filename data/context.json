@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T01:01:08+00:00",
+ "generated": "2026-12-22T01:30:55+00:00",
  "games": {
   "NEKC": {
    "home": "KC",
@@ -7,13 +7,10 @@
    "kick": "2026-12-22T01:15Z",
    "indoor": false,
    "neutral": false,
-   "spread": {
-    "KC": -10.5,
-    "NE": 10.5
-   },
-   "total": 36.5,
+   "spread": {},
+   "total": null,
    "espn_wx": {
-    "desc": "Intermittent clouds",
+    "desc": "35",
     "temp": 56
    },
    "wx": {
@@ -28,14 +25,19 @@
  "inj": {
   "ARI": [
    {
-    "name": "Kedon Slovis",
-    "pos": "QB",
-    "status": "Questionable"
+    "name": "Jayden Williams",
+    "pos": "OT",
+    "status": "Out"
    },
    {
     "name": "Hjalte Froholdt",
     "pos": "C",
     "status": "Out"
+   },
+   {
+    "name": "Kedon Slovis",
+    "pos": "QB",
+    "status": "Questionable"
    },
    {
     "name": "Isaac Seumalo",
@@ -50,11 +52,6 @@
    {
     "name": "L.J. Collier",
     "pos": "DE",
-    "status": "Out"
-   },
-   {
-    "name": "Jayden Williams",
-    "pos": "OT",
     "status": "Out"
    },
    {
@@ -87,6 +84,11 @@
   ],
   "BAL": [
    {
+    "name": "Roger Rosengarten",
+    "pos": "OT",
+    "status": "Questionable"
+   },
+   {
     "name": "Nate Wiggins",
     "pos": "CB",
     "status": "Out"
@@ -95,11 +97,6 @@
     "name": "Keyon Martin",
     "pos": "CB",
     "status": "Out"
-   },
-   {
-    "name": "Roger Rosengarten",
-    "pos": "OT",
-    "status": "Questionable"
    }
   ],
   "BUF": [
@@ -258,6 +255,11 @@
   ],
   "DET": [
    {
+    "name": "Blake Miller",
+    "pos": "OT",
+    "status": "Out"
+   },
+   {
     "name": "Amon-Ra St. Brown",
     "pos": "WR",
     "status": "Questionable"
@@ -275,11 +277,6 @@
    {
     "name": "Tyler Lacy",
     "pos": "DT",
-    "status": "Out"
-   },
-   {
-    "name": "Blake Miller",
-    "pos": "OT",
     "status": "Out"
    },
    {
@@ -327,13 +324,23 @@
   ],
   "HOU": [
    {
-    "name": "Derek Stingley Jr.",
-    "pos": "CB",
+    "name": "Xavier Hutchinson",
+    "pos": "WR",
     "status": "Questionable"
    },
    {
-    "name": "Xavier Hutchinson",
+    "name": "Tank Dell",
     "pos": "WR",
+    "status": "Questionable"
+   },
+   {
+    "name": "Marlin Klein",
+    "pos": "TE",
+    "status": "Out"
+   },
+   {
+    "name": "Derek Stingley Jr.",
+    "pos": "CB",
     "status": "Questionable"
    },
    {
@@ -357,19 +364,9 @@
     "status": "Questionable"
    },
    {
-    "name": "Marlin Klein",
-    "pos": "TE",
-    "status": "Out"
-   },
-   {
     "name": "Ed Ingram",
     "pos": "G",
     "status": "Out"
-   },
-   {
-    "name": "Tank Dell",
-    "pos": "WR",
-    "status": "Questionable"
    },
    {
     "name": "Henry To'oTo'o",
@@ -546,6 +543,11 @@
   ],
   "MIA": [
    {
+    "name": "Jonah Savaiinaea",
+    "pos": "G",
+    "status": "Questionable"
+   },
+   {
     "name": "Jalen Reagor",
     "pos": "WR",
     "status": "Questionable"
@@ -563,11 +565,6 @@
    {
     "name": "Jaylen Wright",
     "pos": "RB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Jonah Savaiinaea",
-    "pos": "G",
     "status": "Questionable"
    }
   ],
@@ -644,6 +641,11 @@
   ],
   "NYG": [
    {
+    "name": "Jon Runyan",
+    "pos": "G",
+    "status": "Questionable"
+   },
+   {
     "name": "Francis Mauigoa",
     "pos": "OT",
     "status": "Out"
@@ -652,11 +654,6 @@
     "name": "Darnell Mooney",
     "pos": "WR",
     "status": "Out"
-   },
-   {
-    "name": "Jon Runyan",
-    "pos": "G",
-    "status": "Questionable"
    },
    {
     "name": "Deonte Banks",
@@ -677,6 +674,16 @@
    }
   ],
   "PHI": [
+   {
+    "name": "Darius Cooper",
+    "pos": "WR",
+    "status": "Out"
+   },
+   {
+    "name": "Eli Stowers",
+    "pos": "TE",
+    "status": "Questionable"
+   },
    {
     "name": "Jihaad Campbell",
     "pos": "LB",
@@ -700,11 +707,6 @@
    {
     "name": "Byron Young",
     "pos": "DT",
-    "status": "Questionable"
-   },
-   {
-    "name": "Eli Stowers",
-    "pos": "TE",
     "status": "Questionable"
    },
    {
@@ -750,11 +752,6 @@
    {
     "name": "Kelee Ringo",
     "pos": "CB",
-    "status": "Out"
-   },
-   {
-    "name": "Darius Cooper",
-    "pos": "WR",
     "status": "Out"
    },
    {
@@ -919,177 +916,186 @@
  "trend": {
   "emanuel wilson": {
    "rank": 1,
-   "adds": 446409
+   "adds": 453699
   },
   "tommy tremble": {
    "rank": 2,
-   "adds": 330852
+   "adds": 332856
   },
   "raheim sanders": {
    "rank": 3,
-   "adds": 299080
+   "adds": 299688
   },
   "brian robinson": {
    "rank": 4,
-   "adds": 149844
+   "adds": 153528
   },
   "fernando mendoza": {
    "rank": 6,
-   "adds": 118376
+   "adds": 120040
   },
   "elic ayomanor": {
    "rank": 7,
-   "adds": 106604
+   "adds": 108488
   },
   "gunnar helm": {
    "rank": 9,
-   "adds": 104895
+   "adds": 106498
   },
   "sean tucker": {
    "rank": 11,
-   "adds": 93546
+   "adds": 94194
   },
   "josh williams": {
    "rank": 12,
-   "adds": 76500
+   "adds": 76572
   },
   "pat bryant": {
    "rank": 15,
-   "adds": 67112
+   "adds": 67920
   },
   "jordan addison": {
    "rank": 16,
-   "adds": 65700
+   "adds": 66501
   },
   "khalil shakir": {
    "rank": 18,
-   "adds": 62910
+   "adds": 63414
   },
   "ted hurst": {
-   "rank": 20,
-   "adds": 52614
+   "rank": 21,
+   "adds": 52662
   },
   "shedeur sanders": {
    "rank": 22,
-   "adds": 50208
+   "adds": 50256
   },
   "konata mumpfield": {
    "rank": 23,
-   "adds": 48789
+   "adds": 48960
   },
   "quinn ewers": {
    "rank": 24,
-   "adds": 48483
-  },
-  "tyler higbee": {
-   "rank": 25,
-   "adds": 45162
+   "adds": 48564
   },
   "seth mcgowan": {
-   "rank": 26,
-   "adds": 45040
+   "rank": 25,
+   "adds": 45192
   },
-  "cade otton": {
-   "rank": 27,
-   "adds": 43752
+  "tyler higbee": {
+   "rank": 26,
+   "adds": 45162
   },
   "spencer rattler": {
+   "rank": 27,
+   "adds": 44136
+  },
+  "cade otton": {
    "rank": 28,
-   "adds": 43744
+   "adds": 43764
   },
   "quentin johnston": {
    "rank": 30,
-   "adds": 38535
+   "adds": 39046
   },
   "braelon allen": {
    "rank": 31,
-   "adds": 38080
+   "adds": 38456
   },
   "kyle pitts": {
    "rank": 32,
-   "adds": 37408
+   "adds": 37835
   },
   "caleb douglas": {
    "rank": 34,
-   "adds": 32624
+   "adds": 32728
   },
   "colby parkinson": {
    "rank": 35,
-   "adds": 30372
+   "adds": 30684
   },
   "tyler allgeier": {
    "rank": 37,
-   "adds": 26920
+   "adds": 26960
   },
   "justice hill": {
    "rank": 38,
-   "adds": 25398
+   "adds": 25524
   },
   "matthew stafford": {
    "rank": 41,
-   "adds": 24318
+   "adds": 24363
   },
   "bryce young": {
    "rank": 43,
-   "adds": 23328
-  },
-  "kirk cousins": {
-   "rank": 45,
-   "adds": 20128
+   "adds": 23468
   },
   "emmett johnson": {
-   "rank": 47,
-   "adds": 19845
+   "rank": 45,
+   "adds": 20232
+  },
+  "kirk cousins": {
+   "rank": 46,
+   "adds": 20232
   },
   "audric estime": {
-   "rank": 48,
-   "adds": 19605
+   "rank": 49,
+   "adds": 19863
   },
-  "tre tucker": {
+  "samaje perine": {
    "rank": 50,
-   "adds": 19110
+   "adds": 19280
   }
  },
  "buzz": {},
  "sources": {
-  "lines": "1 games",
+  "lines": "0 games",
   "weather": "1 outdoor games",
   "injuries": "163 players listed",
   "news": "2 players in headlines",
-  "google_news": "2 role-cut, 28 injury headlines; QB hurt: DET, MIA, MIN, NE, PHI",
+  "google_news": "3 role-cut, 26 injury headlines; QB hurt: MIA, MIN, PHI, PIT",
   "sleeper_trending": "33 board players trending",
   "reddit": "unavailable"
  },
  "gnews": {
   "tommy devito": {
    "h": [
-    "Patriots Get Tommy DeVito Injury Update Ahead of Chiefs Game",
-    "Patriots QB Tommy DeVito active against Chiefs on Monday Night Football",
-    "Patriots QB Tommy DeVito active for Monday night vs the Chiefs after a week of sore ribs"
+    "Patriots versus Chiefs live discussion: Tommy DeVito takes on Patrick Mahomes",
+    "Patriots vs. Chiefs Same Game Parlay Mack Hollins, Tommy DeVito and a First-Half Over",
+    "Patriots vs. Chiefs inactives: Did Tommy DeVito get the green light?"
    ],
-   "cut": false,
+   "cut": true,
    "inj": true,
-   "worst": "Patriots Get Tommy DeVito Injury Update Ahead of Chiefs Game"
+   "worst": "Patriots vs. Chiefs inactives: Did Tommy DeVito get the green light?"
   },
   "patrick mahomes": {
    "h": [
-    "Chiefs\u2019 Patrick Mahomes Faces the Patriots 8 Years After Tom Brady Spoiled His Historic Start",
-    "Mahomes, Kelce arrive in style for 'MNF' matchup vs. Patriots",
-    "How Patrick Mahomes Saved Rashee Rice\u2019s First Touchdown Ball"
+    "Patriots versus Chiefs live discussion: Tommy DeVito takes on Patrick Mahomes",
+    "Patriots-Chiefs MNF Weather Forecast: Will 40 mph Gusts Affect Patrick Mahomes?",
+    "Chiefs\u2019 Patrick Mahomes Faces the Patriots 8 Years After Tom Brady Spoiled His Historic Start"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Patrick Mahomes\u2019 injury status updated ahead of MNF Week 15"
+   "inj": false,
+   "worst": "Patriots versus Chiefs live discussion: Tommy DeVito takes on Patrick Mahomes"
   },
   "corey kiner": {
    "h": [
     "Anthony Richardson Sr. or Corey Kiner: Who Should I Start in Week 15? Fantasy Football",
-    "Cedric Tillman or Corey Kiner: Who Should I Start in Week 15? Fantasy Football",
-    "Corey Kiner or Woody Marks: Who Should I Start in Week 15? Fantasy Football"
+    "Cedric Tillman or Corey Kiner: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
    "worst": "Anthony Richardson Sr. or Corey Kiner: Who Should I Start in Week 15? Fantasy Football"
+  },
+  "emmett johnson": {
+   "h": [
+    "Patrick Mahomes and Emmett Johnson",
+    "Who Should I Start for Week 15? Rhamondre Stevenson, Rashee Rice, Josh Downs, Travis Kelce, Hunter Henry, Emmett Johnson, Romeo Doubs, Mack Hollins, DeMario Douglas",
+    "Emmett Johnson Prop Bets: Rushing Over/Under Lines vs. Patriots"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Emmett Johnson or Greg Dulcich: Who Should I Start in Week 15? Fantasy Football"
   },
   "rhamondre stevenson": {
    "h": [
@@ -1111,15 +1117,24 @@
    "inj": true,
    "worst": "Patriots vs. Chiefs prediction: Kenneth Walker powers KC\u2019s offensive attack on \u2018Monday Night Football\u2019"
   },
-  "emmett johnson": {
+  "eli raridon": {
    "h": [
-    "Patrick Mahomes and Emmett Johnson",
-    "Who Should I Start for Week 15? Rhamondre Stevenson, Rashee Rice, Josh Downs, Travis Kelce, Hunter Henry, Emmett Johnson, Romeo Doubs, Mack Hollins, DeMario Douglas",
-    "Emmett Johnson Prop Bets: Rushing Over/Under Lines vs. Patriots"
+    "Eli Raridon Prop Bets: Receiving Over/Under Lines vs. Chiefs",
+    "Eli Raridon or Tyler Warren: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Devin Singletary or Emmett Johnson: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Eli Raridon or Tyler Warren: Who Should I Start in Week 15? Fantasy Football"
+  },
+  "xavier worthy": {
+   "h": [
+    "Xavier Worthy MNF Receiving Yards Prop and Best Bets for Patriots vs. Chiefs, Dec. 21",
+    "Xavier Worthy Prop Bets: Receiving Over/Under Lines vs. Patriots",
+    "Should I Trade (Half PPR) Will Shipley for Xavier Worthy (2026)?"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Xavier Worthy MNF Receiving Yards Prop and Best Bets for Patriots vs. Chiefs, Dec. 21"
   },
   "romeo doubs": {
    "h": [
@@ -1129,12 +1144,12 @@
    ],
    "cut": false,
    "inj": true,
-   "worst": "Chris Godwin or Courtland Sutton or Romeo Doubs or Terry McLaurin: Who Should I Start in Week 15? Fantasy Football"
+   "worst": "Josh Cameron or Romeo Doubs: Who Should I Start in Week 15? Fantasy Football"
   },
   "mack hollins": {
    "h": [
+    "Patriots vs. Chiefs Same Game Parlay Mack Hollins, Tommy DeVito and a First-Half Over",
     "Best Mack Hollins Prop Bet for Patriots vs. Chiefs on Monday 12/21/26",
-    "Should I Trade (Half PPR) Mack Hollins for Rico Dowdle (2026)?",
     "Who Should I Start for Week 15? Rhamondre Stevenson, Rashee Rice, Josh Downs, Travis Kelce, Hunter Henry, Emmett Johnson, Romeo Doubs, Mack Hollins, DeMario Douglas"
    ],
    "cut": false,
@@ -1151,44 +1166,25 @@
    "inj": true,
    "worst": "Anthony Gould or Hunter Henry: Who Should I Start in Week 15? Fantasy Football"
   },
-  "eli raridon": {
-   "h": [
-    "Eli Raridon Prop Bets: Receiving Over/Under Lines vs. Chiefs",
-    "Eli Raridon or Tyler Warren: Who Should I Start in Week 15? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Eli Raridon or Tyler Warren: Who Should I Start in Week 15? Fantasy Football"
-  },
   "demario douglas": {
    "h": [
-    "Patriots news: DeMario Douglas officially active for MNF vs. Chiefs",
-    "DeMario Douglas (ankle/hip) active for Week 15",
-    "DeMario Douglas Active versus Chiefs on Monday"
+    "DeMario Douglas Returns as Patriots Face Chiefs in Kansas City",
+    "Patriots\u2019 DeMario Douglas officially active for MNF vs. Chiefs",
+    "DeMario Douglas (ankle/hip) active for Week 15"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Patriots news: DeMario Douglas officially active for MNF vs. Chiefs"
-  },
-  "xavier worthy": {
-   "h": [
-    "Xavier Worthy MNF Receiving Yards Prop and Best Bets for Patriots vs. Chiefs, Dec. 21",
-    "Xavier Worthy Prop Bets: Receiving Over/Under Lines vs. Patriots",
-    "Should I Trade (Half PPR) Will Shipley for Xavier Worthy (2026)?"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Xavier Worthy MNF Receiving Yards Prop and Best Bets for Patriots vs. Chiefs, Dec. 21"
+   "worst": "DeMario Douglas Returns as Patriots Face Chiefs in Kansas City"
   },
   "travis kelce": {
    "h": [
-    "'These young guysnnever got the chance to....': Travis Kelce finds an unexpected way to bond with younger",
-    "WATCH: Travis Kelce, Tommy DeVito & More Arrive for Patriots-Chiefs Monday Night Football",
-    "Jason Kelce Sports Santa Claus Costume in Video, Photo for Travis Kelce, Chiefs vs. Patriots"
+    "Fashion killa: What did Travis Kelce wear for 'MNF' matchup against Patriots?",
+    "Jason Kelce Channels Santa Claus in Festive \u2018Monday Night Football\u2019 Moment",
+    "'These young guys never got the chance to....': Travis Kelce finds an unexpected way to bond with younger"
    ],
    "cut": false,
    "inj": true,
-   "worst": "WATCH: Travis Kelce, Tommy DeVito & More Arrive for Patriots-Chiefs Monday Night Football"
+   "worst": "Jason Kelce Channels Santa Claus in Festive \u2018Monday Night Football\u2019 Moment"
   },
   "rashee rice": {
    "h": [
@@ -1213,8 +1209,7 @@
   "cyrus allen": {
    "h": [
     "Patriots-Chiefs Touchdown Picks: Rhamondre Stevenson & Cyrus Allen Anytime TD Bets, NFL Week 15",
-    "Brenton Strange or Cyrus Allen: Who Should I Start in Week 15? Fantasy Football",
-    "Chig Okonkwo or Cyrus Allen: Who Should I Start in Week 15? Fantasy Football"
+    "Brenton Strange or Cyrus Allen: Who Should I Start in Week 15? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -1222,13 +1217,13 @@
   },
   "brock purdy": {
    "h": [
-    "Cam Newton Follows up on Controversial Brock Purdy Take Following Backlash",
-    "Cam Newton invokes Bryce Young in his controversial 'hot' take on 49ers QB Brock Purdy",
-    "NFL legend Steve Young pinpoints one Brock Purdy trait he wishes he emulated during his own career"
+    "San Francisco 49ers Legend Sends Strong Message on QB Brock Purdy",
+    "Cam Newton has lost his damn mind with latest Shedeur Sanders-Brock Purdy comparison",
+    "Cam Newton Follows up on Controversial Brock Purdy Take Following Backlash"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Cam Newton Follows up on Controversial Brock Purdy Take Following Backlash"
+   "worst": "San Francisco 49ers Legend Sends Strong Message on QB Brock Purdy"
   },
   "justin herbert": {
    "h": [
@@ -1242,33 +1237,23 @@
   },
   "caleb williams": {
    "h": [
-    "10 Things You Must Know About Caleb Williams",
     "Micah Parsons offers blunt response on Caleb Williams ahead of Packers-Bears",
-    "Russell Wilson Rocks Bears-Themed Manicure in Support of Caleb Williams"
+    "Russell Wilson Rocks Bears-Themed Manicure in Support of Caleb Williams",
+    "Caleb Williams Throws for 391 Yards, Sets Career High in Bears\u2019 Loss to Bills"
    ],
    "cut": false,
    "inj": false,
-   "worst": "10 Things You Must Know About Caleb Williams"
+   "worst": "Micah Parsons offers blunt response on Caleb Williams ahead of Packers-Bears"
   },
   "josh allen": {
    "h": [
-    "Josh Allen Gets Passing Boost as Bills Clinch Division Title",
-    "Buffalo Bills quarterback Josh Allen previews Week 16 matchup with Denver Broncos",
-    "Chris Broussard has \u2018changed his mind\u2019 about Josh Allen entering season\u2019s final stretch"
+    "Troy Aikman on Mahomes\u2019 season, comeback Broncos and Josh Allen | NFL Countdown",
+    "Bills\u2019 Josh Allen gives \u2018best back in football\u2019 James Cook props for huge game vs. Bears",
+    "Josh Allen Gets Passing Boost as Bills Clinch Division Title"
    ],
    "cut": false,
-   "inj": false,
-   "worst": "Josh Allen Gets Passing Boost as Bills Clinch Division Title"
-  },
-  "sam darnold": {
-   "h": [
-    "Seahawks QB Sam Darnold gets another solid grade for play in Week 15",
-    "Sam Darnold Fantasy Outlook & Stats",
-    "Sam Darnold Rallies Seahawks Past Eagles Into Key Christmas Day Playoff Test vs. Rams"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "Seahawks QB Sam Darnold gets another solid grade for play in Week 15"
+   "inj": true,
+   "worst": "Bills\u2019 Josh Allen gives \u2018best back in football\u2019 James Cook props for huge game vs. Bears"
   },
   "joe milton": {
    "h": [
@@ -1300,21 +1285,11 @@
    "inj": true,
    "worst": "Can Anthony Richardson Be Trusted in Fantasy Football Week 16 When Playoff Stakes Are Highest?"
   },
-  "cam ward": {
-   "h": [
-    "Cam Ward Had a Great Answer on What Titans are Still Playing for",
-    "Cam Ward, Sean Tucker, and 3 Other Fantasy Football League-Winners to Trust in Week 16",
-    "Titans QB Cam Ward embraces his play style with confident message"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Cam Ward, Sean Tucker, and 3 Other Fantasy Football League-Winners to Trust in Week 16"
-  },
   "jared goff": {
    "h": [
+    "NFC Notes: Dan Campbell, Jared Goff, Ty\u2019Ron Hopper, Lions, Packers",
     "Jared Goff recounts how his teammates 'didn't flinch' amid in-game adjustments during Week 15",
-    "Lions Sweep Vikings as Jared Goff Fuels NFC North Rise",
-    "Jared Goff Has 3-Word Response to Lions\u2019 Injury Woes"
+    "Lions Sweep Vikings as Jared Goff Fuels NFC North Rise"
    ],
    "cut": false,
    "inj": true,
@@ -1332,13 +1307,13 @@
   },
   "mason rudolph": {
    "h": [
+    "Mason Rudolph Out multiple weeks with hamstring injury",
     "Steelers to Start Will Howard With Mason Rudolph Out",
-    "Mason Rudolph Could Miss the Rest of the Season - NFL News | Fantasy Football",
-    "Steelers' Mason Rudolph Makes Curious Admission About Final Drive"
+    "Mason Rudolph Could Miss the Rest of the Season - NFL News | Fantasy Football"
    ],
-   "cut": true,
+   "cut": false,
    "inj": true,
-   "worst": "Fantasy Football Injury: Mason Rudolph Ruled Out, Will Howard Takes Over at QB"
+   "worst": "Mason Rudolph Out multiple weeks with hamstring injury"
   },
   "joe burrow": {
    "h": [
@@ -1362,13 +1337,13 @@
   },
   "shedeur sanders": {
    "h": [
-    "Deion Sanders Doesn't Hold Back on His Son's NFL Performance",
-    "Browns Breakdown: Evaluating QB Shedeur Sanders' Week 15 Performance",
-    "Browns\u2019 Todd Monken Sends Bold Message on Shedeur Sanders After Rough Outing"
+    "How Shedeur Sanders, Harold Fannin Jr., and the rest of the Browns offense graded vs. the Giants",
+    "Browns Get Shedeur Sanders Protection Update After Giants Loss",
+    "Cam Newton has lost his damn mind with latest Shedeur Sanders-Brock Purdy comparison"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Browns Address Shedeur Sanders\u2019 Injury Rumors After Giants Loss"
+   "inj": false,
+   "worst": "How Shedeur Sanders, Harold Fannin Jr., and the rest of the Browns offense graded vs. the Giants"
   },
   "malik willis": {
    "h": [
@@ -1412,13 +1387,13 @@
   },
   "dak prescott": {
    "h": [
-    "Cowboys President Issues Clear Message on Dak Prescott After Missing NFL Playoffs",
     "\u201cNot a good successor to Jerry Jones\u201d: NFL fans roast Cowboys EVP Stephen Jones for defending Dak Prescott and Dallas' roster",
-    "Dak Prescott QB Sneak Touchdown vs. Rams"
+    "Dak Prescott QB Sneak Touchdown vs. Rams",
+    "Dak Prescott ripped after NFL star captured bopping along to Christmas song"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Cowboys President Issues Clear Message on Dak Prescott After Missing NFL Playoffs"
+   "worst": "\u201cNot a good successor to Jerry Jones\u201d: NFL fans roast Cowboys EVP Stephen Jones for defending Dak Prescott and Dallas' roster"
   },
   "matthew stafford": {
    "h": [
@@ -1434,7 +1409,7 @@
    "h": [
     "Green Bay Packers quarterback Jordan Love breaks down his o-line play in Week 15 win",
     "Jordan Love breaks down his o-line play in Week 15 win",
-    "Packers\u2019 Jordan Love reveals what fueled career-high rushing performance vs. Dolphins"
+    "Jordan Love Fantasy Outlook & Stats"
    ],
    "cut": false,
    "inj": false,
@@ -1442,19 +1417,19 @@
   },
   "jayden daniels": {
    "h": [
-    "Heath's Fantasy football Week 16 risers and fallers elevate Fernando Mendoza as Jayden Daniels loses his shine",
     "Is Jayden Daniels droppable in fantasy at this point?",
-    "Commanders QB Jayden Daniels takes accountability after loss vs Falcons"
+    "Commanders QB Jayden Daniels takes accountability after loss vs Falcons",
+    "Dave Richard's Week 15 Fantasy football winners and losers put Khalil Shakir in play as Jayden Daniels fades"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Heath's Fantasy football Week 16 risers and fallers elevate Fernando Mendoza as Jayden Daniels loses his shine"
+   "worst": "Dave Richard's Week 15 Fantasy football winners and losers put Khalil Shakir in play as Jayden Daniels fades"
   },
   "kirk cousins": {
    "h": [
+    "Vikings\u2019 Justin Jefferson reveals what \u2018can\u2019t happen\u2019 to Kirk Cousins after loss to Lions",
     "Campbell's punts, Cousins' stats with LV vs. MIN reflect poorly on Vikings",
-    "Kirk Cousins can\u2019t handle pressure on Sunday Night Football",
-    "NFL fatal flaws: What could sink every contender, including Kirk Cousins\u2019 Vikings: Pick Six"
+    "Kirk Cousins can\u2019t handle pressure on Sunday Night Football"
    ],
    "cut": false,
    "inj": true,
@@ -1492,13 +1467,13 @@
   },
   "jj mccarthy": {
    "h": [
+    "\u2018Absolutely not\u2019 - Rob Gronkowski says JJ McCarthy won\u2019t start for Giants next season and may not be on the roster",
     "J.J. McCarthy Fantasy Outlook & Stats",
-    "Malik Nabers Makes Thoughts on J.J. McCarthy Very Clear After Giants\u2019 Week 15 Win",
-    "Giants' J.J. McCarthy, Malik Nabers turn jeers into cheers with 'electric' connection vs. Browns"
+    "Malik Nabers Makes Thoughts on J.J. McCarthy Very Clear After Giants\u2019 Week 15 Win"
    ],
-   "cut": false,
+   "cut": true,
    "inj": false,
-   "worst": "J.J. McCarthy Fantasy Outlook & Stats"
+   "worst": "\u2018Absolutely not\u2019 - Rob Gronkowski says JJ McCarthy won\u2019t start for Giants next season and may not be on the roster"
   },
   "bryce young": {
    "h": [
@@ -1512,10 +1487,9 @@
   }
  },
  "qbhurt": [
-  "DET",
   "MIA",
   "MIN",
-  "NE",
-  "PHI"
+  "PHI",
+  "PIT"
  ]
 }
