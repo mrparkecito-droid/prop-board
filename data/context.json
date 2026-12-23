@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:31:37+00:00",
+ "generated": "2026-12-23T22:01:27+00:00",
  "games": {
   "HOUPHI": {
    "home": "PHI",
@@ -15,6 +15,13 @@
    "espn_wx": {
     "desc": "Cloudy",
     "temp": 58
+   },
+   "wx": {
+    "wind": 10,
+    "gust": 23,
+    "pop": 100,
+    "rain": 3.2,
+    "temp": 53
    }
   },
   "GBCHI": {
@@ -31,6 +38,13 @@
    "espn_wx": {
     "desc": "Mostly sunny",
     "temp": 31
+   },
+   "wx": {
+    "wind": 14,
+    "gust": 33,
+    "pop": 0,
+    "rain": 0.0,
+    "temp": 33
    }
   },
   "BUFDEN": {
@@ -47,6 +61,13 @@
    "espn_wx": {
     "desc": "Partly sunny",
     "temp": 53
+   },
+   "wx": {
+    "wind": 2,
+    "gust": 3,
+    "pop": 0,
+    "rain": 0.0,
+    "temp": 46
    }
   },
   "LARSEA": {
@@ -62,7 +83,14 @@
    "total": 40.5,
    "espn_wx": {
     "desc": "Mostly cloudy",
-    "temp": 46
+    "temp": 47
+   },
+   "wx": {
+    "wind": 9,
+    "gust": 23,
+    "pop": 14,
+    "rain": 0.5,
+    "temp": 43
    }
   },
   "CININD": {
@@ -78,7 +106,7 @@
    "total": 53.5,
    "espn_wx": {
     "desc": "Cloudy",
-    "temp": 45
+    "temp": 46
    }
   },
   "WASMIN": {
@@ -94,7 +122,7 @@
    "total": 42.5,
    "espn_wx": {
     "desc": "Mostly clear",
-    "temp": 22
+    "temp": 24
    }
   },
   "TBATL": {
@@ -110,7 +138,7 @@
    "total": 42.5,
    "espn_wx": {
     "desc": "Cloudy",
-    "temp": 46
+    "temp": 45
    }
   },
   "LACMIA": {
@@ -127,6 +155,13 @@
    "espn_wx": {
     "desc": "Thunderstorms",
     "temp": 78
+   },
+   "wx": {
+    "wind": 7,
+    "gust": 8,
+    "pop": 47,
+    "rain": 1.6,
+    "temp": 81
    }
   },
   "ARINO": {
@@ -158,6 +193,13 @@
    "total": 40.5,
    "espn_wx": {
     "desc": "Cloudy",
+    "temp": 48
+   },
+   "wx": {
+    "wind": 5,
+    "gust": 11,
+    "pop": 5,
+    "rain": 0.0,
     "temp": 46
    }
   },
@@ -174,7 +216,14 @@
    "total": 42.5,
    "espn_wx": {
     "desc": "Cloudy",
-    "temp": 45
+    "temp": 48
+   },
+   "wx": {
+    "wind": 9,
+    "gust": 17,
+    "pop": 19,
+    "rain": 0.1,
+    "temp": 43
    }
   },
   "CLEBAL": {
@@ -187,10 +236,17 @@
     "BAL": -3.0,
     "CLE": 3.0
    },
-   "total": 40.5,
+   "total": 41.5,
    "espn_wx": {
     "desc": "Cloudy",
     "temp": 47
+   },
+   "wx": {
+    "wind": 7,
+    "gust": 20,
+    "pop": 15,
+    "rain": 0.0,
+    "temp": 46
    }
   },
   "TENLV": {
@@ -222,7 +278,14 @@
    "total": 46.5,
    "espn_wx": {
     "desc": "Partly sunny",
-    "temp": 46
+    "temp": 50
+   },
+   "wx": {
+    "wind": 9,
+    "gust": 20,
+    "pop": 0,
+    "rain": 0.0,
+    "temp": 44
    }
   },
   "JAXDAL": {
@@ -238,7 +301,7 @@
    "total": 54.5,
    "espn_wx": {
     "desc": "Clear",
-    "temp": 49
+    "temp": 51
    }
   }
  },
@@ -623,11 +686,6 @@
   ],
   "JAX": [
    {
-    "name": "Travis Hunter",
-    "pos": "WR",
-    "status": "Questionable"
-   },
-   {
     "name": "Chris Rodriguez Jr.",
     "pos": "RB",
     "status": "Questionable"
@@ -638,11 +696,6 @@
     "status": "Questionable"
    },
    {
-    "name": "Antonio Johnson",
-    "pos": "S",
-    "status": "Questionable"
-   },
-   {
     "name": "Quinn Ewers",
     "pos": "QB",
     "status": "Questionable"
@@ -650,6 +703,16 @@
    {
     "name": "Trevor Lawrence",
     "pos": "QB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Travis Hunter",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
+    "name": "Antonio Johnson",
+    "pos": "S",
     "status": "Questionable"
    },
    {
@@ -847,14 +910,29 @@
   ],
   "NE": [
    {
-    "name": "Reggie Gilliam",
-    "pos": "FB",
-    "status": "Doubtful"
-   },
-   {
     "name": "DeMario Douglas",
     "pos": "WR",
     "status": "Questionable"
+   },
+   {
+    "name": "Rhamondre Stevenson",
+    "pos": "RB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Morgan Moses",
+    "pos": "OT",
+    "status": "Questionable"
+   },
+   {
+    "name": "Tommy DeVito",
+    "pos": "QB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Reggie Gilliam",
+    "pos": "FB",
+    "status": "Doubtful"
    },
    {
     "name": "Drake Maye",
@@ -930,6 +1008,11 @@
   ],
   "PHI": [
    {
+    "name": "Darius Cooper",
+    "pos": "WR",
+    "status": "Out"
+   },
+   {
     "name": "Riq Woolen",
     "pos": "CB",
     "status": "Out"
@@ -937,11 +1020,6 @@
    {
     "name": "Will Shipley",
     "pos": "RB",
-    "status": "Out"
-   },
-   {
-    "name": "Darius Cooper",
-    "pos": "WR",
     "status": "Out"
    },
    {
@@ -1057,6 +1135,11 @@
   ],
   "WAS": [
    {
+    "name": "Stefon Diggs",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
     "name": "Treylon Burks",
     "pos": "WR",
     "status": "Doubtful"
@@ -1093,11 +1176,6 @@
    },
    {
     "name": "Antonio Williams",
-    "pos": "WR",
-    "status": "Questionable"
-   },
-   {
-    "name": "Stefon Diggs",
     "pos": "WR",
     "status": "Questionable"
    },
@@ -1150,11 +1228,11 @@
    "h": "Omarion Hampton's Week 16 fantasy preview",
    "t": "2026-12-23T14:27:48Z"
   },
-  "josh allen": {
+  "bo nix": {
    "h": "What will be the key in the Bills-Broncos showdown?",
    "t": "2026-12-23T15:09:33Z"
   },
-  "bo nix": {
+  "josh allen": {
    "h": "What will be the key in the Bills-Broncos showdown?",
    "t": "2026-12-23T15:09:33Z"
   },
@@ -1198,150 +1276,150 @@
  "trend": {
   "emanuel wilson": {
    "rank": 1,
-   "adds": 1874601
+   "adds": 1886472
   },
   "brian robinson": {
    "rank": 3,
-   "adds": 1011462
+   "adds": 1020516
   },
   "fernando mendoza": {
    "rank": 4,
-   "adds": 713056
+   "adds": 719592
   },
   "elic ayomanor": {
    "rank": 5,
-   "adds": 687584
+   "adds": 691356
   },
   "gunnar helm": {
    "rank": 6,
-   "adds": 678755
+   "adds": 684404
   },
   "tank bigsby": {
    "rank": 7,
-   "adds": 593936
+   "adds": 638337
   },
   "tommy tremble": {
    "rank": 9,
-   "adds": 408404
-  },
-  "samaje perine": {
-   "rank": 12,
-   "adds": 324836
+   "adds": 411332
   },
   "will howard": {
+   "rank": 12,
+   "adds": 326800
+  },
+  "samaje perine": {
    "rank": 13,
-   "adds": 324500
+   "adds": 326340
   },
   "tanner mckee": {
    "rank": 14,
-   "adds": 253832
+   "adds": 256736
   },
   "pat bryant": {
    "rank": 15,
-   "adds": 250592
+   "adds": 253160
   },
   "spencer rattler": {
    "rank": 16,
-   "adds": 243808
+   "adds": 247952
   },
   "quentin johnston": {
    "rank": 17,
-   "adds": 194572
+   "adds": 196602
   },
   "justice hill": {
    "rank": 18,
-   "adds": 183807
+   "adds": 188316
   },
   "jordan addison": {
    "rank": 19,
-   "adds": 176922
+   "adds": 178335
   },
   "xavier restrepo": {
    "rank": 20,
-   "adds": 162914
+   "adds": 164232
   },
   "sean tucker": {
    "rank": 24,
-   "adds": 136647
+   "adds": 143424
   },
   "kyle pitts": {
    "rank": 25,
-   "adds": 130823
+   "adds": 131376
   },
   "isaac teslaa": {
    "rank": 26,
-   "adds": 128560
+   "adds": 129784
   },
   "brenton strange": {
    "rank": 27,
-   "adds": 124551
+   "adds": 126468
   },
   "eli raridon": {
    "rank": 29,
-   "adds": 113785
+   "adds": 114450
   },
   "braelon allen": {
    "rank": 30,
-   "adds": 102336
-  },
-  "audric estime": {
-   "rank": 31,
-   "adds": 94086
+   "adds": 103564
   },
   "rico dowdle": {
+   "rank": 31,
+   "adds": 95680
+  },
+  "audric estime": {
    "rank": 32,
-   "adds": 93975
+   "adds": 95049
   },
   "khalil shakir": {
    "rank": 34,
-   "adds": 88236
+   "adds": 89082
   },
   "juwan johnson": {
    "rank": 35,
-   "adds": 86216
+   "adds": 86970
   },
   "davante adams": {
    "rank": 36,
-   "adds": 86056
+   "adds": 86864
   },
   "caleb douglas": {
    "rank": 37,
-   "adds": 84376
+   "adds": 86064
   },
   "tre tucker": {
    "rank": 41,
-   "adds": 69708
+   "adds": 70560
   },
   "seth mcgowan": {
    "rank": 42,
-   "adds": 69536
+   "adds": 70536
   },
   "keenan allen": {
    "rank": 45,
-   "adds": 63620
+   "adds": 64284
   },
   "savion williams": {
    "rank": 46,
-   "adds": 56868
+   "adds": 57561
   },
   "kaelon black": {
    "rank": 48,
-   "adds": 53018
+   "adds": 53354
   },
   "daniel jones": {
    "rank": 49,
-   "adds": 50730
+   "adds": 51270
   },
   "zachariah branch": {
    "rank": 50,
-   "adds": 50088
+   "adds": 50376
   }
  },
  "buzz": {},
  "sources": {
   "lines": "15 games",
-  "weather": "0 outdoor games",
-  "injuries": "161 players listed",
+  "weather": "9 outdoor games",
+  "injuries": "164 players listed",
   "news": "20 players in headlines",
   "google_news": "7 role-cut, 119 injury headlines; QB hurt: ARI, JAX, LAC, MIA, NE, PHI",
   "sleeper_trending": "35 board players trending",
@@ -1350,43 +1428,33 @@
  "gnews": {
   "tanner mckee": {
    "h": [
+    "Eagles QB Joe Milton out for the season due to high ankle sprain, Tanner McKee to start",
     "DeMeco Ryans on how defensive strategy changes with facing Tanner McKee vs. Joe Milton",
-    "Eagles Fans Dread Tanner McKee Takeover as Injury Ends Joe Milton III\u2019s Season",
-    "Eagles name Tanner McKee starter after Milton injury"
+    "Eagles Fans Dread Tanner McKee Takeover as Injury Ends Joe Milton III\u2019s Season"
    ],
    "cut": true,
    "inj": true,
-   "worst": "Eagles QB Joe Milton reportedly out for the season due to high ankle sprain, Tanner McKee to start"
-  },
-  "cj stroud": {
-   "h": [
-    "C.J. Stroud Reveals What Has Held Texans Back During Disappointing 5-9 Season",
-    "Houston Texans quarterback C.J. Stroud gives a message before the last three games of '26",
-    "Texans nab behemoth OT to protect C.J. Stroud in ClutchPoints\u2019 latest mock draft"
-   ],
-   "cut": false,
-   "inj": false,
-   "worst": "C.J. Stroud Reveals What Has Held Texans Back During Disappointing 5-9 Season"
+   "worst": "Eagles QB Joe Milton out for the season due to high ankle sprain, Tanner McKee to start"
   },
   "jordan love": {
    "h": [
-    "'Mr. Toyotathon' Jordan Love, Brock Purdy star in Toyota's NFL Christmas short film narrated by Eli Manning",
-    "Green Bay Packers: Jordan Love rejects \u201cunderdog\u201d label, but should he embrace it?",
-    "Who Should I Start for Week 16? Will Howard, Baker Mayfield, Cam Ward, Jordan Love, Kirk Cousins, Jacoby Brissett, Bo Nix, Patrick Mahomes II, Jayden Daniels, Bryce Young"
+    "NFL Week 16 MEGA-preview: Caleb vs. Jordan Love, are Panthers contenders? Rams & Seahawks battle for 7-seed",
+    "Jordan Love talks about rivalry with Bears",
+    "Jordan Love Week 16 Preview vs. the Bears"
    ],
    "cut": false,
    "inj": false,
-   "worst": "'Mr. Toyotathon' Jordan Love, Brock Purdy star in Toyota's NFL Christmas short film narrated by Eli Manning"
+   "worst": "NFL Week 16 MEGA-preview: Caleb vs. Jordan Love, are Panthers contenders? Rams & Seahawks battle for 7-seed"
   },
   "caleb williams": {
    "h": [
-    "Caleb Williams And Bryce Young Are Changing the Narrative Around the 2023 Draft Trade",
     "Bears Fans attack Cam Newton for messy Caleb Williams top-10 snub",
+    "Caleb Williams And Bryce Young Are Changing the Narrative Around the 2023 Draft Trade",
     "Caleb Williams ready to settle score in Packers-Bears Christmas clash"
    ],
    "cut": false,
-   "inj": false,
-   "worst": "Caleb Williams And Bryce Young Are Changing the Narrative Around the 2023 Draft Trade"
+   "inj": true,
+   "worst": "Bears' struggling rushing attack needs tweaks, including a little more help from QB Caleb Williams - Chicago Sun-Times"
   },
   "bo nix": {
    "h": [
@@ -1400,23 +1468,23 @@
   },
   "josh allen": {
    "h": [
-    "Experts update Bills vs. Broncos Christmas Day prediction as Allen, Nix top BetMGM player props",
-    "Denver Broncos quarterback Bo Nix praises Josh Allen ahead of their Christmas Day matchup",
-    "Josh Allen, Bills Downplay 'Revenge' Game Mindset Ahead of Broncos Showdown"
+    "Josh Allen Got The Bills Offensive Line An Epic Christmas Present",
+    "Steve Tasker Rips Bills Fans For Josh Allen Criticism Amid James Cook Goal-Line Controversy",
+    "Josh Allen gave amazing Christmas gifts to his offensive linemen"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Experts update Bills vs. Broncos Christmas Day prediction as Allen, Nix top BetMGM player props"
+   "worst": "Josh Allen Got The Bills Offensive Line An Epic Christmas Present"
   },
   "sam darnold": {
    "h": [
-    "Sam Darnold looks forward to 'fun challenge' against Rams on Christmas Day",
-    "Seahawks QB Sam Darnold Gets Brutally Honest on Sudden Surge",
-    "Can Sam Darnold, Seahawks' offense stay hot in pivotal matchup vs. the Rams?"
+    "Can Seahawks Protect Sam Darnold vs. Rams?",
+    "SEAHAWKS SQUAD SHOW: Will SAM DARNOLD and the Hawks Offense STEP UP Against Tough Rams Defense?",
+    "Sam Darnold looks forward to 'fun challenge' against Rams on Christmas Day"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Sam Darnold looks forward to 'fun challenge' against Rams on Christmas Day"
+   "worst": "Can Seahawks Protect Sam Darnold vs. Rams?"
   },
   "matthew stafford": {
    "h": [
@@ -1440,19 +1508,19 @@
   },
   "joe burrow": {
    "h": [
-    "NFL Fans Question Shedeur Sanders and Joe Burrow Comparison, Calling It \u2018Pure Insanity\u2019",
-    "Cincinnati Bengals quarterback Joe Burrow breaks down the balance of playing cautious vs. aggressive",
-    "Joe Burrow breaks down the balance of playing cautious vs. aggressive"
+    "Bengals QB Joe Burrow Makes Personal Decision Ahead of Colts Game",
+    "Joe Burrow Getting Mocked For His Christmas Gift To Teammates",
+    "Joe Burrow gives interesting Christmas gifts to Bengals linemen"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Joe Burrow injury updates: Latest on Bengals QB for Week 16"
+   "inj": false,
+   "worst": "Bengals QB Joe Burrow Makes Personal Decision Ahead of Colts Game"
   },
   "jayden daniels": {
    "h": [
+    "Washington Commanders quarterback Jayden Daniels talks about the importance of Week 16",
     "QB Rankings Downgrades For Week 16 Fantasy Football: Jayden Daniels & More",
-    "Commanders land Terry McLaurin replacement Jayden Daniels will love in ClutchPoints\u2019 latest mock draft",
-    "\u201cNo Excuse\u201d: Jayden Daniels Vents Frustrations Over Embarrassing Display After Loss Against Falcons"
+    "Commanders land Terry McLaurin replacement Jayden Daniels will love in ClutchPoints\u2019 latest mock draft"
    ],
    "cut": false,
    "inj": true,
@@ -1460,23 +1528,23 @@
   },
   "kirk cousins": {
    "h": [
-    "NFL rumors: Steelers floated as Kirk Cousins fit if he leaves Vikings",
-    "Who Should I Start for Week 16? Will Howard, Baker Mayfield, Cam Ward, Jordan Love, Kirk Cousins, Jacoby Brissett, Bo Nix, Patrick Mahomes II, Jayden Daniels, Bryce Young",
-    "Commanders get Kirk Cousins blueprint after Vikings loss to Lions"
+    "Kirk Cousins Delivers Blunt Admission Before Vikings-Commanders",
+    "Relational Recipe: Connections Key for Kirk Cousins",
+    "NFL rumors: Steelers floated as Kirk Cousins fit if he leaves Vikings"
    ],
    "cut": false,
    "inj": false,
-   "worst": "NFL rumors: Steelers floated as Kirk Cousins fit if he leaves Vikings"
+   "worst": "Kirk Cousins Delivers Blunt Admission Before Vikings-Commanders"
   },
   "spencer rattler": {
    "h": [
+    "Fantasy Football Week 16 Quarterback Projections & Rankings: Start Cam Ward, Stream Spencer Rattler",
     "Saints' Spencer Rattler May Not Be the Saints' Future, but He's Proving He Has One",
-    "Week 16 Fantasy Football Quarterback Streamers: Fernando Mendoza And Spencer Rattler Lead The Way",
-    "Spencer Rattler Will start again vs. Cards"
+    "Week 16 Fantasy Football Quarterback Streamers: Fernando Mendoza And Spencer Rattler Lead The Way"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Week 16 Fantasy Football Quarterback Streamers: Fernando Mendoza And Spencer Rattler Lead The Way"
+   "worst": "Fantasy Football Week 16 Quarterback Projections & Rankings: Start Cam Ward, Stream Spencer Rattler"
   },
   "carson beck": {
    "h": [
