@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T17:31:35+00:00",
+ "generated": "2026-12-24T18:01:41+00:00",
  "games": {
   "HOUPHI": {
    "home": "PHI",
@@ -18,10 +18,10 @@
    },
    "wx": {
     "wind": 11,
-    "gust": 27,
+    "gust": 30,
     "pop": 96,
-    "rain": 15.8,
-    "temp": 57
+    "rain": 9.0,
+    "temp": 58
    }
   },
   "GBCHI": {
@@ -199,7 +199,7 @@
     "wind": 5,
     "gust": 15,
     "pop": 9,
-    "rain": 1.8,
+    "rain": 0.1,
     "temp": 47
    }
   },
@@ -245,7 +245,7 @@
     "wind": 7,
     "gust": 22,
     "pop": 11,
-    "rain": 0.1,
+    "rain": 0.0,
     "temp": 42
    }
   },
@@ -351,6 +351,11 @@
   ],
   "ATL": [
    {
+    "name": "Bijan Robinson",
+    "pos": "RB",
+    "status": "Questionable"
+   },
+   {
     "name": "Chris Lindstrom",
     "pos": "G",
     "status": "Questionable"
@@ -373,11 +378,6 @@
    {
     "name": "Kendal Daniels",
     "pos": "LB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Bijan Robinson",
-    "pos": "RB",
     "status": "Questionable"
    },
    {
@@ -526,18 +526,18 @@
   ],
   "CIN": [
    {
-    "name": "Boye Mafe",
-    "pos": "DE",
-    "status": "Questionable"
-   },
-   {
     "name": "Kyle Dugger",
     "pos": "S",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "name": "Chase Brown",
     "pos": "RB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Boye Mafe",
+    "pos": "DE",
     "status": "Questionable"
    },
    {
@@ -790,17 +790,22 @@
   ],
   "IND": [
    {
-    "name": "Anthony Gould",
-    "pos": "WR",
-    "status": "Questionable"
-   },
-   {
     "name": "Justin Walley",
     "pos": "CB",
+    "status": "Out"
+   },
+   {
+    "name": "Anthony Gould",
+    "pos": "WR",
     "status": "Questionable"
    }
   ],
   "JAX": [
+   {
+    "name": "Travis Hunter",
+    "pos": "WR",
+    "status": "Questionable"
+   },
    {
     "name": "LeQuint Allen Jr.",
     "pos": "RB",
@@ -824,11 +829,6 @@
    {
     "name": "Trevor Lawrence",
     "pos": "QB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Travis Hunter",
-    "pos": "WR",
     "status": "Questionable"
    },
    {
@@ -1291,6 +1291,21 @@
   ],
   "WAS": [
    {
+    "name": "Treylon Burks",
+    "pos": "WR",
+    "status": "Out"
+   },
+   {
+    "name": "Quan Martin",
+    "pos": "S",
+    "status": "Out"
+   },
+   {
+    "name": "Charles Omenihu",
+    "pos": "DE",
+    "status": "Out"
+   },
+   {
     "name": "Antonio Williams",
     "pos": "WR",
     "status": "Questionable"
@@ -1299,11 +1314,6 @@
     "name": "Stefon Diggs",
     "pos": "WR",
     "status": "Questionable"
-   },
-   {
-    "name": "Treylon Burks",
-    "pos": "WR",
-    "status": "Doubtful"
    },
    {
     "name": "Deatrich Wise Jr.",
@@ -1334,20 +1344,18 @@
     "name": "Sam Cosmi",
     "pos": "G",
     "status": "Questionable"
-   },
-   {
-    "name": "Charles Omenihu",
-    "pos": "DE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Quan Martin",
-    "pos": "S",
-    "status": "Doubtful"
    }
   ]
  },
  "news": {
+  "josh allen": {
+   "h": "A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again",
+   "t": "2026-12-24T17:06:33Z"
+  },
+  "bo nix": {
+   "h": "A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again",
+   "t": "2026-12-24T17:06:33Z"
+  },
   "shedeur sanders": {
    "h": "How Shedeur Sanders can secure Browns' QB job moving forward",
    "t": "2026-12-24T14:30:01Z"
@@ -1380,139 +1388,139 @@
  "trend": {
   "emanuel wilson": {
    "rank": 1,
-   "adds": 1496979
+   "adds": 1437840
   },
   "tank bigsby": {
-   "rank": 3,
-   "adds": 1229263
+   "rank": 2,
+   "adds": 1244096
   },
   "brian robinson": {
    "rank": 4,
-   "adds": 890646
+   "adds": 865320
   },
   "fernando mendoza": {
    "rank": 5,
-   "adds": 697944
+   "adds": 684616
   },
   "gunnar helm": {
    "rank": 6,
-   "adds": 671370
+   "adds": 659071
   },
   "elic ayomanor": {
    "rank": 7,
-   "adds": 589008
+   "adds": 569420
   },
   "tommy tremble": {
    "rank": 11,
-   "adds": 347448
-  },
-  "samaje perine": {
-   "rank": 12,
-   "adds": 280684
+   "adds": 337424
   },
   "spencer rattler": {
+   "rank": 12,
+   "adds": 272184
+  },
+  "samaje perine": {
    "rank": 13,
-   "adds": 274336
+   "adds": 262132
   },
   "sean tucker": {
    "rank": 14,
-   "adds": 255762
-  },
-  "pat bryant": {
-   "rank": 15,
-   "adds": 248064
-  },
-  "will howard": {
-   "rank": 16,
-   "adds": 246620
+   "adds": 258354
   },
   "justice hill": {
+   "rank": 15,
+   "adds": 241218
+  },
+  "pat bryant": {
+   "rank": 16,
+   "adds": 241184
+  },
+  "will howard": {
    "rank": 17,
-   "adds": 242424
+   "adds": 235830
   },
   "tanner mckee": {
    "rank": 18,
-   "adds": 238528
+   "adds": 229352
   },
   "quentin johnston": {
    "rank": 20,
-   "adds": 191632
+   "adds": 188272
   },
   "xavier restrepo": {
    "rank": 23,
-   "adds": 156364
-  },
-  "jordan addison": {
-   "rank": 24,
-   "adds": 151911
+   "adds": 152594
   },
   "brenton strange": {
+   "rank": 24,
+   "adds": 149949
+  },
+  "jordan addison": {
    "rank": 25,
-   "adds": 151578
+   "adds": 148284
   },
   "isaac teslaa": {
    "rank": 26,
-   "adds": 146928
+   "adds": 146168
   },
   "caleb douglas": {
    "rank": 28,
-   "adds": 112512
+   "adds": 112240
   },
   "rico dowdle": {
    "rank": 29,
-   "adds": 106980
-  },
-  "kyle pitts": {
-   "rank": 30,
-   "adds": 103537
+   "adds": 105055
   },
   "braelon allen": {
+   "rank": 30,
+   "adds": 99832
+  },
+  "kyle pitts": {
    "rank": 31,
-   "adds": 102644
+   "adds": 99568
   },
   "juwan johnson": {
    "rank": 34,
-   "adds": 92418
+   "adds": 90862
   },
   "audric estime": {
-   "rank": 35,
-   "adds": 89631
+   "rank": 36,
+   "adds": 87687
   },
   "eli raridon": {
-   "rank": 36,
-   "adds": 89558
+   "rank": 37,
+   "adds": 87234
   },
   "khalil shakir": {
-   "rank": 38,
-   "adds": 81630
+   "rank": 39,
+   "adds": 79956
   },
   "seth mcgowan": {
    "rank": 41,
-   "adds": 71168
+   "adds": 70056
   },
   "tre tucker": {
-   "rank": 43,
-   "adds": 69240
+   "rank": 42,
+   "adds": 68340
   },
   "keenan allen": {
    "rank": 45,
-   "adds": 64996
-  },
-  "daniel jones": {
-   "rank": 46,
-   "adds": 57510
+   "adds": 63656
   },
   "hunter henry": {
-   "rank": 47,
-   "adds": 56451
+   "rank": 46,
+   "adds": 55656
+  },
+  "daniel jones": {
+   "rank": 48,
+   "adds": 53460
   },
   "savion williams": {
    "rank": 49,
-   "adds": 53312
+   "adds": 52101
   },
   "colston loveland": {
    "rank": 50,
-   "adds": 48780
+   "adds": 48309
   }
  },
  "buzz": {},
@@ -1520,27 +1528,27 @@
   "lines": "16 games",
   "weather": "9 outdoor games",
   "injuries": "192 players listed",
-  "news": "7 players in headlines",
-  "google_news": "5 role-cut, 158 injury headlines; QB hurt: CLE, JAX",
+  "news": "9 players in headlines",
+  "google_news": "5 role-cut, 156 injury headlines; QB hurt: CLE, JAX, PHI",
   "sleeper_trending": "34 board players trending",
   "reddit": "unavailable"
  },
  "gnews": {
   "tanner mckee": {
    "h": [
+    "Eagles vs. Texans injury report: Tanner McKee starts, Saquon Barkley done for the year as Tank Dell stays questionable",
     "Jahan Dotson or Tanner McKee: Who Should I Pick Up? Fantasy Football (2026)",
-    "Tanner McKee NFL Stats & News",
-    "Jacob Cowing or Tanner McKee: Who Should I Start in Week 16? Fantasy Football"
+    "Tanner McKee NFL Stats & News"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Jahan Dotson or Tanner McKee: Who Should I Pick Up? Fantasy Football (2026)"
+   "worst": "Eagles vs. Texans injury report: Tanner McKee starts, Saquon Barkley done for the year as Tank Dell stays questionable"
   },
   "cj stroud": {
    "h": [
+    "There might be a hidden message behind C.J. Stroud saying he\u2019s \u2018embarrassed\u2019 by Texans\u2019 season",
     "Fantasy Football Start or Sit Week 16: C.J. Stroud, Marvin Harrison Jr.",
-    "Texans vs. Eagles odds, props, TNF picks: Week 16 NFL predictions at Kalshi include CJ Stroud, Nico Collins",
-    "Fantasy Football Start/Sit: C.J. Stroud, DeVonta Smith, Dallas Goedert"
+    "Texans vs. Eagles odds, props, TNF picks: Week 16 NFL predictions at Kalshi include CJ Stroud, Nico Collins"
    ],
    "cut": false,
    "inj": true,
@@ -1548,43 +1556,53 @@
   },
   "jordan love": {
    "h": [
-    "Christian Watson's Gift to Jordan Love, Packers Teammates Revealed in New Photo Before Christmas",
-    "Love, Allen, Burrow top Week 16 fantasy football quarterback rankings",
-    "Week 16 Naughty or Nice List: Start Jordan Love and Emanuel Wilson on Christmas"
+    "Packers\u2019 Christian Watson gifts Jordan Love, teammates custom iced-out chains",
+    "Fantasy Football Targets Jordan Love and Emanuel Wilson for Week 16",
+    "Christian Watson's Gift to Jordan Love, Packers Teammates Revealed in New Photo Before Christmas"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Love, Allen, Burrow top Week 16 fantasy football quarterback rankings"
+   "worst": "Fantasy Football Targets Jordan Love and Emanuel Wilson for Week 16"
   },
   "caleb williams": {
    "h": [
-    "Cronin: Caleb Williams renewed mentality could prove to give Bears edge vs. Packers on Christmas | 'GMFB'",
-    "NFL CHRISTMAS CHAOS: Josh Allen & Caleb Williams CHASE TOP SEEDS | Green Bay Packers LAST STAND",
-    "Chicago Bears, Caleb Williams will beat Packers on Christmas Day"
+    "NFL predictions: Caleb Williams and Kyle Monangai will lead Bears over Packers",
+    "Caleb Williams Prop Bets: Passing Over/Under Lines vs. Packers",
+    "Cronin: Caleb Williams renewed mentality could prove to give Bears edge vs. Packers on Christmas | 'GMFB'"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Cronin: Caleb Williams renewed mentality could prove to give Bears edge vs. Packers on Christmas | 'GMFB'"
+   "worst": "NFL predictions: Caleb Williams and Kyle Monangai will lead Bears over Packers"
   },
   "bo nix": {
    "h": [
-    "Even a Bills Fan Sides With Bo Nix as Jahleel Addae\u2019s Broncos Criticism Draws Backlash",
-    "NFL Analyst Says Broncos QB Bo Nix Can\u2019t \u2018Will Team to Win\u2019 Against Bills",
-    "Bo Nix Is One Game Away From Making NFL History With The Broncos"
+    "'Ripping with conviction': Broncos' Bo Nix set for rematch with Bills' Josh Allen",
+    "All 32 NFL quarterbacks (including Bo Nix) ranked by Total QBR in Week 16",
+    "All 32 NFL quarterbacks (including Bo Nix) ranked by Total QBR in Week 16"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Fantasy Football Start/Sit: Kyle Monangai, Luther Burden, Bo Nix"
+   "inj": false,
+   "worst": "'Ripping with conviction': Broncos' Bo Nix set for rematch with Bills' Josh Allen"
   },
   "josh allen": {
    "h": [
+    "A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again",
     "NFL Analyst: Broncos QB Bo Nix Doesn\u2019t Have \u2018Will\u2019 to Defeat Bills QB Josh Allen",
-    "Where Bills' Josh Allen, James Cook rank among NFL leaders entering Week 16",
-    "Josh Allen Announces Heartfelt Personal News That Turns Heads Before Bills\u2019 Christmas Game"
+    "Where Bills' Josh Allen, James Cook rank among NFL leaders entering Week 16"
    ],
    "cut": false,
    "inj": true,
    "worst": "Love, Allen, Burrow top Week 16 fantasy football quarterback rankings"
+  },
+  "sam darnold": {
+   "h": [
+    "Sam Darnold Week 16 Outlook for Fantasy Football (2026)",
+    "Sam Darnold Keeps Making the Right Decisions for Seahawks",
+    "USC NFL report: Caleb Williams and Sam Darnold make late-season push - Merced Sun-Star"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Sam Darnold Week 16 Outlook for Fantasy Football (2026)"
   },
   "matthew stafford": {
    "h": [
@@ -1593,18 +1611,8 @@
     "\u2018Kelly Stafford is right\u2019 - Albert Breer calls out NFL over \u2018crazy\u2019 LA Rams decision"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Matthew Stafford Says His Family Is Celebrating Christmas a Few Days After the Holiday Due to His Football Game"
-  },
-  "anthony richardson": {
-   "h": [
-    "Colts vs. Bengals preview: How Anthony Richardson Sr.'s 'steady' demeanor can help QB bounce back in Week 16",
-    "Why Colts Should Kick Off Rebuild With Shane Steichen and Anthony Richardson in 2027",
-    "Anthony Richardson Sr. or Tanner McKee: Who Should I Start in Week 16? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Anthony Richardson Sr. or Tanner McKee: Who Should I Start in Week 16? Fantasy Football"
+   "inj": false,
+   "worst": "\"Kelly Stafford is right\": Albert Breer backs Matthew Stafford's wife on NFL schedule leaving LA without a real bye"
   },
   "joe burrow": {
    "h": [
@@ -3439,6 +3447,7 @@
  },
  "qbhurt": [
   "CLE",
-  "JAX"
+  "JAX",
+  "PHI"
  ]
 }
