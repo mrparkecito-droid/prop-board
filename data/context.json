@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T21:39:15+00:00",
+ "generated": "2026-12-25T22:01:53+00:00",
  "games": {
   "BUFDEN": {
    "home": "DEN",
@@ -7,13 +7,10 @@
    "kick": "2026-12-25T21:30Z",
    "indoor": false,
    "neutral": false,
-   "spread": {
-    "BUF": -3.0,
-    "DEN": 3.0
-   },
-   "total": 53.5,
+   "spread": {},
+   "total": null,
    "espn_wx": {
-    "desc": "6",
+    "desc": "3",
     "temp": 54
    },
    "wx": {
@@ -42,7 +39,7 @@
    "wx": {
     "wind": 6,
     "gust": 18,
-    "pop": 0,
+    "pop": 1,
     "rain": 0.0,
     "temp": 43
    }
@@ -216,7 +213,7 @@
    "total": 51.5,
    "espn_wx": {
     "desc": "Mostly sunny",
-    "temp": 58
+    "temp": 57
    }
   },
   "SFKC": {
@@ -310,6 +307,11 @@
   ],
   "ATL": [
    {
+    "name": "Billy Bowman Jr.",
+    "pos": "CB",
+    "status": "Out"
+   },
+   {
     "name": "Bijan Robinson",
     "pos": "RB",
     "status": "Out"
@@ -320,23 +322,8 @@
     "status": "Out"
    },
    {
-    "name": "Kendal Daniels",
-    "pos": "LB",
-    "status": "Questionable"
-   },
-   {
     "name": "C.J. Henderson",
     "pos": "CB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Cameron Thomas",
-    "pos": "DE",
-    "status": "Questionable"
-   },
-   {
-    "name": "DeMarcco Hellams",
-    "pos": "S",
     "status": "Questionable"
    }
   ],
@@ -411,28 +398,18 @@
   ],
   "CAR": [
    {
-    "name": "Jalen Coker",
-    "pos": "WR",
-    "status": "Questionable"
-   },
-   {
     "name": "Darren Waller",
     "pos": "TE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Damien Lewis",
-    "pos": "G",
-    "status": "Questionable"
-   },
-   {
-    "name": "Devin Lloyd",
-    "pos": "LB",
     "status": "Doubtful"
    },
    {
     "name": "Patrick Jones II",
     "pos": "LB",
+    "status": "Out"
+   },
+   {
+    "name": "Jalen Coker",
+    "pos": "WR",
     "status": "Questionable"
    },
    {
@@ -848,26 +825,21 @@
    {
     "name": "Jalen Reagor",
     "pos": "WR",
-    "status": "Doubtful"
+    "status": "Out"
    },
    {
     "name": "Jonah Savaiinaea",
     "pos": "G",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "name": "Zayne Anderson",
     "pos": "S",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "name": "JuJu Brents",
     "pos": "CB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Dante Trader Jr.",
-    "pos": "S",
     "status": "Questionable"
    }
   ],
@@ -1057,6 +1029,21 @@
   ],
   "SF": [
    {
+    "name": "Dre Greenlaw",
+    "pos": "LB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Dominick Puni",
+    "pos": "G",
+    "status": "Out"
+   },
+   {
+    "name": "Deommodore Lenoir",
+    "pos": "CB",
+    "status": "Out"
+   },
+   {
     "name": "Deebo Samuel Sr.",
     "pos": "WR",
     "status": "Out"
@@ -1067,29 +1054,9 @@
     "status": "Out"
    },
    {
-    "name": "Dominick Puni",
-    "pos": "G",
-    "status": "Questionable"
-   },
-   {
-    "name": "Upton Stout",
-    "pos": "CB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Siran Neal",
-    "pos": "S",
-    "status": "Questionable"
-   },
-   {
     "name": "Isaac Guerendo",
     "pos": "RB",
     "status": "Out"
-   },
-   {
-    "name": "Deommodore Lenoir",
-    "pos": "CB",
-    "status": "Questionable"
    }
   ],
   "SEA": [
@@ -1111,6 +1078,11 @@
   ],
   "TB": [
    {
+    "name": "Antoine Winfield Jr.",
+    "pos": "S",
+    "status": "Out"
+   },
+   {
     "name": "Bucky Irving",
     "pos": "RB",
     "status": "Out"
@@ -1118,11 +1090,6 @@
    {
     "name": "Alex Anzalone",
     "pos": "LB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Antoine Winfield Jr.",
-    "pos": "S",
     "status": "Questionable"
    },
    {
@@ -1172,10 +1139,6 @@
   ]
  },
  "news": {
-  "quinshon judkins": {
-   "h": "Browns RB Judkins to return from 2-game absence vs. Ravens",
-   "t": "2026-12-25T21:21:15Z"
-  },
   "cam ward": {
    "h": "Titans' Cam Ward faces Raiders' Fernando Mendoza in a rare matchup of No. 1 pick QBs",
    "t": "2026-12-24T23:05:33Z"
@@ -1200,148 +1163,148 @@
  "trend": {
   "tank bigsby": {
    "rank": 1,
-   "adds": 1097369
-  },
-  "emanuel wilson": {
-   "rank": 2,
-   "adds": 635193
+   "adds": 1098559
   },
   "brian robinson": {
+   "rank": 2,
+   "adds": 660516
+  },
+  "emanuel wilson": {
    "rank": 3,
-   "adds": 607446
+   "adds": 640863
   },
   "fernando mendoza": {
    "rank": 5,
-   "adds": 329120
+   "adds": 331832
   },
   "gunnar helm": {
    "rank": 6,
-   "adds": 320712
+   "adds": 324961
   },
   "sean tucker": {
    "rank": 7,
-   "adds": 311688
+   "adds": 316197
   },
   "elic ayomanor": {
    "rank": 8,
-   "adds": 247672
+   "adds": 264040
   },
   "isaac teslaa": {
    "rank": 11,
-   "adds": 197584
+   "adds": 203696
   },
   "spencer rattler": {
    "rank": 12,
-   "adds": 192248
+   "adds": 194272
   },
   "justice hill": {
    "rank": 14,
-   "adds": 170379
+   "adds": 173250
   },
   "pat bryant": {
    "rank": 15,
-   "adds": 154712
+   "adds": 155128
   },
   "tommy tremble": {
    "rank": 16,
-   "adds": 148736
+   "adds": 150164
   },
   "caleb douglas": {
-   "rank": 19,
-   "adds": 113512
+   "rank": 17,
+   "adds": 116816
   },
   "brenton strange": {
    "rank": 20,
-   "adds": 113004
+   "adds": 114210
   },
   "quentin johnston": {
    "rank": 21,
-   "adds": 110803
+   "adds": 113617
   },
   "joe mixon": {
    "rank": 24,
-   "adds": 90802
+   "adds": 93917
   },
   "xavier restrepo": {
    "rank": 25,
-   "adds": 88176
+   "adds": 92918
   },
   "samaje perine": {
    "rank": 26,
-   "adds": 83096
+   "adds": 84528
   },
   "jordan addison": {
    "rank": 27,
-   "adds": 80073
+   "adds": 82134
   },
   "rico dowdle": {
    "rank": 29,
-   "adds": 74835
+   "adds": 76335
   },
   "will howard": {
    "rank": 30,
-   "adds": 71675
+   "adds": 72320
   },
   "tanner mckee": {
-   "rank": 32,
-   "adds": 65912
+   "rank": 33,
+   "adds": 65960
   },
   "khalil shakir": {
    "rank": 34,
-   "adds": 64899
+   "adds": 65133
   },
   "konata mumpfield": {
    "rank": 36,
-   "adds": 58176
+   "adds": 59256
   },
   "braelon allen": {
    "rank": 37,
-   "adds": 55564
+   "adds": 56236
   },
   "tre tucker": {
    "rank": 38,
-   "adds": 54864
+   "adds": 56178
   },
   "keenan allen": {
    "rank": 39,
-   "adds": 52552
-  },
-  "juwan johnson": {
-   "rank": 40,
-   "adds": 44784
+   "adds": 56036
   },
   "audric estime": {
-   "rank": 41,
-   "adds": 44658
+   "rank": 40,
+   "adds": 45546
   },
   "savion williams": {
-   "rank": 43,
-   "adds": 42973
+   "rank": 41,
+   "adds": 45150
   },
-  "aj dillon": {
-   "rank": 44,
-   "adds": 42248
-  },
-  "seth mcgowan": {
-   "rank": 46,
-   "adds": 38824
-  },
-  "hunter henry": {
-   "rank": 48,
-   "adds": 37881
+  "juwan johnson": {
+   "rank": 42,
+   "adds": 45144
   },
   "jahan dotson": {
+   "rank": 44,
+   "adds": 43830
+  },
+  "aj dillon": {
+   "rank": 45,
+   "adds": 42328
+  },
+  "seth mcgowan": {
+   "rank": 47,
+   "adds": 39440
+  },
+  "hunter henry": {
    "rank": 50,
-   "adds": 36018
+   "adds": 38181
   }
  },
  "buzz": {},
  "sources": {
-  "lines": "14 games",
+  "lines": "13 games",
   "weather": "7 outdoor games",
-  "injuries": "166 players listed",
-  "news": "6 players in headlines",
-  "google_news": "3 role-cut, 147 injury headlines; QB hurt: CHI, CIN, JAX, MIA, TB",
+  "injuries": "160 players listed",
+  "news": "5 players in headlines",
+  "google_news": "4 role-cut, 148 injury headlines; QB hurt: CAR, CIN, JAX, MIA, NE, TB, WAS",
   "sleeper_trending": "34 board players trending",
   "reddit": "unavailable"
  },
@@ -1349,8 +1312,8 @@
   "bo nix": {
    "h": [
     "Is Bo Nix Married or Dating Anyone? Meet His Wife & Their Baby Daughter!",
-    "Bo Nix Lights Up Christmas: 5 Bold Broncos Predictions vs. Bills",
-    "Bo Nix Will Tie NFL Quarterback Record With Christmas Day Win"
+    "Bo Nix Player Props | Bills vs. Broncos Prediction",
+    "Bo Nix Lights Up Christmas: 5 Bold Broncos Predictions vs. Bills"
    ],
    "cut": false,
    "inj": false,
@@ -1358,19 +1321,19 @@
   },
   "josh allen": {
    "h": [
-    "\u201cYou Do Your Job!\u201d: Cam Newton Calls Out Joe Brady for Choosing Josh Allen Over James Cook With RB Chasing NFL History",
-    "Josh Allen Surprises Buffalo Bills Teammates With Off-Road Vehicles for Christmas",
-    "Montez Sweat Sacks Josh Allen as Bears Defender Builds NFL Career"
+    "Josh Allen Wife: Hailee Steinfeld Catches Attention With Personal Revelation",
+    "Psychic predicts the end of the Buffalo Bills' curse: Will Josh Allen win his first ring?",
+    "\u201cYou Do Your Job!\u201d: Cam Newton Calls Out Joe Brady for Choosing Josh Allen Over James Cook With RB Chasing NFL History"
    ],
    "cut": false,
    "inj": false,
-   "worst": "\u201cYou Do Your Job!\u201d: Cam Newton Calls Out Joe Brady for Choosing Josh Allen Over James Cook With RB Chasing NFL History"
+   "worst": "Josh Allen Wife: Hailee Steinfeld Catches Attention With Personal Revelation"
   },
   "sam darnold": {
    "h": [
-    "Sam Darnold can win back hope, while the Seahawks can close the book on the Rams",
-    "Bo Nix or Jordan Love or Kyler Murray or Sam Darnold: Who Should I Start in Week 16? Fantasy Football",
-    "Sam Darnold Prop Bets: Passing Over/Under Lines vs. Rams"
+    "Rams vs. Seahawks prediction: Sam Darnold to lead Seattle to Christmas Day win",
+    "Zach Charbonnet Out: What Impact Will Rams Pass Rush Have On Sam Darnold?",
+    "Sam Darnold can win back hope, while the Seahawks can close the book on the Rams"
    ],
    "cut": false,
    "inj": true,
@@ -1388,9 +1351,9 @@
   },
   "anthony richardson": {
    "h": [
-    "Film Room: A Richardson Rollercoaster Down in Nashville",
+    "Colts Film Review: A Richardson Rollercoaster in Nashville",
     "Anthony Richardson Sr. or Jaxon Smith-Njigba: Who Should I Start in Week 16? Fantasy Football",
-    "3 Truths and a Lie About Anthony Richardson Sr.\u2019s Colts Before Bengals Game"
+    "Bhayshul Tuten or Anthony Richardson Sr."
    ],
    "cut": false,
    "inj": true,
@@ -1406,15 +1369,25 @@
    "inj": true,
    "worst": "Bengals Week 16 injury report vs. Colts: Joe Burrow still dealing with rib injury as playoffs approach"
   },
+  "jayden daniels": {
+   "h": [
+    "Jayden Daniels, Commanders Get Less Respect From Vikings Line After Injuries Pile Up",
+    "Fan confidence plunges to 9% as Commanders fans debate Sonny Styles vs. Jayden Daniels - survey results",
+    "Jayden Daniels Prop Bets: Passing Over/Under Lines vs. Vikings"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Jayden Daniels, Commanders Get Less Respect From Vikings Line After Injuries Pile Up"
+  },
   "kirk cousins": {
    "h": [
+    "Kirk Cousins' Turnover Streak Has Vikings Beat Uneasy as Ball-Hawking Commanders Arrive",
     "Cousins and the Vikings have a turnover problem that will be tested by the ball-hawking Commanders",
-    "Kirk Cousins Problem Causes Concern in Final Weeks of NFL Season",
-    "Kirk Cousins' $331.7 Million in Earnings Leaves Ex-Teammate DeSean Jackson Baffled, Doubting His Clutch Play"
+    "Kirk Cousins Problem Causes Concern in Final Weeks of NFL Season"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Cousins and the Vikings have a turnover problem that will be tested by the ball-hawking Commanders"
+   "worst": "Kirk Cousins' Turnover Streak Has Vikings Beat Uneasy as Ball-Hawking Commanders Arrive"
   },
   "spencer rattler": {
    "h": [
@@ -1438,9 +1411,9 @@
   },
   "will howard": {
    "h": [
+    "Veterans Step Up as Steelers Back McCarthy and Unleash Will Howard | See link below \u2b07\ufe0f\n\n\ud83d\udcf8 Charles LeClaire, IMAGN IMAGES via Reuters Connect",
     "Why There's Some Optimism For Will Howard Starting at Quarterback for Steelers Playoff Push",
-    "'That's Asking Him A Lot': Herm Edwards Doubts Will Howard Will Keep Steelers In Playoff Race",
-    "Veterans Step Up as Steelers Back McCarthy and Unleash Will Howard"
+    "'That's Asking Him A Lot': Herm Edwards Doubts Will Howard Will Keep Steelers In Playoff Race"
    ],
    "cut": false,
    "inj": true,
@@ -1448,23 +1421,23 @@
   },
   "bryce young": {
    "h": [
-    "NFC Notes: Josiah Trotter, Bryce Young, Buccaneers, Falcons, Panthers",
-    "Bryce Young Fantasy Outlook & Stats",
-    "Bryce Young joins Tom Brady as only QBs with 300 yards, 4 TDs, 145+ rating in back-to-back games"
+    "Steelers\u2019 TJ Watt gives honest assessment of Bryce Young ahead of Panthers clash",
+    "Bryce Young not on Week 16 injury report",
+    "NFC Notes: Josiah Trotter, Bryce Young, Buccaneers, Falcons, Panthers"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Dynasty Fantasy Football Mailbag for Week 16: How High To Rank Bryce Young?"
+   "worst": "Bryce Young not on Week 16 injury report"
   },
   "shedeur sanders": {
    "h": [
+    "Shedeur Sanders leads 7 Browns the Ravens can't overlook in Week 16",
     "Shedeur Sanders\u2019 Browns Keep Losing Ground in Ravens Betting Line",
-    "AFC Notes: Shedeur Sanders, Mike McCarthy, Glenn Cook, Browns, Steelers",
-    "Browns Could Replace Shedeur Sanders With Polarizing QB"
+    "AFC Notes: Shedeur Sanders, Mike McCarthy, Glenn Cook, Browns, Steelers"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Shedeur Sanders\u2019 Browns Keep Losing Ground in Ravens Betting Line"
+   "worst": "Shedeur Sanders leads 7 Browns the Ravens can't overlook in Week 16"
   },
   "jacoby brissett": {
    "h": [
@@ -1488,9 +1461,9 @@
   },
   "justin herbert": {
    "h": [
+    "Justin Herbert Week 16 Preview vs. the Dolphins",
     "Chargers\u2019 New Play-Caller Is a Game-Changer for Justin Herbert",
-    "Who Should I Start for Week 16? Tanner McKee, C.J. Stroud, Carson Beck, Tommy DeVito, Trevor Lawrence, Brock Purdy, Malik Willis, Geno Smith, Joe Burrow, Justin Herbert",
-    "Ben Maller's blockbuster Cowboys trade idea sends Dak Prescott out while Justin Herbert and Jim Harbaugh"
+    "Who Should I Start for Week 16? Tanner McKee, C.J. Stroud, Carson Beck, Tommy DeVito, Trevor Lawrence, Brock Purdy, Malik Willis, Geno Smith, Joe Burrow, Justin Herbert"
    ],
    "cut": false,
    "inj": true,
@@ -1508,19 +1481,19 @@
   },
   "tommy devito": {
    "h": [
+    "Patriots Get Tommy DeVito Injury Update on Christmas",
     "Geno Smith is not at all surprised by how Tommy DeVito has stepped in for the New England Patriots at quarterback and kept them in the thick of the AFC playoff hunt.",
-    "\u201cDifferent Kind of Swagger\u201d: Patriots QB Coach Makes Honest Comparison Between Tommy DeVito & Drake Maye Post Massive Win Over Chiefs",
-    "Tommy DeVito (chest) expected to start Sunday"
+    "\u201cDifferent Kind of Swagger\u201d: Patriots QB Coach Makes Honest Comparison Between Tommy DeVito & Drake Maye Post Massive Win Over Chiefs"
    ],
    "cut": false,
-   "inj": false,
-   "worst": "Geno Smith is not at all surprised by how Tommy DeVito has stepped in for the New England Patriots at quarterback and kept them in the thick of the AFC playoff hunt."
+   "inj": true,
+   "worst": "Patriots Get Tommy DeVito Injury Update on Christmas"
   },
   "baker mayfield": {
    "h": [
+    "Baker Mayfield Week 16 Preview vs. the Falcons",
     "How Jeff Ulbrich, Falcons Can Rattle Baker Mayfield With Bucs\u2019 Line Shorthanded",
-    "Buccaneers\u2019 Baker Mayfield Makes Odd Chris Godwin Comment",
-    "Baker Mayfield Speaks Out on Chris Godwin\u2019s Struggles"
+    "Buccaneers\u2019 Baker Mayfield Makes Odd Chris Godwin Comment"
    ],
    "cut": false,
    "inj": true,
@@ -1528,9 +1501,9 @@
   },
   "cam ward": {
    "h": [
+    "Staff Predictions for Titans' Game vs. Raiders: Cam Ward, Tennessee Secure Second Consecutive Win",
     "Cam Ward Prop Bets: Passing Over/Under Lines vs. Raiders",
-    "Cam Ward - Fantasy Football Risers, Breakouts for Week 16 (2026) - NFL News",
-    "Cam Ward or Jordan Love | Who Should I Start Week 16"
+    "Cam Ward - Fantasy Football Risers, Breakouts for Week 16 (2026) - NFL News"
    ],
    "cut": false,
    "inj": true,
@@ -1540,7 +1513,7 @@
    "h": [
     "Fernando Mendoza Week 16 Outlook for Fantasy Football (2026)",
     "Grinches Are Trying To Shame Raiders QB Fernando Mendoza For His Christmas Gift To His Offensive Linemen",
-    "Raiders' Fernando Mendoza Faces NFL's Worst Passing Defense Sunday"
+    "Indiana\u2019s Next Quarterback Could Have a Higher Ceiling Than Fernando Mendoza"
    ],
    "cut": false,
    "inj": true,
@@ -1558,23 +1531,23 @@
   },
   "patrick mahomes": {
    "h": [
-    "Brittany and her children are being blamed for the fact that Patrick Mahomes won't reach Tom Brady's level",
-    "Five 49ers to watch vs. Patrick Mahomes, Chiefs in Week 16 of 2026 NFL season",
-    "\u201cYour Life Has to Be Out of Balance to Do What Tom Brady Did\u201d: Jason Whitlock Questions Patrick Mahomes\u2019 Priorities After Chiefs QB Shares Sweet Family Moments"
+    "AFC Notes: Patrick Mahomes, Quentin Johnston, Chargers, Chiefs, Raiders",
+    "Patrick Mahomes Gets Honest on WR Josh Downs After Loss to Patriots",
+    "Brittany and her children are being blamed for the fact that Patrick Mahomes won't reach Tom Brady's level"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Patrick Mahomes Sends Defiant Message After Injury Update"
+   "inj": false,
+   "worst": "AFC Notes: Patrick Mahomes, Quentin Johnston, Chargers, Chiefs, Raiders"
   },
   "trevor lawrence": {
    "h": [
+    "NFL Injury Report, Week 16: Latest news, fantasy football implications as Trevor Lawrence, Bengals 'feel good' about Chase Brown playing; Joe Mixon to start for Seahawks as Zach Charbonnet ruled out with concussion",
     "Jaguars Week 16 injury report vs. Cowboys: Trevor Lawrence is back for SNF showdown",
-    "Jaguars Week 16 injury report vs. Cowboys: Trevor Lawrence is back for SNF showdown",
-    "Jaguars QB Trevor Lawrence has cleared concussion protocol"
+    "Jaguars Week 16 injury report vs. Cowboys: Trevor Lawrence is back for SNF showdown"
    ],
-   "cut": false,
+   "cut": true,
    "inj": true,
-   "worst": "Jaguars Week 16 injury report vs. Cowboys: Trevor Lawrence is back for SNF showdown"
+   "worst": "NFL Injury Report, Week 16: Latest news, fantasy football implications as Trevor Lawrence, Bengals 'feel good' about Chase Brown playing; Joe Mixon to start for Seahawks as Zach Charbonnet ruled out with concussion"
   },
   "dak prescott": {
    "h": [
@@ -1598,13 +1571,13 @@
   },
   "jared goff": {
    "h": [
-    "Lions' QB Jared Goff gets flamethrower in team's White Elephant exchange",
-    "Jared Goff Received Flamethrower in Lions' Holiday White Elephant Gift Exchange",
-    "Jared Goff Fantasy Outlook & Stats"
+    "Updated 2026-27 NFL Playoffs Bracket Picture and Standings After Jared Goff, Lions Clinch Berth",
+    "Jared Goff Likes J.J. McCarthy's Comeback Story, Just Not This Week",
+    "Lions' QB Jared Goff gets flamethrower in team's White Elephant exchange"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Lions' QB Jared Goff gets flamethrower in team's White Elephant exchange"
+   "worst": "Updated 2026-27 NFL Playoffs Bracket Picture and Standings After Jared Goff, Lions Clinch Berth"
   },
   "ray davis": {
    "h": [
@@ -1613,16 +1586,6 @@
    "cut": false,
    "inj": true,
    "worst": "Justice Hill or Puka Nacua or Ray Davis or Tank Bigsby: Who Should I Start in Week 16? Fantasy Football"
-  },
-  "rj harvey": {
-   "h": [
-    "Who Should I Start for Week 16? Pat Bryant, Keon Coleman, DJ Moore, Khalil Shakir, RJ Harvey, Dalton Kincaid, Jaylen Waddle, Bo Nix, Courtland Sutton, Jonah Coleman",
-    "Gavin Bartholomew or RJ Harvey: Who Should I Start in Week 16? Fantasy Football",
-    "Emmett Johnson or RJ Harvey: Who Should I Start in Week 16? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Gavin Bartholomew or RJ Harvey: Who Should I Start in Week 16? Fantasy Football"
   },
   "jonah coleman": {
    "h": [
@@ -1634,25 +1597,35 @@
    "inj": true,
    "worst": "Jonah Coleman or Rome Odunze: Who Should I Start in Week 16? Fantasy Football"
   },
-  "james cook": {
+  "rj harvey": {
    "h": [
-    "\u201cYou Do Your Job!\u201d: Cam Newton Calls Out Joe Brady for Choosing Josh Allen Over James Cook With RB Chasing NFL History",
-    "Bills' Christmas Day Stat Predictions: Josh Allen, James Cook, Dalton Kincaid vs. Broncos",
-    "Bills HC Joe Brady Under Fire From T.J. Ward for Denying James Cook a Shot at NFL Record"
+    "RJ Harvey Maintains PPR Value Against Bills in Week 16",
+    "R.J. Harvey Faces Bills Defense in Broncos Week 16 Matchup",
+    "R.J. Harvey Faces Tough Bills Defense in Week 16 Matchup"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Adam Thielen or Garrett Wilson or Jakobi Meyers or James Cook: Who Should I Start in Week 16? Fantasy Football"
+   "worst": "Gavin Bartholomew or RJ Harvey: Who Should I Start in Week 16? Fantasy Football"
   },
-  "emanuel wilson": {
+  "james cook": {
    "h": [
-    "Who Should I Start for Week 16? Blake Corum, Kyren Williams, Emanuel Wilson, Cooper Kupp, Konata Mumpfield, Matthew Stafford, Sam Darnold, Colby Parkinson, Joe Mixon, AJ Barner",
-    "\"Feels Like an Absolute Set Up,\" \u201cThis Gotta Be a Joke\u201d: Fans Disappointed as Seahawks Reportedly Turn to Joe Mixon Over Emanuel Wilson for Week 16 Clash vs. Rams",
-    "Harrison Wallace or Emanuel Wilson"
+    "Cam Newton Criticizes Bills for Denying James Cook Record Chance",
+    "Cam Newton Criticizes Bills for Denying James Cook a TD",
+    "Cam Newton Criticizes Bills for Denying James Cook a Touchdown"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Who Should I Start for Week 16? Blake Corum, Kyren Williams, Emanuel Wilson, Cooper Kupp, Konata Mumpfield, Matthew Stafford, Sam Darnold, Colby Parkinson, Joe Mixon, AJ Barner"
+   "worst": "Cam Newton Criticizes Bills for Denying James Cook Record Chance"
+  },
+  "emanuel wilson": {
+   "h": [
+    "Christian Kirk or Emanuel Wilson: Who Should I Start in Week 16? Fantasy Football",
+    "Who Should I Start for Week 16? Blake Corum, Kyren Williams, Emanuel Wilson, Cooper Kupp, Konata Mumpfield, Matthew Stafford, Sam Darnold, Colby Parkinson, Joe Mixon, AJ Barner",
+    "\"Feels Like an Absolute Set Up,\" \u201cThis Gotta Be a Joke\u201d: Fans Disappointed as Seahawks Reportedly Turn to Joe Mixon Over Emanuel Wilson for Week 16 Clash vs. Rams"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Christian Kirk or Emanuel Wilson: Who Should I Start in Week 16? Fantasy Football"
   },
   "kyren williams": {
    "h": [
@@ -1698,7 +1671,7 @@
    "h": [
     "Jonathan Taylor Week 16 Outlook for Fantasy Football (2026)",
     "Jonathan Taylor Prop Bets: Rushing Over/Under Lines vs. Bengals",
-    "Isiah Pacheco or Jonathan Taylor or Rico Dowdle: Who Should I Start in Week 16? Fantasy Football"
+    "J.K. Dobbins or Joe Mixon or Jonathan Taylor or Kareem Hunt: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -1717,20 +1690,22 @@
   "rachaad white": {
    "h": [
     "Jordan Addison or Rachaad White or Sincere McCormick or Tee Higgins: Who Should I Start for Week 16?",
+    "Jaxon Smith-Njigba or Rachaad White or Zay Flowers: Who Should I Start in Week 16? Fantasy Football",
     "Should I Trade (Half PPR) Demarcus Robinson for Rachaad White (2026)?"
    ],
    "cut": false,
-   "inj": false,
-   "worst": "Jordan Addison or Rachaad White or Sincere McCormick or Tee Higgins: Who Should I Start for Week 16?"
+   "inj": true,
+   "worst": "Jaxon Smith-Njigba or Rachaad White or Zay Flowers: Who Should I Start in Week 16? Fantasy Football"
   },
   "austin ekeler": {
    "h": [
     "Austin Ekeler Prop Bets: Rushing Over/Under Lines vs. Vikings",
+    "Austin Ekeler or Brian Robinson Jr. or Tee Higgins: Who Should I Start in Week 16? Fantasy Football",
     "Austin Ekeler Stats 2026: Advanced Stats & Game Log"
    ],
    "cut": false,
-   "inj": false,
-   "worst": "Austin Ekeler Prop Bets: Rushing Over/Under Lines vs. Vikings"
+   "inj": true,
+   "worst": "Austin Ekeler or Brian Robinson Jr. or Tee Higgins: Who Should I Start in Week 16? Fantasy Football"
   },
   "jordan mason": {
    "h": [
@@ -1775,8 +1750,8 @@
   "jonathon brooks": {
    "h": [
     "Jonathon Brooks or Emmett Johnson | Who Should I Start? - Week 16",
-    "For Jonathon Brooks and those who have walked with him, every step is a journey",
-    "Jonathon Brooks or New England Patriots: Who Should I Pick Up? Fantasy Football (2026)"
+    "Jonathon Brooks or New England Patriots: Who Should I Pick Up? Fantasy Football (2026)",
+    "Should I Trade (Half PPR) Jonathon Brooks for Josh Cameron (2026)?"
    ],
    "cut": false,
    "inj": true,
@@ -1804,9 +1779,9 @@
   },
   "chuba hubbard": {
    "h": [
-    "Madden NFL 27 Week 15 Ratings Put Chuba Hubbard at 94 OVR",
-    "Chase Brown or Chuba Hubbard or David Montgomery or Kareem Hunt: Who Should I Start for Week 16?",
-    "Aaron Jones or Chuba Hubbard or Kareem Hunt: Who Should I Start in Week 16? Fantasy Football"
+    "Chuba Hubbard ready to play in Week 16",
+    "Chuba Hubbard ready to play in Week 16",
+    "Madden NFL 27 Week 15 Ratings Put Chuba Hubbard at 94 OVR"
    ],
    "cut": false,
    "inj": true,
@@ -1814,19 +1789,19 @@
   },
   "quinshon judkins": {
    "h": [
-    "Quinshon Judkins Clears concussion protocol",
-    "Quinshon Judkins Off the Injury Report, Will Play in Week 16 - NFL News | Fantasy Football",
-    "Browns' Quinshon Judkins: Clears concussion protocol"
+    "Quinshon Judkins Back Against Ravens, But Workload Unclear",
+    "Browns RB Judkins to return from 2-game absence vs. Ravens",
+    "Quinshon Judkins or Will Kacmarek: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Quinshon Judkins Clears concussion protocol"
+   "worst": "Quinshon Judkins or Will Kacmarek: Who Should I Start in Week 16? Fantasy Football"
   },
   "dylan sampson": {
    "h": [
     "Dylan Sampson Less snaps available with Judkins back",
-    "Dylan Sampson News: Less snaps available with Judkins back",
-    "Dylan Sampson or Reggie Virgil: Who Should I Start in Week 16?"
+    "Browns' Dylan Sampson: Less snaps available with Judkins back",
+    "Dylan Sampson News: Less snaps available with Judkins back"
    ],
    "cut": false,
    "inj": false,
@@ -1834,13 +1809,13 @@
   },
   "raheim sanders": {
    "h": [
+    "Browns' Raheim Sanders: Role reduction for Week 16",
     "Raheim Sanders News: Role reduction for Week 16",
-    "Jordyn Tyson or Raheim Sanders: Who Should I Start in Week 16? Fantasy Football",
-    "Jonah Coleman or Raheim Sanders: Who Should I Start in Week 16? Fantasy Football"
+    "Deebo Samuel Sr. or Raheim Sanders: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Jordyn Tyson or Raheim Sanders: Who Should I Start in Week 16? Fantasy Football"
+   "worst": "Deebo Samuel Sr. or Raheim Sanders: Who Should I Start in Week 16? Fantasy Football"
   },
   "justice hill": {
    "h": [
@@ -1864,9 +1839,9 @@
   },
   "omarion hampton": {
    "h": [
+    "Omarion Hampton Week 16 Preview vs. the Dolphins",
     "Omarion Hampton vs. Jonah Coleman: AFC West Running Backs Face Off in Week Sixteen Fantasy Showdown",
-    "Malik McClain or Omarion Hampton: Who Should I Start in Week 16? Fantasy Football",
-    "Ja'Tavion Sanders or Omarion Hampton: Who Should I Start in Week 16? Fantasy Football"
+    "Malik McClain or Omarion Hampton: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -1914,13 +1889,13 @@
   },
   "sean tucker": {
    "h": [
-    "NFL 2026 Week 16 Start \u2018Em Sit \u2018Em: Fire up Bhayshul Tuten and Sean Tucker",
-    "Sean Tucker or Jacoby Brissett | Who Should I Start? - Week 16 - Half Point PPR",
-    "Jabari Small or Sean Tucker: Who Should I Start in Week 16? Fantasy Football"
+    "Sean Tucker Lead back for Week 16",
+    "Sean Tucker News: Lead back for Week 16",
+    "Sean Lance Tucker Week 16 Preview vs. the Falcons"
    ],
    "cut": false,
-   "inj": true,
-   "worst": "Jabari Small or Sean Tucker: Who Should I Start in Week 16? Fantasy Football"
+   "inj": false,
+   "worst": "Sean Tucker Lead back for Week 16"
   },
   "tony pollard": {
    "h": [
@@ -1993,8 +1968,8 @@
   "jk dobbins": {
    "h": [
     "J.K. Dobbins Fantasy Football Week 16: Stats and Projections vs. Cowboys",
-    "Calvin Ridley or Chase Brown or Jakobi Meyers or J.K. Dobbins: Who Should I Start in Week 16? Fantasy Football",
-    "Jaxon Smith-Njigba or J.K. Dobbins or Kenneth Walker: Who Should I Start in Week 16? Fantasy Football"
+    "J.K. Dobbins or Joe Mixon or Jonathan Taylor or Kareem Hunt: Who Should I Start in Week 16? Fantasy Football",
+    "Calvin Ridley or Chase Brown or Jakobi Meyers or J.K. Dobbins: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -2050,6 +2025,16 @@
    "inj": false,
    "worst": "NFL Week 16 bold predictions: Bhayshul Tuten, Jahmyr Gibbs run wild over NFC East squads"
   },
+  "keon coleman": {
+   "h": [
+    "Who Should I Start for Week 16? Pat Bryant, Keon Coleman, DJ Moore, Khalil Shakir, RJ Harvey, Dalton Kincaid, Jaylen Waddle, Bo Nix, Courtland Sutton, Jonah Coleman",
+    "Keandre Lambert-Smith or Keon Coleman: Who Should I Start in Week 16? Fantasy Football",
+    "Eli Raridon or Keon Coleman: Who Should I Start in Week 16? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Keandre Lambert-Smith or Keon Coleman: Who Should I Start in Week 16? Fantasy Football"
+  },
   "adam trautman": {
    "h": [
     "After one-handed grab, reaction has been \u2018awesome\u2019 for Trautman",
@@ -2068,11 +2053,21 @@
    "inj": true,
    "worst": "Sione Vaki or Troy Franklin: Who Should I Start in Week 16? Fantasy Football"
   },
+  "evan engram": {
+   "h": [
+    "Evan Engram 2026 Situational Stats",
+    "Chris Blair or Evan Engram: Who Should I Start in Week 16? Fantasy Football",
+    "Barion Brown or Evan Engram: Who Should I Start in Week 16? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Chris Blair or Evan Engram: Who Should I Start in Week 16? Fantasy Football"
+  },
   "pat bryant": {
    "h": [
-    "Denver Broncos\u2019 Pat Bryant Is Becoming a Fantasy Football League Winner",
-    "Pat Bryant vs. Bills Week 16: 3 Expectations for Bo Nix\u2019s Hottest Broncos Target",
-    "Who Should I Start for Week 16? Pat Bryant, Keon Coleman, DJ Moore, Khalil Shakir, RJ Harvey, Dalton Kincaid, Jaylen Waddle, Bo Nix, Courtland Sutton, Jonah Coleman"
+    "Broncos WR Pat Bryant Matches Brandon Marshall Record",
+    "Pat Bryant Powers Broncos Receiving Surge",
+    "Pat Bryant Extends Broncos Receiving Streak Ahead of Bills Game"
    ],
    "cut": false,
    "inj": true,
@@ -2088,16 +2083,6 @@
    "inj": true,
    "worst": "Fantasy Football Week 16 Start \u2018Em, Sit \u2018Em: Jaylen Waddle vs. Khalil Shakir"
   },
-  "evan engram": {
-   "h": [
-    "Evan Engram 2026 Situational Stats",
-    "Chris Blair or Evan Engram: Who Should I Start in Week 16? Fantasy Football",
-    "Barion Brown or Evan Engram: Who Should I Start in Week 16? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Chris Blair or Evan Engram: Who Should I Start in Week 16? Fantasy Football"
-  },
   "courtland sutton": {
    "h": [
     "Who Should I Start for Week 16? Pat Bryant, Keon Coleman, DJ Moore, Khalil Shakir, RJ Harvey, Dalton Kincaid, Jaylen Waddle, Bo Nix, Courtland Sutton, Jonah Coleman",
@@ -2111,27 +2096,18 @@
   "khalil shakir": {
    "h": [
     "Who Should I Start for Week 16? Pat Bryant, Keon Coleman, DJ Moore, Khalil Shakir, RJ Harvey, Dalton Kincaid, Jaylen Waddle, Bo Nix, Courtland Sutton, Jonah Coleman",
-    "NFL Contract Incentives Today: Christmas Day Milestones for Watson, Shakir",
-    "Christian Kirk or DeMario Douglas or Khalil Shakir or Romeo Doubs: Who Should I Start in Week 16? Fantasy Football"
+    "Cooper Kupp or Jerry Jeudy or Jonnu Smith or Khalil Shakir: Who Should I Start in Week 16? Fantasy Football",
+    "NFL Contract Incentives Today: Christmas Day Milestones for Watson, Shakir"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Christian Kirk or DeMario Douglas or Khalil Shakir or Romeo Doubs: Who Should I Start in Week 16? Fantasy Football"
-  },
-  "keon coleman": {
-   "h": [
-    "Who Should I Start for Week 16? Pat Bryant, Keon Coleman, DJ Moore, Khalil Shakir, RJ Harvey, Dalton Kincaid, Jaylen Waddle, Bo Nix, Courtland Sutton, Jonah Coleman",
-    "Eli Raridon or Keon Coleman: Who Should I Start in Week 16? Fantasy Football"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "Eli Raridon or Keon Coleman: Who Should I Start in Week 16? Fantasy Football"
+   "worst": "Cooper Kupp or Jerry Jeudy or Jonnu Smith or Khalil Shakir: Who Should I Start in Week 16? Fantasy Football"
   },
   "dj moore": {
    "h": [
+    "Bills\u2019 DJ Moore Gets Bad News on Christmas Day",
     "Who Should I Start for Week 16? Pat Bryant, Keon Coleman, DJ Moore, Khalil Shakir, RJ Harvey, Dalton Kincaid, Jaylen Waddle, Bo Nix, Courtland Sutton, Jonah Coleman",
-    "Brian Thomas Jr. or Courtland Sutton or DJ Moore: Who Should I Start in Week 16? Fantasy Football",
-    "Cedrick Wilson Jr. or DJ Moore: Who Should I Start in Week 16? Fantasy Football"
+    "Brian Thomas Jr. or Courtland Sutton or DJ Moore: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -2139,13 +2115,13 @@
   },
   "dalton kincaid": {
    "h": [
+    "AJ Dillon or Dalton Kincaid: Who Should I Start in Week 16? Fantasy Football",
     "Bills' Christmas Day Stat Predictions: Josh Allen, James Cook, Dalton Kincaid vs. Broncos",
-    "Who Should I Start for Week 16? Pat Bryant, Keon Coleman, DJ Moore, Khalil Shakir, RJ Harvey, Dalton Kincaid, Jaylen Waddle, Bo Nix, Courtland Sutton, Jonah Coleman",
-    "Dalton Kincaid Prop Bets: Receiving Over/Under Lines vs. Broncos"
+    "Who Should I Start for Week 16? Pat Bryant, Keon Coleman, DJ Moore, Khalil Shakir, RJ Harvey, Dalton Kincaid, Jaylen Waddle, Bo Nix, Courtland Sutton, Jonah Coleman"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Dalton Kincaid Week 16 Outlook for Fantasy Football (2026)"
+   "worst": "AJ Dillon or Dalton Kincaid: Who Should I Start in Week 16? Fantasy Football"
   },
   "xavier smith": {
    "h": [
@@ -2157,9 +2133,9 @@
   },
   "colby parkinson": {
    "h": [
+    "Underdog NFL Picks Today: Parkinson Higher, Mixon Higher",
     "Who Should I Start for Week 16? Blake Corum, Kyren Williams, Emanuel Wilson, Cooper Kupp, Konata Mumpfield, Matthew Stafford, Sam Darnold, Colby Parkinson, Joe Mixon, AJ Barner",
-    "Colby Parkinson Week 16 Outlook for Fantasy Football (2026)",
-    "Colby Parkinson Set to retain key role in air attack Friday"
+    "Colby Parkinson Week 16 Outlook for Fantasy Football (2026)"
    ],
    "cut": false,
    "inj": true,
@@ -2188,8 +2164,8 @@
   "tyler higbee": {
    "h": [
     "Tyler Higbee Week 16 Outlook for Fantasy Football (2026)",
-    "Jordyn Tyson or Tyler Higbee: Who Should I Start in Week 16? Fantasy Football",
-    "Tyler Higbee on track to play in Week 16"
+    "Tyler Higbee on track to play in Week 16",
+    "Tyler Higbee or Zavion Thomas: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -2215,13 +2191,13 @@
   },
   "tory horton": {
    "h": [
-    "Jaden Bradley or Tory Horton: Who Should I Start in Week 16? Fantasy Football",
     "James Mitchell or Tory Horton: Who Should I Start in Week 16? Fantasy Football",
-    "Rasheen Ali or Tory Horton: Who Should I Start in Week 16? Fantasy Football"
+    "Rasheen Ali or Tory Horton: Who Should I Start in Week 16? Fantasy Football",
+    "Blake Whiteheart or Tory Horton: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Jaden Bradley or Tory Horton: Who Should I Start in Week 16? Fantasy Football"
+   "worst": "James Mitchell or Tory Horton: Who Should I Start in Week 16? Fantasy Football"
   },
   "rashid shaheed": {
    "h": [
@@ -2246,21 +2222,21 @@
    "h": [
     "Who Should I Start for Week 16? Blake Corum, Kyren Williams, Emanuel Wilson, Cooper Kupp, Konata Mumpfield, Matthew Stafford, Sam Darnold, Colby Parkinson, Joe Mixon, AJ Barner",
     "Seahawks\u2019 Cooper Kupp Is Making the Most of His Opportunities",
-    "Cooper Kupp or Irvin Charles: Who Should I Start in Week 16? Fantasy Football"
+    "Cooper Kupp or Jerry Jeudy or Jonnu Smith or Khalil Shakir: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Cooper Kupp or Irvin Charles: Who Should I Start in Week 16? Fantasy Football"
+   "worst": "Cooper Kupp or Jerry Jeudy or Jonnu Smith or Khalil Shakir: Who Should I Start in Week 16? Fantasy Football"
   },
   "aj barner": {
    "h": [
     "Who Should I Start for Week 16? Blake Corum, Kyren Williams, Emanuel Wilson, Cooper Kupp, Konata Mumpfield, Matthew Stafford, Sam Darnold, Colby Parkinson, Joe Mixon, AJ Barner",
-    "AJ Barner Prop Bets: Receiving Over/Under Lines vs. Rams",
-    "AJ Barner or New York Jets: Who Should I Pick Up? Fantasy Football (2026)"
+    "AJ Barner or Jordan Mason: Who Should I Start in Week 16? Fantasy Football",
+    "AJ Barner Prop Bets: Receiving Over/Under Lines vs. Rams"
    ],
    "cut": false,
    "inj": true,
-   "worst": "AJ Barner or New York Jets: Who Should I Pick Up? Fantasy Football (2026)"
+   "worst": "AJ Barner or Jordan Mason: Who Should I Start in Week 16? Fantasy Football"
   },
   "deion burks": {
    "h": [
@@ -2331,7 +2307,7 @@
    "h": [
     "Bengals at Colts Week 16: Burrow, Chase and Mafe to Watch",
     "Darnell Mooney or Deebo Samuel Sr. or Ja'Marr Chase: Who Should I Start in Week 16? Fantasy Football",
-    "A.J. Brown or Ja'Marr Chase or Ladd McConkey or Marvin Harrison Jr.: Who Should I Start for Week 16?"
+    "Jalen Tolbert or Ja'Marr Chase or Josh Downs: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -2379,11 +2355,11 @@
    "h": [
     "Stefon Diggs has a message for Kirk Cousins ahead of Saturday",
     "Stefon Diggs has a message for Kirk Cousins ahead of Saturday",
-    "Thursday Night Football: Daniels and Diggs Engineer Comeback as Commanders Top Giants 24-21 - NGSC Sports -"
+    "Antonio Williams, Stefon Diggs cleared to play"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Thursday Night Football: Daniels and Diggs Engineer Comeback as Commanders Top Giants 24-21 - NGSC Sports -"
+   "worst": "Deebo Samuel Sr. or Jayden Reed or Mike Evans or Stefon Diggs: Who Should I Start in Week 16? Fantasy Football"
   },
   "chig okonkwo": {
    "h": [
@@ -2449,7 +2425,7 @@
    "h": [
     "Saints\u2019 Jordyn Tyson gets notable injury upgrade for Cardinals game",
     "Jordyn Tyson or Luther Burden III: Who Should I Start in Week 16? Fantasy Football",
-    "Saints get encouraging injury news on Jordyn Tyson, 2 defenders"
+    "Jaden Bradley or Jordyn Tyson: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -2504,13 +2480,13 @@
   },
   "reggie virgil": {
    "h": [
+    "Nikko Remigio or Reggie Virgil: Who Should I Start in Week 16? Fantasy Football",
     "Reggie Virgil - Fantasy Football Risers, Breakouts for Week 16 (2026) - NFL News",
-    "Keenan Allen or Reggie Virgil: Who Should I Start in Week 16?",
-    "Dallas Goedert or Reggie Virgil | Who Should I Start? - Week 16 - Half Point PPR"
+    "Jordan Addison or Reggie Virgil: Who Should I Start in Week 16?"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Reggie Virgil - Fantasy Football Risers, Breakouts for Week 16 (2026) - NFL News"
+   "worst": "Nikko Remigio or Reggie Virgil: Who Should I Start in Week 16? Fantasy Football"
   },
   "harrison wallace": {
    "h": [
@@ -2535,8 +2511,8 @@
   "michael pittman": {
    "h": [
     "Chris Olave or Michael Pittman Jr. or Tee Higgins: Who Should I Start in Week 16? Fantasy Football",
-    "Should I Trade (Half PPR) Michael Pittman Jr. for Xavier Restrepo (2026)?",
-    "Christian Watson or Jalen McMillan or Michael Pittman Jr. or Noah Brown: Who Should I Start for Week 16?"
+    "Willie Colon Sends Steelers' Michael Pittman Jr, Darnell Washington Fiery 'Step Your Game Up' Demand",
+    "Should I Trade (Half PPR) Michael Pittman Jr. for Xavier Restrepo (2026)?"
    ],
    "cut": false,
    "inj": true,
@@ -2555,8 +2531,8 @@
   "darnell washington": {
    "h": [
     "Already 6-foot-4 in high school, Darnell Washington slept in a U-Haul outside a Las Vegas Walmart; this year, he signed a 4-year, $42 million extension with the Steelers",
-    "Darnell Washington Shares Feelings About Steelers Change of Heart on No. 0",
-    "Darnell Washington or Patrick Mahomes: Who Should I Start in Week 16? Fantasy Football"
+    "Willie Colon Sends Steelers' Michael Pittman Jr, Darnell Washington Fiery 'Step Your Game Up' Demand",
+    "Darnell Washington Shares Feelings About Steelers Change of Heart on No. 0"
    ],
    "cut": false,
    "inj": true,
@@ -2602,11 +2578,12 @@
   },
   "jerry jeudy": {
    "h": [
+    "Cooper Kupp or Jerry Jeudy or Jonnu Smith or Khalil Shakir: Who Should I Start in Week 16? Fantasy Football",
     "Christian Watson or Jerry Jeudy or Tre Tucker: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Christian Watson or Jerry Jeudy or Tre Tucker: Who Should I Start in Week 16? Fantasy Football"
+   "worst": "Cooper Kupp or Jerry Jeudy or Jonnu Smith or Khalil Shakir: Who Should I Start in Week 16? Fantasy Football"
   },
   "jakobi lane": {
    "h": [
@@ -2620,13 +2597,13 @@
   },
   "kc concepcion": {
    "h": [
+    "KC Concepcion Jr. Cleared to face Baltimore",
     "KC Concepcion Jr. (knee) off injury report for Week 16",
-    "Jalen Tolbert or KC Concepcion Jr.: Who Should I Start in Week 16? Fantasy Football",
     "KC Concepcion Jr. or Tank Bigsby: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Jalen Tolbert or KC Concepcion Jr.: Who Should I Start in Week 16? Fantasy Football"
+   "worst": "KC Concepcion Jr. or Tank Bigsby: Who Should I Start in Week 16? Fantasy Football"
   },
   "harold fannin": {
    "h": [
@@ -2652,7 +2629,7 @@
    "h": [
     "Zay Flowers can break a Ravens record he shares with Mark Andrews",
     "DJ Moore or Khalil Shakir or Khalil Shakir or Zay Flowers: Who Should I Start in Week 16? Fantasy Football",
-    "Jonah Coleman or Zay Flowers: Who Should I Start in Week 16? Fantasy Football"
+    "Jaxon Smith-Njigba or Rachaad White or Zay Flowers: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -2668,11 +2645,19 @@
    "inj": true,
    "worst": "Mark Andrews or TreVeyon Henderson: Who Should I Draft? Fantasy Football (2026)"
   },
+  "kevin coleman": {
+   "h": [
+    "Kevin Coleman Jr. Week 16 Preview vs. the Chargers"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Kevin Coleman Jr. Week 16 Preview vs. the Chargers"
+  },
   "ladd mcconkey": {
    "h": [
+    "Andrew Ladd McConkey Week 16 Preview vs. the Dolphins",
     "Ladd McConkey - Fantasy Football Risers, Breakouts for Week 16 (2026) - NFL News",
-    "Ladd McConkey NFL Stats & News",
-    "A.J. Brown or Ja'Marr Chase or Ladd McConkey or Marvin Harrison Jr.: Who Should I Start for Week 16?"
+    "Ladd McConkey NFL Stats & News"
    ],
    "cut": false,
    "inj": true,
@@ -2680,12 +2665,13 @@
   },
   "greg dulcich": {
    "h": [
+    "Greg Dulcich Week 16 Preview vs. the Chargers",
     "Who Should I Start for Week 16? Dalton Schultz, Dallas Goedert, Michael Mayer, Mason Taylor, George Kittle, Mike Gesicki, T.J. Hockenson, Greg Dulcich, Chig Okonkwo, Tommy Tremble",
     "Greg Dulcich Week 16 Outlook - Chargers at Dolphins"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Who Should I Start for Week 16? Dalton Schultz, Dallas Goedert, Michael Mayer, Mason Taylor, George Kittle, Mike Gesicki, T.J. Hockenson, Greg Dulcich, Chig Okonkwo, Tommy Tremble"
+   "worst": "Greg Dulcich Week 16 Preview vs. the Chargers"
   },
   "caleb douglas": {
    "h": [
@@ -2699,8 +2685,7 @@
   },
   "chris bell": {
    "h": [
-    "Chris Bell or Harrison Wallace III: Who Should I Start in Week 16? Fantasy Football",
-    "Chris Bell or Dalton Schultz: Who Should I Start in Week 16? Fantasy Football"
+    "Chris Bell or Harrison Wallace III: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -2804,7 +2789,7 @@
    "h": [
     "Chris Godwin Jr. Discusses Future Of Bucs WR Room",
     "Chris Godwin Jr. or Joe Mixon: Who Should I Start in Week 16? Fantasy Football",
-    "Brock Wright or Chris Godwin Jr.: Who Should I Draft? Fantasy Football (2026)"
+    "Chris Godwin Jr. or Tanner McKee: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -2812,6 +2797,7 @@
   },
   "tez johnson": {
    "h": [
+    "Tez Johnson Week 16 Preview vs. the Falcons",
     "Tez Johnson struggles as role on the Buccaneers could fade",
     "Los Angeles Chargers or Tez Johnson: Who Should I Pick Up? Fantasy Football (2026)"
    ],
@@ -2831,9 +2817,9 @@
   },
   "jalen mcmillan": {
    "h": [
+    "Jalen McMillan Week 16 Preview vs. the Falcons",
     "Performance Preview: Week 14 Luminary \u2013 Jalen McMillan, Josiah Trotter or Yaya Diaby?",
-    "Bam Knight or Jalen McMillan: Who Should I Start in Week 16? Fantasy Football",
-    "Adam Thielen or Drake London or Jalen McMillan or Tyreek Hill: Who Should I Start in Week 16? Fantasy Football"
+    "Bam Knight or Jalen McMillan: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -2841,21 +2827,22 @@
   },
   "emeka egbuka": {
    "h": [
+    "Emeka Egbuka Week 16 Preview vs. the Falcons",
     "Emeka Egbuka Dropoff From 2025 Might Be Found In The Data",
-    "ESPN's No. 1 offseason wish for Buccaneers is brutal indictment of Emeka Egbuka",
-    "Emeka Egbuka Week 16 Outlook - Buccaneers at Falcons"
+    "ESPN's No. 1 offseason wish for Buccaneers is brutal indictment of Emeka Egbuka"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Emeka Egbuka Dropoff From 2025 Might Be Found In The Data"
+   "worst": "Emeka Egbuka Week 16 Preview vs. the Falcons"
   },
   "cade otton": {
    "h": [
+    "Cade Otton Week 16 Preview vs. the Falcons",
     "Cade Otton Week 16 Outlook - Buccaneers at Falcons"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Cade Otton Week 16 Outlook - Buccaneers at Falcons"
+   "worst": "Cade Otton Week 16 Preview vs. the Falcons"
   },
   "kyle pitts": {
    "h": [
@@ -2948,13 +2935,13 @@
   },
   "josh downs": {
    "h": [
+    "Patrick Mahomes Gets Honest on WR Josh Downs After Loss to Patriots",
     "\"Didn't Have the Success We Wanted\": Patrick Mahomes Gets Blunt About Josh Downs Relationship After Crushing Patriots Loss",
-    "\u201cDude Has No Clue,\u201d \u201cDumb Response\u201d: NFL Fans React to Chiefs OC Eric Bieniemy\u2019s Comments About WR Josh Downs and RB Emmett Johnson\u2019s Playing Time",
-    "Chiefs' Eric Bieniemy has interesting explanation for Emmett Johnson, Josh Downs playing time"
+    "\u201cDude Has No Clue,\u201d \u201cDumb Response\u201d: NFL Fans React to Chiefs OC Eric Bieniemy\u2019s Comments About WR Josh Downs and RB Emmett Johnson\u2019s Playing Time"
    ],
    "cut": false,
    "inj": false,
-   "worst": "\"Didn't Have the Success We Wanted\": Patrick Mahomes Gets Blunt About Josh Downs Relationship After Crushing Patriots Loss"
+   "worst": "Patrick Mahomes Gets Honest on WR Josh Downs After Loss to Patriots"
   },
   "cyrus allen": {
    "h": [
@@ -3055,29 +3042,29 @@
   },
   "george pickens": {
    "h": [
+    "George Pickens\u2019 Cowboys future in doubt as James Jones questions Dallas\u2019 contract decision",
     "Cowboys George Pickens\u2019 Future Contract \u2018At Risk\u2019 Amid Controversy",
-    "\u201cDidn\u2019t Pay Him\u201d: James Jones Claims George Pickens Is Set for Cowboys Exit Amid Poor Form",
-    "Cowboys\u2019 George Pickens Sends Cryptic \u2018Scapegoat\u2019 Message Amid Growing Dallas Friction"
+    "\u201cDidn\u2019t Pay Him\u201d: James Jones Claims George Pickens Is Set for Cowboys Exit Amid Poor Form"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Cowboys George Pickens\u2019 Future Contract \u2018At Risk\u2019 Amid Controversy"
+   "worst": "George Pickens\u2019 Cowboys future in doubt as James Jones questions Dallas\u2019 contract decision"
   },
   "ceedee lamb": {
    "h": [
-    "CeeDee Lamb Says NFL Is Picking on Him, Cites $200,000 in Fines",
-    "CeeDee Lamb Prop Bets: Receiving Over/Under Lines vs. Jaguars",
-    "CeeDee Lamb says he has paid 'well over' $200,000 in fines this season: 'Not 1' game fine-free"
+    "CeeDee Lamb keeps getting fined by the NFL and doesn\u2019t know why",
+    "\u2018There\u2019s No Give In Me\u2019: CeeDee Lamb Wants To Play Dallas Cowboys\u2019 Final 3 Games After Playoff Elimination",
+    "Cowboys\u2019 CeeDee Lamb Says His Sideline Delivery \u2018Could Be Better\u2019"
    ],
    "cut": false,
    "inj": false,
-   "worst": "CeeDee Lamb Says NFL Is Picking on Him, Cites $200,000 in Fines"
+   "worst": "CeeDee Lamb keeps getting fined by the NFL and doesn\u2019t know why"
   },
   "malik nabers": {
    "h": [
+    "Every Malik Nabers catch in the win over Cleveland",
     "NY Giants Avoided Late-Season Collapse After McCarthy & Nabers Squashed Emerging Rift Over Dinner?",
-    "Malik Nabers Prop Bets: Receiving Over/Under Lines vs. Lions",
-    "Giants\u2019 Matt Nagy points out noticeable change in JJ McCarthy-Malik Nabers relationship since viral dinner"
+    "Malik Nabers Prop Bets: Receiving Over/Under Lines vs. Lions"
    ],
    "cut": false,
    "inj": true,
@@ -3095,9 +3082,9 @@
   },
   "isaiah likely": {
    "h": [
+    "NFL Week 16 props, predictions, picks: Giants tight end Isaiah Likely among PropStarz's best bets",
     "Isaiah Likely Fantasy Outlook & Stats",
-    "Hunter Henry or Isaiah Likely or Jonnu Smith: Who Should I Start in Week 16? Fantasy Football",
-    "Evan Engram or Hunter Henry or Isaiah Likely or Zach Ertz: Who Should I Start in Week 16? Fantasy Football"
+    "Hunter Henry or Isaiah Likely or Jonnu Smith: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -3125,40 +3112,42 @@
   },
   "jordan love": {
    "h": [
+    "Caleb Williams takes over the NFC North and condemns Jordan Love",
     "Micah Parsons forces Caleb Williams fumble, Jordan Love to Matthew Golden TD ties game 7-7",
-    "Packers QB Jordan Love shares message ahead of Bears Christmas game",
     "Packers versus Bears live discussion: Jordan Love takes on Caleb Williams"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Micah Parsons forces Caleb Williams fumble, Jordan Love to Matthew Golden TD ties game 7-7"
+   "worst": "Caleb Williams takes over the NFC North and condemns Jordan Love"
   },
   "caleb williams": {
    "h": [
-    "Caleb Williams' fourth-down completion to Burden III keeps Bears' drive alive in fourth quarter",
-    "Michael Irvin shares honest thoughts on Caleb Williams\u2019 NFL outlook with Bears",
-    "\"Rigged league,\" \"Absolute joke\": NFL fans rip refs after Caleb Williams' questionable drive ends in touchdown vs. Packers"
-   ],
-   "cut": false,
-   "inj": true,
-   "worst": "\"Rigged league,\" \"Absolute joke\": NFL fans rip refs after Caleb Williams' questionable drive ends in touchdown vs. Packers"
-  },
-  "daniel jones": {
-   "h": [
-    "Daniel Jones Inherits Falcons\u2019 First-Half Drought Before Bucs Visit",
-    "Daniel Jones Has Everything to Gain in His Atlanta Falcons Debut",
-    "Daniel Jones Prop Bets: Passing Over/Under Lines vs. Buccaneers"
+    "Bears' Caleb Williams Says He Can 'Get Emotional' About Ben Johnson's Impact on His Career",
+    "Caleb Williams takes over the NFC North and condemns Jordan Love",
+    "\"Caleb Williams constantly getting bailed out\": NFL fans react to D'Andre Swift's franchise record TD amid Bears QB's struggles vs. Packers"
    ],
    "cut": false,
    "inj": false,
-   "worst": "Daniel Jones Inherits Falcons\u2019 First-Half Drought Before Bucs Visit"
+   "worst": "Bears' Caleb Williams Says He Can 'Get Emotional' About Ben Johnson's Impact on His Career"
+  },
+  "daniel jones": {
+   "h": [
+    "Buccaneers are looking to complete sweep as Falcons turn to QB Daniel Jones with an eye on 2027",
+    "Buccaneers are looking to complete sweep as Falcons turn to QB Daniel Jones with an eye on 2027 - Eagle-Tribune",
+    "Daniel Jones Inherits Falcons\u2019 First-Half Drought Before Bucs Visit"
+   ],
+   "cut": false,
+   "inj": false,
+   "worst": "Buccaneers are looking to complete sweep as Falcons turn to QB Daniel Jones with an eye on 2027"
   }
  },
  "qbhurt": [
-  "CHI",
+  "CAR",
   "CIN",
   "JAX",
   "MIA",
-  "TB"
+  "NE",
+  "TB",
+  "WAS"
  ]
 }
