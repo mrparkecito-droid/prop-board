@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:01:26+00:00",
+ "generated": "2026-12-27T17:31:25+00:00",
  "games": {
   "TBATL": {
    "home": "ATL",
@@ -14,7 +14,7 @@
    "total": 40.5,
    "espn_wx": {
     "desc": "Showers",
-    "temp": 41
+    "temp": 43
    }
   },
   "LACMIA": {
@@ -29,15 +29,15 @@
    },
    "total": 42.5,
    "espn_wx": {
-    "desc": "Intermittent clouds",
+    "desc": "Mostly cloudy",
     "temp": 75
    },
    "wx": {
     "wind": 5,
     "gust": 10,
-    "pop": 13,
-    "rain": 0.0,
-    "temp": 80
+    "pop": 14,
+    "rain": 0.7,
+    "temp": 78
    }
   },
   "ARINO": {
@@ -69,7 +69,7 @@
    "total": 41.5,
    "espn_wx": {
     "desc": "Cloudy",
-    "temp": 45
+    "temp": 43
    },
    "wx": {
     "wind": 1,
@@ -92,12 +92,12 @@
    "total": 42.5,
    "espn_wx": {
     "desc": "Cloudy",
-    "temp": 45
+    "temp": 47
    },
    "wx": {
     "wind": 5,
     "gust": 11,
-    "pop": 8,
+    "pop": 7,
     "rain": 0.0,
     "temp": 47
    }
@@ -114,13 +114,13 @@
    },
    "total": 42.5,
    "espn_wx": {
-    "desc": "Showers",
+    "desc": "Cloudy",
     "temp": 44
    },
    "wx": {
     "wind": 4,
     "gust": 9,
-    "pop": 12,
+    "pop": 13,
     "rain": 0.0,
     "temp": 44
    }
@@ -200,13 +200,18 @@
  "inj": {
   "ARI": [
    {
-    "name": "Evan Hull",
-    "pos": "RB",
+    "name": "Wydett Williams Jr.",
+    "pos": "S",
     "status": "Out"
    },
    {
-    "name": "Wydett Williams Jr.",
-    "pos": "S",
+    "name": "Lake McRee",
+    "pos": "TE",
+    "status": "Out"
+   },
+   {
+    "name": "Evan Hull",
+    "pos": "RB",
     "status": "Out"
    },
    {
@@ -220,17 +225,22 @@
     "status": "Out"
    },
    {
-    "name": "Lake McRee",
-    "pos": "TE",
-    "status": "Out"
-   },
-   {
     "name": "Joey Aguilar",
     "pos": "QB",
     "status": "Out"
    }
   ],
   "ATL": [
+   {
+    "name": "C.J. Henderson",
+    "pos": "CB",
+    "status": "Out"
+   },
+   {
+    "name": "Austin Hooper",
+    "pos": "TE",
+    "status": "Out"
+   },
    {
     "name": "Cameron Williams",
     "pos": "OT",
@@ -252,22 +262,17 @@
     "status": "Out"
    },
    {
-    "name": "C.J. Henderson",
-    "pos": "CB",
-    "status": "Out"
-   },
-   {
-    "name": "Austin Hooper",
-    "pos": "TE",
-    "status": "Out"
-   },
-   {
     "name": "Billy Bowman Jr.",
     "pos": "CB",
     "status": "Out"
    }
   ],
   "BAL": [
+   {
+    "name": "Keyon Martin",
+    "pos": "CB",
+    "status": "Out"
+   },
    {
     "name": "Adam Randall",
     "pos": "RB",
@@ -279,18 +284,8 @@
     "status": "Out"
    },
    {
-    "name": "Keyon Martin",
-    "pos": "CB",
-    "status": "Out"
-   },
-   {
     "name": "Aeneas Peebles",
     "pos": "DT",
-    "status": "Out"
-   },
-   {
-    "name": "Jaylinn Hawkins",
-    "pos": "S",
     "status": "Out"
    },
    {
@@ -301,6 +296,11 @@
    {
     "name": "Emery Jones Jr.",
     "pos": "OT",
+    "status": "Out"
+   },
+   {
+    "name": "Jaylinn Hawkins",
+    "pos": "S",
     "status": "Out"
    },
    {
@@ -353,6 +353,11 @@
   ],
   "CAR": [
    {
+    "name": "Haynes King",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
     "name": "Darren Waller",
     "pos": "TE",
     "status": "Out"
@@ -360,11 +365,6 @@
    {
     "name": "Patrick Jones II",
     "pos": "LB",
-    "status": "Out"
-   },
-   {
-    "name": "Haynes King",
-    "pos": "QB",
     "status": "Out"
    },
    {
@@ -474,6 +474,11 @@
   ],
   "CLE": [
    {
+    "name": "Taylen Green",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
     "name": "Isaiah Bond",
     "pos": "WR",
     "status": "Out"
@@ -481,11 +486,6 @@
    {
     "name": "Justin Jefferson",
     "pos": "LB",
-    "status": "Out"
-   },
-   {
-    "name": "Taylen Green",
-    "pos": "QB",
     "status": "Out"
    },
    {
@@ -764,6 +764,16 @@
   ],
   "LAC": [
    {
+    "name": "Greg Desrosiers Jr.",
+    "pos": "RB",
+    "status": "Out"
+   },
+   {
+    "name": "Jake Browning",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
     "name": "RJ Mickens",
     "pos": "S",
     "status": "Out"
@@ -786,16 +796,6 @@
    {
     "name": "Daiyan Henley",
     "pos": "LB",
-    "status": "Out"
-   },
-   {
-    "name": "Jake Browning",
-    "pos": "QB",
-    "status": "Out"
-   },
-   {
-    "name": "Greg Desrosiers Jr.",
-    "pos": "RB",
     "status": "Out"
    },
    {
@@ -843,6 +843,11 @@
   ],
   "MIA": [
    {
+    "name": "Carlos Washington Jr.",
+    "pos": "RB",
+    "status": "Out"
+   },
+   {
     "name": "JuJu Brents",
     "pos": "CB",
     "status": "Out"
@@ -850,11 +855,6 @@
    {
     "name": "Brady Cook",
     "pos": "QB",
-    "status": "Out"
-   },
-   {
-    "name": "Carlos Washington Jr.",
-    "pos": "RB",
     "status": "Out"
    },
    {
@@ -944,13 +944,13 @@
   ],
   "NO": [
    {
-    "name": "Asim Richards",
-    "pos": "OT",
+    "name": "Nathan Shepherd",
+    "pos": "DT",
     "status": "Out"
    },
    {
-    "name": "Nathan Shepherd",
-    "pos": "DT",
+    "name": "Asim Richards",
+    "pos": "OT",
     "status": "Out"
    },
    {
@@ -1072,6 +1072,11 @@
   ],
   "PIT": [
    {
+    "name": "Cooper Rush",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
     "name": "Kaden Wetjen",
     "pos": "WR",
     "status": "Out"
@@ -1089,11 +1094,6 @@
    {
     "name": "Eli Heidenreich",
     "pos": "RB",
-    "status": "Out"
-   },
-   {
-    "name": "Cooper Rush",
-    "pos": "QB",
     "status": "Out"
    },
    {
@@ -1178,13 +1178,13 @@
   ],
   "TB": [
    {
-    "name": "Antoine Winfield Jr.",
-    "pos": "S",
+    "name": "Easton Stick",
+    "pos": "QB",
     "status": "Out"
    },
    {
-    "name": "Easton Stick",
-    "pos": "QB",
+    "name": "Antoine Winfield Jr.",
+    "pos": "S",
     "status": "Out"
    },
    {
@@ -1269,10 +1269,6 @@
   ]
  },
  "news": {
-  "geno smith": {
-   "h": "Cold weather, bold fashion: Geno Smith leads NFL Week 16 arrivals",
-   "t": "2026-12-27T16:34:31Z"
-  },
   "tommy devito": {
    "h": "Sources: Drake Maye likely to practice next week, could play for Pats in Week 18",
    "t": "2026-12-27T13:53:14Z"
@@ -1281,159 +1277,159 @@
  "trend": {
   "brian robinson": {
    "rank": 1,
-   "adds": 1010154
+   "adds": 1019580
   },
   "isaac teslaa": {
    "rank": 2,
-   "adds": 325344
+   "adds": 342768
   },
   "elic ayomanor": {
    "rank": 3,
-   "adds": 325104
+   "adds": 328096
   },
   "gunnar helm": {
    "rank": 4,
-   "adds": 242382
+   "adds": 245903
   },
   "samaje perine": {
    "rank": 5,
-   "adds": 194892
+   "adds": 194156
   },
-  "emanuel wilson": {
+  "quentin johnston": {
    "rank": 7,
-   "adds": 130437
+   "adds": 132790
   },
   "sean tucker": {
    "rank": 8,
-   "adds": 128043
-  },
-  "quentin johnston": {
-   "rank": 9,
-   "adds": 127603
+   "adds": 127710
   },
   "jahan dotson": {
+   "rank": 9,
+   "adds": 125535
+  },
+  "emanuel wilson": {
    "rank": 10,
-   "adds": 123612
+   "adds": 123615
   },
   "justice hill": {
    "rank": 11,
-   "adds": 122814
-  },
-  "fernando mendoza": {
-   "rank": 12,
-   "adds": 111544
+   "adds": 123534
   },
   "xavier restrepo": {
-   "rank": 14,
-   "adds": 109484
+   "rank": 12,
+   "adds": 110700
+  },
+  "fernando mendoza": {
+   "rank": 13,
+   "adds": 108968
   },
   "keenan allen": {
-   "rank": 15,
-   "adds": 104464
+   "rank": 14,
+   "adds": 107168
   },
   "caleb douglas": {
    "rank": 16,
-   "adds": 94336
-  },
-  "spencer rattler": {
-   "rank": 18,
-   "adds": 76864
+   "adds": 94912
   },
   "kyle pitts": {
-   "rank": 19,
-   "adds": 75607
+   "rank": 17,
+   "adds": 79282
   },
-  "savion williams": {
-   "rank": 20,
-   "adds": 73367
+  "spencer rattler": {
+   "rank": 19,
+   "adds": 75584
   },
   "brenton strange": {
+   "rank": 20,
+   "adds": 73737
+  },
+  "savion williams": {
    "rank": 21,
-   "adds": 71883
+   "adds": 73731
   },
   "tommy tremble": {
    "rank": 22,
-   "adds": 70244
-  },
-  "joe mixon": {
-   "rank": 23,
-   "adds": 63009
+   "adds": 70424
   },
   "pat bryant": {
-   "rank": 24,
-   "adds": 59720
+   "rank": 23,
+   "adds": 57736
   },
   "rico dowdle": {
+   "rank": 24,
+   "adds": 56865
+  },
+  "joe mixon": {
    "rank": 25,
-   "adds": 56410
+   "adds": 50868
   },
   "khalil herbert": {
-   "rank": 27,
-   "adds": 48213
-  },
-  "jordan addison": {
-   "rank": 29,
-   "adds": 45468
+   "rank": 26,
+   "adds": 50184
   },
   "zachariah branch": {
+   "rank": 28,
+   "adds": 44960
+  },
+  "jordan addison": {
    "rank": 30,
-   "adds": 43792
+   "adds": 43812
   },
   "josh williams": {
    "rank": 31,
-   "adds": 41904
+   "adds": 43569
   },
   "khalil shakir": {
    "rank": 33,
-   "adds": 39717
+   "adds": 38385
   },
   "tre tucker": {
    "rank": 34,
-   "adds": 38688
+   "adds": 38238
   },
   "audric estime": {
    "rank": 35,
-   "adds": 37212
+   "adds": 37365
+  },
+  "calvin ridley": {
+   "rank": 36,
+   "adds": 35492
   },
   "tank bigsby": {
    "rank": 37,
-   "adds": 35714
-  },
-  "calvin ridley": {
-   "rank": 38,
-   "adds": 34384
+   "adds": 34342
   },
   "tyrone tracy": {
    "rank": 39,
-   "adds": 33130
-  },
-  "braelon allen": {
-   "rank": 42,
-   "adds": 26924
-  },
-  "seth mcgowan": {
-   "rank": 43,
-   "adds": 26584
-  },
-  "will howard": {
-   "rank": 45,
-   "adds": 26550
+   "adds": 34000
   },
   "darnell washington": {
-   "rank": 46,
-   "adds": 26385
+   "rank": 41,
+   "adds": 29935
   },
   "demarcus robinson": {
-   "rank": 47,
-   "adds": 26208
+   "rank": 43,
+   "adds": 27132
+  },
+  "will howard": {
+   "rank": 44,
+   "adds": 26605
+  },
+  "braelon allen": {
+   "rank": 45,
+   "adds": 26452
   },
   "malachi fields": {
-   "rank": 49,
-   "adds": 25090
+   "rank": 46,
+   "adds": 26195
   },
-  "konata mumpfield": {
-   "rank": 50,
-   "adds": 24597
+  "seth mcgowan": {
+   "rank": 47,
+   "adds": 25888
+  },
+  "jacory croskey merritt": {
+   "rank": 49,
+   "adds": 24525
   }
  },
  "buzz": {},
@@ -1441,8 +1437,8 @@
   "lines": "10 games",
   "weather": "5 outdoor games",
   "injuries": "201 players listed",
-  "news": "2 players in headlines",
-  "google_news": "4 role-cut, 133 injury headlines; QB hurt: CIN",
+  "news": "1 players in headlines",
+  "google_news": "4 role-cut, 136 injury headlines; QB hurt: CIN",
   "sleeper_trending": "39 board players trending",
   "reddit": "unavailable"
  },
@@ -1631,7 +1627,7 @@
    "h": [
     "Tyler Allgeier, the Cardinals running back whose teams keep drafting his replacement",
     "Jabari Small or Tyler Allgeier: Who Should I Start in Week 16? Fantasy Football",
-    "Who Should I Start for Week 16? Emeka Egbuka, J.K. Dobbins, Tyler Allgeier, DK Metcalf, Breece Hall, Ted Hurst III, Denzel Boston, Tre Tucker, Caleb Douglas, Braelon Allen"
+    "Justice Hill or Roschon Johnson or Tyler Allgeier: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
@@ -1751,7 +1747,7 @@
    "h": [
     "Ollie Gordon II Sit Start Fantasy Football Advice Week 16 (2026) - NFL News",
     "Final Injury Report for Chargers-Dolphins: Will Ollie Gordon II, Tre\u2019 Harris Play?",
-    "Ollie Gordon II vs. Chargers Week 16: Three Expectations for Dolphins RB"
+    "What to Expect From Ollie Gordon II in the Dolphins' Week 16 Game vs. the Chargers"
    ],
    "cut": false,
    "inj": true,
@@ -1767,15 +1763,25 @@
    "inj": true,
    "worst": "Corey Kiner or Omarion Hampton: Who Should I Start in Week 16? Fantasy Football"
   },
-  "corey kiner": {
+  "rhamondre stevenson": {
    "h": [
-    "Corey Kiner or Omarion Hampton: Who Should I Start in Week 16? Fantasy Football",
-    "Corey Kiner or Rico Dowdle: Who Should I Start in Week 16? Fantasy Football",
-    "Corey Kiner or Patrick Mahomes: Who Should I Start in Week 16? Fantasy Football"
+    "Rhamondre Stevenson Active for Sunday's game",
+    "Will Rhamondre Stevenson play today? Injury update, start-or-sit advice for Week 16",
+    "Rhamondre Stevenson Expected to play in Week 16"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Corey Kiner or Omarion Hampton: Who Should I Start in Week 16? Fantasy Football"
+   "worst": "Will Rhamondre Stevenson play today? Injury update, start-or-sit advice for Week 16"
+  },
+  "corey kiner": {
+   "h": [
+    "Corey Kiner or Tommy DeVito: Who Should I Start in Week 16? Fantasy Football",
+    "Corey Kiner or Omarion Hampton: Who Should I Start in Week 16? Fantasy Football",
+    "Corey Kiner or Rico Dowdle: Who Should I Start in Week 16? Fantasy Football"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Corey Kiner or Tommy DeVito: Who Should I Start in Week 16? Fantasy Football"
   },
   "breece hall": {
    "h": [
@@ -2230,6 +2236,16 @@
    "inj": true,
    "worst": "Mark Andrews or Ted Hurst III: Who Should I Start in Week 16? Fantasy Football"
   },
+  "david njoku": {
+   "h": [
+    "David Njoku Active in Week 16",
+    "Chargers' David Njoku: Active in Week 16",
+    "David Njoku News: Active in Week 16"
+   ],
+   "cut": false,
+   "inj": true,
+   "worst": "Ben Yurosek or David Njoku: Who Should I Start in Week 16? Fantasy Football"
+  },
   "charlie kolar": {
    "h": [
     "Stefon Diggs or Charlie Kolar: Who Should I Start in Week 16?",
@@ -2401,13 +2417,13 @@
   },
   "chris blair": {
    "h": [
+    "Chris Blair or Kimani Vidal: Who Should I Start in Week 16? Fantasy Football",
     "Chris Blair or Tahj Brooks: Who Should I Start in Week 16? Fantasy Football",
-    "Chris Blair or DeMario Douglas: Who Should I Start in Week 16? Fantasy Football",
-    "Chris Blair or Elic Ayomanor: Who Should I Start in Week 16? Fantasy Football"
+    "Chris Blair or DeMario Douglas: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Chris Blair or Tahj Brooks: Who Should I Start in Week 16? Fantasy Football"
+   "worst": "Chris Blair or Kimani Vidal: Who Should I Start in Week 16? Fantasy Football"
   },
   "jahan dotson": {
    "h": [
@@ -2508,7 +2524,7 @@
    "h": [
     "Calvin Ridley or Jerry Jeudy or Ladd McConkey: Who Should I Start in Week 16? Fantasy Football",
     "Calvin Ridley or Evan Engram or Ladd McConkey or Tampa Bay Buccaneers: Who Should I Start for Week 16?",
-    "Austin Ekeler or Brian Thomas Jr. or Calvin Ridley or Quentin Johnston: Who Should I Start for Week 16?"
+    "Calvin Ridley Week 16 Preview vs. the Raiders"
    ],
    "cut": false,
    "inj": true,
@@ -2516,9 +2532,9 @@
   },
   "gunnar helm": {
    "h": [
+    "Denzel Boston or Gunnar Helm",
     "Gunnar Helm Week 16 Preview vs. the Raiders",
-    "NFL Week 16 Touchdown Picks: Wallace, Metcalf, Helm Best Bets",
-    "Gunnar Helm or Ollie Gordon"
+    "NFL Week 16 Touchdown Picks: Wallace, Metcalf, Helm Best Bets"
    ],
    "cut": false,
    "inj": true,
@@ -2543,11 +2559,12 @@
   },
   "jack bech": {
    "h": [
-    "Jack Bech Week 16 Preview vs. the Titans"
+    "Jack Bech Week 16 Preview vs. the Titans",
+    "Harrison Wallace III or Jack Bech: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
-   "inj": false,
-   "worst": "Jack Bech Week 16 Preview vs. the Titans"
+   "inj": true,
+   "worst": "Harrison Wallace III or Jack Bech: Who Should I Start in Week 16? Fantasy Football"
   },
   "xavier restrepo": {
    "h": [
@@ -2591,11 +2608,12 @@
   },
   "kyle juszczyk": {
    "h": [
+    "Kyle Juszczyk or Kyle Pitts Sr.: Who Should I Start in Week 16? Fantasy Football",
     "Fernando Mendoza or Kyle Juszczyk: Who Should I Start in Week 16? Fantasy Football"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Fernando Mendoza or Kyle Juszczyk: Who Should I Start in Week 16? Fantasy Football"
+   "worst": "Kyle Juszczyk or Kyle Pitts Sr.: Who Should I Start in Week 16? Fantasy Football"
   },
   "brandin cooks": {
    "h": [
