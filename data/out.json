@@ -111,17 +111,17 @@
    "most": 3,
    "per": 260.8,
    "dstat": "pass yds",
-   "p": 78,
-   "roi": -3,
+   "p": 79,
+   "roi": -2,
    "pp": 82,
    "hs": 76,
    "dhs": 94,
    "rks": 94,
-   "vs": 47,
+   "vs": 48,
    "agree": 2,
-   "score": 67.6,
+   "score": 77.0,
    "flags": [],
-   "pc": 0.782,
+   "pc": 0.7925,
    "praw": 0.868,
    "rg": "WR1",
    "est": false,
@@ -142,10 +142,6 @@
     [
      0.29,
      "DET gives up 26% more catches to WR1s than average."
-    ],
-    [
-     -0.04,
-     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 80\u00a2."
     ]
    ],
    "status": null,
@@ -203,10 +199,223 @@
     "same": true,
     "n": 8
    },
-   "risk": 1,
+   "risk": 0,
    "tpts": 22.0,
    "rank": 1,
-   "why": "Cleared 4+ in 12 of 14 games, by +2 on average (2 of 4 last season), Sleeper projects 6.2, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. DET gives up 26% more catches to WR1s than average.. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 80\u00a2..",
+   "why": "Cleared 4+ in 12 of 14 games, by +2 on average (2 of 4 last season), Sleeper projects 6.2, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. DET gives up 26% more catches to WR1s than average..",
+   "news": ""
+  },
+  {
+   "game": "NYGDET",
+   "glabel": "NYG @ DET (Mon)",
+   "day": "Mon",
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "opp": "DET",
+   "pos": "WR",
+   "role": "WR1",
+   "stat": "recyds",
+   "prop": "Receiving Yards",
+   "line": 40,
+   "ask": 80,
+   "bid": 78,
+   "vals": [
+    69.0,
+    1.0,
+    26.0,
+    112.0,
+    121.0,
+    165.0,
+    111.0,
+    null,
+    43.0,
+    44.0,
+    55.0,
+    77.0,
+    27.0,
+    66.0,
+    94.0
+   ],
+   "over": 11,
+   "n": 14,
+   "proj": 79.0,
+   "al": [
+    [
+     1,
+     "NO",
+     182.0
+    ],
+    [
+     2,
+     "BUF",
+     63.0
+    ],
+    [
+     3,
+     "NYJ",
+     107.0
+    ],
+    [
+     4,
+     "CAR",
+     192.0
+    ],
+    [
+     5,
+     "ARI",
+     70.0
+    ],
+    [
+     7,
+     "GB",
+     57.0
+    ],
+    [
+     8,
+     "MIN",
+     66.0
+    ],
+    [
+     9,
+     "MIA",
+     70.0
+    ],
+    [
+     10,
+     "NE",
+     48.0
+    ],
+    [
+     11,
+     "TB",
+     56.0
+    ],
+    [
+     12,
+     "CHI",
+     87.0
+    ],
+    [
+     13,
+     "ATL",
+     88.0
+    ],
+    [
+     14,
+     "TEN",
+     112.0
+    ],
+    [
+     15,
+     "MIN",
+     91.0
+    ]
+   ],
+   "dhit": 14,
+   "dn": 14,
+   "most": 3,
+   "per": 260.8,
+   "dstat": "pass yds",
+   "p": 78,
+   "roi": -3,
+   "pp": 81,
+   "hs": 74,
+   "dhs": 94,
+   "rks": 94,
+   "vs": 47,
+   "agree": 2,
+   "score": 68.1,
+   "flags": [],
+   "pc": 0.7796,
+   "praw": 0.8513,
+   "rg": "WR1",
+   "est": false,
+   "mid": 79.0,
+   "tk": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-40",
+   "ev": "KXNFLRECYDS-26DEC28NYGDET",
+   "ctx": 0.2,
+   "cxs": 60,
+   "reasons": [
+    [
+     0.2,
+     "Darnell Mooney out, more targets to go around"
+    ],
+    [
+     0.4,
+     "NYG a 6.5-pt underdog, trailing teams throw more"
+    ]
+   ],
+   "status": null,
+   "ppj": 82,
+   "pu": 80,
+   "uinfo": {
+    "share": [
+     31,
+     12,
+     29,
+     24,
+     38,
+     35,
+     33,
+     30,
+     21,
+     32,
+     27,
+     18,
+     30,
+     44
+    ],
+    "kind": "targets",
+    "snap": 76,
+    "snaps": [
+     77,
+     67,
+     80,
+     73
+    ],
+    "snap_last": 73,
+    "mu": 73.0,
+    "opp": 9.1,
+    "note": "His share of targets is up from 31% to 44%."
+   },
+   "po": 2,
+   "pn": 4,
+   "pid": "11632",
+   "sx": 0.4,
+   "sxs": 70,
+   "mx": 0.47,
+   "mxs": 74,
+   "env": 0.6,
+   "dfac": 0.3,
+   "dfs": 65,
+   "off": -0.05,
+   "ofs": 48,
+   "cu": 74,
+   "avgm": 32.2,
+   "qf": 0.0,
+   "qfs": 50,
+   "qnote": "",
+   "qinfo": {
+    "qb": "J.J. McCarthy",
+    "same": true,
+    "n": 8
+   },
+   "risk": 0,
+   "tpts": 22.0,
+   "stepup": 0.8,
+   "safer": {
+    "line": 30,
+    "ask": 88,
+    "bid": 85,
+    "p": 85,
+    "pc": 0.8479,
+    "roi": -4,
+    "score": 70.6,
+    "mid": 86.5,
+    "tk": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-30"
+   },
+   "rank": 2,
+   "why": "Cleared 40+ in 11 of 14 games, by +32 on average (2 of 4 last season), Sleeper projects 79, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around.",
    "news": ""
   },
   {
@@ -426,429 +635,8 @@
     "mid": 86.0,
     "tk": "KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-10"
    },
-   "rank": 2,
-   "why": "Cleared 15+ in 12 of 14 games, by +24 on average, Sleeper projects 47.7, DET let 14 of 14 WR2s reach it, DET allows the 3rd most pass yds. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 80\u00a2..",
-   "news": ""
-  },
-  {
-   "game": "NYGDET",
-   "glabel": "NYG @ DET (Mon)",
-   "day": "Mon",
-   "player": "Malik Nabers",
-   "team": "NYG",
-   "opp": "DET",
-   "pos": "WR",
-   "role": "WR1",
-   "stat": "recyds",
-   "prop": "Receiving Yards",
-   "line": 40,
-   "ask": 80,
-   "bid": 78,
-   "vals": [
-    69.0,
-    1.0,
-    26.0,
-    112.0,
-    121.0,
-    165.0,
-    111.0,
-    null,
-    43.0,
-    44.0,
-    55.0,
-    77.0,
-    27.0,
-    66.0,
-    94.0
-   ],
-   "over": 11,
-   "n": 14,
-   "proj": 79.0,
-   "al": [
-    [
-     1,
-     "NO",
-     182.0
-    ],
-    [
-     2,
-     "BUF",
-     63.0
-    ],
-    [
-     3,
-     "NYJ",
-     107.0
-    ],
-    [
-     4,
-     "CAR",
-     192.0
-    ],
-    [
-     5,
-     "ARI",
-     70.0
-    ],
-    [
-     7,
-     "GB",
-     57.0
-    ],
-    [
-     8,
-     "MIN",
-     66.0
-    ],
-    [
-     9,
-     "MIA",
-     70.0
-    ],
-    [
-     10,
-     "NE",
-     48.0
-    ],
-    [
-     11,
-     "TB",
-     56.0
-    ],
-    [
-     12,
-     "CHI",
-     87.0
-    ],
-    [
-     13,
-     "ATL",
-     88.0
-    ],
-    [
-     14,
-     "TEN",
-     112.0
-    ],
-    [
-     15,
-     "MIN",
-     91.0
-    ]
-   ],
-   "dhit": 14,
-   "dn": 14,
-   "most": 3,
-   "per": 260.8,
-   "dstat": "pass yds",
-   "p": 77,
-   "roi": -3,
-   "pp": 81,
-   "hs": 74,
-   "dhs": 94,
-   "rks": 94,
-   "vs": 47,
-   "agree": 2,
-   "score": 59.8,
-   "flags": [],
-   "pc": 0.7739,
-   "praw": 0.8513,
-   "rg": "WR1",
-   "est": false,
-   "mid": 79.0,
-   "tk": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-40",
-   "ev": "KXNFLRECYDS-26DEC28NYGDET",
-   "ctx": 0.2,
-   "cxs": 60,
-   "reasons": [
-    [
-     0.2,
-     "Darnell Mooney out, more targets to go around"
-    ],
-    [
-     0.4,
-     "NYG a 6.5-pt underdog, trailing teams throw more"
-    ],
-    [
-     -0.04,
-     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 79\u00a2."
-    ]
-   ],
-   "status": null,
-   "ppj": 82,
-   "pu": 80,
-   "uinfo": {
-    "share": [
-     31,
-     12,
-     29,
-     24,
-     38,
-     35,
-     33,
-     30,
-     21,
-     32,
-     27,
-     18,
-     30,
-     44
-    ],
-    "kind": "targets",
-    "snap": 76,
-    "snaps": [
-     77,
-     67,
-     80,
-     73
-    ],
-    "snap_last": 73,
-    "mu": 73.0,
-    "opp": 9.1,
-    "note": "His share of targets is up from 31% to 44%."
-   },
-   "po": 2,
-   "pn": 4,
-   "pid": "11632",
-   "sx": 0.4,
-   "sxs": 70,
-   "mx": 0.47,
-   "mxs": 74,
-   "env": 0.6,
-   "dfac": 0.3,
-   "dfs": 65,
-   "off": -0.05,
-   "ofs": 48,
-   "cu": 74,
-   "avgm": 32.2,
-   "qf": 0.0,
-   "qfs": 50,
-   "qnote": "",
-   "qinfo": {
-    "qb": "J.J. McCarthy",
-    "same": true,
-    "n": 8
-   },
-   "risk": 1,
-   "tpts": 22.0,
-   "stepup": 0.8,
-   "safer": {
-    "line": 30,
-    "ask": 88,
-    "bid": 85,
-    "p": 85,
-    "pc": 0.8462,
-    "roi": -4,
-    "score": 62.1,
-    "mid": 86.5,
-    "tk": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-30"
-   },
    "rank": 3,
-   "why": "Cleared 40+ in 11 of 14 games, by +32 on average (2 of 4 last season), Sleeper projects 79, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 79\u00a2..",
-   "news": ""
-  },
-  {
-   "game": "NYGDET",
-   "glabel": "NYG @ DET (Mon)",
-   "day": "Mon",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "opp": "NYG",
-   "pos": "RB",
-   "role": "RB1",
-   "stat": "recyds",
-   "prop": "Receiving Yards",
-   "line": 15,
-   "ask": 83,
-   "bid": 81,
-   "vals": [
-    30.0,
-    61.0,
-    65.0,
-    31.0,
-    56.0,
-    null,
-    27.0,
-    15.0,
-    0.0,
-    99.0,
-    20.0,
-    47.0,
-    91.0,
-    -1,
-    19.0
-   ],
-   "over": 12,
-   "n": 14,
-   "proj": 37.0,
-   "al": [
-    [
-     1,
-     "DAL",
-     31.0
-    ],
-    [
-     2,
-     "LAR",
-     13.0
-    ],
-    [
-     3,
-     "TEN",
-     22.0
-    ],
-    [
-     4,
-     "ARI",
-     7.0
-    ],
-    [
-     5,
-     "WAS",
-     15.0
-    ],
-    [
-     6,
-     "NO",
-     35.0
-    ],
-    [
-     7,
-     "HOU",
-     15.0
-    ],
-    [
-     9,
-     "PHI",
-     20.0
-    ],
-    [
-     10,
-     "WAS",
-     26.0
-    ],
-    [
-     11,
-     "JAX",
-     20.0
-    ],
-    [
-     12,
-     "IND",
-     46.0
-    ],
-    [
-     13,
-     "SF",
-     43.0
-    ],
-    [
-     14,
-     "SEA",
-     24.0
-    ],
-    [
-     15,
-     "CLE",
-     14.0
-    ]
-   ],
-   "dhit": 11,
-   "dn": 14,
-   "most": 27,
-   "per": 215.1,
-   "dstat": "pass yds",
-   "p": 79,
-   "roi": -4,
-   "pp": 87,
-   "hs": 77,
-   "dhs": 75,
-   "rks": 16,
-   "vs": 46,
-   "agree": 1,
-   "score": 53.2,
-   "flags": [],
-   "pc": 0.7946,
-   "praw": 0.8248,
-   "rg": "RB1",
-   "est": false,
-   "mid": 82.0,
-   "tk": "KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-15",
-   "ev": "KXNFLRECYDS-26DEC28NYGDET",
-   "ctx": 0.3,
-   "cxs": 65,
-   "reasons": [
-    [
-     0.3,
-     "NYG secondary missing CB Deonte Banks, CB Paulson Adebo"
-    ],
-    [
-     0.43,
-     "DET projected for 28 pts (O/U 50.5)"
-    ],
-    [
-     0.44,
-     "DET has a top passing offense (6th, 268 yds a game)."
-    ]
-   ],
-   "status": null,
-   "ppj": 87,
-   "pu": 87,
-   "uinfo": {
-    "share": [
-     13,
-     21,
-     26,
-     14,
-     21,
-     19,
-     16,
-     4,
-     25,
-     18,
-     14,
-     19,
-     15
-    ],
-    "kind": "targets",
-    "snap": 75,
-    "snaps": [
-     74,
-     75,
-     59,
-     86
-    ],
-    "snap_last": 86,
-    "mu": 39.0,
-    "opp": 5.5,
-    "note": ""
-   },
-   "po": 13,
-   "pn": 17,
-   "pid": "9221",
-   "sx": 0.43,
-   "sxs": 72,
-   "mx": -0.35,
-   "mxs": 32,
-   "env": 0.05,
-   "dfac": 0.3,
-   "dfs": 65,
-   "off": 0.44,
-   "ofs": 72,
-   "cu": 74,
-   "avgm": 25.1,
-   "qf": 0.0,
-   "qfs": 50,
-   "qnote": "",
-   "qinfo": {
-    "qb": "Jared Goff",
-    "same": true,
-    "n": 14
-   },
-   "risk": 0,
-   "tpts": 28.5,
-   "rank": 4,
-   "why": "Cleared 15+ in 12 of 14 games, by +25 on average (13 of 17 last season), Sleeper projects 37, NYG let 11 of 14 lead RBs reach it. DET has a top passing offense (6th, 268 yds a game).. DET projected for 28 pts (O/U 50.5).",
+   "why": "Cleared 15+ in 12 of 14 games, by +24 on average, Sleeper projects 47.7, DET let 14 of 14 WR2s reach it, DET allows the 3rd most pass yds. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 80\u00a2..",
    "news": ""
   },
   {
@@ -1056,8 +844,216 @@
    },
    "risk": 1,
    "tpts": 22.0,
-   "rank": 5,
+   "rank": 4,
    "why": "Cleared 2+ in 12 of 14 games, by +0.2 on average, Sleeper projects 2.7, DET let 13 of 14 WR2s reach it, DET allows the 3rd most pass yds. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 76\u00a2..",
+   "news": ""
+  },
+  {
+   "game": "NYGDET",
+   "glabel": "NYG @ DET (Mon)",
+   "day": "Mon",
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "opp": "NYG",
+   "pos": "RB",
+   "role": "RB1",
+   "stat": "recyds",
+   "prop": "Receiving Yards",
+   "line": 15,
+   "ask": 83,
+   "bid": 81,
+   "vals": [
+    30.0,
+    61.0,
+    65.0,
+    31.0,
+    56.0,
+    null,
+    27.0,
+    15.0,
+    0.0,
+    99.0,
+    20.0,
+    47.0,
+    91.0,
+    -1,
+    19.0
+   ],
+   "over": 12,
+   "n": 14,
+   "proj": 37.0,
+   "al": [
+    [
+     1,
+     "DAL",
+     31.0
+    ],
+    [
+     2,
+     "LAR",
+     13.0
+    ],
+    [
+     3,
+     "TEN",
+     22.0
+    ],
+    [
+     4,
+     "ARI",
+     7.0
+    ],
+    [
+     5,
+     "WAS",
+     15.0
+    ],
+    [
+     6,
+     "NO",
+     35.0
+    ],
+    [
+     7,
+     "HOU",
+     15.0
+    ],
+    [
+     9,
+     "PHI",
+     20.0
+    ],
+    [
+     10,
+     "WAS",
+     26.0
+    ],
+    [
+     11,
+     "JAX",
+     20.0
+    ],
+    [
+     12,
+     "IND",
+     46.0
+    ],
+    [
+     13,
+     "SF",
+     43.0
+    ],
+    [
+     14,
+     "SEA",
+     24.0
+    ],
+    [
+     15,
+     "CLE",
+     14.0
+    ]
+   ],
+   "dhit": 11,
+   "dn": 14,
+   "most": 27,
+   "per": 215.1,
+   "dstat": "pass yds",
+   "p": 79,
+   "roi": -4,
+   "pp": 87,
+   "hs": 77,
+   "dhs": 75,
+   "rks": 16,
+   "vs": 46,
+   "agree": 1,
+   "score": 47.9,
+   "flags": [],
+   "pc": 0.7946,
+   "praw": 0.8248,
+   "rg": "RB1",
+   "est": false,
+   "mid": 82.0,
+   "tk": "KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-15",
+   "ev": "KXNFLRECYDS-26DEC28NYGDET",
+   "ctx": 0.3,
+   "cxs": 65,
+   "reasons": [
+    [
+     0.3,
+     "NYG secondary missing CB Deonte Banks, CB Paulson Adebo"
+    ],
+    [
+     0.43,
+     "DET projected for 28 pts (O/U 50.5)"
+    ],
+    [
+     0.44,
+     "DET has a top passing offense (6th, 268 yds a game)."
+    ],
+    [
+     -0.02,
+     "His QB is playing hurt (injury news), so pass-game props lean on Kalshi."
+    ]
+   ],
+   "status": null,
+   "ppj": 87,
+   "pu": 87,
+   "uinfo": {
+    "share": [
+     13,
+     21,
+     26,
+     14,
+     21,
+     19,
+     16,
+     4,
+     25,
+     18,
+     14,
+     19,
+     15
+    ],
+    "kind": "targets",
+    "snap": 75,
+    "snaps": [
+     74,
+     75,
+     59,
+     86
+    ],
+    "snap_last": 86,
+    "mu": 39.0,
+    "opp": 5.5,
+    "note": ""
+   },
+   "po": 13,
+   "pn": 17,
+   "pid": "9221",
+   "sx": 0.43,
+   "sxs": 72,
+   "mx": -0.35,
+   "mxs": 32,
+   "env": 0.05,
+   "dfac": 0.3,
+   "dfs": 65,
+   "off": 0.44,
+   "ofs": 72,
+   "cu": 74,
+   "avgm": 25.1,
+   "qf": 0.0,
+   "qfs": 50,
+   "qnote": "",
+   "qinfo": {
+    "qb": "Jared Goff",
+    "same": true,
+    "n": 14
+   },
+   "risk": 1,
+   "tpts": 28.5,
+   "rank": 5,
+   "why": "Cleared 15+ in 12 of 14 games, by +25 on average (13 of 17 last season), Sleeper projects 37, NYG let 11 of 14 lead RBs reach it. DET has a top passing offense (6th, 268 yds a game).. DET projected for 28 pts (O/U 50.5). Watch: His QB is playing hurt (injury news), so pass-game props lean on Kalshi..",
    "news": ""
   },
   {
@@ -1179,7 +1175,7 @@
    "rks": 16,
    "vs": 46,
    "agree": 1,
-   "score": 48.3,
+   "score": 38.3,
    "flags": [],
    "pc": 0.8474,
    "praw": 0.837,
@@ -1206,6 +1202,10 @@
     [
      0.44,
      "DET has a top passing offense (6th, 268 yds a game)."
+    ],
+    [
+     -0.04,
+     "His QB is playing hurt (injury news), so pass-game props lean on Kalshi."
     ]
    ],
    "status": null,
@@ -1259,10 +1259,10 @@
    "qfs": 50,
    "qnote": "",
    "qinfo": null,
-   "risk": 0,
+   "risk": 1,
    "tpts": 28.5,
    "rank": 6,
-   "why": "Cleared 175+ in 12 of 14 games, by +92 on average (16 of 17 last season), Sleeper projects 258.6, NYG let 10 of 14 QBs reach it. DET has a top passing offense (6th, 268 yds a game).. DET projected for 28 pts (O/U 50.5). Watch: DET favored by 6.5, may not need to throw late.",
+   "why": "Cleared 175+ in 12 of 14 games, by +92 on average (16 of 17 last season), Sleeper projects 258.6, NYG let 10 of 14 QBs reach it. DET has a top passing offense (6th, 268 yds a game).. DET projected for 28 pts (O/U 50.5). Watch: DET favored by 6.5, may not need to throw late; His QB is playing hurt (injury news), so pass-game props lean on Kalshi..",
    "news": ""
   },
   {
@@ -1384,7 +1384,7 @@
    "rks": 16,
    "vs": 44,
    "agree": 1,
-   "score": 28.0,
+   "score": 25.2,
    "flags": [],
    "pc": 0.7415,
    "praw": 0.7056,
@@ -1407,6 +1407,10 @@
     [
      0.44,
      "DET has a top passing offense (6th, 268 yds a game)."
+    ],
+    [
+     -0.02,
+     "His QB is playing hurt (injury news), so pass-game props lean on Kalshi."
     ]
    ],
    "status": null,
@@ -1463,10 +1467,10 @@
     "same": true,
     "n": 14
    },
-   "risk": 0,
+   "risk": 1,
    "tpts": 28.5,
    "rank": 7,
-   "why": "Cleared 3+ in 11 of 14 games, by +1 on average (13 of 17 last season), Sleeper projects 4.8, NYG let 7 of 14 lead RBs reach it. DET has a top passing offense (6th, 268 yds a game).. DET projected for 28 pts (O/U 50.5).",
+   "why": "Cleared 3+ in 11 of 14 games, by +1 on average (13 of 17 last season), Sleeper projects 4.8, NYG let 7 of 14 lead RBs reach it. DET has a top passing offense (6th, 268 yds a game).. DET projected for 28 pts (O/U 50.5). Watch: His QB is playing hurt (injury news), so pass-game props lean on Kalshi..",
    "news": ""
   }
  ],
@@ -1485,20 +1489,20 @@
    "pr": "Receiving Yards",
    "ln": 80,
    "ask": 42,
-   "q": 40.5,
-   "p": 0.3892,
-   "sc": -3.3,
+   "q": 41.5,
+   "p": 0.4015,
+   "sc": -3.8,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-80",
    "ev": "KXNFLRECYDS-26DEC28NYGDET",
-   "wy": "Cleared 80+ in 5 of 14 games, by -8 on average (1 of 4 last season), DET let 7 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 40\u00a2..",
+   "wy": "Cleared 80+ in 5 of 14 games, by -8 on average (1 of 4 last season), DET let 7 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around.",
    "id": "11632",
    "cx": 0.2,
    "nw": "",
    "dy": "Mon",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 22.0
   },
   {
@@ -1511,19 +1515,19 @@
    "ln": 70,
    "ask": 53,
    "q": 52.5,
-   "p": 0.5063,
-   "sc": 6.1,
+   "p": 0.5081,
+   "sc": 6.9,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-70",
    "ev": "KXNFLRECYDS-26DEC28NYGDET",
-   "wy": "Cleared 70+ in 6 of 14 games, by +2 on average (2 of 4 last season), Sleeper projects 79, DET let 9 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 52\u00a2..",
+   "wy": "Cleared 70+ in 6 of 14 games, by +2 on average (2 of 4 last season), Sleeper projects 79, DET let 9 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around.",
    "id": "11632",
    "cx": 0.2,
    "nw": "",
    "dy": "Mon",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 22.0
   },
   {
@@ -1536,19 +1540,19 @@
    "ln": 60,
    "ask": 63,
    "q": 62.0,
-   "p": 0.6025,
-   "sc": 23.8,
+   "p": 0.6063,
+   "sc": 27.1,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-60",
    "ev": "KXNFLRECYDS-26DEC28NYGDET",
-   "wy": "Cleared 60+ in 8 of 14 games, by +12 on average (2 of 4 last season), Sleeper projects 79, DET let 11 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 62\u00a2..",
+   "wy": "Cleared 60+ in 8 of 14 games, by +12 on average (2 of 4 last season), Sleeper projects 79, DET let 11 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around.",
    "id": "11632",
    "cx": 0.2,
    "nw": "",
    "dy": "Mon",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 22.0
   },
   {
@@ -1561,19 +1565,19 @@
    "ln": 50,
    "ask": 72,
    "q": 70.5,
-   "p": 0.689,
-   "sc": 39.1,
+   "p": 0.6951,
+   "sc": 44.5,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-50",
    "ev": "KXNFLRECYDS-26DEC28NYGDET",
-   "wy": "Cleared 50+ in 9 of 14 games, by +22 on average (2 of 4 last season), Sleeper projects 79, DET let 13 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 70\u00a2..",
+   "wy": "Cleared 50+ in 9 of 14 games, by +22 on average (2 of 4 last season), Sleeper projects 79, DET let 13 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around.",
    "id": "11632",
    "cx": 0.2,
    "nw": "",
    "dy": "Mon",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 22.0
   },
   {
@@ -1586,19 +1590,19 @@
    "ln": 40,
    "ask": 80,
    "q": 79.0,
-   "p": 0.7739,
-   "sc": 59.8,
+   "p": 0.7796,
+   "sc": 68.1,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-40",
    "ev": "KXNFLRECYDS-26DEC28NYGDET",
-   "wy": "Cleared 40+ in 11 of 14 games, by +32 on average (2 of 4 last season), Sleeper projects 79, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 79\u00a2..",
+   "wy": "Cleared 40+ in 11 of 14 games, by +32 on average (2 of 4 last season), Sleeper projects 79, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around.",
    "id": "11632",
    "cx": 0.2,
    "nw": "",
    "dy": "Mon",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 22.0
   },
   {
@@ -1611,19 +1615,19 @@
    "ln": 30,
    "ask": 88,
    "q": 86.5,
-   "p": 0.8462,
-   "sc": 62.1,
+   "p": 0.8479,
+   "sc": 70.6,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-30",
    "ev": "KXNFLRECYDS-26DEC28NYGDET",
-   "wy": "Cleared 30+ in 11 of 14 games, by +42 on average (2 of 4 last season), Sleeper projects 79, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 86\u00a2..",
+   "wy": "Cleared 30+ in 11 of 14 games, by +42 on average (2 of 4 last season), Sleeper projects 79, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around.",
    "id": "11632",
    "cx": 0.2,
    "nw": "",
    "dy": "Mon",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 22.0
   },
   {
@@ -1636,19 +1640,19 @@
    "ln": 25,
    "ask": 89,
    "q": 88.0,
-   "p": 0.8631,
-   "sc": 77.4,
+   "p": 0.8677,
+   "sc": 88.0,
    "est": 0,
    "tk": "KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-25",
    "ev": "KXNFLRECYDS-26DEC28NYGDET",
-   "wy": "Cleared 25+ in 13 of 14 games, by +47 on average (2 of 4 last season), Sleeper projects 79, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 88\u00a2..",
+   "wy": "Cleared 25+ in 13 of 14 games, by +47 on average (2 of 4 last season), Sleeper projects 79, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. Darnell Mooney out, more targets to go around.",
    "id": "11632",
    "cx": 0.2,
    "nw": "",
    "dy": "Mon",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 22.0
   },
   {
@@ -1786,19 +1790,19 @@
    "ln": 7,
    "ask": 37,
    "q": 36.0,
-   "p": 0.3443,
-   "sc": -7.2,
+   "p": 0.3507,
+   "sc": -8.3,
    "est": 0,
    "tk": "KXNFLREC-26DEC28NYGDET-NYGMNABERS1-7",
    "ev": "KXNFLREC-26DEC28NYGDET",
-   "wy": "Cleared 7+ in 5 of 14 games, by -1 on average (1 of 4 last season), DET let 5 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. DET gives up 26% more catches to WR1s than average.. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 36\u00a2..",
+   "wy": "Cleared 7+ in 5 of 14 games, by -1 on average (1 of 4 last season), DET let 5 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. DET gives up 26% more catches to WR1s than average..",
    "id": "11632",
    "cx": 0.2,
    "nw": "",
    "dy": "Mon",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 22.0
   },
   {
@@ -1811,19 +1815,19 @@
    "ln": 6,
    "ask": 53,
    "q": 52.5,
-   "p": 0.5114,
-   "sc": 18.2,
+   "p": 0.5209,
+   "sc": 20.8,
    "est": 0,
    "tk": "KXNFLREC-26DEC28NYGDET-NYGMNABERS1-6",
    "ev": "KXNFLREC-26DEC28NYGDET",
-   "wy": "Cleared 6+ in 8 of 14 games, by +0.0 on average (1 of 4 last season), Sleeper projects 6.2, DET let 10 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. DET gives up 26% more catches to WR1s than average.. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 52\u00a2..",
+   "wy": "Cleared 6+ in 8 of 14 games, by +0.0 on average (1 of 4 last season), Sleeper projects 6.2, DET let 10 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. DET gives up 26% more catches to WR1s than average..",
    "id": "11632",
    "cx": 0.2,
    "nw": "",
    "dy": "Mon",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 22.0
   },
   {
@@ -1834,21 +1838,21 @@
    "st": "rec",
    "pr": "Receptions",
    "ln": 5,
-   "ask": 67,
-   "q": 66.0,
-   "p": 0.6515,
-   "sc": 55.9,
+   "ask": 68,
+   "q": 66.5,
+   "p": 0.6732,
+   "sc": 63.8,
    "est": 0,
    "tk": "KXNFLREC-26DEC28NYGDET-NYGMNABERS1-5",
    "ev": "KXNFLREC-26DEC28NYGDET",
-   "wy": "Cleared 5+ in 11 of 14 games, by +1 on average (2 of 4 last season), Sleeper projects 6.2, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. DET gives up 26% more catches to WR1s than average.. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 66\u00a2..",
+   "wy": "Cleared 5+ in 11 of 14 games, by +1 on average (2 of 4 last season), Sleeper projects 6.2, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. DET gives up 26% more catches to WR1s than average..",
    "id": "11632",
    "cx": 0.2,
    "nw": "",
    "dy": "Mon",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 22.0
   },
   {
@@ -1861,19 +1865,19 @@
    "ln": 4,
    "ask": 81,
    "q": 79.5,
-   "p": 0.782,
-   "sc": 67.6,
+   "p": 0.7925,
+   "sc": 77.0,
    "est": 0,
    "tk": "KXNFLREC-26DEC28NYGDET-NYGMNABERS1-4",
    "ev": "KXNFLREC-26DEC28NYGDET",
-   "wy": "Cleared 4+ in 12 of 14 games, by +2 on average (2 of 4 last season), Sleeper projects 6.2, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. DET gives up 26% more catches to WR1s than average.. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 80\u00a2..",
+   "wy": "Cleared 4+ in 12 of 14 games, by +2 on average (2 of 4 last season), Sleeper projects 6.2, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. DET gives up 26% more catches to WR1s than average..",
    "id": "11632",
    "cx": 0.2,
    "nw": "",
    "dy": "Mon",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 22.0
   },
   {
@@ -1886,19 +1890,19 @@
    "ln": 3,
    "ask": 92,
    "q": 90.0,
-   "p": 0.883,
-   "sc": 71.6,
+   "p": 0.8875,
+   "sc": 81.5,
    "est": 0,
    "tk": "KXNFLREC-26DEC28NYGDET-NYGMNABERS1-3",
    "ev": "KXNFLREC-26DEC28NYGDET",
-   "wy": "Cleared 3+ in 12 of 14 games, by +3 on average (2 of 4 last season), Sleeper projects 6.2, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. DET gives up 26% more catches to WR1s than average.. Watch: Injury in the news: rust/health risk, so the chance leans toward Kalshi's 90\u00a2..",
+   "wy": "Cleared 3+ in 12 of 14 games, by +3 on average (2 of 4 last season), Sleeper projects 6.2, DET let 14 of 14 WR1s reach it, DET allows the 3rd most pass yds. His share of targets is up from 31% to 44%. NYG a 6.5-pt underdog, trailing teams throw more. DET gives up 26% more catches to WR1s than average..",
    "id": "11632",
    "cx": 0.2,
    "nw": "",
    "dy": "Mon",
    "df": 0.3,
    "xb": 0,
-   "rk": 1,
+   "rk": 0,
    "pt": 22.0
   },
   {
@@ -1983,7 +1987,7 @@
      "ln": 15,
      "p": 0.795,
      "ask": 83,
-     "sc": 53.2
+     "sc": 47.9
     },
     "tags": [
      "Elite red zone role",
@@ -2015,9 +2019,9 @@
     "gl": "NYG @ DET (Mon)",
     "dy": "Mon",
     "id": "7547",
-    "lam": 0.69,
-    "pm": 0.498,
-    "p": 0.498,
+    "lam": 0.59,
+    "pm": 0.443,
+    "p": 0.443,
     "q": null,
     "ask": null,
     "tk": null,
@@ -2062,78 +2066,13 @@
      "Favored"
     ],
     "low": false,
-    "score": 88.0,
+    "score": 84.3,
     "why": [
      "NYG has allowed 17.0 WR TDs in 14 games (4th most); 17.0 all last season (8th most).",
      "16% red-zone role, 29% target share, 6.7% TD rate, 9.6 touches a game.",
      "9.0 TDs in 14 games, scored in 6 (11.0 in 17 last season).",
      "DET projected for 28 pts (O/U 50.5, favored by 6.5).",
      "Injury: listed questionable."
-    ]
-   },
-   {
-    "key": "jameson williams",
-    "pl": "Jameson Williams",
-    "tm": "DET",
-    "opp": "NYG",
-    "pos": "WR",
-    "role": "WR3",
-    "g": "NYGDET",
-    "gl": "NYG @ DET (Mon)",
-    "dy": "Mon",
-    "id": "8148",
-    "lam": 0.48,
-    "pm": 0.378,
-    "p": 0.424,
-    "q": 47.0,
-    "ask": 49,
-    "tk": "KXNFLTDPROT-26DEC28NYGDET-DETJWILLIAMS1-1",
-    "ev": "KXNFLTDPROT-26DEC28NYGDET",
-    "tds": 8.0,
-    "n": 14,
-    "games_td": 5,
-    "ptd": 7.0,
-    "pn": 17,
-    "rz": 9,
-    "tdsh": 15,
-    "ts": 19,
-    "tdr": 8.9,
-    "tpg": 6.4,
-    "pts": 28.5,
-    "sp": -6.5,
-    "tot": 50.5,
-    "d": {
-     "td": 17.0,
-     "n": 14,
-     "rank": 4,
-     "nteams": 32,
-     "ltd": 17.0,
-     "lrank": 8,
-     "leak": false,
-     "recent": [
-      4.0,
-      0
-     ]
-    },
-    "dfac": 1.14,
-    "debt": -4.0,
-    "hist": true,
-    "inj": null,
-    "news": null,
-    "tags": [
-     "RZ share top-10",
-     "Soft TD defense",
-     "Shootout script",
-     "Favored"
-    ],
-    "low": false,
-    "score": 72.8,
-    "why": [
-     "NYG has allowed 17.0 WR TDs in 14 games (4th most); 17.0 all last season (8th most).",
-     "9% red-zone role, 19% target share, 8.9% TD rate, 6.4 touches a game.",
-     "8.0 TDs in 14 games, scored in 5 (7.0 in 17 last season).",
-     "DET projected for 28 pts (O/U 50.5, favored by 6.5).",
-     "Kalshi 47\u00a2 vs model 38%."
     ]
    },
    {
@@ -2149,8 +2088,8 @@
     "id": "12481",
     "lam": 0.55,
     "pm": 0.423,
-    "p": 0.417,
-    "q": 41.0,
+    "p": 0.414,
+    "q": 40.5,
     "ask": 42,
     "tk": "KXNFLTDPROT-26DEC28NYGDET-NYGCSKATTEBO44-1",
     "ev": "KXNFLTDPROT-26DEC28NYGDET",
@@ -2183,8 +2122,8 @@
     "dfac": 0.94,
     "debt": 1.1,
     "hist": true,
-    "inj": "News",
-    "news": "Caleb Douglas or Cam Skattebo: Who Should I Start in Week 16? Fantasy Football",
+    "inj": null,
+    "news": null,
     "tags": [
      "RZ share top-10",
      "High volume",
@@ -2199,8 +2138,7 @@
      "5.0 TDs in 12 games, scored in 4 (7.0 in 8 last season).",
      "NYG projected for 22 pts (O/U 50.5, 6.5-pt underdog).",
      "Due: 1.1 TD debt (his role says he should have scored more).",
-     "Injury news: Caleb Douglas or Cam Skattebo: Who Should I Start in Week 16? Fantasy Football",
-     "Kalshi 41\u00a2 vs model 42%."
+     "Kalshi 40\u00a2 vs model 42%."
     ]
    },
    {
@@ -2278,6 +2216,145 @@
     ]
    },
    {
+    "key": "jameson williams",
+    "pl": "Jameson Williams",
+    "tm": "DET",
+    "opp": "NYG",
+    "pos": "WR",
+    "role": "WR3",
+    "g": "NYGDET",
+    "gl": "NYG @ DET (Mon)",
+    "dy": "Mon",
+    "id": "8148",
+    "lam": 0.4,
+    "pm": 0.332,
+    "p": 0.401,
+    "q": 47.0,
+    "ask": 49,
+    "tk": "KXNFLTDPROT-26DEC28NYGDET-DETJWILLIAMS1-1",
+    "ev": "KXNFLTDPROT-26DEC28NYGDET",
+    "tds": 8.0,
+    "n": 14,
+    "games_td": 5,
+    "ptd": 7.0,
+    "pn": 17,
+    "rz": 9,
+    "tdsh": 15,
+    "ts": 19,
+    "tdr": 8.9,
+    "tpg": 6.4,
+    "pts": 28.5,
+    "sp": -6.5,
+    "tot": 50.5,
+    "d": {
+     "td": 17.0,
+     "n": 14,
+     "rank": 4,
+     "nteams": 32,
+     "ltd": 17.0,
+     "lrank": 8,
+     "leak": false,
+     "recent": [
+      4.0,
+      0
+     ]
+    },
+    "dfac": 1.14,
+    "debt": -4.0,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "tags": [
+     "RZ share top-10",
+     "Soft TD defense",
+     "Shootout script",
+     "Favored"
+    ],
+    "low": false,
+    "score": 69.8,
+    "why": [
+     "NYG has allowed 17.0 WR TDs in 14 games (4th most); 17.0 all last season (8th most).",
+     "9% red-zone role, 19% target share, 8.9% TD rate, 6.4 touches a game.",
+     "8.0 TDs in 14 games, scored in 5 (7.0 in 17 last season).",
+     "DET projected for 28 pts (O/U 50.5, favored by 6.5).",
+     "Kalshi 47\u00a2 vs model 33%."
+    ]
+   },
+   {
+    "key": "malik nabers",
+    "pl": "Malik Nabers",
+    "tm": "NYG",
+    "opp": "DET",
+    "pos": "WR",
+    "role": "WR1",
+    "g": "NYGDET",
+    "gl": "NYG @ DET (Mon)",
+    "dy": "Mon",
+    "id": "11632",
+    "lam": 0.37,
+    "pm": 0.307,
+    "p": 0.326,
+    "q": 34.5,
+    "ask": 36,
+    "tk": "KXNFLTDPROT-26DEC28NYGDET-NYGMNABERS1-1",
+    "ev": "KXNFLTDPROT-26DEC28NYGDET",
+    "tds": 4.0,
+    "n": 14,
+    "games_td": 4,
+    "ptd": 2.0,
+    "pn": 4,
+    "rz": 12,
+    "tdsh": 10,
+    "ts": 29,
+    "tdr": 3.2,
+    "tpg": 9.0,
+    "pts": 22.0,
+    "sp": 6.5,
+    "tot": 50.5,
+    "d": {
+     "td": 14.0,
+     "n": 14,
+     "rank": 14,
+     "nteams": 32,
+     "ltd": 22.0,
+     "lrank": 2,
+     "leak": true,
+     "recent": [
+      1.0,
+      2.0
+     ]
+    },
+    "dfac": 1.13,
+    "debt": 0.3,
+    "hist": true,
+    "inj": null,
+    "news": null,
+    "prop": {
+     "pr": "Receiving Yards",
+     "ln": 25,
+     "p": 0.868,
+     "ask": 89,
+     "sc": 88.0
+    },
+    "tags": [
+     "RZ share top-10",
+     "High volume",
+     "Target monster",
+     "Active leak",
+     "Shootout script"
+    ],
+    "low": false,
+    "score": 63.6,
+    "why": [
+     "DET has allowed 14.0 WR TDs in 14 games (14th most); 22.0 all last season (2nd most).",
+     "Active leak: gave up a WR TD in each of its last 2 games.",
+     "12% red-zone role, 29% target share, 3.2% TD rate, 9 touches a game.",
+     "4.0 TDs in 14 games, scored in 4 (2.0 in 4 last season).",
+     "NYG projected for 22 pts (O/U 50.5, 6.5-pt underdog).",
+     "Kalshi 34\u00a2 vs model 31%."
+    ]
+   },
+   {
     "key": "sam laporta",
     "pl": "Sam LaPorta",
     "tm": "DET",
@@ -2288,10 +2365,10 @@
     "gl": "NYG @ DET (Mon)",
     "dy": "Mon",
     "id": "10859",
-    "lam": 0.26,
-    "pm": 0.232,
-    "p": 0.344,
-    "q": 45.5,
+    "lam": 0.22,
+    "pm": 0.201,
+    "p": 0.326,
+    "q": 45.0,
     "ask": 47,
     "tk": "KXNFLTDPROT-26DEC28NYGDET-DETSLAPORTA87-1",
     "ev": "KXNFLTDPROT-26DEC28NYGDET",
@@ -2332,88 +2409,13 @@
      "Favored"
     ],
     "low": false,
-    "score": 61.3,
+    "score": 59.3,
     "why": [
      "NYG has allowed 5.0 TE TDs in 14 games (18th most); 5.0 all last season.",
      "9% red-zone role, 18% target share, 4.8% TD rate, 6 touches a game.",
      "4.0 TDs in 14 games, scored in 4 (3.0 in 9 last season).",
      "DET projected for 28 pts (O/U 50.5, favored by 6.5).",
-     "Kalshi 46\u00a2 vs model 23%."
-    ]
-   },
-   {
-    "key": "malik nabers",
-    "pl": "Malik Nabers",
-    "tm": "NYG",
-    "opp": "DET",
-    "pos": "WR",
-    "role": "WR1",
-    "g": "NYGDET",
-    "gl": "NYG @ DET (Mon)",
-    "dy": "Mon",
-    "id": "11632",
-    "lam": 0.37,
-    "pm": 0.307,
-    "p": 0.331,
-    "q": 35.5,
-    "ask": 36,
-    "tk": "KXNFLTDPROT-26DEC28NYGDET-NYGMNABERS1-1",
-    "ev": "KXNFLTDPROT-26DEC28NYGDET",
-    "tds": 4.0,
-    "n": 14,
-    "games_td": 4,
-    "ptd": 2.0,
-    "pn": 4,
-    "rz": 12,
-    "tdsh": 10,
-    "ts": 29,
-    "tdr": 3.2,
-    "tpg": 9.0,
-    "pts": 22.0,
-    "sp": 6.5,
-    "tot": 50.5,
-    "d": {
-     "td": 14.0,
-     "n": 14,
-     "rank": 14,
-     "nteams": 32,
-     "ltd": 22.0,
-     "lrank": 2,
-     "leak": true,
-     "recent": [
-      1.0,
-      2.0
-     ]
-    },
-    "dfac": 1.13,
-    "debt": 0.3,
-    "hist": true,
-    "inj": "News",
-    "news": "Malik Nabers or Robert Tonyan: Who Should I Start in Week 16? Fantasy Football",
-    "prop": {
-     "pr": "Receiving Yards",
-     "ln": 25,
-     "p": 0.863,
-     "ask": 89,
-     "sc": 77.4
-    },
-    "tags": [
-     "RZ share top-10",
-     "High volume",
-     "Target monster",
-     "Active leak",
-     "Shootout script"
-    ],
-    "low": false,
-    "score": 63.6,
-    "why": [
-     "DET has allowed 14.0 WR TDs in 14 games (14th most); 22.0 all last season (2nd most).",
-     "Active leak: gave up a WR TD in each of its last 2 games.",
-     "12% red-zone role, 29% target share, 3.2% TD rate, 9 touches a game.",
-     "4.0 TDs in 14 games, scored in 4 (2.0 in 4 last season).",
-     "NYG projected for 22 pts (O/U 50.5, 6.5-pt underdog).",
-     "Injury news: Malik Nabers or Robert Tonyan: Who Should I Start in Week 16? Fantasy Football",
-     "Kalshi 36\u00a2 vs model 31%."
+     "Kalshi 45\u00a2 vs model 20%."
     ]
    },
    {
@@ -2427,9 +2429,9 @@
     "gl": "NYG @ DET (Mon)",
     "dy": "Mon",
     "id": "12535",
-    "lam": 0.25,
-    "pm": 0.218,
-    "p": 0.254,
+    "lam": 0.21,
+    "pm": 0.188,
+    "p": 0.239,
     "q": 29.0,
     "ask": 30,
     "tk": "KXNFLTDPROT-26DEC28NYGDET-DETITESLAA18-1",
@@ -2472,13 +2474,13 @@
      "Favored"
     ],
     "low": false,
-    "score": 61.8,
+    "score": 59.8,
     "why": [
      "NYG has allowed 17.0 WR TDs in 14 games (4th most); 17.0 all last season (8th most).",
      "6% red-zone role, 8% target share, 5.6% TD rate, 2.6 touches a game.",
      "2.0 TDs in 14 games, scored in 2 (6.0 in 17 last season).",
      "DET projected for 28 pts (O/U 50.5, favored by 6.5).",
-     "Kalshi 29\u00a2 vs model 22%."
+     "Kalshi 29\u00a2 vs model 19%."
     ]
    },
    {
@@ -2620,8 +2622,8 @@
     "id": "13285",
     "lam": 0.2,
     "pm": 0.179,
-    "p": 0.184,
-    "q": 19.0,
+    "p": 0.182,
+    "q": 18.5,
     "ask": 20,
     "tk": "KXNFLTDPROT-26DEC28NYGDET-NYGMFIELDS88-1",
     "ev": "KXNFLTDPROT-26DEC28NYGDET",
@@ -2655,7 +2657,7 @@
     "debt": 0.1,
     "hist": true,
     "inj": "News",
-    "news": "Deven Thompkins or Malachi Fields: Who Should I Start in Week 16? Fantasy Football",
+    "news": "Malachi Fields or Xavier Restrepo: Who Should I Start in Week 16? Fantasy Football",
     "prop": {
      "pr": "Receiving Yards",
      "ln": 10,
@@ -2676,8 +2678,8 @@
      "6% red-zone role, 15% target share, 3% TD rate, 4.7 touches a game.",
      "2.0 TDs in 14 games, scored in 2.",
      "NYG projected for 22 pts (O/U 50.5, 6.5-pt underdog).",
-     "Injury news: Deven Thompkins or Malachi Fields: Who Should I Start in Week 16? Fantasy Football",
-     "Kalshi 19\u00a2 vs model 18%."
+     "Injury news: Malachi Fields or Xavier Restrepo: Who Should I Start in Week 16? Fantasy Football",
+     "Kalshi 18\u00a2 vs model 18%."
     ]
    },
    {
@@ -5233,7 +5235,7 @@
    14,
    15
   ],
-  "generated": "2026-12-27T22:30:38-08:00",
+  "generated": "2026-12-27T23:00:44-08:00",
   "league_source": "Sleeper box-score totals (PFR was unavailable)",
   "notes": [],
   "eyebrow": "Prop cheat sheet \u00b7 Week 16 \u00b7 Mon Dec 28",
@@ -5245,7 +5247,7 @@
    "weather": "0 outdoor games",
    "injuries": "256 players listed",
    "news": "0 players in headlines",
-   "google_news": "1 role-cut, 19 injury headlines; QB hurt: CIN, NYJ",
+   "google_news": "1 role-cut, 15 injury headlines; QB hurt: CIN, DET, NYJ",
    "sleeper_trending": "37 board players trending",
    "reddit": "unavailable"
   },
