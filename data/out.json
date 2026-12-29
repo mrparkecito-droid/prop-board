@@ -2687,7 +2687,7 @@
    "rks": 48,
    "vs": 43,
    "agree": 1,
-   "score": 48.6,
+   "score": 47.9,
    "flags": [],
    "pc": 0.7729,
    "praw": 0.8498,
@@ -2696,9 +2696,13 @@
    "mid": 78.5,
    "tk": "KXNFLRECYDS-27JAN02WASJAC-WASSDIGGS3-20",
    "ev": "KXNFLRECYDS-27JAN02WASJAC",
-   "ctx": 0,
-   "cxs": 50,
+   "ctx": -0.35,
+   "cxs": 32,
    "reasons": [
+    [
+     -0.35,
+     "Listed questionable this week"
+    ],
     [
      0.4,
      "WAS a 6.5-pt underdog, trailing teams throw more"
@@ -2709,10 +2713,10 @@
     ],
     [
      -0.04,
-     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 78\u00a2."
+     "Listed questionable: rust/health risk, so the chance leans toward Kalshi's 78\u00a2."
     ]
    ],
-   "status": null,
+   "status": "Questionable",
    "ppj": 86,
    "pu": 87,
    "uinfo": {
@@ -2770,7 +2774,7 @@
    "risk": 1,
    "tpts": 18.5,
    "rank": 13,
-   "why": "Cleared 20+ in 13 of 15 games, by +24 on average (16 of 17 last season), Sleeper projects 48.2, JAX let 13 of 15 WR2s reach it. His share of targets fell from 31% to 6%. WAS a 6.5-pt underdog, trailing teams throw more. Watch: WAS projected for only 18 pts (O/U 43.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 78\u00a2..",
+   "why": "Cleared 20+ in 13 of 15 games, by +24 on average (16 of 17 last season), Sleeper projects 48.2, JAX let 13 of 15 WR2s reach it. His share of targets fell from 31% to 6%. WAS a 6.5-pt underdog, trailing teams throw more. Watch: Listed questionable this week; WAS projected for only 18 pts (O/U 43.5).",
    "news": ""
   },
   {
@@ -5345,7 +5349,7 @@
    "stat": "recyds",
    "prop": "Receiving Yards",
    "line": 40,
-   "ask": 83,
+   "ask": 82,
    "bid": 72,
    "vals": [
     75.0,
@@ -5450,21 +5454,21 @@
    "most": 32,
    "per": 180.7,
    "dstat": "pass yds",
-   "p": 77,
-   "roi": -7,
+   "p": 74,
+   "roi": -9,
    "pp": 81,
    "hs": 82,
    "dhs": 71,
    "rks": 0,
-   "vs": 43,
+   "vs": 41,
    "agree": 1,
-   "score": 39.8,
+   "score": 39.6,
    "flags": [],
-   "pc": 0.7738,
+   "pc": 0.7447,
    "praw": 0.7893,
    "rg": "WR1",
    "est": false,
-   "mid": 81.5,
+   "mid": 77.0,
    "tk": "KXNFLRECYDS-27JAN03SEACAR-CARTMCMILLAN4-40",
    "ev": "KXNFLRECYDS-27JAN03SEACAR",
    "ctx": 0,
@@ -5561,8 +5565,8 @@
    "stat": "rush",
    "prop": "Rushing Yards",
    "line": 25,
-   "ask": 87,
-   "bid": 54,
+   "ask": 86,
+   "bid": 55,
    "vals": [
     81.0,
     36.0,
@@ -5678,11 +5682,11 @@
    "flags": [
     "Wide bid/ask spread, thin market"
    ],
-   "pc": 0.8245,
+   "pc": 0.8163,
    "praw": 0.8349,
    "rg": "RB1",
    "est": false,
-   "mid": 85.5,
+   "mid": 84.5,
    "tk": "KXNFLRSHYDS-27JAN03NYGDAL-NYGCSKATTEBO44-25",
    "ev": "KXNFLRSHYDS-27JAN03NYGDAL",
    "ctx": 0,
@@ -7583,6 +7587,222 @@
    "news": ""
   },
   {
+   "game": "MINNYJ",
+   "glabel": "MIN @ NYJ",
+   "day": "Sun",
+   "player": "Jordan Mason",
+   "team": "MIN",
+   "opp": "NYJ",
+   "pos": "RB",
+   "role": "RB1",
+   "stat": "rush",
+   "prop": "Rushing Yards",
+   "line": 25,
+   "ask": 83,
+   "bid": 73,
+   "vals": [
+    59.0,
+    -1,
+    -1,
+    -1,
+    -1,
+    null,
+    68.0,
+    20.0,
+    35.0,
+    59.0,
+    38.0,
+    58.0,
+    55.0,
+    38.0,
+    26.0,
+    52.0
+   ],
+   "over": 10,
+   "n": 15,
+   "proj": 55.6,
+   "al": [
+    [
+     1,
+     "TEN",
+     35.0
+    ],
+    [
+     2,
+     "GB",
+     32.0
+    ],
+    [
+     3,
+     "DET",
+     99.0
+    ],
+    [
+     4,
+     "CHI",
+     146.0
+    ],
+    [
+     5,
+     "CLE",
+     44.0
+    ],
+    [
+     6,
+     "NE",
+     57.0
+    ],
+    [
+     7,
+     "MIA",
+     103.0
+    ],
+    [
+     8,
+     "LV",
+     83.0
+    ],
+    [
+     9,
+     "KC",
+     102.0
+    ],
+    [
+     10,
+     "BUF",
+     157.0
+    ],
+    [
+     11,
+     "LAC",
+     89.0
+    ],
+    [
+     12,
+     "MIA",
+     65.0
+    ],
+    [
+     14,
+     "DEN",
+     39.0
+    ],
+    [
+     15,
+     "ARI",
+     48.0
+    ],
+    [
+     16,
+     "NE",
+     25.0
+    ]
+   ],
+   "dhit": 15,
+   "dn": 15,
+   "most": 14,
+   "per": 119.6,
+   "dstat": "rush yds",
+   "p": 76,
+   "roi": -8,
+   "pp": 84,
+   "hs": 67,
+   "dhs": 94,
+   "rks": 58,
+   "vs": 42,
+   "agree": 2,
+   "score": 34.2,
+   "flags": [],
+   "pc": 0.7614,
+   "praw": 0.8243,
+   "rg": "RB1",
+   "est": false,
+   "mid": 78.0,
+   "tk": "KXNFLRSHYDS-27JAN03MINNYJ-MINJMASON27-25",
+   "ev": "KXNFLRSHYDS-27JAN03MINNYJ",
+   "ctx": 0.22,
+   "cxs": 61,
+   "reasons": [
+    [
+     0.1,
+     "Windy (15 mph) should mean more runs"
+    ],
+    [
+     0.12,
+     "NYJ front missing DE Tyler Baron"
+    ],
+    [
+     0.21,
+     "MIN favored by 4.5, should run a lot with a lead"
+    ],
+    [
+     -0.11,
+     "MIN projected for only 21 pts (O/U 37.5)"
+    ],
+    [
+     -0.24,
+     "MIN's offense ranks 25th in rushing (98 yds a game)."
+    ],
+    [
+     -0.04,
+     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 78\u00a2."
+    ]
+   ],
+   "status": null,
+   "ppj": 85,
+   "pu": 83,
+   "uinfo": {
+    "share": [
+     44,
+     52,
+     44,
+     50,
+     52,
+     52,
+     44,
+     44,
+     48,
+     44,
+     38
+    ],
+    "kind": "carries",
+    "snap": 42,
+    "snaps": [
+     46,
+     38,
+     25,
+     32
+    ],
+    "snap_last": 32,
+    "mu": 51.8,
+    "opp": 12.1,
+    "note": ""
+   },
+   "po": 14,
+   "pn": 16,
+   "pid": "8408",
+   "sx": 0.11,
+   "sxs": 56,
+   "mx": 0.15,
+   "mxs": 58,
+   "env": 0.16,
+   "dfac": 0.3,
+   "dfs": 65,
+   "off": -0.24,
+   "ofs": 38,
+   "cu": 65,
+   "avgm": 8.9,
+   "qf": 0.0,
+   "qfs": 50,
+   "qnote": "",
+   "qinfo": null,
+   "risk": 1,
+   "tpts": 21.0,
+   "rank": 37,
+   "why": "Cleared 25+ in 10 of 15 games, by +9 on average (14 of 16 last season), Sleeper projects 55.6, NYJ let 15 of 15 lead RBs reach it. MIN favored by 4.5, should run a lot with a lead. NYJ front missing DE Tyler Baron. Watch: MIN's offense ranks 25th in rushing (98 yds a game).; MIN projected for only 21 pts (O/U 37.5).",
+   "news": ""
+  },
+  {
    "game": "SEACAR",
    "glabel": "SEA @ CAR",
    "day": "Sun",
@@ -7779,220 +7999,8 @@
    "qinfo": null,
    "risk": 1,
    "tpts": 24.5,
-   "rank": 37,
-   "why": "Cleared 175+ in 8 of 12 games, by +30 on average (14 of 17 last season), Sleeper projects 240.8, CAR let 12 of 15 QBs reach it, CAR allows the 6th most pass yds. SEA projected for 24 pts (O/U 45.5). Watch: SEA favored by 3.5, may not need to throw late.",
-   "news": ""
-  },
-  {
-   "game": "MINNYJ",
-   "glabel": "MIN @ NYJ",
-   "day": "Sun",
-   "player": "Jordan Mason",
-   "team": "MIN",
-   "opp": "NYJ",
-   "pos": "RB",
-   "role": "RB1",
-   "stat": "rush",
-   "prop": "Rushing Yards",
-   "line": 25,
-   "ask": 83,
-   "bid": 73,
-   "vals": [
-    59.0,
-    -1,
-    -1,
-    -1,
-    -1,
-    null,
-    68.0,
-    20.0,
-    35.0,
-    59.0,
-    38.0,
-    58.0,
-    55.0,
-    38.0,
-    26.0,
-    52.0
-   ],
-   "over": 10,
-   "n": 15,
-   "proj": 55.6,
-   "al": [
-    [
-     1,
-     "TEN",
-     35.0
-    ],
-    [
-     2,
-     "GB",
-     32.0
-    ],
-    [
-     3,
-     "DET",
-     99.0
-    ],
-    [
-     4,
-     "CHI",
-     146.0
-    ],
-    [
-     5,
-     "CLE",
-     44.0
-    ],
-    [
-     6,
-     "NE",
-     57.0
-    ],
-    [
-     7,
-     "MIA",
-     103.0
-    ],
-    [
-     8,
-     "LV",
-     83.0
-    ],
-    [
-     9,
-     "KC",
-     102.0
-    ],
-    [
-     10,
-     "BUF",
-     157.0
-    ],
-    [
-     11,
-     "LAC",
-     89.0
-    ],
-    [
-     12,
-     "MIA",
-     65.0
-    ],
-    [
-     14,
-     "DEN",
-     39.0
-    ],
-    [
-     15,
-     "ARI",
-     48.0
-    ],
-    [
-     16,
-     "NE",
-     25.0
-    ]
-   ],
-   "dhit": 15,
-   "dn": 15,
-   "most": 14,
-   "per": 119.6,
-   "dstat": "rush yds",
-   "p": 76,
-   "roi": -8,
-   "pp": 84,
-   "hs": 67,
-   "dhs": 94,
-   "rks": 58,
-   "vs": 42,
-   "agree": 2,
-   "score": 34.0,
-   "flags": [],
-   "pc": 0.7614,
-   "praw": 0.8243,
-   "rg": "RB1",
-   "est": false,
-   "mid": 78.0,
-   "tk": "KXNFLRSHYDS-27JAN03MINNYJ-MINJMASON27-25",
-   "ev": "KXNFLRSHYDS-27JAN03MINNYJ",
-   "ctx": 0.12,
-   "cxs": 56,
-   "reasons": [
-    [
-     0.12,
-     "NYJ front missing DE Tyler Baron"
-    ],
-    [
-     0.21,
-     "MIN favored by 4.5, should run a lot with a lead"
-    ],
-    [
-     -0.11,
-     "MIN projected for only 21 pts (O/U 37.5)"
-    ],
-    [
-     -0.24,
-     "MIN's offense ranks 25th in rushing (98 yds a game)."
-    ],
-    [
-     -0.04,
-     "Injury in the news: rust/health risk, so the chance leans toward Kalshi's 78\u00a2."
-    ]
-   ],
-   "status": null,
-   "ppj": 85,
-   "pu": 83,
-   "uinfo": {
-    "share": [
-     44,
-     52,
-     44,
-     50,
-     52,
-     52,
-     44,
-     44,
-     48,
-     44,
-     38
-    ],
-    "kind": "carries",
-    "snap": 42,
-    "snaps": [
-     46,
-     38,
-     25,
-     32
-    ],
-    "snap_last": 32,
-    "mu": 51.8,
-    "opp": 12.1,
-    "note": ""
-   },
-   "po": 14,
-   "pn": 16,
-   "pid": "8408",
-   "sx": 0.11,
-   "sxs": 56,
-   "mx": 0.15,
-   "mxs": 58,
-   "env": 0.16,
-   "dfac": 0.3,
-   "dfs": 65,
-   "off": -0.24,
-   "ofs": 38,
-   "cu": 65,
-   "avgm": 8.9,
-   "qf": 0.0,
-   "qfs": 50,
-   "qnote": "",
-   "qinfo": null,
-   "risk": 1,
-   "tpts": 21.0,
    "rank": 38,
-   "why": "Cleared 25+ in 10 of 15 games, by +9 on average (14 of 16 last season), Sleeper projects 55.6, NYJ let 15 of 15 lead RBs reach it. MIN favored by 4.5, should run a lot with a lead. NYJ front missing DE Tyler Baron. Watch: MIN's offense ranks 25th in rushing (98 yds a game).; MIN projected for only 21 pts (O/U 37.5).",
+   "why": "Cleared 175+ in 8 of 12 games, by +30 on average (14 of 17 last season), Sleeper projects 240.8, CAR let 12 of 15 QBs reach it, CAR allows the 6th most pass yds. SEA projected for 24 pts (O/U 45.5). Watch: SEA favored by 3.5, may not need to throw late.",
    "news": ""
   },
   {
@@ -8120,7 +8128,7 @@
    "rks": 42,
    "vs": 29,
    "agree": 1,
-   "score": 32.5,
+   "score": 32.6,
    "flags": [],
    "pc": 0.6617,
    "praw": 0.8292,
@@ -8129,9 +8137,13 @@
    "mid": 81.0,
    "tk": "KXNFLRSHYDS-27JAN03MINNYJ-NYJBALLEN0-30",
    "ev": "KXNFLRSHYDS-27JAN03MINNYJ",
-   "ctx": 0,
-   "cxs": 50,
+   "ctx": 0.1,
+   "cxs": 55,
    "reasons": [
+    [
+     0.1,
+     "Windy (15 mph) should mean more runs"
+    ],
     [
      -0.21,
      "NYJ a 4.5-pt underdog, may have to abandon the run"
@@ -8200,7 +8212,7 @@
    "risk": 1,
    "tpts": 16.5,
    "rank": 39,
-   "why": "Cleared 30+ in 13 of 15 games, by +38 on average (1 of 4 last season), Sleeper projects 49.2, MIN let 14 of 15 lead RBs reach it. His share of carries is up from 26% to 47%. MIN gives up 16% more rushing yds to lead RBs than average.. Watch: NYJ projected for only 16 pts (O/U 37.5); NYJ a 4.5-pt underdog, may have to abandon the run.",
+   "why": "Cleared 30+ in 13 of 15 games, by +38 on average (1 of 4 last season), Sleeper projects 49.2, MIN let 14 of 15 lead RBs reach it. His share of carries is up from 26% to 47%. Windy (15 mph) should mean more runs. MIN gives up 16% more rushing yds to lead RBs than average.. Watch: NYJ projected for only 16 pts (O/U 37.5); NYJ a 4.5-pt underdog, may have to abandon the run.",
    "news": ""
   },
   {
@@ -8826,210 +8838,6 @@
    "news": ""
   },
   {
-   "game": "MINNYJ",
-   "glabel": "MIN @ NYJ",
-   "day": "Sun",
-   "player": "Kirk Cousins",
-   "team": "MIN",
-   "opp": "NYJ",
-   "pos": "QB",
-   "role": "QB",
-   "stat": "pass",
-   "prop": "Passing Yards",
-   "line": 175,
-   "ask": 85,
-   "bid": 75,
-   "vals": [
-    160.0,
-    253.0,
-    248.0,
-    365.0,
-    243.0,
-    null,
-    295.0,
-    247.0,
-    216.0,
-    207.0,
-    235.0,
-    186.0,
-    382.0,
-    266.0,
-    262.0,
-    231.0
-   ],
-   "over": 14,
-   "n": 15,
-   "proj": 229.8,
-   "al": [
-    [
-     1,
-     "TEN",
-     140.0
-    ],
-    [
-     2,
-     "GB",
-     145.0
-    ],
-    [
-     3,
-     "DET",
-     269.0
-    ],
-    [
-     4,
-     "CHI",
-     268.0
-    ],
-    [
-     5,
-     "CLE",
-     155.0
-    ],
-    [
-     6,
-     "NE",
-     235.0
-    ],
-    [
-     7,
-     "MIA",
-     208.0
-    ],
-    [
-     8,
-     "LV",
-     0.0
-    ],
-    [
-     9,
-     "KC",
-     242.0
-    ],
-    [
-     10,
-     "BUF",
-     196.0
-    ],
-    [
-     11,
-     "LAC",
-     131.0
-    ],
-    [
-     12,
-     "MIA",
-     218.0
-    ],
-    [
-     14,
-     "DEN",
-     314.0
-    ],
-    [
-     15,
-     "ARI",
-     151.0
-    ],
-    [
-     16,
-     "NE",
-     49.0
-    ]
-   ],
-   "dhit": 8,
-   "dn": 15,
-   "most": 28,
-   "per": 205.7,
-   "dstat": "pass yds",
-   "p": 73,
-   "roi": -14,
-   "pp": 89,
-   "hs": 86,
-   "dhs": 53,
-   "rks": 13,
-   "vs": 36,
-   "agree": 1,
-   "score": 30.8,
-   "flags": [],
-   "pc": 0.7326,
-   "praw": 0.7709,
-   "rg": "QB",
-   "est": false,
-   "mid": 80.0,
-   "tk": "KXNFLPASSYDS-27JAN03MINNYJ-MINKCOUSINS8-175",
-   "ev": "KXNFLPASSYDS-27JAN03MINNYJ",
-   "ctx": 0,
-   "cxs": 50,
-   "reasons": [
-    [
-     -0.13,
-     "MIN favored by 4.5, may not need to throw late"
-    ],
-    [
-     -0.11,
-     "MIN projected for only 21 pts (O/U 37.5)"
-    ],
-    [
-     -0.23,
-     "NYJ gives up 17% fewer passing yds to QBs than average."
-    ],
-    [
-     0.6,
-     "MIN has a top passing offense (1st, 348 yds a game)."
-    ]
-   ],
-   "status": null,
-   "ppj": 86,
-   "pu": 92,
-   "uinfo": {
-    "share": [
-     31.0,
-     38.0,
-     29.0,
-     42.0,
-     38.0,
-     44.0,
-     36.0
-    ],
-    "kind": "attempts",
-    "snap": 99,
-    "snaps": [
-     100,
-     100,
-     100,
-     100
-    ],
-    "snap_last": 100,
-    "mu": 251.2,
-    "opp": 37.4,
-    "note": ""
-   },
-   "po": 5,
-   "pn": 10,
-   "pid": "1166",
-   "sx": -0.24,
-   "sxs": 38,
-   "mx": -0.45,
-   "mxs": 28,
-   "env": -0.46,
-   "dfac": 0.0,
-   "dfs": 50,
-   "off": 0.6,
-   "ofs": 80,
-   "cu": 88,
-   "avgm": 78.1,
-   "qf": 0.0,
-   "qfs": 50,
-   "qnote": "",
-   "qinfo": null,
-   "risk": 1,
-   "tpts": 21.0,
-   "rank": 43,
-   "why": "Cleared 175+ in 14 of 15 games, by +78 on average (5 of 10 last season), Sleeper projects 229.8, NYJ let 8 of 15 QBs reach it. MIN has a top passing offense (1st, 348 yds a game).. Watch: NYJ gives up 17% fewer passing yds to QBs than average.; MIN favored by 4.5, may not need to throw late.",
-   "news": ""
-  },
-  {
    "game": "SEACAR",
    "glabel": "SEA @ CAR",
    "day": "Sun",
@@ -9237,7 +9045,7 @@
    "qinfo": null,
    "risk": 1,
    "tpts": 21.0,
-   "rank": 44,
+   "rank": 43,
    "why": "Cleared 175+ in 13 of 15 games, by +94 on average (7 of 16 last season), Sleeper projects 215, SEA let 9 of 15 QBs reach it. CAR has a top passing offense (6th, 273 yds a game).. CAR a 3.5-pt underdog, trailing teams throw more. Watch: SEA gives up 21% fewer passing yds to QBs than average.; CAR projected for only 21 pts (O/U 45.5).",
    "news": ""
   },
@@ -9443,8 +9251,341 @@
    },
    "risk": 1,
    "tpts": 25.5,
-   "rank": 45,
+   "rank": 44,
    "why": "Cleared 20+ in 9 of 15 games, by +19 on average (8 of 8 last season), Sleeper projects 54.1, LAC let 14 of 15 WR1s reach it, LAC allows the 10th most pass yds. His share of targets is up from 8% to 27%. KC projected for 26 pts (O/U 43.5). Watch: KC favored by 7.5, may not need to throw late.",
+   "news": ""
+  },
+  {
+   "game": "MINNYJ",
+   "glabel": "MIN @ NYJ",
+   "day": "Sun",
+   "player": "Kirk Cousins",
+   "team": "MIN",
+   "opp": "NYJ",
+   "pos": "QB",
+   "role": "QB",
+   "stat": "pass",
+   "prop": "Passing Yards",
+   "line": 175,
+   "ask": 85,
+   "bid": 75,
+   "vals": [
+    160.0,
+    253.0,
+    248.0,
+    365.0,
+    243.0,
+    null,
+    295.0,
+    247.0,
+    216.0,
+    207.0,
+    235.0,
+    186.0,
+    382.0,
+    266.0,
+    262.0,
+    231.0
+   ],
+   "over": 14,
+   "n": 15,
+   "proj": 229.8,
+   "al": [
+    [
+     1,
+     "TEN",
+     140.0
+    ],
+    [
+     2,
+     "GB",
+     145.0
+    ],
+    [
+     3,
+     "DET",
+     269.0
+    ],
+    [
+     4,
+     "CHI",
+     268.0
+    ],
+    [
+     5,
+     "CLE",
+     155.0
+    ],
+    [
+     6,
+     "NE",
+     235.0
+    ],
+    [
+     7,
+     "MIA",
+     208.0
+    ],
+    [
+     8,
+     "LV",
+     0.0
+    ],
+    [
+     9,
+     "KC",
+     242.0
+    ],
+    [
+     10,
+     "BUF",
+     196.0
+    ],
+    [
+     11,
+     "LAC",
+     131.0
+    ],
+    [
+     12,
+     "MIA",
+     218.0
+    ],
+    [
+     14,
+     "DEN",
+     314.0
+    ],
+    [
+     15,
+     "ARI",
+     151.0
+    ],
+    [
+     16,
+     "NE",
+     49.0
+    ]
+   ],
+   "dhit": 8,
+   "dn": 15,
+   "most": 28,
+   "per": 205.7,
+   "dstat": "pass yds",
+   "p": 73,
+   "roi": -14,
+   "pp": 89,
+   "hs": 86,
+   "dhs": 53,
+   "rks": 13,
+   "vs": 36,
+   "agree": 1,
+   "score": 30.4,
+   "flags": [],
+   "pc": 0.7326,
+   "praw": 0.7709,
+   "rg": "QB",
+   "est": false,
+   "mid": 80.0,
+   "tk": "KXNFLPASSYDS-27JAN03MINNYJ-MINKCOUSINS8-175",
+   "ev": "KXNFLPASSYDS-27JAN03MINNYJ",
+   "ctx": -0.3,
+   "cxs": 35,
+   "reasons": [
+    [
+     -0.3,
+     "Windy: about 15 mph at kickoff"
+    ],
+    [
+     -0.13,
+     "MIN favored by 4.5, may not need to throw late"
+    ],
+    [
+     -0.11,
+     "MIN projected for only 21 pts (O/U 37.5)"
+    ],
+    [
+     -0.23,
+     "NYJ gives up 17% fewer passing yds to QBs than average."
+    ],
+    [
+     0.6,
+     "MIN has a top passing offense (1st, 348 yds a game)."
+    ]
+   ],
+   "status": null,
+   "ppj": 86,
+   "pu": 92,
+   "uinfo": {
+    "share": [
+     31.0,
+     38.0,
+     29.0,
+     42.0,
+     38.0,
+     44.0,
+     36.0
+    ],
+    "kind": "attempts",
+    "snap": 99,
+    "snaps": [
+     100,
+     100,
+     100,
+     100
+    ],
+    "snap_last": 100,
+    "mu": 251.2,
+    "opp": 37.4,
+    "note": ""
+   },
+   "po": 5,
+   "pn": 10,
+   "pid": "1166",
+   "sx": -0.24,
+   "sxs": 38,
+   "mx": -0.45,
+   "mxs": 28,
+   "env": -0.46,
+   "dfac": 0.0,
+   "dfs": 50,
+   "off": 0.6,
+   "ofs": 80,
+   "cu": 88,
+   "avgm": 78.1,
+   "qf": 0.0,
+   "qfs": 50,
+   "qnote": "",
+   "qinfo": null,
+   "risk": 1,
+   "tpts": 21.0,
+   "rank": 45,
+   "why": "Cleared 175+ in 14 of 15 games, by +78 on average (5 of 10 last season), Sleeper projects 229.8, NYJ let 8 of 15 QBs reach it. MIN has a top passing offense (1st, 348 yds a game).. Watch: Windy: about 15 mph at kickoff; NYJ gives up 17% fewer passing yds to QBs than average..",
+   "news": ""
+  },
+  {
+   "game": "LARTB",
+   "glabel": "LAR @ TB",
+   "day": "Sun",
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "opp": "LAR",
+   "pos": "QB",
+   "role": "QB",
+   "stat": "rush",
+   "prop": "Rushing Yards",
+   "line": 10,
+   "ask": 68,
+   "bid": 59,
+   "vals": [
+    30.0,
+    29.0,
+    6.0,
+    null,
+    null,
+    null,
+    1.0,
+    14.0,
+    0.0,
+    null,
+    36.0,
+    20.0,
+    20.0,
+    0.0,
+    32.0,
+    16.0
+   ],
+   "over": 8,
+   "n": 12,
+   "proj": 22.6,
+   "al": [],
+   "dhit": null,
+   "dn": null,
+   "most": 24,
+   "per": 101.0,
+   "dstat": "rush yds",
+   "p": 56,
+   "roi": -17,
+   "pp": 81,
+   "hs": 66,
+   "dhs": 50,
+   "rks": 26,
+   "vs": 33,
+   "agree": 1,
+   "score": 29.2,
+   "flags": [],
+   "pc": 0.5646,
+   "praw": 0.741,
+   "rg": "QB",
+   "est": false,
+   "mid": 63.5,
+   "tk": "KXNFLRSHYDS-27JAN03LARTB-TBBMAYFIELD6-10",
+   "ev": "KXNFLRSHYDS-27JAN03LARTB",
+   "ctx": 0,
+   "cxs": 50,
+   "reasons": [
+    [
+     -0.29,
+     "TB projected for only 18 pts (O/U 40.5)"
+    ],
+    [
+     0.6,
+     "TB has a top rushing offense (1st, 149 yds a game)."
+    ]
+   ],
+   "status": null,
+   "ppj": 83,
+   "pu": 79,
+   "uinfo": {
+    "share": [
+     5.0,
+     4.0,
+     2.0,
+     1.0,
+     4.0,
+     1.0,
+     6.0,
+     2.0,
+     7.0,
+     0,
+     4.0,
+     3.0
+    ],
+    "kind": "carries",
+    "snap": 99,
+    "snaps": [
+     100,
+     100,
+     100,
+     100
+    ],
+    "snap_last": 100,
+    "mu": 18.5,
+    "opp": 3.2,
+    "note": ""
+   },
+   "po": 13,
+   "pn": 17,
+   "pid": "4892",
+   "sx": -0.29,
+   "sxs": 36,
+   "mx": -0.48,
+   "mxs": 26,
+   "env": -0.52,
+   "dfac": 0.0,
+   "dfs": 50,
+   "off": 0.6,
+   "ofs": 80,
+   "cu": 65,
+   "avgm": 7.0,
+   "qf": 0.0,
+   "qfs": 50,
+   "qnote": "",
+   "qinfo": null,
+   "risk": 1,
+   "tpts": 18.5,
+   "rank": 46,
+   "why": "Cleared 10+ in 8 of 12 games, by +7 on average (13 of 17 last season), Sleeper projects 22.6. TB has a top rushing offense (1st, 149 yds a game).. Watch: TB projected for only 18 pts (O/U 40.5).",
    "news": ""
   },
   {
@@ -9572,7 +9713,7 @@
    "rks": 13,
    "vs": 37,
    "agree": 1,
-   "score": 29.5,
+   "score": 29.1,
    "flags": [],
    "pc": 0.7558,
    "praw": 0.8087,
@@ -9581,9 +9722,13 @@
    "mid": 82.5,
    "tk": "KXNFLRECYDS-27JAN03MINNYJ-MINTHOCKENSON87-20",
    "ev": "KXNFLRECYDS-27JAN03MINNYJ",
-   "ctx": 0,
-   "cxs": 50,
+   "ctx": -0.3,
+   "cxs": 35,
    "reasons": [
+    [
+     -0.3,
+     "Windy: about 15 mph at kickoff"
+    ],
     [
      -0.13,
      "MIN favored by 4.5, may not need to throw late"
@@ -9658,133 +9803,8 @@
    },
    "risk": 1,
    "tpts": 21.0,
-   "rank": 46,
-   "why": "Cleared 20+ in 12 of 15 games, by +24 on average (8 of 15 last season), Sleeper projects 43.3, NYJ let 12 of 15 TE1s reach it. MIN has a top passing offense (1st, 348 yds a game).. Watch: MIN favored by 4.5, may not need to throw late; MIN projected for only 21 pts (O/U 37.5).",
-   "news": ""
-  },
-  {
-   "game": "LARTB",
-   "glabel": "LAR @ TB",
-   "day": "Sun",
-   "player": "Baker Mayfield",
-   "team": "TB",
-   "opp": "LAR",
-   "pos": "QB",
-   "role": "QB",
-   "stat": "rush",
-   "prop": "Rushing Yards",
-   "line": 10,
-   "ask": 68,
-   "bid": 59,
-   "vals": [
-    30.0,
-    29.0,
-    6.0,
-    null,
-    null,
-    null,
-    1.0,
-    14.0,
-    0.0,
-    null,
-    36.0,
-    20.0,
-    20.0,
-    0.0,
-    32.0,
-    16.0
-   ],
-   "over": 8,
-   "n": 12,
-   "proj": 22.6,
-   "al": [],
-   "dhit": null,
-   "dn": null,
-   "most": 24,
-   "per": 101.0,
-   "dstat": "rush yds",
-   "p": 56,
-   "roi": -17,
-   "pp": 81,
-   "hs": 66,
-   "dhs": 50,
-   "rks": 26,
-   "vs": 33,
-   "agree": 1,
-   "score": 29.2,
-   "flags": [],
-   "pc": 0.5646,
-   "praw": 0.741,
-   "rg": "QB",
-   "est": false,
-   "mid": 63.5,
-   "tk": "KXNFLRSHYDS-27JAN03LARTB-TBBMAYFIELD6-10",
-   "ev": "KXNFLRSHYDS-27JAN03LARTB",
-   "ctx": 0,
-   "cxs": 50,
-   "reasons": [
-    [
-     -0.29,
-     "TB projected for only 18 pts (O/U 40.5)"
-    ],
-    [
-     0.6,
-     "TB has a top rushing offense (1st, 149 yds a game)."
-    ]
-   ],
-   "status": null,
-   "ppj": 83,
-   "pu": 79,
-   "uinfo": {
-    "share": [
-     5.0,
-     4.0,
-     2.0,
-     1.0,
-     4.0,
-     1.0,
-     6.0,
-     2.0,
-     7.0,
-     0,
-     4.0,
-     3.0
-    ],
-    "kind": "carries",
-    "snap": 99,
-    "snaps": [
-     100,
-     100,
-     100,
-     100
-    ],
-    "snap_last": 100,
-    "mu": 18.5,
-    "opp": 3.2,
-    "note": ""
-   },
-   "po": 13,
-   "pn": 17,
-   "pid": "4892",
-   "sx": -0.29,
-   "sxs": 36,
-   "mx": -0.48,
-   "mxs": 26,
-   "env": -0.52,
-   "dfac": 0.0,
-   "dfs": 50,
-   "off": 0.6,
-   "ofs": 80,
-   "cu": 65,
-   "avgm": 7.0,
-   "qf": 0.0,
-   "qfs": 50,
-   "qnote": "",
-   "qinfo": null,
-   "risk": 1,
-   "tpts": 18.5,
    "rank": 47,
-   "why": "Cleared 10+ in 8 of 12 games, by +7 on average (13 of 17 last season), Sleeper projects 22.6. TB has a top rushing offense (1st, 149 yds a game).. Watch: TB projected for only 18 pts (O/U 40.5).",
+   "why": "Cleared 20+ in 12 of 15 games, by +24 on average (8 of 15 last season), Sleeper projects 43.3, NYJ let 12 of 15 TE1s reach it. MIN has a top passing offense (1st, 348 yds a game).. Watch: Windy: about 15 mph at kickoff; MIN favored by 4.5, may not need to throw late.",
    "news": ""
   },
   {
@@ -11062,7 +11082,7 @@
    "ev": "KXNFLRSHYDS-27JAN03MINNYJ",
    "wy": "Cleared 50+ in 6 of 15 games, by -16 on average (7 of 16 last season), Sleeper projects 55.6, NYJ let 9 of 15 lead RBs reach it. MIN favored by 4.5, should run a lot with a lead. NYJ front missing DE Tyler Baron. Watch: MIN's offense ranks 25th in rushing (98 yds a game).; MIN projected for only 21 pts (O/U 37.5).",
    "id": "8408",
-   "cx": 0.12,
+   "cx": 0.22,
    "nw": "",
    "dy": "Sun",
    "df": 0.3,
@@ -11087,7 +11107,7 @@
    "ev": "KXNFLRSHYDS-27JAN03MINNYJ",
    "wy": "Cleared 45+ in 6 of 15 games, by -11 on average (9 of 16 last season), Sleeper projects 55.6, NYJ let 10 of 15 lead RBs reach it. MIN favored by 4.5, should run a lot with a lead. NYJ front missing DE Tyler Baron. Watch: MIN's offense ranks 25th in rushing (98 yds a game).; MIN projected for only 21 pts (O/U 37.5).",
    "id": "8408",
-   "cx": 0.12,
+   "cx": 0.22,
    "nw": "",
    "dy": "Sun",
    "df": 0.3,
@@ -11112,7 +11132,7 @@
    "ev": "KXNFLRSHYDS-27JAN03MINNYJ",
    "wy": "Cleared 40+ in 6 of 15 games, by -6 on average (10 of 16 last season), Sleeper projects 55.6, NYJ let 11 of 15 lead RBs reach it. MIN favored by 4.5, should run a lot with a lead. NYJ front missing DE Tyler Baron. Watch: MIN's offense ranks 25th in rushing (98 yds a game).; MIN projected for only 21 pts (O/U 37.5).",
    "id": "8408",
-   "cx": 0.12,
+   "cx": 0.22,
    "nw": "",
    "dy": "Sun",
    "df": 0.3,
@@ -11131,13 +11151,13 @@
    "ask": 74,
    "q": 70.0,
    "p": 0.6816,
-   "sc": 24.7,
+   "sc": 24.8,
    "est": 0,
    "tk": "KXNFLRSHYDS-27JAN03MINNYJ-MINJMASON27-30",
    "ev": "KXNFLRSHYDS-27JAN03MINNYJ",
    "wy": "Cleared 30+ in 9 of 15 games, by +4 on average (12 of 16 last season), Sleeper projects 55.6, NYJ let 14 of 15 lead RBs reach it. MIN favored by 4.5, should run a lot with a lead. NYJ front missing DE Tyler Baron. Watch: MIN's offense ranks 25th in rushing (98 yds a game).; MIN projected for only 21 pts (O/U 37.5).",
    "id": "8408",
-   "cx": 0.12,
+   "cx": 0.22,
    "nw": "",
    "dy": "Sun",
    "df": 0.3,
@@ -11156,13 +11176,13 @@
    "ask": 83,
    "q": 78.0,
    "p": 0.7614,
-   "sc": 34.0,
+   "sc": 34.2,
    "est": 0,
    "tk": "KXNFLRSHYDS-27JAN03MINNYJ-MINJMASON27-25",
    "ev": "KXNFLRSHYDS-27JAN03MINNYJ",
    "wy": "Cleared 25+ in 10 of 15 games, by +9 on average (14 of 16 last season), Sleeper projects 55.6, NYJ let 15 of 15 lead RBs reach it. MIN favored by 4.5, should run a lot with a lead. NYJ front missing DE Tyler Baron. Watch: MIN's offense ranks 25th in rushing (98 yds a game).; MIN projected for only 21 pts (O/U 37.5).",
    "id": "8408",
-   "cx": 0.12,
+   "cx": 0.22,
    "nw": "",
    "dy": "Sun",
    "df": 0.3,
@@ -11178,9 +11198,9 @@
    "st": "rush",
    "pr": "Rushing Yards",
    "ln": 60,
-   "ask": 43,
-   "q": 39.0,
-   "p": 0.3773,
+   "ask": 42,
+   "q": 38.5,
+   "p": 0.3724,
    "sc": -2.2,
    "est": 0,
    "tk": "KXNFLRSHYDS-27JAN03NYGDAL-NYGCSKATTEBO44-60",
@@ -11781,13 +11801,13 @@
    "ask": 43,
    "q": 38.0,
    "p": 0.3679,
-   "sc": -11.0,
+   "sc": -10.8,
    "est": 0,
    "tk": "KXNFLRECYDS-27JAN02WASJAC-WASSDIGGS3-50",
    "ev": "KXNFLRECYDS-27JAN02WASJAC",
-   "wy": "Cleared 50+ in 5 of 15 games, by -6 on average (7 of 17 last season), JAX let 5 of 15 WR2s reach it. His share of targets fell from 31% to 6%. WAS a 6.5-pt underdog, trailing teams throw more. Watch: WAS projected for only 18 pts (O/U 43.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 38\u00a2..",
+   "wy": "Cleared 50+ in 5 of 15 games, by -6 on average (7 of 17 last season), JAX let 5 of 15 WR2s reach it. His share of targets fell from 31% to 6%. WAS a 6.5-pt underdog, trailing teams throw more. Watch: Listed questionable this week; WAS projected for only 18 pts (O/U 43.5).",
    "id": "2449",
-   "cx": 0,
+   "cx": -0.35,
    "nw": "",
    "dy": "Sat",
    "df": 0.3,
@@ -11806,13 +11826,13 @@
    "ask": 54,
    "q": 49.5,
    "p": 0.4846,
-   "sc": 5.8,
+   "sc": 5.7,
    "est": 0,
    "tk": "KXNFLRECYDS-27JAN02WASJAC-WASSDIGGS3-40",
    "ev": "KXNFLRECYDS-27JAN02WASJAC",
-   "wy": "Cleared 40+ in 9 of 15 games, by +4 on average (9 of 17 last season), Sleeper projects 48.2, JAX let 7 of 15 WR2s reach it. His share of targets fell from 31% to 6%. WAS a 6.5-pt underdog, trailing teams throw more. Watch: WAS projected for only 18 pts (O/U 43.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 50\u00a2..",
+   "wy": "Cleared 40+ in 9 of 15 games, by +4 on average (9 of 17 last season), Sleeper projects 48.2, JAX let 7 of 15 WR2s reach it. His share of targets fell from 31% to 6%. WAS a 6.5-pt underdog, trailing teams throw more. Watch: Listed questionable this week; WAS projected for only 18 pts (O/U 43.5).",
    "id": "2449",
-   "cx": 0,
+   "cx": -0.35,
    "nw": "",
    "dy": "Sat",
    "df": 0.3,
@@ -11831,13 +11851,13 @@
    "ask": 69,
    "q": 64.5,
    "p": 0.6334,
-   "sc": 30.8,
+   "sc": 30.4,
    "est": 0,
    "tk": "KXNFLRECYDS-27JAN02WASJAC-WASSDIGGS3-30",
    "ev": "KXNFLRECYDS-27JAN02WASJAC",
-   "wy": "Cleared 30+ in 13 of 15 games, by +14 on average (11 of 17 last season), Sleeper projects 48.2, JAX let 9 of 15 WR2s reach it. His share of targets fell from 31% to 6%. WAS a 6.5-pt underdog, trailing teams throw more. Watch: WAS projected for only 18 pts (O/U 43.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 64\u00a2..",
+   "wy": "Cleared 30+ in 13 of 15 games, by +14 on average (11 of 17 last season), Sleeper projects 48.2, JAX let 9 of 15 WR2s reach it. His share of targets fell from 31% to 6%. WAS a 6.5-pt underdog, trailing teams throw more. Watch: Listed questionable this week; WAS projected for only 18 pts (O/U 43.5).",
    "id": "2449",
-   "cx": 0,
+   "cx": -0.35,
    "nw": "",
    "dy": "Sat",
    "df": 0.3,
@@ -11856,13 +11876,13 @@
    "ask": 76,
    "q": 72.0,
    "p": 0.7109,
-   "sc": 47.1,
+   "sc": 46.4,
    "est": 0,
    "tk": "KXNFLRECYDS-27JAN02WASJAC-WASSDIGGS3-25",
    "ev": "KXNFLRECYDS-27JAN02WASJAC",
-   "wy": "Cleared 25+ in 13 of 15 games, by +19 on average (14 of 17 last season), Sleeper projects 48.2, JAX let 13 of 15 WR2s reach it. His share of targets fell from 31% to 6%. WAS a 6.5-pt underdog, trailing teams throw more. Watch: WAS projected for only 18 pts (O/U 43.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 72\u00a2..",
+   "wy": "Cleared 25+ in 13 of 15 games, by +19 on average (14 of 17 last season), Sleeper projects 48.2, JAX let 13 of 15 WR2s reach it. His share of targets fell from 31% to 6%. WAS a 6.5-pt underdog, trailing teams throw more. Watch: Listed questionable this week; WAS projected for only 18 pts (O/U 43.5).",
    "id": "2449",
-   "cx": 0,
+   "cx": -0.35,
    "nw": "",
    "dy": "Sat",
    "df": 0.3,
@@ -11881,13 +11901,13 @@
    "ask": 83,
    "q": 78.5,
    "p": 0.7729,
-   "sc": 48.6,
+   "sc": 47.9,
    "est": 0,
    "tk": "KXNFLRECYDS-27JAN02WASJAC-WASSDIGGS3-20",
    "ev": "KXNFLRECYDS-27JAN02WASJAC",
-   "wy": "Cleared 20+ in 13 of 15 games, by +24 on average (16 of 17 last season), Sleeper projects 48.2, JAX let 13 of 15 WR2s reach it. His share of targets fell from 31% to 6%. WAS a 6.5-pt underdog, trailing teams throw more. Watch: WAS projected for only 18 pts (O/U 43.5); Injury in the news: rust/health risk, so the chance leans toward Kalshi's 78\u00a2..",
+   "wy": "Cleared 20+ in 13 of 15 games, by +24 on average (16 of 17 last season), Sleeper projects 48.2, JAX let 13 of 15 WR2s reach it. His share of targets fell from 31% to 6%. WAS a 6.5-pt underdog, trailing teams throw more. Watch: Listed questionable this week; WAS projected for only 18 pts (O/U 43.5).",
    "id": "2449",
-   "cx": 0,
+   "cx": -0.35,
    "nw": "",
    "dy": "Sat",
    "df": 0.3,
@@ -12103,9 +12123,9 @@
    "st": "recyds",
    "pr": "Receiving Yards",
    "ln": 120,
-   "ask": 44,
-   "q": 41.0,
-   "p": 0.3902,
+   "ask": 45,
+   "q": 41.5,
+   "p": 0.395,
    "sc": -3.8,
    "est": 0,
    "tk": "KXNFLRECYDS-27JAN03SEACAR-SEAJSMITHNJIGBA11-120",
@@ -13211,8 +13231,8 @@
     "id": "8151",
     "lam": 1.31,
     "pm": 0.73,
-    "p": 0.692,
-    "q": 65.5,
+    "p": 0.69,
+    "q": 65.0,
     "ask": 67,
     "tk": "KXNFLTDPROT-27JAN02KCLAC-KCKWALKER9-1",
     "ev": "KXNFLTDPROT-27JAN02KCLAC",
@@ -13271,7 +13291,7 @@
      "15.0 TDs in 12 games, scored in 8 (5.0 in 17 last season).",
      "KC projected for 26 pts (O/U 43.5, favored by 7.5).",
      "Injury news: Walker, Gibbs lead Week 17 fantasy football running back rankings",
-     "Kalshi 66\u00a2 vs model 73%."
+     "Kalshi 65\u00a2 vs model 73%."
     ]
    },
    {
@@ -13897,8 +13917,8 @@
     "prop": {
      "pr": "Rushing Yards",
      "ln": 25,
-     "p": 0.825,
-     "ask": 87,
+     "p": 0.816,
+     "ask": 86,
      "sc": 39.1
     },
     "tags": [
@@ -14178,7 +14198,7 @@
      "ln": 15,
      "p": 0.83,
      "ask": 90,
-     "sc": 38.1
+     "sc": 38.2
     },
     "tags": [
      "Elite red zone role",
@@ -14396,7 +14416,7 @@
      "ln": 40,
      "p": 0.779,
      "ask": 91,
-     "sc": 36.1
+     "sc": 35.7
     },
     "tags": [
      "RZ share top-10",
@@ -14823,7 +14843,7 @@
      "ln": 25,
      "p": 0.761,
      "ask": 83,
-     "sc": 34.0
+     "sc": 34.2
     },
     "tags": [
      "Favored"
@@ -14852,8 +14872,8 @@
     "id": "9487",
     "lam": 0.37,
     "pm": 0.312,
-    "p": 0.351,
-    "q": 39.0,
+    "p": 0.354,
+    "q": 39.5,
     "ask": 41,
     "tk": "KXNFLTDPROT-27JAN02WASJAC-JACPWASHINGTON11-1",
     "ev": "KXNFLTDPROT-27JAN02WASJAC",
@@ -14907,7 +14927,7 @@
      "6.0 TDs in 12 games, scored in 5 (5.0 in 16 last season).",
      "JAX projected for 25 pts (O/U 43.5, favored by 6.5).",
      "Injury news: Week 17 Fantasy Football Wide Receiver Rankings: Parker Washington And George Pickens Are On The Move",
-     "Kalshi 39\u00a2 vs model 31%."
+     "Kalshi 40\u00a2 vs model 31%."
     ]
    },
    {
@@ -15796,9 +15816,9 @@
     "prop": {
      "pr": "Receiving Yards",
      "ln": 40,
-     "p": 0.774,
-     "ask": 83,
-     "sc": 39.8
+     "p": 0.745,
+     "ask": 82,
+     "sc": 39.6
     },
     "tags": [
      "RZ share top-10",
@@ -15870,7 +15890,7 @@
      "ln": 20,
      "p": 0.756,
      "ask": 87,
-     "sc": 29.5
+     "sc": 29.1
     },
     "tags": [
      "RZ share top-10",
@@ -16414,14 +16434,14 @@
     "dfac": 0.93,
     "debt": -2.8,
     "hist": true,
-    "inj": "News",
+    "inj": "Questionable",
     "news": "Stefon Diggs Injury: Dealing with illness",
     "prop": {
      "pr": "Receiving Yards",
      "ln": 15,
      "p": 0.871,
      "ask": 91,
-     "sc": 50.0
+     "sc": 49.3
     },
     "tags": [
      "RZ share top-10",
@@ -16770,77 +16790,6 @@
     ]
    },
    {
-    "key": "antonio williams",
-    "pl": "Antonio Williams",
-    "tm": "WAS",
-    "opp": "JAX",
-    "pos": "WR",
-    "role": "WR1",
-    "g": "WASJAX",
-    "gl": "WAS @ JAX (Sat)",
-    "dy": "Sat",
-    "id": "13301",
-    "lam": 0.18,
-    "pm": 0.162,
-    "p": 0.204,
-    "q": 24.5,
-    "ask": 28,
-    "tk": "KXNFLTDPROT-27JAN02WASJAC-WASAWILLIAMS14-1",
-    "ev": "KXNFLTDPROT-27JAN02WASJAC",
-    "tds": 4.0,
-    "n": 13,
-    "games_td": 4,
-    "ptd": null,
-    "pn": null,
-    "rz": 4,
-    "tdsh": 13,
-    "ts": 16,
-    "tdr": 6.0,
-    "tpg": 5.2,
-    "pts": 18.5,
-    "sp": 6.5,
-    "tot": 43.5,
-    "d": {
-     "td": 12.0,
-     "n": 15,
-     "rank": 24,
-     "nteams": 32,
-     "ltd": 14.0,
-     "lrank": 21,
-     "leak": true,
-     "recent": [
-      1.0,
-      2.0
-     ]
-    },
-    "dfac": 0.93,
-    "debt": -2.3,
-    "hist": true,
-    "inj": "News",
-    "news": "2026 Fantasy Football Waiver Wire Week 17: Spencer Rattler, Antonio Williams Top Picks",
-    "prop": {
-     "pr": "Receiving Yards",
-     "ln": 20,
-     "p": 0.814,
-     "ask": 88,
-     "sc": 45.0
-    },
-    "tags": [
-     "Active leak"
-    ],
-    "low": true,
-    "score": 39.0,
-    "why": [
-     "JAX has allowed 12.0 WR TDs in 15 games (24th most); 14.0 all last season.",
-     "Active leak: gave up a WR TD in each of its last 2 games.",
-     "4% red-zone role, 16% target share, 6% TD rate, 5.2 touches a game.",
-     "4.0 TDs in 13 games, scored in 4.",
-     "Low total: WAS projected for 18 pts (O/U 43.5, 6.5-pt underdog).",
-     "Injury news: 2026 Fantasy Football Waiver Wire Week 17: Spencer Rattler, Antonio Williams Top Picks",
-     "Kalshi 24\u00a2 vs model 16%."
-    ]
-   },
-   {
     "key": "caleb williams",
     "pl": "Caleb Williams",
     "tm": "CHI",
@@ -16983,6 +16932,77 @@
      "Due: 1.7 TD debt (his role says he should have scored more).",
      "Injury news: Cade Otton or Colby Parkinson or Mark Andrews or Zach Ertz: Who Should I Start in Week 16? Fantasy Football",
      "Kalshi 20\u00a2 vs model 21%."
+    ]
+   },
+   {
+    "key": "antonio williams",
+    "pl": "Antonio Williams",
+    "tm": "WAS",
+    "opp": "JAX",
+    "pos": "WR",
+    "role": "WR1",
+    "g": "WASJAX",
+    "gl": "WAS @ JAX (Sat)",
+    "dy": "Sat",
+    "id": "13301",
+    "lam": 0.18,
+    "pm": 0.162,
+    "p": 0.201,
+    "q": 24.0,
+    "ask": 28,
+    "tk": "KXNFLTDPROT-27JAN02WASJAC-WASAWILLIAMS14-1",
+    "ev": "KXNFLTDPROT-27JAN02WASJAC",
+    "tds": 4.0,
+    "n": 13,
+    "games_td": 4,
+    "ptd": null,
+    "pn": null,
+    "rz": 4,
+    "tdsh": 13,
+    "ts": 16,
+    "tdr": 6.0,
+    "tpg": 5.2,
+    "pts": 18.5,
+    "sp": 6.5,
+    "tot": 43.5,
+    "d": {
+     "td": 12.0,
+     "n": 15,
+     "rank": 24,
+     "nteams": 32,
+     "ltd": 14.0,
+     "lrank": 21,
+     "leak": true,
+     "recent": [
+      1.0,
+      2.0
+     ]
+    },
+    "dfac": 0.93,
+    "debt": -2.3,
+    "hist": true,
+    "inj": "News",
+    "news": "2026 Fantasy Football Waiver Wire Week 17: Spencer Rattler, Antonio Williams Top Picks",
+    "prop": {
+     "pr": "Receiving Yards",
+     "ln": 20,
+     "p": 0.814,
+     "ask": 88,
+     "sc": 45.0
+    },
+    "tags": [
+     "Active leak"
+    ],
+    "low": true,
+    "score": 39.0,
+    "why": [
+     "JAX has allowed 12.0 WR TDs in 15 games (24th most); 14.0 all last season.",
+     "Active leak: gave up a WR TD in each of its last 2 games.",
+     "4% red-zone role, 16% target share, 6% TD rate, 5.2 touches a game.",
+     "4.0 TDs in 13 games, scored in 4.",
+     "Low total: WAS projected for 18 pts (O/U 43.5, 6.5-pt underdog).",
+     "Injury news: 2026 Fantasy Football Waiver Wire Week 17: Spencer Rattler, Antonio Williams Top Picks",
+     "Kalshi 24\u00a2 vs model 16%."
     ]
    },
    {
@@ -17438,7 +17458,7 @@
      "ln": 15,
      "p": 0.794,
      "ask": 89,
-     "sc": 29.3
+     "sc": 29.0
     },
     "tags": [
      "Favored"
@@ -20259,7 +20279,7 @@
      "ln": 10,
      "p": 0.717,
      "ask": 82,
-     "sc": 7.5
+     "sc": 7.4
     },
     "tags": [],
     "low": true,
@@ -22919,7 +22939,7 @@
    15,
    16
   ],
-  "generated": "2026-12-29T15:26:50-08:00",
+  "generated": "2026-12-29T15:30:55-08:00",
   "league_source": "Sleeper box-score totals (PFR was unavailable)",
   "notes": [
    "Some markets weren't open when this was pulled. KC @ LAC (Sat): no priced receptions markets yet. WAS @ JAX (Sat): no priced receptions markets yet. DET @ CHI: no priced receptions markets yet. LAR @ TB: no priced receptions markets yet. MIN @ NYJ: no priced receptions markets yet. NYG @ DAL: no priced receptions markets yet. SEA @ CAR: no priced receptions markets yet."
@@ -22938,7 +22958,7 @@
   "ctx_sources": {
    "lines": "8 games",
    "weather": "6 outdoor games",
-   "injuries": "145 players listed",
+   "injuries": "152 players listed",
    "news": "7 players in headlines",
    "google_news": "2 role-cut, 94 injury headlines; QB hurt: CLE, DET, NYG, NYJ, TB",
    "sleeper_trending": "38 board players trending",
