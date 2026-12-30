@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:01:31+00:00",
+ "generated": "2026-12-30T23:31:29+00:00",
  "games": {
   "BALCIN": {
    "home": "CIN",
@@ -134,11 +134,11 @@
     "temp": 53
    },
    "wx": {
-    "wind": 6,
+    "wind": 7,
     "gust": 20,
     "pop": 8,
-    "rain": 0.1,
-    "temp": 53
+    "rain": 0.0,
+    "temp": 58
    }
   },
   "BUFMIA": {
@@ -157,11 +157,11 @@
     "temp": 74
    },
    "wx": {
-    "wind": 10,
+    "wind": 9,
     "gust": 8,
     "pop": 1,
     "rain": 0.0,
-    "temp": 73
+    "temp": 72
    }
   },
   "MINNYJ": {
@@ -180,11 +180,11 @@
     "temp": 41
    },
    "wx": {
-    "wind": 10,
+    "wind": 12,
     "gust": 20,
     "pop": 1,
     "rain": 0.0,
-    "temp": 41
+    "temp": 42
    }
   },
   "LARTB": {
@@ -203,7 +203,7 @@
     "temp": 70
    },
    "wx": {
-    "wind": 7,
+    "wind": 6,
     "gust": 8,
     "pop": 0,
     "rain": 0.0,
@@ -226,11 +226,11 @@
     "temp": 48
    },
    "wx": {
-    "wind": 5,
+    "wind": 4,
     "gust": 6,
     "pop": 0,
     "rain": 0.0,
-    "temp": 48
+    "temp": 49
    }
   },
   "LVARI": {
@@ -259,7 +259,7 @@
     "CHI": -5.5,
     "DET": 5.5
    },
-   "total": 49.5,
+   "total": 50.5,
    "espn_wx": {
     "desc": "Cloudy",
     "temp": 43
@@ -269,7 +269,7 @@
     "gust": 32,
     "pop": 5,
     "rain": 0.0,
-    "temp": 41
+    "temp": 42
    }
   },
   "PHISF": {
@@ -288,11 +288,11 @@
     "temp": 55
    },
    "wx": {
-    "wind": 7,
+    "wind": 2,
     "gust": 12,
     "pop": 87,
-    "rain": 0.0,
-    "temp": 54
+    "rain": 1.1,
+    "temp": 56
    }
   },
   "DENNE": {
@@ -315,12 +315,32 @@
     "gust": 25,
     "pop": 1,
     "rain": 0.0,
-    "temp": 28
+    "temp": 29
    }
   }
  },
  "inj": {
   "ARI": [
+   {
+    "name": "Andrew Wingard",
+    "pos": "S",
+    "status": "Questionable"
+   },
+   {
+    "name": "Jedrick Wills Jr.",
+    "pos": "OT",
+    "status": "Questionable"
+   },
+   {
+    "name": "Cody Simon",
+    "pos": "LB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Denzel Burke",
+    "pos": "CB",
+    "status": "Questionable"
+   },
    {
     "name": "Trey McBride",
     "pos": "TE",
@@ -603,6 +623,11 @@
     "status": "Questionable"
    },
    {
+    "name": "Tyler Goodson",
+    "pos": "RB",
+    "status": "Questionable"
+   },
+   {
     "name": "Tyler Guyton",
     "pos": "OT",
     "status": "Questionable"
@@ -610,11 +635,6 @@
    {
     "name": "Marist Liufau",
     "pos": "LB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Tyler Goodson",
-    "pos": "RB",
     "status": "Questionable"
    },
    {
@@ -849,6 +869,11 @@
   ],
   "LV": [
    {
+    "name": "Folorunso Fatukasi",
+    "pos": "DT",
+    "status": "Questionable"
+   },
+   {
     "name": "Ian Thomas",
     "pos": "TE",
     "status": "Questionable"
@@ -967,6 +992,16 @@
   ],
   "MIN": [
    {
+    "name": "Tyrion Ingram-Dawkins",
+    "pos": "DE",
+    "status": "Questionable"
+   },
+   {
+    "name": "DeeJay Dallas",
+    "pos": "RB",
+    "status": "Questionable"
+   },
+   {
     "name": "Ryan Van Demark",
     "pos": "OT",
     "status": "Questionable"
@@ -999,8 +1034,8 @@
   ],
   "NE": [
    {
-    "name": "Christian Elliss",
-    "pos": "LB",
+    "name": "Tommy DeVito",
+    "pos": "QB",
     "status": "Questionable"
    },
    {
@@ -1009,14 +1044,29 @@
     "status": "Questionable"
    },
    {
+    "name": "Morgan Moses",
+    "pos": "OT",
+    "status": "Questionable"
+   },
+   {
+    "name": "Erick Hunter",
+    "pos": "LB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Namdi Obiazor",
+    "pos": "LB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Christian Elliss",
+    "pos": "LB",
+    "status": "Questionable"
+   },
+   {
     "name": "Drake Maye",
     "pos": "QB",
     "status": "Out"
-   },
-   {
-    "name": "Cory Durden",
-    "pos": "DT",
-    "status": "Questionable"
    },
    {
     "name": "Darius Muasau",
@@ -1048,19 +1098,19 @@
   ],
   "NYG": [
    {
+    "name": "Dawuane Smoot",
+    "pos": "LB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Francis Mauigoa",
+    "pos": "OT",
+    "status": "Questionable"
+   },
+   {
     "name": "J.J. McCarthy",
     "pos": "QB",
     "status": "Out"
-   },
-   {
-    "name": "Jon Runyan",
-    "pos": "G",
-    "status": "Questionable"
-   },
-   {
-    "name": "Darnell Mooney",
-    "pos": "WR",
-    "status": "Questionable"
    },
    {
     "name": "Paulson Adebo",
@@ -1096,6 +1146,36 @@
    }
   ],
   "PHI": [
+   {
+    "name": "Moro Ojomo",
+    "pos": "DT",
+    "status": "Questionable"
+   },
+   {
+    "name": "Jordan Mailata",
+    "pos": "OT",
+    "status": "Questionable"
+   },
+   {
+    "name": "Quinyon Mitchell",
+    "pos": "CB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Marcus Epps",
+    "pos": "S",
+    "status": "Questionable"
+   },
+   {
+    "name": "Jalen Carter",
+    "pos": "DT",
+    "status": "Questionable"
+   },
+   {
+    "name": "DeVonta Smith",
+    "pos": "WR",
+    "status": "Questionable"
+   },
    {
     "name": "Darius Cooper",
     "pos": "WR",
@@ -1210,6 +1290,11 @@
   ],
   "TB": [
    {
+    "name": "Jacob Parrish",
+    "pos": "CB",
+    "status": "Questionable"
+   },
+   {
     "name": "Al-Quadin Muhammad",
     "pos": "LB",
     "status": "Questionable"
@@ -1218,11 +1303,6 @@
     "name": "Bucky Irving",
     "pos": "RB",
     "status": "Out"
-   },
-   {
-    "name": "Jacob Parrish",
-    "pos": "CB",
-    "status": "Questionable"
    }
   ],
   "TEN": [
@@ -1306,6 +1386,10 @@
   ]
  },
  "news": {
+  "spencer rattler": {
+   "h": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
+   "t": "2026-12-30T22:57:40Z"
+  },
   "caleb williams": {
    "h": "Why Lions fans are voting for Bears QB Caleb Williams for the Pro Bowl",
    "t": "2026-12-30T21:48:23Z"
@@ -1342,155 +1426,155 @@
  "trend": {
   "savion williams": {
    "rank": 1,
-   "adds": 745101
+   "adds": 753025
   },
   "spencer rattler": {
    "rank": 3,
-   "adds": 656064
+   "adds": 661080
   },
   "audric estime": {
    "rank": 4,
-   "adds": 606960
+   "adds": 608871
   },
   "justice hill": {
    "rank": 5,
-   "adds": 565344
+   "adds": 570510
   },
   "konata mumpfield": {
    "rank": 6,
-   "adds": 483939
+   "adds": 490122
   },
   "sione vaki": {
    "rank": 9,
-   "adds": 317702
+   "adds": 318122
   },
   "drew allar": {
    "rank": 10,
-   "adds": 270495
+   "adds": 272403
   },
   "fernando mendoza": {
    "rank": 11,
-   "adds": 257088
+   "adds": 259952
   },
   "ryan flournoy": {
    "rank": 12,
-   "adds": 203280
+   "adds": 205792
   },
   "tyrone tracy": {
    "rank": 16,
-   "adds": 163428
+   "adds": 164284
   },
   "antonio williams": {
    "rank": 17,
-   "adds": 130133
+   "adds": 130928
   },
   "khalil shakir": {
    "rank": 18,
-   "adds": 126198
+   "adds": 127683
   },
   "jameis winston": {
    "rank": 19,
-   "adds": 120233
+   "adds": 121198
   },
   "shedeur sanders": {
    "rank": 21,
-   "adds": 113112
+   "adds": 114224
   },
   "caleb douglas": {
    "rank": 22,
-   "adds": 109048
+   "adds": 109808
   },
   "jordyn tyson": {
    "rank": 25,
-   "adds": 88648
+   "adds": 89408
   },
   "emanuel wilson": {
    "rank": 26,
-   "adds": 86778
-  },
-  "jeremiyah love": {
-   "rank": 28,
-   "adds": 82425
+   "adds": 87435
   },
   "brenton strange": {
+   "rank": 28,
+   "adds": 83511
+  },
+  "jeremiyah love": {
    "rank": 29,
-   "adds": 82080
+   "adds": 83415
   },
   "pat bryant": {
    "rank": 31,
-   "adds": 79816
+   "adds": 81096
   },
   "jacory croskey merritt": {
    "rank": 32,
-   "adds": 73017
+   "adds": 73458
   },
   "jakobi lane": {
    "rank": 33,
-   "adds": 71642
+   "adds": 72378
   },
   "marvin harrison": {
    "rank": 36,
-   "adds": 60220
+   "adds": 60628
   },
   "sean tucker": {
    "rank": 37,
-   "adds": 58203
+   "adds": 59310
   },
   "samaje perine": {
    "rank": 38,
-   "adds": 55792
+   "adds": 56212
   },
   "tank bigsby": {
    "rank": 39,
-   "adds": 53319
+   "adds": 53690
   },
   "quentin johnston": {
    "rank": 40,
-   "adds": 52745
+   "adds": 53249
   },
   "demarcus robinson": {
    "rank": 41,
-   "adds": 51594
+   "adds": 53196
   },
   "juwan johnson": {
    "rank": 42,
-   "adds": 48824
+   "adds": 49414
   },
   "aj barner": {
    "rank": 43,
-   "adds": 47700
+   "adds": 48654
   },
   "jonnu smith": {
    "rank": 44,
-   "adds": 43204
+   "adds": 44352
   },
   "dalton kincaid": {
    "rank": 45,
-   "adds": 38822
+   "adds": 39284
   },
   "kyle mccord": {
    "rank": 46,
-   "adds": 38412
+   "adds": 38656
   },
   "rashee rice": {
    "rank": 47,
-   "adds": 37980
+   "adds": 38286
   },
   "kyle pitts": {
    "rank": 48,
-   "adds": 36400
+   "adds": 36680
   },
   "ollie gordon": {
-   "rank": 49,
-   "adds": 34055
+   "rank": 50,
+   "adds": 34237
   }
  },
  "buzz": {},
  "sources": {
   "lines": "15 games",
   "weather": "11 outdoor games",
-  "injuries": "184 players listed",
-  "news": "8 players in headlines",
+  "injuries": "200 players listed",
+  "news": "9 players in headlines",
   "google_news": "3 role-cut, 148 injury headlines; QB hurt: CIN, NE, NO, NYJ",
   "sleeper_trending": "36 board players trending",
   "reddit": "unavailable"
@@ -3163,13 +3247,13 @@
   },
   "geno smith": {
    "h": [
+    "New York Jets quarterback Geno Smith addresses the circumstances surrounding his recent injury",
     "Jets' Geno Smith says Patriots' low hit that injured his knee 'has no place in the game'",
-    "Geno Smith Still Fuming as Patriots\u2019 Milton Williams Avoids Fine",
-    "Jets\u2019 Incredible Moment Between Geno Smith, Cade Klubnik After Patriots Shutout Emerges"
+    "Geno Smith Still Fuming as Patriots\u2019 Milton Williams Avoids Fine"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Jets' Geno Smith says Patriots' low hit that injured his knee 'has no place in the game'"
+   "worst": "New York Jets quarterback Geno Smith addresses the circumstances surrounding his recent injury"
   },
   "daniel jones": {
    "h": [
