@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:04:09+00:00",
+ "generated": "2026-12-31T21:31:32+00:00",
  "games": {
   "BALCIN": {
    "home": "CIN",
@@ -14,7 +14,7 @@
    "total": 51.5,
    "espn_wx": {
     "desc": "Intermittent clouds",
-    "temp": 32
+    "temp": 33
    },
    "wx": {
     "wind": 1,
@@ -54,8 +54,8 @@
    "indoor": true,
    "neutral": false,
    "spread": {
-    "KC": -7.5,
-    "LAC": 7.5
+    "KC": -7.0,
+    "LAC": 7.0
    },
    "total": 44.5,
    "espn_wx": {
@@ -76,7 +76,7 @@
    "total": 45.5,
    "espn_wx": {
     "desc": "Mostly cloudy",
-    "temp": 51
+    "temp": 49
    }
   },
   "INDCLE": {
@@ -154,7 +154,7 @@
    "total": 43.5,
    "espn_wx": {
     "desc": "Sunny",
-    "temp": 74
+    "temp": 75
    },
    "wx": {
     "wind": 12,
@@ -223,7 +223,7 @@
    "total": 45.5,
    "espn_wx": {
     "desc": "Intermittent clouds",
-    "temp": 50
+    "temp": 49
    },
    "wx": {
     "wind": 5,
@@ -262,7 +262,7 @@
    "total": 49.5,
    "espn_wx": {
     "desc": "Mostly cloudy",
-    "temp": 42
+    "temp": 43
    },
    "wx": {
     "wind": 12,
@@ -392,6 +392,16 @@
   ],
   "ATL": [
    {
+    "name": "Kyle Pitts Sr.",
+    "pos": "TE",
+    "status": "Questionable"
+   },
+   {
+    "name": "Drake London",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
     "name": "DeMarcco Hellams",
     "pos": "S",
     "status": "Questionable"
@@ -409,16 +419,6 @@
    {
     "name": "Gervon Dexter Sr.",
     "pos": "DT",
-    "status": "Questionable"
-   },
-   {
-    "name": "Kyle Pitts Sr.",
-    "pos": "TE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Drake London",
-    "pos": "WR",
     "status": "Questionable"
    }
   ],
@@ -594,13 +594,13 @@
   ],
   "CLE": [
    {
-    "name": "Mekhi Blackmon",
-    "pos": "CB",
+    "name": "Denzel Boston",
+    "pos": "WR",
     "status": "Questionable"
    },
    {
-    "name": "Denzel Boston",
-    "pos": "WR",
+    "name": "Mekhi Blackmon",
+    "pos": "CB",
     "status": "Questionable"
    },
    {
@@ -1158,11 +1158,6 @@
     "status": "Questionable"
    },
    {
-    "name": "Josh Myers",
-    "pos": "C",
-    "status": "Questionable"
-   },
-   {
     "name": "Dylan Parham",
     "pos": "G",
     "status": "Questionable"
@@ -1274,6 +1269,11 @@
   ],
   "SF": [
    {
+    "name": "Deebo Samuel Sr.",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
     "name": "Upton Stout",
     "pos": "CB",
     "status": "Questionable"
@@ -1300,11 +1300,6 @@
    },
    {
     "name": "Mike Evans",
-    "pos": "WR",
-    "status": "Questionable"
-   },
-   {
-    "name": "Deebo Samuel Sr.",
     "pos": "WR",
     "status": "Questionable"
    },
@@ -1412,6 +1407,11 @@
   ],
   "WAS": [
    {
+    "name": "Stefon Diggs",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
     "name": "Treylon Burks",
     "pos": "WR",
     "status": "Out"
@@ -1425,11 +1425,6 @@
     "name": "Percy Butler",
     "pos": "S",
     "status": "Out"
-   },
-   {
-    "name": "Stefon Diggs",
-    "pos": "WR",
-    "status": "Questionable"
    },
    {
     "name": "Amik Robertson",
@@ -1469,11 +1464,19 @@
   ]
  },
  "news": {
-  "caleb williams": {
+  "daniel jones": {
+   "h": "Spencer Rattler looks to keep Saints offense moving in rematch vs Falcons, who'll start Daniel Jones",
+   "t": "2026-12-31T20:56:42Z"
+  },
+  "spencer rattler": {
+   "h": "Spencer Rattler looks to keep Saints offense moving in rematch vs Falcons, who'll start Daniel Jones",
+   "t": "2026-12-31T20:56:42Z"
+  },
+  "jahmyr gibbs": {
    "h": "Jahmyr Gibbs-led Lions play Caleb Williams and the Bears for the NFC North title",
    "t": "2026-12-31T19:42:33Z"
   },
-  "jahmyr gibbs": {
+  "caleb williams": {
    "h": "Jahmyr Gibbs-led Lions play Caleb Williams and the Bears for the NFC North title",
    "t": "2026-12-31T19:42:33Z"
   },
@@ -1497,10 +1500,6 @@
    "h": "Best bets and top prop plays for Thursday's Ravens-Bengals game",
    "t": "2026-12-31T15:18:39Z"
   },
-  "daniel jones": {
-   "h": "Sources: Giants explored reunion with QB Jones, who opted to stay in Atlanta",
-   "t": "2026-12-31T14:04:59Z"
-  },
   "joe burrow": {
    "h": "Bengals can clinch AFC North, snap 3-year playoff drought",
    "t": "2026-12-31T17:09:03Z"
@@ -1508,163 +1507,159 @@
   "cam skattebo": {
    "h": "Giants' John Harbaugh: No tension with Cam Skattebo, who will be used 'a ton'",
    "t": "2026-12-31T04:02:57Z"
-  },
-  "spencer rattler": {
-   "h": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
-   "t": "2026-12-30T22:57:40Z"
   }
  },
  "trend": {
   "savion williams": {
    "rank": 1,
-   "adds": 714630
+   "adds": 717934
   },
   "justice hill": {
    "rank": 3,
-   "adds": 584352
+   "adds": 586953
   },
   "spencer rattler": {
    "rank": 4,
-   "adds": 566840
+   "adds": 569296
   },
   "konata mumpfield": {
    "rank": 5,
-   "adds": 480780
+   "adds": 482706
   },
   "audric estime": {
    "rank": 7,
-   "adds": 376647
+   "adds": 377409
   },
   "sione vaki": {
    "rank": 8,
-   "adds": 252084
+   "adds": 254044
   },
   "fernando mendoza": {
    "rank": 9,
-   "adds": 242088
+   "adds": 243424
   },
   "ryan flournoy": {
-   "rank": 11,
-   "adds": 207960
+   "rank": 10,
+   "adds": 210424
   },
   "drew allar": {
    "rank": 12,
-   "adds": 203823
+   "adds": 204597
   },
   "tyrone tracy": {
    "rank": 14,
-   "adds": 145710
+   "adds": 146174
   },
   "jameis winston": {
    "rank": 17,
-   "adds": 113575
+   "adds": 114115
   },
   "khalil shakir": {
    "rank": 18,
-   "adds": 113049
+   "adds": 113994
   },
   "shedeur sanders": {
    "rank": 19,
-   "adds": 110880
+   "adds": 111344
   },
   "antonio williams": {
    "rank": 21,
-   "adds": 92699
+   "adds": 93054
   },
   "demarcus robinson": {
    "rank": 25,
-   "adds": 82524
+   "adds": 84018
   },
   "brenton strange": {
    "rank": 26,
-   "adds": 81972
+   "adds": 82575
   },
   "jeremiyah love": {
    "rank": 27,
-   "adds": 79690
+   "adds": 80280
   },
   "pat bryant": {
    "rank": 28,
-   "adds": 75576
+   "adds": 75968
   },
   "jordyn tyson": {
    "rank": 29,
-   "adds": 74680
+   "adds": 75152
   },
   "caleb douglas": {
    "rank": 30,
-   "adds": 72776
+   "adds": 73160
   },
   "jakobi lane": {
    "rank": 31,
-   "adds": 70296
+   "adds": 70694
   },
   "sean tucker": {
    "rank": 33,
-   "adds": 59832
-  },
-  "emanuel wilson": {
-   "rank": 35,
-   "adds": 58482
+   "adds": 60237
   },
   "jonnu smith": {
+   "rank": 35,
+   "adds": 58996
+  },
+  "emanuel wilson": {
    "rank": 36,
-   "adds": 58443
+   "adds": 58689
   },
   "aj barner": {
    "rank": 38,
-   "adds": 53304
+   "adds": 53724
   },
   "jacory croskey merritt": {
    "rank": 39,
-   "adds": 50103
+   "adds": 50319
   },
   "keenan allen": {
    "rank": 40,
-   "adds": 47512
+   "adds": 48288
   },
   "marvin harrison": {
    "rank": 41,
-   "adds": 45584
+   "adds": 45812
   },
   "juwan johnson": {
    "rank": 42,
-   "adds": 43530
+   "adds": 43808
   },
   "tank bigsby": {
    "rank": 44,
-   "adds": 39634
+   "adds": 39774
   },
   "quentin johnston": {
    "rank": 45,
-   "adds": 38668
+   "adds": 38899
   },
   "aj dillon": {
    "rank": 46,
-   "adds": 33904
+   "adds": 34256
   },
   "samaje perine": {
    "rank": 47,
-   "adds": 33848
+   "adds": 34052
   },
   "dalton kincaid": {
    "rank": 48,
-   "adds": 32053
+   "adds": 32165
   },
   "colston loveland": {
    "rank": 49,
-   "adds": 31722
+   "adds": 31962
   },
-  "rashee rice": {
+  "kaelon black": {
    "rank": 50,
-   "adds": 30114
+   "adds": 31192
   }
  },
  "buzz": {},
  "sources": {
   "lines": "16 games",
   "weather": "12 outdoor games",
-  "injuries": "212 players listed",
+  "injuries": "211 players listed",
   "news": "11 players in headlines",
   "google_news": "2 role-cut, 160 injury headlines; QB hurt: BAL, DEN, NYJ",
   "sleeper_trending": "36 board players trending",
@@ -1839,7 +1834,7 @@
    ],
    "cut": false,
    "inj": false,
-   "worst": "Why Cowboys fans can breathe a sigh of relief regarding Dak Prescott trade rumors"
+   "worst": "NFL news: Analyst drops brutally honest take on Sean McVay, Dak Prescott teaming up idea"
   },
   "cam ward": {
    "h": [
@@ -1883,9 +1878,9 @@
   },
   "fernando mendoza": {
    "h": [
-    "Fernando Mendoza Prop Bets: Passing Over/Under Lines vs. Cardinals",
     "Fernando Mendoza risks a \u2018living-in-the-past fine\u2019 to revisit Indiana\u2019s title",
-    "Raiders QB Fernando Mendoza on Cuban Heritage After U.S. Strike in Havana"
+    "Raiders QB Fernando Mendoza on Cuban Heritage After U.S. Strike in Havana",
+    "Faces of 2027: Why Fernando Mendoza is the NFL\u2019s next big thing"
    ],
    "cut": false,
    "inj": true,
@@ -2169,13 +2164,13 @@
   },
   "josh williams": {
    "h": [
-    "Josh Williams or Justice Hill: Who Should I Start in Week 17? Fantasy Football",
     "Josh Williams or Tyler Goodson: Who Should I Pick Up? Fantasy Football (2026)",
-    "Antonio Williams or Josh Williams: Who Should I Start in Week 17? Fantasy Football"
+    "Antonio Williams or Josh Williams: Who Should I Start in Week 17? Fantasy Football",
+    "Emari Demercado or Josh Williams: Who Should I Pick Up? Fantasy Football (2026)"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Josh Williams or Justice Hill: Who Should I Start in Week 17? Fantasy Football"
+   "worst": "Josh Williams or Tyler Goodson: Who Should I Pick Up? Fantasy Football (2026)"
   },
   "kyren williams": {
    "h": [
@@ -2488,13 +2483,13 @@
   },
   "josh cuevas": {
    "h": [
-    "Deebo Samuel Sr. or Josh Cuevas: Who Should I Start in Week 17? Fantasy Football",
     "Jawhar Jordan or Josh Cuevas: Who Should I Pick Up? Fantasy Football (2026)",
-    "Josh Cuevas or Tyler Goodson: Who Should I Start in Week 17? Fantasy Football"
+    "Josh Cuevas or Tyler Goodson: Who Should I Start in Week 17? Fantasy Football",
+    "Should I Trade Brevyn Spann-Ford for Josh Cuevas (2026)?"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Deebo Samuel Sr. or Josh Cuevas: Who Should I Start in Week 17? Fantasy Football"
+   "worst": "Jawhar Jordan or Josh Cuevas: Who Should I Pick Up? Fantasy Football (2026)"
   },
   "andrei iosivas": {
    "h": [
@@ -2595,11 +2590,12 @@
   },
   "chig okonkwo": {
    "h": [
+    "Chig Okonkwo or Mike Gesicki or Zach Ertz: Who Should I Start in Week 17? Fantasy Football",
     "Denzel Boston or Chig Okonkwo | Who Should I Start Week 17"
    ],
    "cut": false,
-   "inj": false,
-   "worst": "Denzel Boston or Chig Okonkwo | Who Should I Start Week 17"
+   "inj": true,
+   "worst": "Chig Okonkwo or Mike Gesicki or Zach Ertz: Who Should I Start in Week 17? Fantasy Football"
   },
   "stefon diggs": {
    "h": [
@@ -3083,13 +3079,13 @@
   },
   "darnell mooney": {
    "h": [
+    "Darnell Mooney or Marvin Harrison Jr. or Tee Higgins: Who Should I Start in Week 17? Fantasy Football",
     "Giants | Darnell Mooney listed as full participant in projected report",
-    "Darnell Mooney Listed as full Wednesday",
-    "Giants' Darnell Mooney: Listed as full Wednesday"
+    "Darnell Mooney Listed as full Wednesday"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Darnell Mooney or DJ Moore or Josh Downs or Tyrone Tracy Jr.: Who Should I Start in Week 17? Fantasy Football"
+   "worst": "Darnell Mooney or Marvin Harrison Jr. or Tee Higgins: Who Should I Start in Week 17? Fantasy Football"
   },
   "malachi fields": {
    "h": [
@@ -3273,13 +3269,13 @@
   },
   "isaac teslaa": {
    "h": [
-    "Lions\u2019 Isaac TeSlaa Reveals He Was Benched After Sleeping Through Alarm, Had Invited 15 People to Game",
     "Isaac TeSlaa Owes Lions Fans A Real Apology For Oversleeping",
-    "Isaac TeSlaa addresses Detroit Lions suspension, saying he overslept"
+    "Isaac TeSlaa addresses Detroit Lions suspension, saying he overslept",
+    "Lions wide receiver Isaac TeSlaa says he got benched after sleeping through his alarm"
    ],
    "cut": true,
    "inj": true,
-   "worst": "Lions\u2019 Isaac TeSlaa Reveals He Was Benched After Sleeping Through Alarm, Had Invited 15 People to Game"
+   "worst": "Lions wide receiver Isaac TeSlaa says he got benched after sleeping through his alarm"
   },
   "sam laporta": {
    "h": [
@@ -3568,17 +3564,16 @@
   },
   "geno smith": {
    "h": [
+    "Geno Smith limited in Jets practice again on Thursday",
     "Geno Smith Practicing again Thursday",
-    "New York Jets Quarterback Geno Smith Calls Out New England Patriots Players",
-    "Jets' Latest Geno Smith Injury Update Highlights Difficult Reality for Aaron Glenn"
+    "New York Jets Quarterback Geno Smith Calls Out New England Patriots Players"
    ],
    "cut": false,
    "inj": true,
-   "worst": "Jets' Latest Geno Smith Injury Update Highlights Difficult Reality for Aaron Glenn"
+   "worst": "Geno Smith limited in Jets practice again on Thursday"
   },
   "tanner mckee": {
    "h": [
-    "Tanner McKee Week 17 Outlook - Eagles at 49ers",
     "Why Eagles insist on wasting Cole Payton's chance behind Tanner McKee",
     "Locker Room Notes: Tanner McKee, Cole Payton eye golden opportunity Sunday",
     "John Metchie III or Tanner McKee: Who Should I Start in Week 17? Fantasy Football"
